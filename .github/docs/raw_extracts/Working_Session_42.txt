@@ -1,0 +1,35 @@
+Channel: Working Session 42
+Category: 📝︱working-session-notes
+Message count: 3
+Date range: 2023-03-16 to 2023-03-20
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 42/1086081161429790780.json
+================================================================================
+
+[2023-03-16T20:18:55] Cdogg:
+  Agenda:
+
+[2023-03-17T19:08:34] LukaBloomRox:
+  A good meeting today, in attendance : Darcy ( @deeehm ), @Gramma'J , @LukaBloomRox and @Monkins joined a little later so we extended the meeting.  Discussed the attempt to connect with the decentralized crypto-backed location services network **https://foam.space/** and Myles explained how locations services (documented in the #⬜︱macro-ideas channel) was an important part of our solution.
+  
+  Darcy reported his ongoing attempts to play with Verus, and said he had succeeded in creating a test identity.  Next up is to create a test blockchain.  
+  
+  @Gramma'J  has been a research machine and says that she is recovering well from her surgery and happy to pitch in.  I requested that she consume Valu Earth's marketing spec since it was confusing Myles' engineer's brain  : https://valu.earth/img/AKTSpeaking.pdf
+  
+  @Monkins came in and was happy to answer some of our questions about how Verus crowdsources the security and integrity of the network by incentivizing good behavior and rewarding those who uncover bad behavior.  He also mentioned some of the considerations whereby an organization would monetize its currency and sustain itself.
+  
+  @LukaBloomRox brought up https://charitywater.org and their unique funding model whereby every donation made by users are funnelled 100% into water projects in the developing world, while the organizations admin costs are paid for by separate funding channels (The Well : fancy galas with the owner's rich buddies in attendance helping to fund operations and also water projects).  Also, there is a special program called The Pool where leaders and entrepreneurs are invited to donate portions of their company's shares to help fund charity water's operations and create employee bonuses : https://www.charitywater.org/the-pool  .  https://www.charitywater.org/our-approach/100-percent-model
+  
+  The point of this reference is that CanaDAO must be rent free for end users.
+
+  [EMBED: FOAM] FOAM provides the tools to enable a crowdsourced map and decentralized location services.
+  [URL: https://foam.space/**]
+  [EMBED: Help charity: water clear the calendar] From now until World Water Day on March 22, every $40 can end a walk for water.
+  [URL: https://charitywater.org/]
+  [EMBED: Join us in shaping the future of charity] The Pool is a community of business leaders, founders, and entrepreneurs who donate a portion of their private holdings to support our operations and provide a unique employee benefit.
+  [URL: https://www.charitywater.org/the-pool]
+  [EMBED: The 100% Model | charity: water] 100% of public donations fund clean water projects for people in need. Learn how we effectively grant money to our partners in the field.
+  [URL: https://www.charitywater.org/our-approach/100-percent-model]
+
+[2023-03-20T15:26:18] Gramma'J:
+  Referencing the Zima Board that I mentioned in the meeting, a single board server which could be used for personal cloud service. 
+  https://discord.com/channels/950816037853626438/956418432801325078/1045746075677503498

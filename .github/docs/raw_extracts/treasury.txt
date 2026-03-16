@@ -1,0 +1,139 @@
+Channel: 🏦︱treasury
+Category: working groups
+Message count: 29
+Date range: 2022-03-30 to 2023-09-27
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/🏦︱treasury/956382926801633280.json
+================================================================================
+
+[2022-03-30T23:06:09] LukaBloomRox:
+  Copying from micro ideas channel : Could there be a yield farming component where money staked with CanaDAO can be working if not being spent, and never allowed to be at rest ?
+
+[2022-03-31T08:39:40] Cdogg:
+  Raising capital in crypto gives us a lot of options. Imagine raising Bitcoin, ETH etc for the country, long term price appreciation alone of the assets will hedge against inflation. From there staking, DeFi, ETH validator nodes so many options
+
+[2022-03-31T08:42:10] Cdogg:
+  Even having a complement of stable coins staking in a high yeild protocol like Anchor (Anchor rewards are likely decreasing) and using the stable coins to buy the dip on other assets
+
+[2022-03-31T08:44:07] Cdogg:
+  Another component of treasury could potentially fund cash flowing real world assets like a btc mining farm
+
+[2022-03-31T08:45:25] Cdogg:
+  Lots of options, most other DAOs have a treasury tab in their discord. Would be a good to pop in some of those and get other ideas
+
+[2022-03-31T10:07:58] landphil [replying to msg 959070101892636672]:
+  I'd have concerns about the management of funds on timed investing, but definitely holding and growing a portfolio of assets would be valuable for the project.
+  
+  Timing, intention, management and decision making around spending from the vault are all important considerations
+
+[2022-05-02T20:12:31] EpicFire:
+  Multi sign wallet are a great way where the dao controls the funds with voting
+
+[2022-05-10T12:26:21] LukaBloomRox:
+  I might attend to hear what the other side is thinking : 
+  Hey Myles,
+  
+  I'm glad to update you that we have reached 500+ confirmed attendees for our upcoming webinar on "Central Bank Digital Currencies (CBDCs): The Digitized Money Competition From The Public Sector" taking place on May 25 at 10:00 EDT / 15:00 UK / 16:00 CET.
+  Central Bank Digital Currencies (CBDCs)
+  The Digitized Money Competition From The Public Sector
+  Presented by
+  
+  
+   
+  Sarah Palurovic
+  Executive Director at the Digital Euro Association (DEA)
+   
+  Wednesday, May 25
+  Time: 10:00 EDT | 15:00 UK | 16:00 CET
+  REGISTER FOR FREE
+  The number of participants is limited!
+  
+  Register now to make sure you have the opportunity to participate.
+  THIS WEBINAR IS FOR YOU IF YOU WANT TO LEARN
+  What CBDCs are and how they will affect our lives
+  Why CBDCs are the better cash
+  In which cases, blockchain-based CBCDs make sense and in which they don’t
+  The coexistence and use cases of cryptocurrencies and CBDCs
+  REGISTER FOR FREE
+  I look forward to seeing you at the Webinar.
+  
+  PS: Ready to get your industry-leading NFT certification? Enroll now and get 30% OFF with coupon EARLYBIRD.
+  
+  Cheers,
+  Aviv Lichtigstein
+  CEO, 101 Blockchains
+
+[2022-05-10T12:39:04] Cdogg [replying to msg 973622033902600243]:
+  Interesting. These are already on their way so it would be nice to know what we are up against
+
+[2022-05-13T13:47:48] LukaBloomRox [replying to msg 973625231828721725]:
+  I didn't make it to this webinar, but I'm still looking at central bank's perspectives on digital currency as I continue to learn to understand what they're not saying and reading between the lines.  I need to see all sides to properly develop my critical thinking.
+
+[2022-05-13T15:42:33] Cdogg [replying to msg 974729691707605022]:
+  It takes time to unpack it all
+
+[2023-01-10T14:06:22] Monkins:
+  There is a way to combine the eco system of  `canaDAO`'s name, with a community currency of the same name (spawned off it as a root of trust), sell exclusive NFT's spawned off the `canaDAO` name e.g. `chrismasterpiece.canaDAO@` to raise capital, also have a Liquidity pool and combine it with Defi yield farming to raise capital + DAO voting rights.  All this means that instead of identities just being simple voting tools, they become an exclusive `brand` name and you have a branded currencies.  You can even have `ETH` branded as `canaDAO` but instantly converted back to ETH, that way you get eyes on your projects community name by using the token, while not creating a brand new token and no risk to users if they want to convert back to the original asset.
+
+[2023-01-10T14:08:33] Monkins:
+  Hopefully this graphic shows, how that a name can be more than just a name with the right technology. As things are directly spawned off the friendly name  `canaDAO` people can `verify` and then `trust`, there is no random token address to trust. Everything you create is underpinned by your name
+
+  [ATTACHMENT: image.png]
+
+[2023-01-10T14:17:45] Monkins:
+  Ive created the Identity `canaDAO` on the testnet and I can create `sub-identities` off it, I can define a Token, or liquidity pool.  You can also do a decentralized kickstarter like `crowd funding` direct on chain with no programming, I can show how you can define the launch parameters and then just fire it on to the chain.  You can pre-set how you want your currency to be launched with minimum amounts of tokens your require in order for the chain to launch e.g. you may want 100 BTC, 300 ETH, 10000VRSC etc., then when a certain amount of blocks have passed or you have reached your goal in amount raised your LP token is automatically launched all the investors will get their tokens issued to them and as they are backed by assets that go into the currency.  You can also add in your own token into the LP pool that may start off valueless but if you offer people to buy your NFT's or use your token for certain things like DAO rights etc it will apricate in value.
+
+[2023-01-10T14:17:48] Monkins:
+  (All with no programming, just simple API calls to the node)
+
+  [ATTACHMENT: image.png]
+
+[2023-01-19T00:11:58] deeehm [replying to msg 1062450194408558682]:
+  This is pretty impressive! If we have sub IDs issued by CanaDAO do we set the price? How does Verus get fees if we create our own chain?
+  
+  Also with the sub IDs, is there a way to require multiple IDs (3?) in order to create and revoke new sub IDs? I'm thinking in terms of limiting a single person being allowed to issue a bunch of IDs that can vote (fraud in voting terms), and are the sub IDs signed by the IDs?
+
+[2023-01-19T00:13:50] deeehm:
+  I could see a potential integration with liquid feedback where we use verus for identification, and store voting results on chain but leave the app off chain.
+
+[2023-01-19T02:50:11] Monkins [replying to msg 1065498836690280571]:
+  Hi yes this is a completely rug-free way of crowd funding because you are just boot strapping your currency with liquidity,  and if people want out they withdraw when the project launches and they have their funds back.
+
+[2023-01-19T02:52:08] Monkins [replying to msg 1065498836690280571]:
+  Yes when you define an identity that can make sub ids you can define whether only you can make the ids, with as you say maybe you require 3 sigs. Also you define the price
+
+[2023-01-19T02:56:20] Monkins [replying to msg 1065498836690280571]:
+  Identities on their own can be authorised to vote. But also when you use voting tokens, the issuance of those tokens can only be sent to voters via, say an agreement of 3 Identities. (Multisig)
+
+[2023-01-19T03:04:32] Monkins [replying to msg 1065498836690280571]:
+  Verus miners and stakers get fees when you launch your chain as it costs to launch a chain. Half of the fee goes to the fee pool which is a pool that builds up on verus by people launching projects and things so miners are incentivized to get these juicy block rewards. 
+  
+  The other half of the block chain launch fee bootstraps a LP converter currency called bridge.canaDAO . This pool has to have vrsc and canaDAO coin in (the mechanism for people to instantly be able to convert their money into your project with no centralised exchange).
+
+[2023-01-19T03:07:39] Monkins:
+  People who helped launch the chain would get these Lp tokens and by holding them you get a small percentage of the fees, so it's a yield. Miners and stakers also get the transaction fees when people use your conversion pool
+
+[2023-01-19T08:04:34] LukaBloomRox [replying to msg 1065538652261863485]:
+  Could the LP be a financial target?  For example, if an aggressive agent wanted to tank the CanaDAO value by throwing a huge amount of non-CanaDAO tokens into it, could this be a kind of “financial DDOS” and affect user’s ability to vote ?
+
+[2023-01-19T08:13:41] Monkins [replying to msg 1065617769904742443]:
+  When a LP is setup it is first defined what currencies are in it and these cant change. e.g.` (VRSC ETH CanaDAO USDC)`.  The exchange rate you get from the other currencies to CanaDAO is determined by mathematics. i.e. the supply of the other currencies in the basket.  so if the basket was `(1000VRSC 1000ETH 1000CanaDAO 1000USDC) ` and you sent in 1 USDC, the supply of CanaDAO would go up by 1.  then maths would determine how many CanaDAO's you get roughly 1.
+  But what has happened, you have increased the supply of USDC, and decreased the supply of CanaDAO (thus increasing the value of CanaDAO.) 
+  People hold the LP token `bridge.CanaDAO` can convert from that back to any asset. so if people wanted
+
+[2023-01-19T08:15:39] Monkins:
+  you can convert from and of the Reserve assets in the pool to any other asset in the pool = RESERVE TO RESERVE. Or you can buy the LP token by putting in any of the reserves and you will get the LP token
+
+[2023-01-19T08:16:04] Monkins:
+  SO no you cant throw in non-CanaDAO tokens
+
+[2023-01-19T08:29:08] LukaBloomRox:
+  Thanks for clarifying. A more general question : if you were a bad actor do you see any attack vectors that could be exploited?  Let’s say an authorized voter wants to try to co-opt / take down the system. What would it take for them to do that and what barriers could we erect to prevent this?  I’m trying to better understand the attack surface.
+
+[2023-06-19T00:50:22] LukaBloomRox [replying to msg 1065623949985206312]:
+  Based on conversations with @Monkins one of https://verus.io strengths is that their process requires the presence of people who they incentivize to be on-chain auditors to detect and prevent fraudulent behavior.
+
+  [EMBED: Verus - Truth and Privacy for All] Use Verus scalable public infrastructure and blockchain technology to create products, services and systems. Or start earning in the global network economy.
+  [URL: https://verus.io/]
+
+[2023-09-27T09:09:35] LukaBloomRox:
+  I recently reached out to a man who appears to have some knowledge in the DeFi space : https://www.linkedin.com/in/wajahat-mughal-4b789a109/?originalSubdomain=uk   as we still need somebody with more expertise in this space than I to review our proposed DeFi / tokenomics strategy to determine if we're being realistic in our plans.

@@ -1,0 +1,52 @@
+Channel: 🍁︱ontario
+Category: Provincial Level Discussions
+Message count: 7
+Date range: 2022-03-24 to 2024-02-07
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/🍁︱ontario/956373011949305857.json
+================================================================================
+
+[2022-03-24T01:03:32] Deleted User:
+  :ON:
+
+[2022-05-09T12:23:13] Cdogg:
+  https://twitter.com/defidra9on/status/1523698384837566464?s=21&t=l7QyGKFQ6wWaQSaC0swmuA
+  
+  Big day for Ontario today. Please like and rt the poll, and choose which party you would like to see lead the most populated province in Canada! 🇨🇦
+
+  [EMBED: ] Ontario!!!👇👇 Share this poll 🇨🇦 
+#CanaDAO🇨🇦
+  [URL: https://twitter.com/defidra9on/status/1523698384837566464?s=21&t=l7QyGKFQ6wWaQSaC0swmuA]
+
+[2022-10-29T09:27:18] LukaBloomRox:
+  Ottawa just announced online tools to encourage feedback on civic initiatives - let’s watch this space : https://engage.ottawa.ca
+
+  [EMBED: Engage Ottawa] Stay informed by joining Engage Ottawa
+  [URL: https://engage.ottawa.ca/]
+
+[2022-10-29T09:50:56] Gramma'J [replying to msg 1035907686119776316]:
+  Nice website! I looked at one survey request to Ottawa residents which is closed now, called "Public Consultation on the City of Ottawa's Response to the Convoy Protest". Before being able to do the survey, one had to sign up.
+
+[2022-11-01T00:29:48] Blain Cellars:
+  Are there any results provided?  I couldn't find any.
+
+[2023-01-31T00:10:25] LukaBloomRox [replying to msg 1035907686119776316]:
+  I just registered and voted on a proposal https://engage.ottawa.ca/gilbey-park?tool=quick_poll&tool_id=which-is-your-preferred-play-structure-option    One feature I like is that, after you vote, you get the option to share your activity with your social networks (FB, Twitter, Linkedin, WhatsApp, email).  The voting results are not shown until you actually vote.
+  
+  They also have a guestbook where citizens can leave public comments (some of them are suggesting modified / alternate proposals), but I see no responses from the vote organizers.
+  
+  This brings up an important topic : anybody who creates an initiative to vote on is fully responsible for driving that initiative forward.  If participants don't see the creator take an active role, then it is likely they won't either.
+
+  [EMBED: Gilbey Park, play equipment replacement] The City of Ottawa is looking for your feedback on two concepts for the new play equipment in Gilbey Park. The existing junior play structure and equipment have surpassed their intended service life. The playground needs upgrading to comply with the City’s accessibility
+  [URL: https://engage.ottawa.ca/gilbey-park?tool=quick_poll&tool_id=which-is-your-preferred-play-structure-option]
+
+[2024-02-07T13:03:20] LukaBloomRox:
+  Here is what I could find about Ontario's strategy for Self Sovreign Digital Identities (ie. birth certificates, driver's licenses, right to vote in provincial elections for a particular riding, etc) that can be selectively presented via Zero Knowledge Predicates (ie. prove you have the right to vote without anybody knowing your name):
+  
+  https://www.biometricupdate.com/202109/ontario-plans-ssi-based-digital-id-by-fall-liquid-avatar-lauds-use-of-open-standards
+  
+  https://www.ontario.ca/page/ontarios-digital-id-technology-and-standards
+
+  [EMBED: Ontario plans SSI-based digital ID by fall, Liquid Avatar lauds use...] The Canadian Province of Ontario has unveiled its digital identity standards and technology plan, ahead of a planned launch of the new digital ID this fall.
+  [URL: https://www.biometricupdate.com/202109/ontario-plans-ssi-based-digital-id-by-fall-liquid-avatar-lauds-use-of-open-standards]
+  [EMBED: Ontario’s Digital ID: Technology and standards] The technology that enables digital ID is constantly evolving and improving. Learn about the principles that guide our choices and the technology we are starting with to support them.
+  [URL: https://www.ontario.ca/page/ontarios-digital-id-technology-and-standards]

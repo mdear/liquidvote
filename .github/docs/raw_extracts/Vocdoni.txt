@@ -1,0 +1,41 @@
+Channel: Vocdoni
+Category: testing
+Message count: 8
+Date range: 2022-11-04 to 2023-03-24
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Vocdoni/1038100034224394262.json
+================================================================================
+
+[2022-11-04T10:38:55] Cdogg:
+  https://vocdoni.app/
+
+  [EMBED: La solució fàcil i segura per a totes les seves necessitats de gove...] Vocdoni és un sistema de votació segur, privat i universalment verificable per a qualsevol organització.
+  [URL: https://vocdoni.app/]
+
+[2022-11-04T10:39:46] Cdogg:
+  Email addresses are required for whitelist rather than ETH addresses. Drop yours here, or DM it to me to participate in this testing
+
+[2022-11-17T12:53:15] Cdogg:
+  Here is an article highlighting how Vocdoni was used to host FC Barcelona's "Supporters Club Advisory Council Elections" earlier this year: https://coinjournal.net/news/vocdoni-hosts-football-club-barcelona-supporters-club-advisory-council-elections/
+
+  [EMBED: FC Barcelona’s supporter’s club election holds on Vocdoni] Web3 decentralised governance solutions provider Vocdoni announced the successful election of Football Club Barcelona Supporter’s Club.
+  [URL: https://coinjournal.net/news/vocdoni-hosts-football-club-barcelona-supporters-club-advisory-council-elections/]
+
+[2022-11-17T13:00:39] Cdogg:
+  Another article on how Vocdoni was used to host a referendum in Catalonia, Spain: https://blog.aragon.org/first-public-institution-in-spain-holds-vocdoni-referendum-bellpuig-council/
+
+  [EMBED: First Public Institution in Spain Holds Vocdoni Referendum] Bellpuig Mayor Jordi Estiarte reached out to Vocdoni with the goal of digitalizing his town’s voting processes as part of an election promise to increase direct citizen participation.
+  [URL: https://blog.aragon.org/first-public-institution-in-spain-holds-vocdoni-referendum-bellpuig-council/]
+
+[2022-11-17T13:04:47] Cdogg:
+  One more on Omnium which claims to be "the biggest cultural association in Europe"
+
+  [ATTACHMENT: image.png]
+
+[2022-11-18T11:09:22] Cdogg [replying to msg 1042861846257999892]:
+  @LukaBloomRox @Gramma'J @Blain Cellars
+
+[2022-11-18T11:12:06] Cdogg:
+  See the video in this article of people using Vocdoni for the Bellpuig, Catalonia, Spain
+
+[2023-03-24T11:25:08] deeehm:
+  Was there any serious drawbacks or concerns with this platform? How do you limit who can vote on initiatives?

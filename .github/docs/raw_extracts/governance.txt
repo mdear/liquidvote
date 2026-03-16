@@ -1,0 +1,653 @@
+Channel: ⚖︱governance
+Category: working groups
+Message count: 96
+Date range: 2022-03-28 to 2024-05-19
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/⚖︱governance/956382671943135252.json
+================================================================================
+
+[2022-03-28T14:25:55] Cdogg:
+  https://ipfs.io/ipfs/bafybeifbytiwuf6gvexfqice7dbwkdmrwahg6vv5ohb64elvyqfnwhnchm/blob
+
+[2022-03-28T14:26:23] Cdogg:
+  Here is the Charter for Aragon DAO for reference, one of the OG DAOs
+
+[2022-03-28T14:34:39] Cdogg:
+  A brief CanaDAO Manifesto would be ideal as well summing up the DAO's purpose and values
+
+[2022-03-28T15:09:50] Cdogg:
+  Check out this MIT Law publication on Remote Voting https://law.mit.edu/pub/remotevotingintheageofcryptography/release/1
+
+  [EMBED: Remote Voting in the Age of Cryptography · MIT Computational Law Re...] 
+  [URL: https://law.mit.edu/pub/remotevotingintheageofcryptography/release/1]
+
+[2022-04-07T19:53:28] LukaBloomRox:
+  A few thoughts on decentralized journalism :   Could it be possible to use technology to ensure people intending on voting on an issue actually read and understand a brief describing the issue being voted on, so we can ensure people actually voting have done their homework?  Like passing a simple multiple choice test to make sure they understand what the issue is about before the DAO allows them to cast their vote?   Too restrictive?    Also, what incentives could be created to ensure that multiple sides of an issue are properly represented, even the less popular ones?   For example, dis-incentivizing briefs that are too one-sided and could improperly sway votes in a particular direction.   Back to the original idea of journalism - to inform the people so they are equipped to make the best possible decisions.
+
+[2022-04-08T21:38:08] LukaBloomRox:
+  Here's an interesting thought on the meaning of "responsibility tokens" from ENS (Etherium Name Service) / Gitcoin projects, I wonder if this concept might be important for CanaDAO as well, check out time code 44:44 https://www.youtube.com/watch?v=su95xgmvIho
+
+  [EMBED: Earning ETH Yield with Rocket Pool | Darren Langley & Dave Rugendyke] Rocket Pool is live on mainnet! Slowly rolling out its staking pools, Rocket Pool is opening up its decentralized ETH staking product to the world. Core team members Darren Langley and Dave Rugendyke join to talk about the past, present, and future of the protocol.
+
+Rocket Pool allows ETH holders to stake without needing to run a full node, whic...
+  [URL: https://www.youtube.com/watch?v=su95xgmvIho]
+
+[2022-04-08T23:59:40] LukaBloomRox:
+  How does personal accountability work in liquid democracy?   What kinds of sanctions could a person sign up for by casting a vote if things go south?      Could a person's vote be challenged in an online court such as Kleros ?
+
+[2022-04-09T00:20:47] gregoryarago:
+  Good questions about sanctions. Likewise, asking if a "punishment" feature is included in the DLC / DAO. Kleros seems to be currently in limbo, still beholden to / built upon Ethereum.
+  
+  This was recommended to me today by a Canadian MP. I'm not necessarily promoting it, just making it visible here as the person mentioned it as a spur to enter / learn more about distributed ledger systems. https://www.radicalxchange.org/community/
+
+  [EMBED: Community] We are a community of activists, artists, entrepreneurs, and scholars committed to using mechanism design to inspire radical social change.
+  [URL: https://www.radicalxchange.org/community/]
+
+[2022-04-09T00:42:17] LukaBloomRox [replying to msg 958080497794293800]:
+  Make an individual vote (climb up the ladder, where you're more exposed), be prepared to accept others either agreeing or disagreeing with you (as you're effectively becoming a politician for the issues you are voting on).  Maintain some kind of "acceptance / popularity score" - do the majority of DAO members appreciate the way you are voting?  Popularity score should weigh more recent up/downvotes as contributing more to the score than older up/downvotes (as a person's politics may change over time, so should the score if a change in voting pattern causes a change in the demographics that support or reject that person's vote).   Could citizens delegate their votes to people who demonstrate themselves to have a lot of wisdom/expertise in particular areas, and not just to elected politicians ?
+
+[2022-04-09T20:26:18] LukaBloomRox [replying to msg 958080497794293800]:
+  Some interesting links arising from this article : https://aragon.org/vocdoni
+
+  [EMBED: Vocdoni, Easy and secure solutions for all your governance needs] Powered by an auditable, censorship-resistant and anonymous digital voting protocol.
+  [URL: https://aragon.org/vocdoni]
+
+[2022-04-09T22:08:44] Cdogg [replying to msg 962508792577261658]:
+  I’m working with Aragon DAO at the moment, some great stuff has come from them since 2016. In a rebuilding stage at the moment but they have got some great web3 tools and services coming soon!
+
+[2022-04-11T16:51:45] LukaBloomRox:
+  Here's another blockchain-based voting system that crossed my desk : https://votem.com/security/  using CastIron technology.
+
+  [EMBED: Security | Online Voting with Votem®] Votem has processed over 13 million votes without fraud, compromise, or attacks of any kind. Blockchain voting technology for #1 security.
+  [URL: https://votem.com/security/]
+
+[2022-05-26T22:45:24] LukaBloomRox:
+  I'm doing a little learning about direct democracy - the good, the bad, and the ugly.  How to keep it devolving into anarchy?  I like the idea of liquid democracy because it provides some shades of grey.  https://www.britannica.com/topic/direct-democracy
+
+  [EMBED: direct democracy | Definition, History, & Facts] direct democracy, also called pure democracy,  forms of direct participation of citizens in democratic decision making, in contrast to indirect or representative democracy. Direct democracies may operate through an assembly of citizens or by means of referenda and initiatives in which citizens vote on issues instead of for candidates or parties....
+  [URL: https://www.britannica.com/topic/direct-democracy]
+
+[2022-06-20T04:56:25] LukaBloomRox:
+  Please read and understand that badly executed liquid (direct) democracy can  cause more problems than it solves. If we’re giving voters a new tool it should come with an instruction manual  on how to best use that tool. https://www.vox.com/future-perfect/2020/11/6/21549654/california-ballot-initiative-proposition-direct-democracy    https://iowalum.com/what-is-direct-democracy/    https://www.thoughtco.com/what-is-direct-democracy-3322038.
+
+  [EMBED: California’s ballot initiative system isn’t working. How do we fix ...] Is direct democracy delivering on its promise?
+  [URL: https://www.vox.com/future-perfect/2020/11/6/21549654/california-ballot-initiative-proposition-direct-democracy]
+  [EMBED: What Is Direct Democracy? Athenian Example and Electronic Effect] Throughout time, there have been a variety of different experiments with respect to Governing. One of which is Direct Democracy, or Pure Democracy. This model w
+  [URL: https://iowalum.com/what-is-direct-democracy/]
+
+[2022-06-20T05:05:25] LukaBloomRox:
+  How can we bring the town meeting into the virtual space ?  https://www.vtcng.com/stowe_reporter/opinion/weekly_editorial/a-254-year-experiment-in-direct-democracy/article_a02969bc-dbe8-11e5-9abd-1f015366d643.html
+
+  [EMBED: A 254-year experiment in direct democracy] Town Meeting Day is next Tuesday, March 1, continuing Vermont’s 254-year experiment in direct democracy.
+  [URL: https://www.vtcng.com/stowe_reporter/opinion/weekly_editorial/a-254-year-experiment-in-direct-democracy/article_a02969bc-dbe8-11e5-9abd-1f015366d643.html]
+
+[2022-06-20T05:07:32] LukaBloomRox:
+  German Belgians experience with  direct democracy : https://travelabroad.blog/a-belgian-experiment-in-democracy/      https://carnegieeurope.eu/2019/11/26/new-wave-of-deliberative-democracy-pub-80422
+
+  [EMBED: A Belgian Experiment in Democracy - All Abroad] Democracy is having a "historic" moment in eastern Belgium. A newl Citizens' Council guarantees the right to participate in government.
+  [URL: https://travelabroad.blog/a-belgian-experiment-in-democracy/]
+  [EMBED: A New Wave of Deliberative Democracy] Countries worldwide are experimenting with permanent citizen engagement in public decisionmaking. Could "ordinary citizens" become a new cornerstone of democracy?
+  [URL: https://carnegieeurope.eu/2019/11/26/new-wave-of-deliberative-democracy-pub-80422]
+
+[2022-06-20T05:11:13] LukaBloomRox:
+  Crazy idea : Make it a requirement for those preparing a vote to also prepare a “quiz” so that a person can only vote on an issue if they understand  the issue at hand, at least at a basic level.   Qualified and informed voters only please.  Questions must be balanced and present all sides of the issue being voted on,  be factually correct and not try to trick the one answering.  A subset of questions should be presented at random from a larger pool to disincentivize people from sharing the "answers" to game the system.
+
+[2022-06-20T05:20:21] LukaBloomRox:
+  I’m reading this book and will bring back ideas to the team : https://www.amazon.ca/Renovating-Democracy-Governing-Globalization-Capitalism/dp/0520303601/ref=nodl_?dplnkId=9e2b4e7f-d957-4eaa-8fde-978f06d2b263    https://youtu.be/7_fYqNWfVwk
+
+  [EMBED: Renovating Democracy: Governing in the Age of Globalization and Dig...] Renovating Democracy: Governing in the Age of Globalization and Digital Capitalism
+  [URL: https://www.amazon.ca/Renovating-Democracy-Governing-Globalization-Capitalism/dp/0520303601/ref=nodl_?dplnkId=9e2b4e7f-d957-4eaa-8fde-978f06d2b263]
+  [EMBED: Direct Democracy: Participation Without Populism?] In recent years, the rise of populism in the West, China’s growing influence in global governance and Russia’s alleged interference in foreign elections have prompted a deep rethink of how democratic systems work – and how they don’t work. Increasingly, liberal democracies are accused of failing to address the dislocations of globalization and t...
+  [URL: https://www.youtube.com/watch?v=7_fYqNWfVwk]
+
+[2022-06-30T16:23:17] LukaBloomRox:
+  This just in : lessons learned from a much bigger DAO struggling between centralization and decentralization : https://thedefiant.io/makerdao-governance-proposals/
+
+  [EMBED: MakerDAO Jolts its Members with Bold Governance Proposals - The Def...] The great DAO test has begun. There were always bound to be challenges running a new kind of business that relies on democratic decision-making. Companies, after all, tend to run optimally when they have clear, hierarchical control from a senior management team and chief executive.
+  [URL: https://thedefiant.io/makerdao-governance-proposals/]
+
+[2022-07-15T11:09:30] Cdogg:
+  Google’s Liquid Democracy Experiment
+  
+  [https://www.youtube.com/watch?v=I9Nt30DWPx8](https://www.youtube.com/watch?v=I9Nt30DWPx8) 
+  
+  [https://www.youtube.com/watch?v=F4lkCECSBFw](https://www.youtube.com/watch?v=F4lkCECSBFw)
+
+  [EMBED: How did Google's Liquid Democracy Project Work? (Steve Hardt)] Steve Hardt, Google Votes: A Liquid Democracy Experiment on a Corporate Social Network
+Innovate Your State's Civic Tech Showcase 10/28/15
+www.innovateyourstate.org/sign_up
+  [URL: https://www.youtube.com/watch?v=I9Nt30DWPx8]
+  [EMBED: Liquid Democracy with Google Votes] Google Tech Talk
+March 12, 2014
+(show more for more details)
+Presented by Steve Hardt
+
+ABSTRACT
+Google Votes is an experiment in liquid democracy built on Google's internal corporate Google+ social network.  A Liquid Democracy system gives all the control of Direct Democracy with the scalability of Representative Democracy.  Users can vote direc...
+  [URL: https://www.youtube.com/watch?v=F4lkCECSBFw]
+
+[2022-07-18T00:25:55] LukaBloomRox [replying to msg 997520289846022214]:
+  Please also see the #⌨︱software-dev channel for a third video in this series that discusses some of the detailed algorithms liquid democracy requires and the foundational references that inspired them, some dating back to the 1600s.
+
+[2022-07-20T20:33:01] LukaBloomRox:
+  Here's an interesting approach WCAG3 is taking when creating a draft, break it up into sections and track the status/maturity level of each section as it develops.  Might be something to consider for our project.  https://www.w3.org/WAI/standards-guidelines/wcag/wcag3-intro/
+
+  [EMBED: WCAG 3 Introduction] Introduces the W3C Accessibility Guidelines (WCAG) 3.0 Working Draft. WCAG documents explain how to make the web more accessible to people with disabilities.
+  [URL: https://www.w3.org/WAI/standards-guidelines/wcag/wcag3-intro/]
+
+[2022-07-21T13:02:02] Gramma'J [replying to msg 999474044342632468]:
+  I like this! It appeals to my linear mind with progress, outlook, invites and goals defined
+
+[2022-07-25T18:59:48] LukaBloomRox:
+  Some video references on DAO governance and tooling from EthCC[5] conference in Paris : when I watch, I'll extend this post : https://substack.com/redirect/55259f56-e491-4d31-8942-9e9c100ec6ab?u=63442026  https://substack.com/redirect/dc9986f5-3288-44b4-a60e-ee40273141f2?u=63442026
+
+  [EMBED: Doo Wan Nam  : Governance Theory and Practice] From MakerDAO to InstadApp to Element Finance, we have engaged in various protocols as delegates and/or advisors. How is Governance theory different from gov...
+  [URL: https://substack.com/redirect/55259f56-e491-4d31-8942-9e9c100ec6ab?u=63442026]
+  [EMBED: Ivan Fartunov : Challenges in decentralized collaboration] How and why focusing on collaboration is the winning strategy in web3 - learnings from a year of collaboration and decentralization experiments at Aragon, wh...
+  [URL: https://substack.com/redirect/dc9986f5-3288-44b4-a60e-ee40273141f2?u=63442026]
+
+[2022-08-03T21:22:02] LukaBloomRox:
+  This just crossed my desk : DAO treasury tools and other goodies such as decentralized signing (think DocuSign or Adobe Sign).  I need to dig a little deeper to see if there's anything there we could use : https://www.ethsign.xyz/
+
+  [EMBED: EthSign] EthSign is a decentralized, versioned, and consensus-based electronic agreements signing application built on Polygon.
+  [URL: https://www.ethsign.xyz/]
+
+[2022-08-04T12:56:27] Gramma'J [replying to msg 1004559810659881100]:
+  This is revolutionary!
+
+[2022-08-14T10:32:07] LukaBloomRox [replying to msg 988370429381054524]:
+  This also ties into the idea of having reputation (subjective) and explicitly tagged expertise (objective)  scores for anybody with a public digital ID who casts a vote.  For example, kind of like Amazon's product reviews : out of 1,000 people, 900 gave me 5 stars, 1 dude gave me 1 star because he didn't like me.    However, because I have certifications a, b and c in petrochemical and oil sands development, I have an expertise score of 3 stars in that.  Because I have 30 years experience in software development I get four stars from that.  Perhaps something like LinkedIn endorsement system (which actually pokes your friends to rate your technical skills after having worked with you).
+
+[2022-08-14T10:39:57] Gramma'J [replying to msg 1008382519412019200]:
+  This rating / grading really rubs me the wrong way. I try to get my mind around it but it works against me cause it creates angst. Is it like game theory?  Cause that's what it feels like when I try and play, which I'm never successful at, in games nor games played in life.
+
+[2022-08-14T10:51:34] Gramma'J [replying to msg 1008382519412019200]:
+  I was just looking at Surge's Discord announcement channel and wanted to ask your opinion on their post cause it sounds like the same kind of thing to me and all I want to do is run.  A copy of their post is at CanaDAO #🌐︱other-orgs channel. Much appreciated
+
+[2022-08-14T11:01:39] LukaBloomRox [replying to msg 1008387413573369996]:
+  Hmmm, well I think this looks more like an experience metric (I have made xxx posts and yyyy replies on this channel over the past zzzz months), this is tied to public and quantifiable data that cannot be refuted.   For our application, like I have already said, I think both our experience and reputation metric have to be more sharply defined based on tags, for example I have 5 stars experience under #softwaredesign, I have 3 stars experience under #oilsands.   Reputation is something less quantifiable as it is subjective.  In the past zzzz months (after which statute of limitations for good/bad reputation posts runs out, aka what have you done for me lately), out of 1,000 people who read my articles, 900 of them gave me 5 reputation stars under #softwaredesign, and 10 people gave me reputation stars under #baddadjokes (kind of how LinkedIn does it, they even poke my friends and asking them to register reputation feedback with contacts who I have worked with - important to be unobtrusive and not annoying here if we do this).
+
+[2022-08-14T11:07:54] Gramma'J [replying to msg 1008389949999042620]:
+  Thank you, that clarifies and defines both for me.
+
+[2022-08-14T11:16:16] Gramma'J [replying to msg 1008389949999042620]:
+  I left the Surge server
+
+[2022-08-15T00:02:42] LukaBloomRox [replying to msg 1008384490386751620]:
+  Hmmm, interesting perspective.  What would be some other ideas you have to tell the public what areas of experience a potential vote delegate has and how strong that experience is?  How would you rate public sentiment of that delegate ?
+
+[2022-08-16T07:46:40] LukaBloomRox:
+  Please see my posting in #⌨︱software-dev regarding the Conservative Party's (arguably broken) approach to ranked-choice ballot interpretation and how we could do better.
+
+[2022-08-16T19:15:15] Cdogg:
+  Going to slap this up on our Twitter soon. But check out this article from Aragon on TAO voting. A variation of liquid democracy with a limited set of parameters
+  https://documentation.aragon.org/aragon/about-dao/tao-voting
+
+  [EMBED: TAO Voting] 
+  [URL: https://documentation.aragon.org/aragon/about-dao/tao-voting]
+
+[2022-08-16T19:15:29] Cdogg:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-08-22T19:09:33] LukaBloomRox:
+  A cautionary tale to always codify DAO shutdown protocols.  This is the wild wild west and the right thing to do is not always clear.  https://newsletter.banklesshq.com/p/the-biggest-shutdown
+
+  [EMBED: The Biggest Shutdown] The biggest merger in DeFi history has taken a turn for the worst. Here's what you need to know.
+  [URL: https://newsletter.banklesshq.com/p/the-biggest-shutdown]
+
+[2022-08-23T09:03:08] Cdogg [replying to msg 1011411836970733599]:
+  Will read later, but I 100% agree. DAOs are super consequential software that should include a decentralized stop option. At Aragon we are going through some interesting times as our current DAO structure is possibly unsuitable for decentralizing the Aragon Association into. Talks of amending our charter, dissolving our DAO or forking it: Really interesting discussion https://forum.aragon.org/t/clarifying-the-path-towards-evolving-aragon-network-governance/3733
+
+  [EMBED: Aragon Forum] Build unstoppable organizations on Ethereum
+  [URL: https://forum.aragon.org/t/clarifying-the-path-towards-evolving-aragon-network-governance/3733]
+
+[2022-08-23T09:06:22] Cdogg:
+  https://forum.aragon.org/t/current-dao-unsuitable-for-fund-transfer/3566/44 Here's the original forum thread on all the problems/drama etc. DAOs are still so new, so many growing pains left to work through. For context: Aragon has been around since 2017, but the Aragon Network DAO is only~1y old
+
+  [EMBED: Aragon Forum] Build unstoppable organizations on Ethereum
+  [URL: https://forum.aragon.org/t/current-dao-unsuitable-for-fund-transfer/3566/44]
+
+[2022-08-24T19:37:03] Cdogg:
+
+  [ATTACHMENT: dgov3-white-paper.pdf]
+
+[2022-08-24T19:37:04] Cdogg:
+  DGOV3: A Blockchain-based Governance System that combines
+  Direct and Representative Voting Methodologies
+  by former Ottawa mayor Larry O'Brien. It seems this was to be presented at the blockchain futurist conference, but I personally didn't catch it
+
+[2022-09-01T22:45:39] LukaBloomRox:
+  Fantastic article by Ralph C. Merkle on Characteristics of self-improving DAO Democracies : https://www.alcor.org/docs/cryonics-magazine-2016-04.pdf , referenced from Chapter 1, Lesson 1 of https://21lessons.com
+
+  [EMBED: 21 Lessons - What I've Learned from Falling Down the Bitcoin Rabbi...] An exploration of questions and lessons learned from falling down the Bitcoin rabbit hole.
+  [URL: https://21lessons.com/]
+
+[2022-09-09T12:52:50] Gramma'J [replying to msg 1008586508472696862]:
+  I'm still thinking about this
+
+[2022-09-15T13:30:19] Cdogg:
+  In 2017, we figured out that DAOs need to grow outside of their blockchain and machine-powered smart contracts. DAOs need subjective agreements. DAOs and their users need an equivalent of the legal system, but fully native to them.
+  
+  Aragon Court works by drafting human jurors to review disputes and motivating them with financial rewards and penalties to adjudicate well.
+  
+  The demand-side of the market comes from DAOs and users who rely on Aragon Court as a dispute resolution provider if members of their organization come to a disagreement. The supply-side of the market comes from users who stake Aragon Court’s token (ANJ) to serve as jurors, adjudicate disputes, and earn rewards.
+
+[2022-09-15T13:30:37] Cdogg:
+  https://www.youtube.com/watch?v=p-nkDzvcNnY
+
+  [EMBED: Welcome to Aragon Court] Aragon was announced to the world on February, 10th 2017 -- exactly three years ago. That’s why February 10th has been denominated as Fight for Freedom day by our beloved community.
+
+In 2017, we figured out that DAOs need to grow outside of their blockchain and machine-powered smart contracts. DAOs need subjective agreements. DAOs and their user...
+  [URL: https://www.youtube.com/watch?v=p-nkDzvcNnY]
+
+[2022-09-15T13:32:13] Cdogg:
+  Hasn't been up-kept in a while, and so not usable at the moment. But check out this concept for Aragon Court. Can read more about it the description above, essentially a decentralized EVM based deliberation platform.
+
+[2022-09-17T17:18:09] LukaBloomRox [replying to msg 1020023775661670473]:
+  How does Aragon Court compare/contrast with Kleros ?
+
+[2022-09-24T19:05:22] LukaBloomRox:
+  This just in from Eric Kryski from Badali, Bermuda is waaaay ahead of Canada when it comes to crypto regulatory adoption, we should be very familiar with this to have a gold standard to compare against.   https://www.bma.bm/digital-asset-business    They have a good report card : https://www.fatf-gafi.org/countries/a-c/bermuda/documents/mutualevaluationofbermuda.html
+
+  [EMBED: Digital Asset Business - BMA] Welcome to the BMA's Digital Asset Business (DAB) webpage. With the passing of the Digital Asset Business Act 2018, Bermuda created one of the world’s first DAB regimes. We pride ourselves o
+  [URL: https://www.bma.bm/digital-asset-business]
+
+[2022-10-01T08:33:13] LukaBloomRox:
+  DAOs are programmable organizations of people : https://medium.com/coinmonks/daos-are-the-next-best-thing-4efaff6662f6
+
+  [EMBED: DAOs Are The Next Best Thing] Why DAO is the next three-letter crypto acronym to know
+  [URL: https://medium.com/coinmonks/daos-are-the-next-best-thing-4efaff6662f6]
+
+[2022-11-02T18:06:04] Gramma'J:
+  https://tnc.news/2022/10/30/smith-elections-integrity1/
+
+  [EMBED: GUEST OP-ED: A troubling story about elections integrity in Canada] "Unfortunately, in recent years and particularly since the 2020 elections in the United States, the idea that interested parties want to exercise their right to 'trust and verify' election results is regarded as some kind of Trumpian conspiracy theory."
+  [URL: https://tnc.news/2022/10/30/smith-elections-integrity1/]
+
+[2022-11-02T20:01:55] Gramma'J:
+  https://twitter.com/gavreilly/status/1494089148025683973?t=1Y0p0MKfr5hxk1Xa15fxpw&s=19
+
+  [EMBED: ] A thing most people don’t understand or realise about the Dáil is how the rules are almost designed to get governments out of a rut, helping them keep their own backbenchers happy - and neuter any opposition motion in the process.
+
+Here’s how.
+
+🧵
+  [URL: https://twitter.com/gavreilly/status/1494089148025683973?t=1Y0p0MKfr5hxk1Xa15fxpw&s=19]
+
+[2022-11-02T20:04:21] Gramma'J:
+  https://tnc.news/2022/11/02/saskatchewan-autonomy-act/
+
+  [EMBED: Moe introduces Saskatchewan autonomy act, following Alberta] Saskatchewan Premier Scott Moe introduced The Saskatchewan First Act on Tuesday, the goal of which is to assert their provincial autonomy over matters assigned to the provinces in the 1867 Constitution Act.
+  [URL: https://tnc.news/2022/11/02/saskatchewan-autonomy-act/]
+
+[2022-11-03T00:20:30] Gramma'J:
+  https://nationalcitizensinquiry.ca/nci-history/
+
+  [EMBED: About – NCI’s History] 
+  [URL: https://nationalcitizensinquiry.ca/nci-history/]
+
+[2022-11-03T00:24:32] Gramma'J [replying to msg 1037582018151710730]:
+  👆"The National Citizens’ Inquiry is Launched!
+  The NCI was launched on November 2, 2022 from the Parliament of Canada, right in our nation’s capital. The historic announcement was made by the former Leader of the Official Opposition and Member of Parliament, Preston Manning. The NCI’s announcement was a testament to the civic dedication, commitment, and hope of tens of thousands of Canadians who contributed to its development and ultimate realization." 👆
+
+[2022-11-15T13:49:02] Gramma'J:
+  One of the reasons why the US dollar remains the reserve currency is because it has NEVER been canceled. Europe routinely cancels coins and banknotes to prevent people from hiding cash. British is canceling the outstanding old paper banknotes of the 20 and 50-pound notes. They did issue polymer notes which are still valid – for now. This is how Europe will also force Digital Currency by eventually canceling all paper money forcing the underground economy to seek other methods.The post Britain Canceling its Outstanding Paper Money first appeared on Armstrong Economics.
+  
+  via Armstrong Economics https://ift.tt/8RluQkJ
+
+  [EMBED: Britain Canceling its Outstanding Paper Money | Armstrong Economics] One of the reasons why the US dollar remains the reserve currency is because it has NEVER been canceled. Europe routinely cancels coins and banknotes to prevent people from hiding cash. British is canceling the outstanding old paper banknotes of the 20 and 50-pound notes. They did issue polymer notes which are still valid -
+  [URL: https://ift.tt/8RluQkJ]
+
+[2022-12-02T12:34:47] Cdogg:
+  https://coingeek.com/south-korea-seeks-improved-digital-economy-with-blockchain-based-online-voting/
+
+  [EMBED: South Korea seeks improved digital economy with blockchain-based on...] Experimenting since 2013, South Korea is looking to see its plans to establish a blockchain-based online voting system comes to fruition as part of efforts to improve the poll process.
+  [URL: https://coingeek.com/south-korea-seeks-improved-digital-economy-with-blockchain-based-online-voting/]
+
+[2022-12-12T13:59:59] LukaBloomRox:
+  Might be worth a look :  https://app.tr3butor.io/organization/cl9zki03q0006mg08wyaggd81
+
+  [EMBED: WorkDAO at tr3butor] WorkDAO is a token compensation platform for web3 employment
+  [URL: https://app.tr3butor.io/organization/cl9zki03q0006mg08wyaggd81]
+
+[2022-12-12T14:03:46] LukaBloomRox:
+  Also, I’ve been meeting with https://discord.gg/opolis  and they have pretty sweet deals for cheap but full featured extended health, medical, life insurance  and paramedical care plans.
+
+[2022-12-14T00:43:24] Gramma'J:
+  "Russo added it’s a “very fluid time” for regulations and that she hopes the 118th Congress will provide more regulatory clarity for the industry. During the House Financial Services Committee hearing, some lawmakers argued digital assets were here to stay and should be regulated as such."  https://www.opensecrets.org/news/2022/12/former-ftx-ceo-sam-bankman-fried-indicted-on-campaign-finance-violations-as-house-financial-services-committee-probes-new-ceo/
+
+  [EMBED: Former FTX CEO Sam Bankman-Fried indicted on campaign finance viola...] Former FTX CEO Sam Bankman-Fried was charged with campaign finance violations, including giving at least $25,000 to candidates and PACs under other names.
+  [URL: https://www.opensecrets.org/news/2022/12/former-ftx-ceo-sam-bankman-fried-indicted-on-campaign-finance-violations-as-house-financial-services-committee-probes-new-ceo/]
+
+[2022-12-31T20:59:23] LukaBloomRox:
+  @Gramma'J , here is an example of a LiquidDemocracy trial run in three European cities, involving over 10,000 participants, over the span of three years.  The overarching theme that I see is "why would normal citizens care about voting on complex issues of public policy?  Given the effort they would expend to do this, what would they gain, tangibly, in return?" Could you please go through these links and bring lessons learned back to the group?  Thanks!  https://wegovnow.eu/index.php?id=2031  https://wegovnow.eu/en/outcomes/wegovnow-pilots.html  https://www.firstlife.org/en/ https://www.firstlife.org/en/project/wegovnow/   https://ec.europa.eu/futurium/en/wegovnow.html    https://www.torinoeuprojects.it/en/project/wegovnow/
+
+  [EMBED: FirstLife] EVERYTHING YOU NEED TO KNOW ABOUT FIRSTLIFE
+  [URL: https://www.firstlife.org/en/]
+  [EMBED: FirstLife] WeGovNow wanted to experiment innovative forms of collaboration between citizens, civil society and institutions, adopting a participatory approach for increasing the involvement of the local communities.
+The project developed a unique platform for different technologies (geolocated social network, tools for online deliberations), thus allowing ...
+  [URL: https://www.firstlife.org/en/project/wegovnow/]
+  [EMBED: WeGovNow] WeGovNow
+  [URL: https://ec.europa.eu/futurium/en/wegovnow.html]
+
+[2022-12-31T22:09:11] Gramma'J [replying to msg 1058927390836928632]:
+  For sure. But tonight I'm dancing in the New Year. 🎉
+
+[2022-12-31T22:29:26] LukaBloomRox [replying to msg 1058944954946310234]:
+  Enjoy, @Gramma'J !!!!   Enjoy your dancing !
+
+[2023-01-03T00:47:20] LukaBloomRox:
+  Climate policies discussed in northern England through the use of LiquidFeedback : https://www.youtube.com/watch?v=Y3v1k0PFk1k
+
+  [EMBED: Yorkshire Climate–A Citizen Consultation with LiquidFeedback] From October to December 2021, the citizens of Leeds, Bradford, an Hull were asked how their city can make progress with decarbonisation. All citizens 16 years or older were invited to become part of a constructive and structured deliberation on climate change policies in the North with their fellow citizens, supportive experts, and city council...
+  [URL: https://www.youtube.com/watch?v=Y3v1k0PFk1k]
+
+[2023-01-07T13:15:16] LukaBloomRox:
+  I've reached out to Morva Rohani at the Canada Web3 Council to connect with us, she is active in the web3 federal government space as it relates to digital assets.    I want to emphasize to her there is more to web3 than just DeFi, and that deliberation / governance must also be discussed.  https://www.youtube.com/watch?v=aNGk67Rxqbs
+  
+  https://web3canada.ca/
+
+  [EMBED: Canadian Web3 Council] Championing an inclusive digital economy for all Canadians through Web3. Advocates for responsible public policy & regulation. Featured Research The most recently published research with contributions from the Canadian Web3 Council and our community. Mission Web3 technologies such as blockchains and cryptocurrencies are transforming the internet...
+  [URL: https://web3canada.ca/]
+
+[2023-01-07T21:13:56] LukaBloomRox:
+  Here's some interesting links on do-ocracy, a theme that has been coming up again and again in my reading : if you want to do something, make a plan, communicate the plan and just do it !  https://www.noisebridge.net/wiki/Do-ocracy    https://wiki.osgeo.org/wiki/Do-ocracy  https://www.urbandictionary.com/define.php?term=do-ocracy  https://digitalcultures.net/memes/git-er-done/  (I couldn't resist that last one 🥸 )
+
+  [EMBED: Do-ocracy] 
+  [URL: https://www.noisebridge.net/wiki/Do-ocracy]
+  [EMBED: Do-ocracy] 
+  [URL: https://wiki.osgeo.org/wiki/Do-ocracy]
+  [EMBED: Urban Dictionary: do-ocracy] an organizational structure in which individuals choose roles and tasks for themselves and execute them.
+  [URL: https://www.urbandictionary.com/define.php?term=do-ocracy]
+  [EMBED: Git er done – Meaning, Origin, Usage] 
+  [URL: https://digitalcultures.net/memes/git-er-done/]
+
+[2023-01-11T16:28:46] LukaBloomRox:
+  Quote from page 180 on "Liquid Democracy in Deutschland", Ph. D thesis by Anya Adler, 2017 : It highlights that having a great tool is not enough, there has to be impetus on the part of the users (ie. governmental authorities) to adapt their processes to work best with the tool.  How can CanaDAO encourage this?  Not only should CanaDAO flex to meet the needs of its user base, but the user base may also need to flex to be able to take best advantage of this tool.  Stated another way, liquid democracy is as much a philosophy as it is a framework.  What are the human and procedural elements that would have to be in place to allow us to succeed at various levels/scales ?
+  
+  > I believe the requirements for liquid democracy go beyond the concept of liquid democracy. If you take the idea seriously, you would have to construct structures and decision-making processes, make them public and accessible in a completely different way than is the case in everyday political administration and public authorities that we have had up to now. In this respect, the basis of a liquid democracy goes far beyond this question of democratic co-determination. This has a lot to do with a new way of conducting administration, and also with how to deal with government knowledge and how to make knowledge available and accessible. You can't separate them, in my opinion.
+
+[2023-01-11T22:13:28] Gramma'J [replying to msg 1062845552833863772]:
+  This would be a valuable discussion.
+
+[2023-02-07T01:04:44] Gramma'J:
+  https://mailchi.mp/jordanbpeterson/invitation
+
+  [EMBED: JBP - An Invitation to the Future] 
+  [URL: https://mailchi.mp/jordanbpeterson/invitation]
+
+[2023-04-16T18:22:49] LukaBloomRox [replying to msg 1062845552833863772]:
+  Quote from page 189 on "Liquid Democracy in Deutschland", Ph. D thesis by Anya Adler, 2017 : 
+  
+  > Thus »critical making« is about
+  > »[...] materially productive, hands-on work intended to uncover and explore
+  > conceptual uncer tainties, parse the world in ways that language cannot, and
+  > disseminate the results of these explorations through embodied, material
+  > forms.« (Ratto 2014: 228).
+  
+  I love the idea of using technology as a tool to better understand the world and produce political action in ways that words on their own cannot.  This process is never really complete as it suggests the practice of continuous creation.
+  
+  
+  Also, in the initial do-ocracy phase:
+  
+  > self-empowerment
+  > of a few actors is the driving force behind democratic innovation
+  > and at the same time creates a number of problems
+  
+  And, moving into the transformation and Software As A Service phases:
+  
+  > This development can be traced as a continuum between the
+  > poles of programming as a political expression of opinion and programming as
+  > work. For the programmers of Liquid Democracy eV, the development towards
+  > successful and professional paid work means the loss of creative freedom and the
+  > feeling of self-efficacy.
+  
+  And, on whether the LiquidFeedback code would ever reach an audience outside the Berlin bubble:
+  
+  > Whether code can develop its potential in practice is not only due
+  > to the social and socio-political framework of the software application.
+  > The organizational and financing model of the software used and the
+  > political project are also important, as is the willingness to use new
+  > participation models.
+
+[2023-04-16T18:39:34] LukaBloomRox [replying to msg 1097286002646728754]:
+  And, on the future of Liquid Democracy software in general:
+  
+  > In order for political online participation in the interests of Liquid
+  > actors to have a future, courage to experiment is required. The will to work together,
+  > both on the part of the customer, who promotes and enables the infrastructure, and
+  > on the part of the developer, who works on the processes and the code, is an
+  > important prerequisite. It is also important for sponsors to ensure that the
+  > perspective of the users can be incorporated into the development process.
+  
+  And, on how we should challenge ourselves moving forward (this quote is a little optimistic, I'm not sure if we would ever get this kind of participation from current political decision-makers, but one can always hope) : 
+  
+  > You should
+  > continue to ask uncomfortable and provocative questions and try to find and test
+  > your own answers.  A sustainable attitude includes critically reflecting on and
+  > helping to shape one's own organizational form and the conditions under which
+  > political software is created. An understanding of liquid democracy as a participatory
+  > infrastructure that can be used to approach participatory democracy in the form of
+  > political experiments points in the right direction. In a joint process with the political
+  > decision-makers and the administrations, really inclusive and innovative participatory
+  > software could be created
+  
+  On the ideal of continuous improvement through political experimentation:
+  
+  > The Liquid actors would like to see a quantitative and
+  > qualitative expansion of political participation in order to bring more lay
+  > expertise into political processes. They follow the conviction that
+  > democratic processes can and should be continuously improved.
+
+[2023-04-16T18:51:14] LukaBloomRox [replying to msg 1097290217695756298]:
+  On the factors that must be in place for Liquid Democracy to succeed:
+  
+  > Political decision-makers and structures
+  > need new political processes that enable more transparent access to
+  > information. Furthermore, participation projects should also be linked to
+  > resources in the form of influence on political decisions or the budget.
+  > Finally, it is important to secure continuous and solid financing for the
+  > operation of the technical infrastructure. Last but not least, the political
+  > will and the associated obligation to take the results of the Liquid projects
+  > seriously are a key criterion for success. On the part of the citizens there
+  > is a need for more competence in dealing with software. This can be
+  > achieved through training, a meaningful accreditation process and
+  > transparent communication of the processes.
+  
+  A note of caution:
+  
+  > Exaggerated expectations are
+  > also associated with the delegation mechanism. The procedure alone
+  > cannot reduce the time required for complex, political work. Nor does it
+  > lower the technological hurdle that software use still poses for a large
+  > proportion of citizens.
+  
+  I love this quote!
+  
+  > Knowledge is
+  > doubled when it is shared
+
+[2023-04-16T18:51:22] LukaBloomRox [replying to msg 1097293155101057236]:
+  A caution when moving into the Software As A Service phase not to lose sight of the original passion and vision and always remain citizen-driven, this should always be a hard and messy process in my opinion.  If it ever becomes "institionalized" or ossified, then the impetus for continuous improvement may wane.  
+  
+  > the developers must remain aware of the responsibility for their actions
+  > in the form of software and processes. They help shape the infrastructure
+  > for public and political participation and, thanks to their skills, can help
+  > to better reflect the interests of citizens in such participatory processes
+  > in the future, in order to enable more and, above all, qualitatively better
+  > participation. At a time when the governance of the Internet infrastructure
+  > and prominent players are being critically questioned – including that of
+  > Tor and Wikimedia – it is imperative that even in smaller communities
+  > like these, which have emerged around the topic of liquid democracy ,
+  > further work on issues of governance, transparency, inclusion and
+  > political participation.
+  
+  An interesting reference to the "hype cycle" as it applies to the perception of Liquid Democracy software:
+  
+  > The hype cycle follows five phases: A (1) technological trigger follows (2) the
+  > peak of inflated expectations and the (3) valley of disappointment, and then via
+  > (4) the path to enlightenment the (5) plateau of the achieve productivity.
+  > 
+  
+  This concludes my reading and quoting from the work "Liquid Democracy In Deutschland". 
+  I truly hope the quotes help to inform our work as we stand on the shoulders of giants.
+
+[2023-04-16T19:26:16] Gramma'J:
+  I hope we can be a beacon for them to achieve #4 and we can all work towards #5
+
+[2023-04-17T22:59:17] LukaBloomRox [replying to msg 1061347307234271313]:
+  Resent the email since I received no reply from the Canada Web3 Council.
+
+[2023-06-19T23:25:04] LukaBloomRox:
+  Hmmm, DAOs in Wyoming still require a representative in meatspace, kinda goes against the idea of a DAO being internet native .... nice try, but this hasn't hit the regulatory mark yet, IMHO :
+  
+  https://lexdao.substack.com/p/wyoming-built-a-home-for-daos-but
+
+  [EMBED: Wyoming built a home for DAOs, but they won’t come] Wyoming’s so-called “slack-jawed” DAO Supplement bill will soon go active July 2021. It grants decentralized autonomous organizations (“DAOs”) the opportunity to register as limited liability companies (“LLCs”) in the state. This bill is fitting for the “Cowboy State,” not only because its nickname evinces the “wild west” ethos around the emergi...
+  [URL: https://lexdao.substack.com/p/wyoming-built-a-home-for-daos-but]
+
+[2023-06-22T13:19:44] Gramma'J [replying to msg 1120554890981294121]:
+  Are we sure that what we are building is a DAO?
+
+[2023-06-23T09:54:01] LukaBloomRox:
+  We are building a tool that may be used by private or public clients. Members automatically mine CanaDAO coins on their devices by default. They can opt out. a percentage of their mined coins go to the DAO to keep the lights on, and flow to those they have delegated to.      Separately, the DAO will manage development of the tool and operation of the requisite infrastructure. We haven’t yet determined who gets to join the dao  but membership would have to be contingent on them being good actors. We also have to keep the dao censorship resistant. I think Rocket Pool has a pretty awesome DAO model (Oracle DAO) that is self correcting if people join just to disrupt and work against the DAO’s interests, other members can vote to fine or impeach other members.
+
+[2023-07-01T12:07:06] LukaBloomRox:
+  I just sent a request for contact to comments@auditor.on.ca .  
+  The Auditor General's office is an independent legislative organization whose function is to hold our government responsible to the people.  I thought they may be uniquely qualified to comment on how our tool could be made to have "teeth" and how our current legislative processes could be adapted to fit a tool such as ours.  
+  
+  
+  https://www.auditor.on.ca/
+
+[2023-07-13T09:35:02] LukaBloomRox:
+  Gamified governance from BanklessDAO     https://banklessdao.substack.com/p/transforming-dao-governance-with?utm_source=substack&utm_medium=email
+
+  [EMBED: Transforming DAO Governance With MMO Mechanics | State of the DAOs] You're reading State of the DAOs, the high-signal low-noise newsletter for understanding DAOs.
+  [URL: https://banklessdao.substack.com/p/transforming-dao-governance-with?utm_source=substack&utm_medium=email]
+
+[2023-09-06T23:41:16] LukaBloomRox:
+  Here's an interesting take on DAO organization, centralize first, then decentralize (progression of maturity) : 
+  
+  https://banklessdao.substack.com/p/the-endgame-or-the-beginning-of-infinity
+
+  [EMBED: The Endgame or the Beginning of Infinity? | State of the DAOs] You're reading State of the DAOs, the high-signal low-noise newsletter for understanding DAOs.
+  [URL: https://banklessdao.substack.com/p/the-endgame-or-the-beginning-of-infinity]
+
+[2023-09-09T09:41:53] LukaBloomRox:
+  Interesting visual mapping of DAO organization :
+  https://sobol.io/
+  
+  
+  https://www.daomasters.xyz/tools/sobol
+
+  [EMBED: Sobol - Your DAO Operations Hub] New paradigms of work require new ways to visualize and run organizations.
+  [URL: https://sobol.io/]
+
+[2023-10-30T22:21:27] LukaBloomRox:
+  Just to remind, @Ryan Makes D!scord Deprecated ,  an excerpt  from CanaDAO Working Group Session 10, outlining the Mission / Vision / Values (mission statement was updated in Working Group Session 13, most up to date statements may be found on the website https://canadao.org) : 
+  
+  **Mission**: Building a decentralized democratic operating system for Canada, including
+  deliberation, polling, and liquid democracy applications
+  
+  **Vision**: To build and deploy a politically-agnostic, resilient, secure 
+  governance platform that can scale to represent the will and interest of all
+  Canadians.
+  
+  **Values**: Transparent operations, individual security of data and keys, individual
+  privacy, individual sovereignty, community integrity, open access, secure
+  foundation, free and open source, public goods focus, freedom of the individual,
+  censorship resistance, individual accountability, independent of Canadian law.
+
+[2023-12-06T21:35:56] LukaBloomRox:
+  A cautionary tale from Verus - their Discord got hacked and has been trashed, they eventually wrestled control back from the hackers, but not before they shredded much of their content.  They ended up starting a new Discord server altogether.  Discord banned the only honest administrator while allowing the scammers to move unimpeded !?!?    @Ryan Makes D!scord Deprecated  I hear you loud and clear.  https://medium.com/veruscoin/discords-session-hijack-vulnerability-and-verus-community-s-response-c2e9238ca08a
+  
+  PS. We've approached Discord several times and they will not allow exporting of any kinds of content from their servers to a competitor's product (or even raw data export).  Very un-neighborly of them.
+
+  [EMBED: Discord’s Session Hijack Vulnerability and Verus Community’s Respon...] COPY FROM BELOW THIS LINE TO VERIFY SIGNATURE BELOW
+  [URL: https://medium.com/veruscoin/discords-session-hijack-vulnerability-and-verus-community-s-response-c2e9238ca08a]
+
+[2023-12-06T22:04:58] LukaBloomRox:
+  I'm planning on doing a little more research on Xenon Discord Bot : https://discord.bots.gg/bots/416358583220043796
+  
+  Thanks for nothing, Discord support, they just told us server back was against the terms of service and could get the requesting user banned.  It appears the bot route is the right way to do this.  
+  
+  https://exploringbits.com/xenon-bot-discord/
+  
+  https://www.youtube.com/watch?v=Z0JSyOLuCD4
+
+  [EMBED: Xenon] Backup, Archive, Copy, Clone or Synchronize your discord servers with just one command and take advantage of hundreds of free templates
+  [URL: https://discord.bots.gg/bots/416358583220043796]
+  [EMBED: How to use Xenon discord bot [ Xenon bot Commands ] - ExploringBits] Xenon Bot is a Discord bot used for creating backups or creating new servers from a template or transferring messages (transferring messages is a premium
+  [URL: https://exploringbits.com/xenon-bot-discord/]
+  [EMBED: Xenon Bot Crash Course | 2022] Want to use Xenon Bot on your Discord server? This is a great place to get started. Learn about the basics of the bot, fully updated for 2021. Backup, Restore and Clone Discord servers easily. This video was created with help from the Xenon Bot team, so information should be as accurate as possible for the new Discord Slash Commands update.
+
+The...
+  [URL: https://www.youtube.com/watch?v=Z0JSyOLuCD4]
+
+[2023-12-07T01:14:21] Gramma'J [replying to msg 1182155768271736893]:
+  Now why wouldn't they tell us about this. Backup means to download for safe keeping or to backup to one of their own servers?
+
+[2023-12-07T15:00:53] LukaBloomRox [replying to msg 1182203426743013408]:
+  Not sure yet, but I'll look into it (as a lower priority as I've promised the group to focus on other things in the short term).
+
+[2024-03-17T15:04:54] Gramma'J:
+  Excerpt from WhiteboardCrypto Newsletter - Mar 16:  Wyoming’s DAO bill redefines DAO structures
+  
+  Wyoming has been friendly towards DAOs, unlike some other states that struggle with ownership rules and liability regarding DAO management. On March 7, Wyoming passed a new bill that expands the legal framework for DAOs in the state, including the ability to enter into legal contracts with other entities, pay taxes, and increased protection for DAO participants. Not all DAOs want to be recognized in this way, as it adds a layer of centralization (who signs the legal contracts, for instance), but it at least shows that governments are becoming more open to new entity structures that aren’t traditional business models.
+  Learn more: https://thedefiant.io/wyoming-s-new-dao-act-gets-two-thumbs-up?utm_source=whiteboardcrypto.beehiiv.com&utm_medium=newsletter&utm_campaign=whiteboardcrypto-newsletter-mar-16
+
+  [EMBED: Wyoming’s New DAO Act Gets ‘Two Thumbs Up’ - The Defiant] A landmark bill passed in Wyoming, expanding the already friendly legal waters for decentralized autonomous organizations (DAOs) in the state.
+  [URL: https://thedefiant.io/wyoming-s-new-dao-act-gets-two-thumbs-up?utm_source=whiteboardcrypto.beehiiv.com&utm_medium=newsletter&utm_campaign=whiteboardcrypto-newsletter-mar-16]
+
+[2024-03-18T07:17:39] LukaBloomRox [replying to msg 1218998516614037645]:
+  Yes, I've been following this.  I see articles in LexDAO to this effect as well.
+  
+  https://discord.com/channels/682960432272506907/789636652183191583/1215859451656011936
+
+[2024-04-02T15:05:04] LukaBloomRox [replying to msg 962210825865666590]:
+  I heard another opinion this week that having a "social credit system that is under the complete control of the community" is not necessarily a bad thing, as opposed to a centralisted social credit system which is a recipe for disaster (China, I'm looking at you).  
+  
+  When the community can decide on its acceptance policies, and when community members can vote to alter said policies, you have democracy.   The LiquidFeedback tool takes great pains to muzzle the "noisy minority" while still giving the minority their 15 minutes in the sun.  I think our proposed strategy is in alignment with the same.
+  
+  The same goes with our "gamified political science videos" (read by an animated AI avatar from a script that is locked down and can only be changed if those who created, contributed to, or passed the course raise a "change request" against the video contents if they feel it is too centrist/right/left/etc).  This dogfooding strategy makes it necessary for all those wanting to change course content to follow the same sequence as anybody wanting to create an initiative for voting about anything on the platform.
+
+[2024-04-02T18:03:02] Gramma'J [replying to msg 1224796766189260913]:
+  What is the point of a social credit system at all?
+
+[2024-04-03T09:03:47] LukaBloomRox [replying to msg 1224841553135141035]:
+  Good question.  In my mind, the main point of "reputation" points is to allow the group of voters to collectively downvote those people who are judged to be malicious or otherwise trying to sabotage the process.  Conversely, people who are judged to offer compelling value to the collective are upvoted. 
+  
+  In CanaDAO I am recommending that reputation points be only an advisory measure and not have any behavior (ie. banning) tied to them, to ensure fairness across the community.
+  
+  I also wish to point out that LiquidFeedback already de-emphasizes "noisy" minorities while still allowing small minorities the same chance to get visibility for their initiatives as larger consortiums.  It is always possible that the lone naysayer can significantly influence the final outcome (as is evidenced in the film "Twelve Angry Men" :  https://www.imdb.com/title/tt0050083/plotsummary/  )
+  
+  Alongside the reputational points are experience points that somehow reflect the amount of education / knowledge / experience the community member brings to the table.  A person who has been reading for 50 years may be judged as bringing in a more complete / wide perspective than a person who is young, fresh out of school, and new to the scene.  
+  
+  I'm not going as far to say that a person must have a minimum reputation score to be able to vote because I don't think that's fair.  We don't have to like our fellow voters, that doesn't mean they deserve any less of a chance to vote than we do.
+
+  [EMBED: 12 Angry Men (1957) - Plot - IMDb] 12 Angry Men (1957) - Plot summary, synopsis, and more...
+  [URL: https://www.imdb.com/title/tt0050083/plotsummary/]
+
+[2024-04-03T09:13:20] LukaBloomRox [replying to msg 1225068233921527928]:
+  I will say, and have said, however, that creators of an initiative have the right to add "prerequisites" that encode the expected level of experience / mastery required of anybody purporting to have the requisite background and maturity to vote on a particular issue.  These prerequisites could be courses that we offer (or equivalencies if somebody comes in with other educational credentials, as many educational institutions do when students come in with creds from another college or university, the courses are lined up and compared/contrasted and equivalent credit is either given or not given depending on that adjudication).
+
+[2024-04-04T00:22:39] Gramma'J [replying to msg 1225068233921527928]:
+  Well you know how I feel about giving people tools to judge a person. 
+  I noticed on Reddit, they have a thumbs up and a thumbs down option on a single post, not on a person. 
+  I wish we had people in this group willing to talk about all the different aspects and what is first priority. One person can't do this alone. 
+  Anyway, first things first.
+
+[2024-04-06T18:09:14] LukaBloomRox [replying to msg 1225299472561737798]:
+  When a politician makes a vote, they automatically subject themselves to "judgement" by the voting public, anybody who casts a vote or enters into deliberations will be no different, except they can create a public persona that won't reveal personally sensitive details.   I'm just suggesting some ways our tool could handle this in a way where behavior is decentralized and open to be changed by the larger community, while still enforcing reasonable standards of professionalism and the muting of noisy minorities or destructive actors.
+
+[2024-05-19T07:19:55] LukaBloomRox:
+  https://quoteinvestigator.com/2017/10/31/telegovern/
+
+  [EMBED: I Would Rather Be Governed By the First 2,000 People in the Telepho...] 
+  [URL: https://quoteinvestigator.com/2017/10/31/telegovern/]
+
+[2024-05-19T07:33:12] LukaBloomRox:
+  https://www.oxfordeagle.com/2018/05/09/show-me-the-man-and-ill-show-you-the-crime/
+
+  [EMBED: Show me the man and I'll show you the crime - The Oxford Eagle] Lavrentiy Beria, the most ruthless and longest-serving secret police chief in Joseph Stalin’s reign of terror in Russia and Eastern Europe, bragged that he could prove criminal conduct on anyone, even the innocent. “Show me the man and I’ll show you the crime” was Beria’s infamous boast. He served as deputy premier from 1941 until […]
+  [URL: https://www.oxfordeagle.com/2018/05/09/show-me-the-man-and-ill-show-you-the-crime/]

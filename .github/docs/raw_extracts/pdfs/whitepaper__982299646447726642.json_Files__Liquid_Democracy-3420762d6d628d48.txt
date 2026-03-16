@@ -1,0 +1,523 @@
+Source PDF: /mnt/c/DiscordExport/CanaDAO🇨🇦/📩︱whitepaper/982299646447726642.json_Files/Liquid_Democracy-3420762d6d628d48.pdf
+Pages: 21
+================================================================================
+
+--- Page 1 ---
+Liquid Democracy: Potentials, Problems, and
+Perspectives*
+Christian Blum
+Philosophy, Rutgers University
+and
+Christina Isabel Zuber
+Political Science, University of Konstanz
+THE ﬁrst pirate party was founded in Sweden in 2006. Since then, many
+have followed the example, and the non-governmental organization Pirate
+Parties International (PPI) now counts members from 43 different countries.
+Pirate parties have gained seats in local, regional (e.g., Berlin, NorthRhine-Westphalia, Saarland, Schleswig-Holstein), and national (Iceland, CzechRepublic) parliaments, as well as the European Parliament. These parties aremostly known for opposing Internet censorship and defending transparency,civil rights, and open content. However, they are also suggesting a model ofcollective decision-making that seeks to remedy democratic systems from within,namely liquid democracy , a model they are already applying for intra-party
+decision-making.
+1By combining direct democratic participation with a highly
+ﬂexible model of representation, liquid democracy promises the best of bothworlds: Citizens can freely choose to either vote directly on individualpolicy-issues, or to delegate their votes to issue-competent representatives who
+*The original ideas for this paper were developed during a workshop on liquid democracy that
+was organized by the authors at the University of Cologne in spring 2012. We are indebted to allparticipants of the workshop, but in particular to Saskia Ruth, Holger Reinermann, and Gregor Zonsfor their contributions during the inspiring discussions we had. We would further like to thank RenéRöderstein for giving us the opportunity to present insights from the workshop to members of theCologne Pirate Party and receive their feedback. Previous versions of this paper have been presentedat the PDD Specialist Group Conference, 9–11 July 2014, Newcastle, England and at the 4
+thGlobal
+International Studies Conference, 6–9 August 2014, Frankfurt am Main, Germany. We wish to thankSergiu Gherghina, Bob Goodin, and three anonymous referees of the Journal of Political Philosophy
+for their excellent comments that have helped us improve this article. Both authors wish toacknowledge ﬁnancial support received from the Fritz Thyssen Foundation while drafting themanuscript.
+1See Pirate Parties International, “About the PPI,” 2009; available at <http://www.pp-
+international.net/about >; Anna Litvinenko, “Social media and perspectives of liquid democracy: the
+example of political communication in the Pirate Party in Germany,” Proceedings of the 12th
+European Conference on eGovernment , ed. M. Gascó (Reading: Academic Publishing International,
+2012), pp. 403–7; and Simon Franzmann, “Aufgespießt. Wie der Erfolg der PiratenparteiGesellschaft, Politik und Politikwissenschaft herausfordert,” Mitteilungen des Instituts für Deutsches
+und Internationales Parteienrecht und Parteienforschung , 18 (2012), 123–6.The Journal of Political Philosophy
+© 2015 John Wiley & Sons Ltd
+doi: 10.1111/jopp.12065VC2015 John Wiley & Sons Ltd
+doi: 10.1111/jopp.12065The Journal of Political Philosophy : Volume 24, Number 2, 2016, pp. 162–182
+--- Page 2 ---
+vote on their behalf. This delegation is policy-area speciﬁc and can be retracted
+instantly.2
+So far, normative democratic theory appears to have neglected this model of
+democratic decision-making. The substantive idea was introduced into theacademic debate by James C. Miller in 1969 under the somewhat unwieldy termof “a program for direct and proxy voting.”
+3Miller’s work received very limited
+attention from contemporary authors with just one—rather skeptical—reviewthat Martin Shubik dedicated to his proposal.
+4Since the early 2000’s, the
+model has been rediscovered and discussed alternatively under the terms liquid
+democracy ,delegative democracy ,o rproxy voting .5More recent contributions
+have added further detail to Miller’s proposal and have aimed to defend liquiddemocracy with indirect and direct arguments. The indirect argument holds thatliquid democracy comes closest to the ideal of complete direct democracy by“making compatible the better features of direct voting with the practicalnecessity of some representation.”
+6Direct arguments hold, ﬁrst, that liquid
+democracy “improve[s] the legislature’s performance”7by allowing members
+to select issue-competent delegates, rather than representatives who decide onall issues regardless of expertise. Second, it is “more democratic”
+8than its
+representative counterpart since the entitlement to either vote directly or todelegate votes enables members “to participate fully”
+9in political decisions.
+However, the arguments have so far remained highly general in nature, and theauthors have not pursued the aim of justifying liquid democracy explicitly basedon criteria derived from normative democratic theory.
+10
+We seek to ﬁll this gap. We ﬁrst deﬁne the basic model of liquid democracy
+through four properties: direct democracy, ﬂexible delegation, meta-delegation,and instant recall. We then offer a democratic-theoretical justiﬁcation of liquiddemocracy, understood as a procedure for democratic decision-making at thesystemic level.
+11Normative democratic theory claims that we can identify criteria
+2See Bryan Ford, “Delegative democracy,” unpublished manuscript, 2002; available at <http://
+www.brynosaurus.com/log/2002/0515-DelegativeDemocracy.pdf >.
+3James C. Miller, “A program for direct and proxy voting in the legislative process,” Public
+Choice , 7 (1960), 107–13, at p. 107.
+4Martin Shubik, “On homo politicus and the instant referendum,” Public Choice , 9 (1970),
+79–84.
+5See: Ford, “Delegative democracy”; Dan Alger, “Voting by proxy,” Public Choice , 126 (2006),
+1–26; and James Green-Armytage, “Direct voting and proxy voting,” unpublished manuscript, 2014;available at <http://inside.bard.edu/ ∼armytage/proxy.pdf >.
+6Miller, “A program for direct and proxy voting,” p. 107; see also Ford, “Delegative democracy,”
+p. 1.
+7Alger, “Voting by proxy,” p. 9.
+8Green-Armytage, “Direct voting and proxy voting,” p. 6
+9Ibid.
+10In addition, Ford’s “Delegative democracy” and Green-Armytage’s “Direct voting and proxy
+voting” are draft manuscripts reﬂecting work in progress.
+11The interaction between liquid democracy as a procedure for intra-party decision-making and
+an overall representative system is thus not the subject of this paper. We also set aside all normativeissues implied by the practical application of liquid democracy through software tools such as2 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+163 LIQUID DEMOCRACY
+--- Page 3 ---
+in virtue of which some variants of collective decision-making are better than
+others. These criteria specify which primary function collective decision-making
+must fulﬁll, and they allow measuring the goodness of different variants ofdecision-making based on how well these variants fulﬁll that function.
+12Two
+major competing accounts provide such criteria: the epistemic account and
+theequality-based account . They paint different and, arguably, incompatible
+pictures of what is at stake in decision-making and presuppose distinct notionsof the common good.
+13However, proponents of liquid democracy need not
+opt for one account. We argue that their basic model is preferable torepresentative democracy in terms of the criteria offered by both approaches: (1)
+liquid democracy mobilizes more political expertise than purely representativedemocracy; (2) liquid democracy is more egalitarian than representativedemocracy. We choose representative democracy as the normative benchmarkbecause we follow Steffen Ganghof’s argument that the justiﬁcation ofdemocratic institutions should be comparative, judging whether they can fulﬁlltheir purpose “more effectively and efﬁciently than the best alternative.”
+14
+However, unlike representative democracy, liquid democracy puts high
+demands on ordinary members of the political community who are expected toselect competent experts on the epistemic account and to choose representativesthat best further their subjective interests on the equality-based account. Weargue that social epistemology, collective intelligence, and the literature on votercompetence provide grounds for optimism that they are likely to perform thesetasks in a satisfying way.
+In addition, liquid democracy encounters the challenges of (1) avoiding to
+recreate representative democracy’s problem of two classes of citizens, though ina different way (the problem of unequal voting power ) and (2) achieving
+consistency across the whole set of decisions being made across different policyareas (the problem of policy-inconsistency) . We therefore suggest a modiﬁed
+account that combines liquid democracy with a trustee model of representation,
+requires decision-makers to adhere to deliberative norms, and balances liquid
+decision-making in legislatures with an executive that reviews the formal
+feasibility of policies and moderates package deals between proposals from
+different policy areas.
+LiquidFeedback, including inter alia the problem of secret voting. These constitute important topics
+for future considerations.
+12Unlike many authors writing about democratic theory, we prefer to use the basic normative
+notions “goodness” and “betterness” in this context, rather than “legitimacy,” because we considerlegitimacy to be a non-gradual property of political systems. On our reading, political systems areeither legitimate or illegitimate, but never more or less legitimate than others. They can, however, bebetter or worse than others by degrees.
+13See Christian Blum, ‘Why the epistemic justiﬁcation of deliberative democracy fails’, Challenges
+to Democratic Participation , ed. Andre S. Campos and José Gomes André (Plymouth, MA: Lexington
+Books, 2014) pp. 47–65; at p. 56.
+14Steffen Ganghof, “Equality-based comparison: how to justify democratic institutions in the real
+world,” Politics , 33 (2013), 101–11, at p. 106LIQUID DEMOCRACY 3 164 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+--- Page 4 ---
+The next section introduces the basic model of liquid democracy. Section II
+provides an epistemic justiﬁcation of liquid democracy while section III defendsliquid democracy applying the criteria of the equality-based account. Section IVargues that ordinary members of the political community can be expected tocompetently perform their liquid democratic tasks. Section V suggestsmodiﬁcations of the basic model in light of the problems of unequal voting powerand policy-inconsistency. Section VI concludes the article and points to topicsthat should be addressed in the future.
+I. THE BASIC MODEL OF LIQUID DEMOCRACY
+Liquid democracy is a procedure for collective decision-making that combines
+direct democratic participation with a ﬂexible account of representation. Its basicmodel consists of four components that can be stated as follows: All members ofa political community that satisfy a set of reasonable participatory criteria(adulthood, baseline rationality) are entitled to:
+(I) directly vote on all policy issues ( direct democratic component );
+(II) delegate their votes to a representative to vote on their behalf on (1) a
+singular policy issue, or (2) all policy issues in one or more policy areas, or(3) all policy issues in all policy areas ( ﬂexible delegation component );
+(III) delegate those votes they have received via delegation to another
+representative ( meta-delegation component )
+15;
+(IV) terminate the delegation of their votes at any time ( instant recall
+component ).
+These speciﬁcations are best illustrated by an example. Consider a member A
+who ponders on three upcoming policy decisions. The ﬁrst decision concerns abill that imposes stricter sanctions on tax dodgers in order to drastically reduceﬁscal evasion in the future. According to (I), Ais entitled to directly vote on this
+issue; as luck would have it, she is an expert in this ﬁeld (maybe she majored intax law), and thus it seems natural that she would do so. The second decision isabout the authorization to cultivate a genetically enhanced corn variety. Ahas a
+keen environmental conscience, but possesses little knowledge about this policyarea. However, she is closely acquainted with Bwho is a renowned biologist with
+a background in bioethics. Since Atrusts B’s judgment and (II) entitles her to
+delegate her vote to B, it seems sensible that she should authorize him to vote on
+her behalf on issues that pertain to environmental policy. As a consequence, B
+now possesses two votes that he can bring to bear on the issue at hand: A’s vote
+and his own. The third decision concerns a trading agreement with anothercountry. Aknows little about said country or about economic policy; and neither
+15The meta-delegative component is not featured in Miller’s original account. Ford added it to the
+basic model (see Ford, “Delegative democracy,” p. 10).4 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER 165 LIQUID DEMOCRACY
+--- Page 5 ---
+is she acquainted with any expert in this ﬁeld. However, she knows another
+member Cwho is well connected with a number of specialists on international
+relations and economics. Since (II) entitles her to delegate her vote on this issuetoC, and since (III) entitles Cto delegate A’s vote to a further member of the
+community, Awould do well, it appears, to transfer her vote to Cwith the
+express instruction that he transfer it to a specialist of his choosing. Once alldecisions have been made, Asurveys the results. Doing so, she might unearth new
+information that cast doubts on whether Bhas used her vote with her best
+interests in mind (maybe he was swayed in his decision by a lobby group).Realizing this, Amakes use of (IV) and terminates her representative relationship
+with B. Although this does not affect the previous decision, it deprives BofA’s
+voting power regarding future decisions.
+The basic model of liquid democracy stands in stark contrast to the
+classical model of representative democracy. According to the latter, politicaldecision-making proceeds in two stages: In the ﬁrst stage, all members electrepresentatives—who compete for votes with different political programs—for aﬁxed term. In the second stage, the elected representatives directly vote onall policy issues at hand; and they do so with equal voting power.
+16Thus,
+representative democracy divides the members of a political community into twopolitical classes: On the one hand, there is the class of members who authorizeother members to vote on policy issues on their behalf, but do not vote on policyissues themselves; this class is commonly labeled the class of principals .O nt h e
+other hand, there is a group of members who are authorized by others to vote ontheir behalf on all issues, namely, the class of representatives .
+We can begin delineating the differences by noting that, ﬁrst, liquid democracy
+does not require members to be authorized via election in order to vote on policies.All members are entitled to vote on all policies irrespective of whether they representother members. Second , it allows for area-speciﬁc representation—rather than
+representation with respect to all policy issues—such that members directlyauthorize experts to vote on their behalf with respect to a limited policy area; orindirectly authorize experts by conferring their vote to members who possessmeta-expertise and can select experts to vote on their behalf. Third , it makes short
+shrift of turn-based representation by allowing principals to immediately retracttheir votes when their representatives have not voted to their satisfaction. Fourth ,
+it allows that representatives can have unequal voting power, since their votingpower is a function of the votes conferred upon them plus their own vote.
+16For normative arguments in favor of combining proportional representation for selecting
+representatives with majority vote to decide on policy issues in legislative assemblies, see SteffenGanghof, “Politische Gleichheit und echte Mehrheitsdemokratie. Über die normativen Grundlageninstitutioneller Arrangements,” Zeitschrift für Politikwissenschaft , 15 (2005), 741–63, drawing on
+Thomas Christiano, The Rule of the Many (Boulder, CO: Westview Press, 1996). We take this
+combination that Ganghof terms “real majoritarian democracy” as the model when referring torepresentative democracy.LIQUID DEMOCRACY 5
+166 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+--- Page 6 ---
+II. THE EPISTEMIC JUSTIFICATION OF LIQUID DEMOCRACY
+The epistemic account of democracy is advocated, among others, by Carlos S.
+Nino, David M. Estlund, Fabienne Peter, Christian List and Philip Pettit, andHélène Landemore.
+17It is based on two premises that may be called the error
+premise and the epistemic premise :
+(a)Error premise: the members of a political community can err about matters
+of the common good.
+Members of a political community can err about matters of the common good and
+thus authorize political actions that are detrimental to their collective welfare.Causes for such errors are: lack of information, false information, inconsistentinferences drawn from correct information, or manipulation by agenda-setters.
+18
+The possibility of erring about the common good presupposes objective normativestandards that transcend the currently held interests of the members and that canbe determined by truth-apt beliefs.
+19If there were no such standards, it would be
+conceptually impossible that the realization of the members’ currently held interestswas ever detrimental to their collective welfare. These standards must be agent-independent and observer-independent, that is, their validity neither depends on thejudgments or desires of those to whom they apply, nor on the judgments and desiresof anyone in their environment.
+20As expressed in the second premise, these
+standards allow assessing the goodness of political decision-making procedures:
+(b)Epistemic premise: political decision-making procedures derive their
+goodness from reliably generating true beliefs about the common good.
+This view is encapsulated in Estlund’s claim that “it must count in favor of a
+social decision procedure that it tends to produce the better decision.”21In other
+17Carlos S. Nino, The Constitution of Deliberative Democracy (New Haven, CT: Yale University
+Press, 1996); David M. Estlund, Democratic Authority (Princeton, NJ: Princeton University Press,
+2008); Fabienne Peter, Democratic Legitimacy (New York: Routledge, 2009); Christian List and
+Philip Pettit, Group Agency (Oxford: Oxford University Press, 2011); and Hélène Landemore,
+Democratic Reason (Princeton, NJ: Princeton University Press, 2012).
+18See Joseph A. Schumpeter, Capitalism, Socialism and Democracy (New York: Harper & Row,
+1976) and John S. Dryzek, Deliberative Democracy and Beyond (Oxford: Oxford University Press,
+2002).
+19See Estlund, Democratic Authority ,p .9 8 .
+20For a more detailed discussion see David Enoch, Taking Morality Seriously (Oxford: Oxford
+University Press, 2011), p. 10. We remain neutral on the material question of whether the common goodis best construed via a so-called objective list account (i.e., as consisting of a set of intrinsically valuablegoods), a constructivist account (i.e., as constituted by the hypothetical agreement of a group of fullyinformed and fully rational individuals), or some other account. On objective list accounts in ethics, seeThomas Hurka, Perfectionism (Oxford: Clarendon Press, 1993). On constructivist accounts, see
+Ronald Milo, “Contractarian constructivism,” Journal of Philosophy , 94 (1995), 181–204. The
+important point is that the common good, as presupposed by the epistemic account, is an objectivenormative entity that members of the political community can either ascertain or fail to ascertain.
+21Estlund, Democratic Authority , p. 98. In more technical terms: there ought to be a considerable
+above 0.5 probability that the collective decision-making procedure indicates p if p is true, and thereought to be a considerable above 0.5 probability that it does not indicate p if p is false (for a detaileddiscussion, see List and Pettit, Group Agency , pp. 81–103).6 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+167 LIQUID DEMOCRACY
+--- Page 7 ---
+words: It is irrational not to choose a system whose procedures are more reliable
+in generating knowledge about the common good than alternative systems. Thecentral function of political procedures is then the identiﬁcation of normativetruths about what is good for a given society. Hence, the epistemic accountprovides the following criterion for assessing the goodness of different forms ofdecision-making procedures, namely: the greater the epistemic reliability of the
+procedure, the better the procedure .
+How does liquid democracy fare on this account? We argue that it is
+more reliable in generating true beliefs about the common good and choosingcorresponding policies than representative democracy because it has a greatercapacity for mobilizing policy area expertise. A few words on the notion of policyarea expertise and its relation to the reliability of decision-procedures: We holdthat a member of a community has expertise with respect to a policy area if andonly if (1) she has considerably more true beliefs and less false beliefs than theaverage member about which policies pertaining to that area are conducive to thecommon good and which are not; and (2) there is a considerable above averageprobability that she will form true beliefs and will not form false beliefs of theabove-mentioned types in the future. Thus, the reliability of a decision-makingprocedure co-varies positively with its capacity for mobilizing policy areaexpertise. The more expertise can be brought to bear on policy decisions, themore likely is it that these decisions will advance the common good.
+The ﬁrst and main reason why liquid democracy has a greater capacity for
+mobilizing policy area expertise than its counterpart is that it allows for policy
+area speciﬁc representation . In a purely representative democracy, members must
+authorize representatives to vote on their behalf on all policy issues—regardlessof their domains of expertise. Thus, it is highly likely that, on the one hand, voteswill be negatively inﬂuenced by decision-makers’ lack of expertise; and that, onthe other hand, many members who possess more expertise on the issues at handget no say. In short: Representative democracy with its one-size-ﬁts-all model ofrepresentation has a tendency to include the wrong kind of decision-makers andexclude the right kind of decision-makers.
+22By contrast, members in a liquid
+democracy can “handpick” representatives to vote exclusively on issues that fallinto their domain of competence. Thus, it is far less likely that votes are cast byrepresentatives who have no expertise that they can bring to bear on policydecisions. The second reason is that the instant recall provision allows for the
+22It should be acknowledged that representative democracies also have mechanisms to mobilize
+policy area speciﬁc expertise, e.g., through specialized parliamentary committees and expert hearings.However, two important differences should be noted: First, comparative studies of parliamentarycommittees in Western Europe show that the power of parties and the prestige of the committee (i.e.,factors unrelated to expertise) play the dominant role in appointment. See Erik Damgaard, “Howparties control committee members,” Parliaments and Majority Rule in Western Europe , ed. H.
+Döring (New York: St. Martin’s Press, 1995), pp. 308–25. The committees are therefore affected bypartisan biases. Second, in the case of expert hearings, experts are only advisors, not decision-makers,and their inﬂuence is conditioned by the willingness of MPs to take up their suggestions.LIQUID DEMOCRACY 7
+168 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+--- Page 8 ---
+replacement of experts whose track record proved suboptimal, by choosing more
+promising representatives. Consequently, it is possible to effectively andefﬁciently ﬁlter out the best experts without the time lags of electoral cycles.
+We can summarize the argument as a logical inference: if (1) the goodness of
+political decision-making procedures is dependent on their reliability ingenerating true beliefs about the common good and choosing correspondingpolicies; and if (2) their reliability is dependent on their capacity for mobilizingpolicy area expertise; and if (3) liquid democracy has, due to its ﬂexibledelegation component and instant recall component, a greater capacity formobilizing policy area expertise than representative democracy, then (4) liquiddemocracy is better than representative democracy. Since we believe thatpremises (1), (2), and (3) are plausible, we hold that on the epistemic account,liquid democracy is indeed superior to its counterpart.
+III. THE EGALITARIAN JUSTIFICATION OF LIQUID DEMOCRACY
+The equality-based account of democracy is advocated, among others, by Peter
+Singer, Jeremy Waldron, and Thomas Christiano.
+23It is based on what may be
+called the sovereignty premise and the equality premise :
+(c)Sovereignty premise: the members of a political community shape the welfare
+of their community on the basis of their own subjective interests.
+Following this account, a political community’s common good is not a normative
+entity that is “out there” waiting to be discovered, as proponents of the epistemicaccount would have it. Rather, its members are sovereign authors of their ownwelfare who have the last word on deciding what is good and bad for theircommunity.
+24Hence, their subjective interests are constitutive of and prior to the
+common good itself; and the positive value of a political action for the commongood is a function of the valuing of that action by the members themselves.
+25
+In light of the heterogeneity of interests in modern political communities, it is
+highly unlikely, though, that all members always agree on the content of thecommon good. This is where the second premise comes into play:
+23Peter Singer, Democracy and Disobedience (Oxford: Oxford University Press, 1973); Jeremy
+Waldron, Law and Disagreement (Oxford: Oxford University Press, 1999); Thomas Christiano, The
+Rule of the Many ; Christiano, “Knowledge and power in the justiﬁcation of democracy,”
+Australasian Journal of Philosophy , 79 (2001), 197–215; Christiano, “The authority of democracy,”
+Journal of Political Philosophy , 12 (2004), 266–90; Christiano, The Constitution of Equality
+(Oxford: Oxford University Press, 2008).
+24See Christian Blum, “Determining the common good: a (re-)constructive critique of the
+proceduralist paradigm,” Phenomenology and Mind , 3 (2012), 176–88, at p. 180.
+25Following David Sobel’s standard account (“On the subjectivity of welfare,” Ethics , 107 (1997),
+501–8), we deﬁne subjective interests as intentional and prospective pro-attitudes that are directedtowards states of affairs that are considered desirable by the bearers of those attitudes.8 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+169 LIQUID DEMOCRACY
+--- Page 9 ---
+(d)Equality premise: political decision-making procedures derive their goodness
+from allowing each member to assert her interests in an equal fashion.
+Given that the members’ subjective interests are constitutive of their collective
+welfare, it seems reasonable to assume that each member’s interests ought to begiven equal weight in determining the content of the common good. Christianoargues with great force for this assumption by stating that “[t]his equalityproceeds from the importance of interests as well as the separateness of persons.. . . no one’s interests matter more than anyone else’s.”
+26Hence, the
+equality-based account provides the following criterion for assessing thegoodness of different forms of decision-making procedures: the greater
+the participatory equality of the procedure, the better the procedure .
+How does liquid democracy fare on the equality-based account? There are two
+respects in which liquid democracy facilitates a greater equality of participatoryresources and is hence preferable to representative democracy. First , consider
+again the decision-making model of representative democracy. By design, thelatter facilitates an unequal distribution of participatory resources insofar as itstwo stage decision-making process divides the community in two political classes(see section I): the class of principals, who only indirectly assert their interests
+by electing a representative or group of representatives whose policy proposalsbest match their own preferences; and the class of representatives who directly
+assert their interests by voting on policies. Liquid democracy remedies thisinequality by introducing a direct democratic component, thus allowing allmembers—regardless of whether they act as representatives—to directly asserttheir interest by voting on all policy issues.
+However, liquid democracy is not only more egalitarian in virtue of its
+direct democratic component. We argue that, second , the ﬂexible delegation
+component also allows for a more egalitarian political representation than purelyrepresentative democracy. Consequently, even when members make use ofrepresentation (which they most likely will do on many occasions), they are betteroff in terms of participatory equality. To see why this is so, consider the fact thatin a representative democracy principals must choose between preconceivedbundles of policy goals proposed by candidates. It is highly unlikely that allprincipals can wholly identify with speciﬁc bundles proposed by candidates, thatis, acknowledge them as completely representing their own interests. Rather, theywill have to compromise by electing candidates whose bundles cover most oftheir political concerns and thus forsake the assertion of some of their interest.Furthermore, it is likely that some principals will have to compromise more thanothers: Some may ﬁnd most of their interests represented by a speciﬁc bundle;others may only be able to identify with a singular aspect of a bundle or, indeed,by no aspect of any bundle whatsoever. Simply put, the capacities of principals to
+26Christiano, “The authority of democracy,” p. 269.LIQUID DEMOCRACY 9 170 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+--- Page 10 ---
+indirectly assert their interests by electing representatives varies with respect to
+how well their interests match with the bundles of policy proposals offered bycandidates; and this variance makes for an unequal distribution of participatorypower.
+The ﬂexible delegation component of liquid democracy, on the other hand,
+allows all members—regardless of the combination of their interests—to selectspeciﬁc representatives for each of their political concerns. Since all members areentitled to authorize representatives to vote on their behalf with regard to alimited policy area, they can customize a set of representatives each of whichrepresents a speciﬁc interest held by them. The more ﬁne-grained account ofpolitical representation offered by liquid democracy makes redundant the need tocompromise in the indirect assertion of interests. Consequently, it remedies theproblem of unequal participatory power that is generated in representativedemocracy by differences between how well the different members’ interestsmatch with available policy bundles.
+27
+We can, again, summarize the argument as a logical inference: if (1)
+the goodness of a political decision-making procedure is dependent on itsparticipatory equality; and if (2) participatory equality is dependent on theequality of resources for directly asserting interests (via voting on policy issues)and for indirectly asserting interests (via authorizing representatives whoseagendas match the interests of their principals); and if (3) liquid democracyfacilitates a greater equality of resources with respect to both forms of assertinginterests than representative democracy, then (4) liquid democracy is better thanrepresentative democracy. Since we believe that premises (1), (2), and (3) areplausible, we hold that on the equality-based account liquid democracy issuperior to its counterpart.
+IV . ARE ORDINARY MEMBERS OF THE POLITICAL COMMUNITY
+OVERBURDENED BY LIQUID DEMOCRACY?
+We have argued that liquid democracy is preferable to representative democracy
+on both major accounts of normative democratic theory. On the one hand, itallows members to delegate their votes to issue-competent experts (epistemicsuperiority). On the other hand, it allows them to vote directly on policy issuesand to customize a set of representatives each of which represents a speciﬁcsubjective interest held by them (egalitarian superiority). These advantagesdepend on whether members can competently perform a number of tasks: theymust select the right expert for the right job; they must decide when their interests
+27This shows that allowing for liquid democracy within political parties is already an important
+step towards greater equality since it allows individuals to inﬂuence the party’s electoral program,thus helping to design a policy-bundle that comes closer to their individual interests.10 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+171 LIQUID DEMOCRACY
+--- Page 11 ---
+are better served by voting directly on a policy issue and when by delegation; and
+they must decide when to make use of the instant recall option.
+However, one might call into question whether ordinary members are capable
+of performing these tasks. The informational demands placed on the individual ina liquid democracy appear to be much greater than those placed on a voter in arepresentative democracy, where no policy-area-speciﬁc knowledge is requiredand where representatives are elected for a ﬁxed term. It seems that if a laypersonwith respect to a domain of expertise E must decide whether to give credence toa putative expert E
+1or a rivaling putative expert E2, she cannot acquire good
+epistemic reasons for favoring one over the other.28For, to be in that position she
+would require expert knowledge about E herself, that is, knowledge that isunavailable to laypersons. This skeptical worry is particularly pressing withrespect to the political sphere where citizens must navigate a vast spectrum ofdistinct policy areas that are characterized by steep expert-layperson gaps.
+In the following, we argue that it is nonetheless plausible to expect members
+of a political community to perform their liquid democratic tasks, bothindividually, and, perhaps more importantly, as a collective. First, social
+epistemology provides good reasons for holding on to the general claim that
+laypersons can make reasoned choices between conﬂicting putative experts.Second, arguments from collective intelligence show (1) that collective epistemic
+systems (such as the World Wide Web) can support reasoned expert selectionthrough practices of ranking and rating, and (2) that if sufﬁciently diverse, thecollective of people in a liquid democracy can produce better decisions even ifreasoned expert selection fails. Third, empirical studies of voter competence in
+direct democratic decision-making show that even the poorly informed makereasoned choices.
+Theorists of social epistemology argue that there are several sources of
+evidence that laypersons can bring to bear on the evaluation of putative expertswithout having to become experts themselves.
+29The ﬁrst source of evidence
+concerns the performance of putative experts in discussions. When following adiscussion between E
+1andE2a layperson may not be able to assess the content
+of the arguments advanced by the speakers. She may, however, assess the formof presentation of those arguments. On the one hand, she can take into accountthe “dialectical performance” of the speakers, that is, the quantity, quickness,and smoothness of rebuttals to ostensive counter-evidence presented by rival
+28See e.g., John Hardwig, “Epistemic dependence,” Journal of Philosophy , 88 (1985), 693–708;
+Tyler Burge, “Content preservation,” Philosophical Review , 102 (1993), 457–88; Scott Brewer,
+“Scientiﬁc expert testimony and intellectual due process,” Yale Law Journal , 107 (1998), 1535–681.
+29See Alvin Goldman, “Experts: which ones should you trust?” Philosophy and Phenomenological
+Research , 63 (2001), 85–111; David Matheson, “Conﬂicting experts and dialectical performance:
+adjudication heuristics for the layperson,” Argumentation , 19 (2005), 145–58; David Coady, “When
+experts disagree,” Episteme , 3 (2006), 68–79; and Thomas Christiano, “Rational deliberation among
+experts and citizens,” Deliberative Systems , eds. J. Parkinson and J. Mansbridge (Cambridge:
+Cambridge University Press, 2012), pp. 27–51.LIQUID DEMOCRACY 11 172 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+--- Page 12 ---
+speakers.30If, for example, E1presents an ostensive defeater whenever E2offers
+evidence for her conclusion, while E2rarely manages to offer a rebuttal to E1’s
+evidence, the layperson has good reasons for placing greater trust in E1.O nt h e
+other hand, she can take into account the speakers’ receptivity to newinformation, that is, the disposition to consider seriously new ostensive evidenceand to reconsider ostensive evidence in light of new ﬁndings.
+31If, for example, E1
+provides more charitable responses to E2’s opinions, affords fairer opportunity
+forE2to express her views, and expresses greater interest in E2’s ostensive
+evidence, there are good reasons for attributing to E1a greater open-mindedness
+and, thus, a greater epistemic credibility.32
+Thesecond source of evidence pertains to biases and distorting interests that
+might lie behind the claims of a putative expert. If a layperson possesses goodevidence for such a bias in E
+1(stemming, for example, from economic interests,
+extreme loyalties towards a speciﬁc group, sexist or racist views) and no evidencefor such a bias in E
+2, she has better reasons for giving credence to E2. This idea
+is, as Alvin Goldman points out, supported by common sense and experience: “Iftwo people give contradictory reports, and exactly one of them has a good reasonto lie, the relative credibility of the former is seriously compromised.”
+33
+The third source of evidence consists in track records of putative experts’
+cognitive successes: The better a person’s track record, the greater the likelihoodof her having correct answers to current questions.
+34At ﬁrst glance, this
+suggestion is puzzling, for it seems that in order to use past track records to assessthe credibility of a putative expert with respect to a domain of expertise E, thelayperson must possess expert knowledge about E herself. However, this is notnecessarily true: Many statements pertaining to E are epistemically inaccessiblefor laypersons at a certain point in time, but become accessible later on. Considerthe following claim: “Introducing a green zone in the city center will reduceparticulate matter pollution (PM).” Laypersons at time t
+0may not be in a
+position to determine the credibility of this claim. However, at time t 1, one year
+after a green zone has been put into practice, they may ascertain its credibility bychecking whether the average monthly PM rate has dropped.
+35
+The fourth source of evidence stems from the cognitive capacities of other
+members of the political community. First, laypersons may deliberate about thearguments presented by putative experts, reciprocally ﬁll gaps in their knowledgeabout the relevant area, and collectively uncover fraudulent claims.
+36Second,
+30Goldman, “Experts: which ones should you trust,” p. 95.
+31See David Matheson, “Conﬂicting experts and dialectical performance,” pp. 151–3.
+32On the merit of open-mindedness for the pursuit of knowledge see also James A. Montmarquet,
+“Epistemic virtue,” Mind , 96 (1987), 482–97.
+33Goldman, “Experts: which ones should you trust,” p. 104.
+34See ibid., p. 106.
+35We owe this example to an anonymous referee.
+36See John Dryzek and Christian List, “Social choice theory and deliberative democracy: a
+reconciliation,” British Journal of Political Science , 33 (2003), 1–28, at p. 10.12 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER 173 LIQUID DEMOCRACY
+--- Page 13 ---
+laypersons can appeal to “meta-expert agreement,” for example, the fact that the
+vast majority of putative experts regarding E side with E1, rather than her
+competitor E2.37Third, they can make use of what Thomas Christiano calls
+“overlapping understanding” and explains as follows: “[S]uppose P knows aboutintellectual disciplines a,b, and c, and Q knows about disciplines b,c ,a n d d.
+Their knowledge overlaps at bandc. This overlap allows Q to understand some
+ofabecause P can translate the ideas of aintobandc. Now suppose that R has
+expertise c,d, and eand S has d,e, and f. . . . S and P do not overlap at all. . . .
+Despite this, S’s knowledge may constrain P . . . through the intermediaries Q andR.”
+38Thus, even if a member of the political community is unable to directly
+assess the truth-value of claims that lie outside her domain of expertise, she maydo so indirectly by relying on intermediaries whom she trusts and who translatethe relevant content and make it intelligible to her.
+The arguments from social epistemology show that liquid democracy does not
+need to rely solely on each and every individual’s solitary capacity to selectcompetent experts. Instead, it can make use of the fact that individuals areconnected in a whole system of delegative relationships where the evaluation ofexperts can turn into a collective enterprise. Goldman’s sources of evidencethereby mirror the features of a “reputation system” based on ranking and ratingwhich is seen as an important condition for a functioning collective epistemicsystem as discussed in the literature on collective intelligence .
+39As Gloria Origgi
+argues, given an overwhelming informational environment with a multitude ofcompeting sources, such as the World Wide Web (and, we could add, such as aliquid democracy), successful epistemic practice becomes possible if we gainaccess to information about how others value and rate things. Not all crowdsare wise, but we can argue with Origgi that they become wiser where onlinereputation systems “collect, distribute, and aggregate information aboutparticipants’ past behavior.”
+40The claim that we can ﬁnd the right experts for the
+right job thus gains further plausibility, since the epistemic practice of processinginformation through online rankings and ratings is already a part of manypeople’s daily routine, for example when selecting from a range of book-sellerson Amazon.
+41
+37Ben Almassi, “Climate change, epistemic trust, and expert trustworthiness,” Ethics and the
+Environment , 17 (2012), 29–49, at p. 37 and Goldman, “Experts: which ones should you trust?”
+p. 97.
+38Christiano, “Rational deliberation among experts and citizens,” p. 38.
+39See Gloria Origgi, “Designing wisdom through the web,” Collective Wisdom , eds. H.
+Landemore and J. Elster (New York: Cambridge University Press, 2012), pp. 38–55.
+40Origgi, “Designing wisdom through the web,” p. 49.
+41Interestingly, recent survey-based evidence suggests that people using the Internet as a source of
+information are more likely to develop issue-speciﬁc knowledge than those who rely on TV ,newspapers, or the radio; see S. Mo Jang and Yong Jin Park, “The internet, selective learning, and therise of issue specialists,” First Monday , 17 (2012), available at <http://dx.doi.org/10.5210/
+fm.v17i5.3888 >.LIQUID DEMOCRACY 13
+174 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+--- Page 14 ---
+Another argument from collective intelligence goes one step further: Even if
+reasoned expert selection fails, liquid democracy could still plausibly be expectedto be epistemically superior to representative democracy, since it does not onlymobilize the expertise of the few, but also brings the wisdom of the manyto bear on a decision. The theoretical foundation for this claim can be foundin Scott Page’s work on cognitive diversity.
+42The more diverse individuals’
+ways of representing situations and problems, of categorizing or partitioningperspectives, of generating solutions to problems and of inferring cause andeffect, the better the community at developing predictive models and solvingproblems. He provides experimental evidence and mathematical proof for a“Diversity Trumps Ability Theorem” and a “The Crowd beats the Average Law.”The former states that under certain conditions, “a randomly selected collectionof problem solvers outperforms a collection of the best individual problemsolvers.”
+43The latter holds that “given any collection of diverse predictive
+models, the collective prediction is more accurate than the average individualprediction.”
+44Relating his own ﬁndings to democratic decision-making, Page
+explicitly acknowledges that individuals may indeed have poor incentives toinvest in improving their own predictive models in order to competently decideon policies. He then argues that this is not necessary for good decisions, since thelack of individual ability can be compensated by cognitive diversity: “An effectivedemocracy . . . may depend as much on its citizens’ having diverse predictivemodels as on their having accurate predictive models.”
+45Thus, liquid democracy
+is likely to produce better decisions even if expert selection fails. With its greateropenness to participation, liquid democracy makes it more likely that a large,cognitively diverse group of people provide input to each decision.
+Finally, since the skeptical worries concern the capacities of real members of a
+political community, empirical research on voter competence in direct democratic
+decision-making can be instructive. Direct democratic institutions are oftenconfronted with skepticism, since a range of widely cited studies show that theaverage voter is poorly informed and lacks coherent and stable politicalpreferences and beliefs.
+46However, these ﬁndings have been countered with
+several more optimistic responses. One response has been to bite the bullet andaccept the verdict of the poorly informed voter, only to then show that the
+42Scott Page, The Difference (Princeton, NJ: Princeton University Press, 2007).
+43Scott Page, The Difference , p. 162. The four conditions are that the problem is difﬁcult (which
+is typical for most policy decisions), that all problem solvers have at least some ability to solve theproblem (in technical terms, they need to be able to recognize a local optimum), the group is diverseto the extent that some problem solver can ﬁnd improvement (i.e., local optima are different but theyintersect in only one global optimum), and the set of problem solvers must be sufﬁciently large.
+44Page, The Difference , p. 209.
+45Ibid., p. 347.
+46See most prominently: Philip E. Converse, “The nature of belief systems in mass publics,”
+Critical Review , 18 (2006), 1–74 (originally published 1964), and John R. Zaller, The Nature and
+Origins of Mass Opinion (New York: Cambridge University Press, 1992).14 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER 175 LIQUID DEMOCRACY
+--- Page 15 ---
+uninformed nonetheless successfully use heuristics to make competent choices,
+that is, they are capable of predicting the outcomes of their choices and ofevaluating whether they are in line with their preferences. Using heuristics allowsindividuals to keep the challenges of information processing in a complexenvironment within manageable boundaries. The punch line in this literature is:Yes, information is costly, yes, people are poorly informed, but observational andexperimental evidence tell us that this does not matter for the quality of theirdecisions.
+47A prominent heuristic is to rely on cues from the more informed.
+Experiments show that in the absence of shared interests (e.g., when individualsare from different social groups), it becomes crucial to introduce institutions suchas penalties for lying and threats of veriﬁcation to make it unlikely that cue-giverswill use their position to deceive and manipulate cue-takers.
+48This reiterates the
+importance of a functioning reputation system discussed above, though from adifferent angle.
+A second response has been to dispute whether the lack of information people
+display when answering factual questions about politics in a survey has anyconnection to the information they need to perform their tasks in directdemocratic polls,
+49and to call for paying closer attention to the importance of
+how we measure “ignorance.” For example, Jason Barabas et al. provide atypology of knowledge and show that the answers to substantive researchquestions (e.g., whether education affects political knowledge) differ dependingon whether we measure knowledge as knowledge about the rules of thegame (affected by education) or as policy-speciﬁc knowledge (unaffected byeducation).
+50Finally, whereas ﬁndings about ignorance are mostly based on US
+voters, research that compares cantons in Switzerland has shown that increasedpossibilities for participation in fact lead to citizens being better informed.
+51
+In addition to theoretical arguments from social epistemology and collectiveintelligence, empirical research on direct democratic decision-making thusprovides further ground for optimism with regard to the practicality of liquiddemocracy. It shows that reasoned choice is not dependent on the level of
+47For experimental and observational evidence, see e.g.: Arthur Lupia, “Shortcuts versus
+encyclopedias: information and voting behavior in California insurance reform elections,” American
+Political Science Review , 88 (1994), 63–76; Lupia and Mathew D. McCubbins, The Democratic
+Dilemma (New York: Cambridge University Press, 1998); and Paul M. Sniderman, Richard A. Brody,
+and Philip E. Tetlock, Reasoning and Choice (Cambridge: Cambridge University Press, 1991).
+Experiments by Lau and Redlawsk provide nuance to these ﬁndings, cautioning that the politicallysophisticated make better use of heuristics than the less sophisticated, see Richard R. Lau and DavidP . Redlawsk, “Advantages and disadvantages of cognitive heuristics in political decision making,”American Journal of Political Science , 45 (2001), 951–71.
+48Cheryl Boudreau, “Making citizens smart: when do institutions improve unsophisticated
+citizens’ decisions?” Political Behaviour , 31 (2009), 287–306.
+49Ibid., p. 291.
+50Jason Barabas, Jennifer Jerit, William Pollock, and Carlisle Rainey, “The question(s) of political
+knowledge,” American Political Science Review , 108 (2014), 840–55.
+51Matthias Benz and Alois Stutzer, “Are voters better informed when they have a larger say in
+politics? Evidence for the European Union and Switzerland,” Public Choice , 119 (2004), 31–59.LIQUID DEMOCRACY 15 176 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+--- Page 16 ---
+information as long as more motivated individuals act as cue-givers and are
+prevented from lying through a functioning reputation system. Furthermore, inthe long run increased possibilities for participation may actually set incentivesfor more members to become better informed.
+V . PROBLEMS AND MODIFICATIONS OF THE BASIC MODEL OF
+LIQUID DEMOCRACY
+However, even if members are well-informed, or make at least good use of
+heuristics, liquid democracy still encounters the challenges of (1) avoiding torecreate representative democracy’s problem of two classes of citizens, though ina different way (the problem of unequal voting power ) and (2) achieving
+consistency across the whole set of decisions being made across different policyareas (the problem of policy-inconsistency ). Neither problem arises to the same
+extent in representative democracy. In order to maintain our argument that liquiddemocracy is superior to representative democracy, modiﬁcations to the basicmodel are therefore in order.
+A. T
+HEPROBLEM OF UNEQUAL VOTING POWER
+The problem of unequal voting power is a direct consequence of allowing
+members of a political community to choose freely whether to cast their vote onan issue themselves or whether to delegate it to a representative. Let us reconsiderthe example given in section I. Adecided to delegate her vote on whether to
+authorize planting genetically enhanced corn to B, a renowned expert on this
+matter. It is plausible that not only A, but several other members of the
+community also delegate their votes to B. After all delegations have been made
+and the time for casting the vote has come, Bcan cast 450 votes. Consider now
+that unlike A, individual Chas chosen to vote himself. BandCnow cast their
+vote in the ﬁnal decision on genetically enhanced corn, the “slight” differencebeing that Bcasts 450 votes, whereas Ccasts one vote.
+The example shows that liquid democracy runs the risk of reproducing a
+problem of representative democracy, though in a different way. Rather thandividing the political community into a class of ordinary citizens without and a
+class of representative elites with decision-making power for the duration of
+a whole legislative period, liquid democracy divides the decision-making bodyin a given policy area into ordinary members with one vote and members with2+Nvotes.
+52This problem does not occur to the same extent in representative
+democracy where each citizen has one vote when it comes to selectingrepresentatives and where each representative has one vote when deciding in
+52See also Ford, “Delegative democracy,” p. 3.16 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER 177 LIQUID DEMOCRACY
+--- Page 17 ---
+parliament. This inequality of voting power may provide counter-incentives
+for ordinary members to participate directly in collective decision-making. Sincetheir political resources to inﬂuence decisions are marginal compared to those of“super-representatives” with thousands of votes, ordinary members have littlereason to directly vote on policy issues. Thus, a conﬂict comes to light betweenthedirect democratic component and the ﬂexible delegation component of the
+basic model. However, if one holds on to the idea that all members should beentitled to directly vote on policy issues, it seems necessary to qualify the ﬂexibledelegation component.
+B. T
+HEPROBLEM OF POLICY -INCONSISTENCY
+The beauty of liquid democracy is that it gives individuals the free choice on
+whether or not to delegate their vote, and it does so for policy areas individually.However, on the downside, this ﬂexible and issue- or area-speciﬁc delegationimplies that the composition of the decision-making body in each policy areavaries. Whereas non-delegates with just one vote may have incentives to formalliances within a policy-area to rival the voting power of popular delegates with
+many votes, there are no comparable incentives for forging alliances across
+policy-areas. This poses severe challenges to the quality of the overall policyoutput of a given democracy since all policy decisions are inherently connectedthrough a common and public budget in virtue of which measures in onepolicy ﬁeld impact on the resources available in another. Furthermore, even ifsufﬁcient resources for all measures were available, there might be substantivecontradictions between decisions taken in different areas. In the absence of acoordinating body of decision-makers with oversight, those contradictions aredoomed to remain unnoticed until the later stage of policy implementation.
+By contrast, representative party democracy is strong at bundling together
+solutions to societal problems from different policy areas—and also trading themagainst each other, if necessary. First, at the beginning of the electoral phase,
+parties negotiate internally over the programmatic policy bundle they want tooffer to voters. Each electoral program is thus the result of negotiating goals andmeasures to reach these goals across different policy areas. Second, during theinter-electoral phase (i.e., the phase between representative elections) parties put
+forward programs for governing that have to get the support of the parliamentwhere the same people are deciding on all policy areas, thereby becomingnecessarily aware of the interconnectedness and potential trade-offs betweenindividual decisions. In liquid democracy, there is no distinction betweenelectoral and inter-electoral phases, since new issues can continuously be broughtonto the agenda. Parties as coordinating mechanisms are superﬂuous sincemembers of the community either participate directly or delegate their votes onthe basis of individual relationships with their delegate. Finally, the principle ofinstant recall ensures that the group of people dealing with issues in a given areaLIQUID DEMOCRACY 17 178 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+--- Page 18 ---
+may change composition between decisions. To be sure, any method of
+aggregating preferences where more than two alternatives are involved ispotentially bedeviled by a problem of cycling collective preferences.
+53In that
+regard, liquid democracy is no better or worse than any other collectivedecision-making procedure. However, whereas in a representative democracy, atleast the preferences to be aggregated are consistent across policy areas since thesame parliamentarians vote on all issues (even if the social preference may cycle),in liquid democracy not even the preference input is consistent across policy area
+because different people decide. As a result, liquid democracy can be expected todisplay inferior performance in its public-policy output.
+C. D
+ELIBERATING TRUSTEES AND AN EXECUTIVE WITH OVERSIGHT —TOWARDS
+ASOLUTION
+We suggest that these problems can be ameliorated by combining the basic model
+of liquid democracy with three components: (1) a trustee, rather than a meredelegate model of representation, (2) elements of deliberative democracy, and (3)an executive with oversight.
+We have seen that participatory incentives for ordinary members with just one
+vote will be minor if there are “super-representatives” with hundreds of votes inthe same policy forum. However, what if, once delegation has happened, therewas the additional option of deliberating on possible answers to the societalproblem at stake before casting votes?
+54In that case, even an ordinary member
+with a single vote could bring forward the decisive argument that may convincea representative with 450 votes. Rather than merely aggregating votes oncedelegation has happened, there should be a phase were decision-makers engagein giving reasons for why they intend to vote in favor or against a proposal.Including a deliberative phase between delegation and voting thus gives memberswith just one vote the chance to make a difference.
+However, including a deliberative phase implies that voting intentions have to
+be revisable in principle. Representatives therefore need to have some degree ofdiscretion and independence. Including the possibility for deliberation thus hasimportant implications for how we conceive the representational role of thedelegates. In her seminal analysis of the concept of representation,
+55Hanna Pitkin
+53The mathematical foundation for the problem of cyclical social preferences is Kenneth Arrow’s
+impossibility theorem, famously used to argue that democratic rule is irrational by William Riker inLiberalism Against Populism (San Francisco: W . Freeman, 1982). The empirical relevance of the
+theorem, however, has been disputed; see Gerry Mackie, Democracy Defended (Cambridge:
+Cambridge University Press, 2003).
+54In keeping with the standard deﬁnition, we understand political deliberation as a rational and
+egalitarian type of communicative contestation about policies where all participants are required tojustify their interests to others, take into account their respective views, and revise their positions inlight of better arguments (see Dryzek, Deliberative Democracy and Beyond , pp. 47–50.
+55Hanna F . Pitkin, The Concept of Representation (Los Angeles: University of California Press,
+1967).18 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER 179 LIQUID DEMOCRACY
+--- Page 19 ---
+argues that political representation lies on a continuum between the extreme
+poles of mechanic execution of the principals’ instructions (“delegate”) andcomplete independence (“trustee”). It is deﬁned by Pitkin as follows: “Therepresentative must act in such a way that, although he is independent, and hisconstituents are capable of action and judgment, no conﬂict arises betweenthem. He must act in their interest, and this means that he must not normallycome into conﬂict with their wishes.”
+56In light of the problem of unequal voting
+power, liquid democracy needs representatives that lean enough towards theindependence side of the continuum and have discretion to change their votingintention on the basis of justiﬁed reasons presented to them within a deliberativestage. They may, however, do so only if they consider such a change to be in thebest interest of the individuals who delegated their votes to them in the ﬁrst place.Delegates thus need not merely cast the vote their principals would and couldhave cast themselves, but have discretion to take into account new argumentspresented during deliberation and update their voting intentions accordingly.However, at the same time, “the principal’s wishes must be potentially there andpotentially relevant,”
+57and liquid democracy ensures this through the principle
+of instant recall. If the principals become aware that there is a conﬂict betweentheir interests and the actions taken by the representative, they can withdrawtheir delegated vote.
+However, including a deliberative phase does not only ameliorate the problem
+of unequal voting power. Following David Miller, John S. Dryzek, and ChristianList, it also helps to reduce the structure of political conﬂict to one, rather thanseveral issue dimensions, thereby preventing preference cycles and ensuringthe transitivity of collective preferences.
+58In addition, it opens up a possibility
+of linking individual decisions to others within the same policy area, thusameliorating the problem of policy-inconsistency. This shows why it might bemore advantageous to structure relationships of delegation by policy area, ratherthan by individual topic. Only the former offers the possibility to connectindividual decisions within the same policy area. For example, when discussinga reform that shortens the years of high school education, it seems advisableto consider the wider implications for the quality of higher education, sinceuniversities now have to deal with a greater number of potentially lesswell-prepared entrants. The decision-makers should therefore simultaneouslyaddress measures to support universities in dealing with this challenge. At thesame time, only delegation by policy area lowers information costs compared tofull-scale direct democracy. If I still need to engage with every single decisionbeing taken in order to decide on a case-by-case basis whether and to whom to
+56Ibid., p. 166.
+57Ibid., p. 155.
+58David Miller, “Deliberative democracy and social choice,” Political Studies , 40 (#5) (1992),
+54–67; Dryzek, Deliberative Democracy and Beyond , pp. 38–42; and Dryzek and List, “Social choice
+theory and deliberative democracy,” pp. 7–27.LIQUID DEMOCRACY 19 180 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER
+--- Page 20 ---
+delegate my vote, this will not be much easier than directly voting on all issues
+myself. However, once I have established that Eis an expert on education policy
+and have delegated my vote to her for all issues on the agenda that are tagged asbelonging to this policy area, I can retreat from following this policy-area moreclosely (apart from occasionally checking whether her voting behaviorcorresponds to my interests).
+However, as argued above, coherent public policy output of the democratic
+political system requires not only coordination of decisions taken within
+one policy-area but also across policy-areas. In order to address this challenge,
+we suggest to strictly limit the role of liquid democracy to legislative
+decision-making. Liquid legislatures are then to be accompanied by ademocratically elected executive serving a ﬁxed term that does not blindlyimplement, but also reviews laws in terms of ﬁnancial viability and overallconsistency. When ﬁnancial trade-offs and/or inconsistencies between laws fromdifferent areas are detected, the executive should return the affected legislativeproposals to the area-speciﬁc forums. It should ﬁnally have the competence toinitiate and moderate negotiation processes between different areas for reachingpackage deals. Importantly, however, the executive should not be entitled to vetolaws from a substantive perspective (i.e., on the basis of disagreeing for somereason or another with the content of the law), but only from the perspective of
+ﬁnancial resources and inconsistencies between individual laws from differentpolicy areas. In liquid democracy, connections between policies are thus the endproduct of a bottom-up process (where people’s preferences are aggregated at thelevel of individual polices) rather than being proposed in a top-down manner bypolitical elites, as is the case in representative democracies.
+VI. CONCLUSION
+This article has justiﬁed liquid democracy on the basis of arguments from
+normative democratic theory. We have argued that collective decision-makingaccording to the basic model of liquid democracy is more epistemically reliableand more egalitarian than representative democracy. Drawing on argumentsfrom social epistemology, and research on collective intelligence and votercompetence in direct democratic decisions, we have shown that there are goodreasons to be optimistic that ordinary members of a political community canindeed perform their liquid democratic tasks.
+We have further addressed two problems of the basic model of liquid democracy:
+the problem of unequal voting power and the problem of policy-inconsistency. Wehave therefore suggested three modiﬁcations: (1) combining the basic model witha trustee, rather than a mere delegate model of representation; (2) requiringdecision-makers to adhere to deliberative norms; and (3) balancing liquid decision-making in legislatures with an executive that reviews the ﬁscal feasibility of policiesand moderates package deals between proposals from different policy areas.20 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER 181 LIQUID DEMOCRACY
+--- Page 21 ---
+Naturally, this discussion of problems and potential solutions does not
+exhaustively address the many issues that should be taken into considerationwhen putting liquid democracy into practice. However, ﬂeshing out all detailsinvolved in putting liquid democracy into practice was beyond the scope ofthis article. We have aimed to provide a normative justiﬁcation of liquiddemocracy to inspire further discussion on this previously neglected type ofcollective decision-making. We hope that future theoretical work will nowaddress questions such as: Should the executive consist of a president with anappointed cabinet? How exactly would a budgeting system work under liquiddemocracy? How should the agenda-setting process be structured? How shouldthe reputation and ranking system be designed?
+Finally, our article has justiﬁed liquid democracy at the systemic level,
+comparing it to representative democracy as the best systemic alternative.Currently, liquid democratic decision-making is emerging on smaller scales as adecision-making procedure applied within political parties or institutions of localgovernment.
+59Future empirical research should therefore address the interactions
+between liquid decision-making and an overall representative democracy. Wehope that these works will beneﬁt from the clariﬁcation and justiﬁcation of thebasic model of liquid democracy we have sought to provide in this article.
+59See the discussion on “Liquid Friesland” (Friesland being a county in Northern Germany) by
+Fiorella De Cindio and Stefano Sortone, “Experimenting liquid feedback for online deliberation incivic contexts,” Electronic Participation: 5th I.F.I.P. W.G. 8.5 International Conference Proceedings ,
+ed. M. Wimmer, E. Tambouris, and A. Macintosh (Heidelberg: Springer 2013), pp. 147–58.LIQUID DEMOCRACY 21
+182 CHRISTIAN BLUM AND CHRISTINA ISABEL ZUBER

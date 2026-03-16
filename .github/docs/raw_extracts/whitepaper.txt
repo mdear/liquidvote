@@ -1,0 +1,385 @@
+Channel: 📩︱whitepaper
+Category: Community
+Message count: 84
+Date range: 2022-06-03 to 2024-04-28
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/📩︱whitepaper/982299646447726642.json
+================================================================================
+
+[2022-06-03T11:15:02] Cdogg:
+  Open letter to Canadians:
+      - Multidirectional, acceptable to a variety of different demographics and political backgrounds, professionals, famers, oil workers, housewives etc.
+      - Mission: Provide a next-generation democratic operating system for Canada
+      - Piece of software that produces legitimate decisions
+      - Open letter to democracy - not rigid on Canadian perspective
+      - Trojan horse into delivering democratic system through model leadership
+          - Canada in a unique position
+      - Core DAO with Canada plugin = CanaDAO
+          - decision making on software keeping in mind other countries adopting
+
+[2022-06-03T11:17:20] Cdogg:
+  It should start off with a problem statement
+
+[2022-06-03T14:04:50] RyanCoordinator:
+  Excited to get this going! pasting notes here:
+
+[2022-06-03T14:04:50] RyanCoordinator:
+  Roadmap:
+  - Public position paper published with call for allies and assistance
+  - Draft 1 of characteristics desired for specification, call for contributions
+  - Draft 1 of spec for software to be built for sentiment aggregation / polling / voting platform
+  - Fundraising for buildout of software system
+  Characteristics needed for a legitimate next-generation governance system: 
+  - Free and Open Source
+  - Basic of democracy, like secret ballots
+  - Decentralized
+  - Delegation that allows: changing and revoking delegations, delegating parts to different representatives
+
+[2022-06-03T14:05:32] RyanCoordinator:
+  A little inspiration: https://www.interdependence.online/about Although we should not do things the same, having a public letter people can crypto-sign is the thing I like most
+
+  [EMBED: A Declaration of the Interdependence of Cyberspace] Collectively authored and backed by the citizens of the Pluriverse
+  [URL: https://www.interdependence.online/about]
+
+[2022-06-08T11:47:58] Cdogg:
+  https://aragon.org/manifesto Check out the Aragon Manifesto. Aragon is one of the OGs in the DAO space focusing on helping others set up DAOs. Mission is quite aligned with ours, as they are trying to advocate for tech to be used to liberate people rather than enslave them. Not the same, but similarities
+
+  [EMBED: Aragon Manifesto] A pledge to fight for freedom
+  [URL: https://aragon.org/manifesto]
+
+[2022-06-08T12:02:49] Cdogg:
+  @Kemper | Degent General 's short book is also a great starting point
+
+[2022-06-08T12:03:06] Cdogg:
+
+  [ATTACHMENT: CANADAO_-_Booklet_1.pdf]
+
+[2022-06-08T12:04:21] Cdogg:
+  Making this a 1 pager or even shorter for now would be ideal for now imo
+
+[2022-06-08T12:08:59] Cdogg:
+  Following the 1 pager, we can continue building a library of thought around reimagining democracy and collectively piece together a blueprint for these systems. Using Canada as a trojan horse primed for this innovation, and eventually helping other nations implement their own.
+
+[2022-06-08T17:35:05] Cdogg:
+  Specifically, a grassroots community designing liquid democracy models at federal, provincial, municipal levels. Operating using sovereign privacy centric ID on decentralized, censorship resistant infrastructure
+
+[2022-06-08T18:01:25] Cdogg:
+  List reasons why Canada is primed to serve as this trojan horse for the world
+
+[2022-06-08T21:40:13] sc0tt [replying to msg 984215604007436328]:
+  We are a open country founded on freedom. We are decentralized geographically, Canada has always been forced together even though diverse, thus would love more decentralized governance.
+
+[2022-06-09T12:36:50] Cdogg:
+  @sc0tt is there any quadratic voting articles that you think would be useful for this discussion?
+
+[2022-06-09T12:39:21] Cdogg:
+  I was interested in your perspective on it regarding being useful for  big decisions
+
+[2022-06-09T12:41:10] Cdogg:
+  I don't know much about it tbh but going to look into it
+
+[2022-06-09T12:50:54] LukaBloomRox [replying to msg 984496305009217556]:
+  https://www.youtube.com/watch?v=hEHv-dE4xl8    https://www.youtube.com/watch?v=LrdG-pZw2Fc    https://www.youtube.com/watch?v=EfEiAa_KWa00000https://www.youtube.com/watch?v=J0TY5mImmZ8  ... and finally ... https://vitalik.ca/general/2019/12/07/quadratic.html
+
+  [EMBED: How Can $1 Turn Into $27? QUADRATIC FUNDING Explained] So what exactly is quadratic funding all about? How can it magnify the funding of public goods? And what are public goods in the first place? You’ll find answers to these questions in this video. 
+
+💛 Finematics Gitcoin Grant ► https://gitcoin.co/grants/1158/finematics-defi-education
+
+Quadratic funding is a concept that extends ideas from quadrat...
+  [URL: https://www.youtube.com/watch?v=hEHv-dE4xl8]
+  [EMBED: Quadratic Funding - Crypto Charity that SUPERCHARGES donations] What is Quadratic Funding? How does Quadratic Funding work? In this video we explain exactly how the formula works using simple examples and also go over why it is very beneficial to open-source projects.
+
+Gitcoin Grant: https://gitcoin.co/grants/2939/whiteboard-crypto-simple-blockchain-explanations
+
+Join our exclusive discord community:
+https:/...
+  [URL: https://www.youtube.com/watch?v=LrdG-pZw2Fc]
+  [EMBED: Quadratic Payments: A Primer] 
+  [URL: https://vitalik.ca/general/2019/12/07/quadratic.html]
+
+[2022-06-09T13:00:18] LukaBloomRox:
+  And ... here's a link to an interesting urban renewal project underwritten by Quadratic Funding : https://gitcoin.co/grants/761/downtown-stimulus-quadratic-funding-for-covid-eco
+
+  [EMBED: Downtown Stimulus - Quadratic Funding for COVID economic distress |...] Thanks for taking the time today to hear our pitch for funding downtown Boulder businesses. As you know, we've raised $2mm for Open Source on Gitcoin, and we're taking a similar playbook to fund economic recovery in downtown Boulder. 
+
+We are building Downtown Stimulus ( https://docs.google.com/presentation/d/1lhjRuPqzvegHdbvhe0RNG0FQGVD5_mC_bD0...
+  [URL: https://gitcoin.co/grants/761/downtown-stimulus-quadratic-funding-for-covid-eco]
+
+[2022-06-09T13:03:27] sc0tt [replying to msg 984496305009217556]:
+  Well I have to push mine. The ones posted above are really good too. just note Quadratic Funding is related, but not the same as Quadratic funding. I think QV would be great to implement, there is a learning curve. But it is a much better way to vote! 
+  
+  https://city.mirror.xyz/oOOqyUpr7VdgDxLbywwk-DS3mUxdQ18o6OvGrWsvKeY
+
+  [EMBED: Quadratic Voting as a Roadmap to a Pluralistic Society] This article outlines the advantages of a system known as quadratic voting (QV), also referred to as plural voting.
+  [URL: https://city.mirror.xyz/oOOqyUpr7VdgDxLbywwk-DS3mUxdQ18o6OvGrWsvKeY]
+
+[2022-06-09T13:49:27] Cdogg [replying to msg 984503003757301790]:
+  Quadratic voting** 🙂
+
+[2022-06-09T13:50:06] Cdogg:
+  And yes nice will check it out @sc0tt @LukaBloomRox
+
+[2022-06-10T23:09:19] LukaBloomRox [replying to msg 984503003757301790]:
+  A great read!  Please also check out https://fairvote.ca
+
+  [EMBED: Home - Fair Vote Canada] Fair Vote Canada is a campaign for proportional representation. Let's Make Every Vote Count!
+  [URL: https://fairvote.ca/]
+
+[2022-06-10T23:44:56] LukaBloomRox [replying to msg 984503003757301790]:
+  Thanks, I particularly like the online clickable example of QV : https://www.economist.com/interactive/2021/12/18/quadratic-voting
+
+  [EMBED: Quadratic voting poll] A ten-question poll for our readers
+  [URL: https://www.economist.com/interactive/2021/12/18/quadratic-voting]
+
+[2022-06-11T03:42:08] LukaBloomRox:
+  Exerpt from the quadratic voting poll (emphasis mine)
+
+  [ATTACHMENT: QuadraticVoting.jpg]
+
+[2022-06-17T11:57:19] Cdogg:
+  @temitope8944 @LukaBloomRox
+
+[2022-06-17T11:59:34] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_4_General.pdf]
+
+[2022-06-23T12:49:15] temitope8944 [replying to msg 985086522044870687]:
+  Was reading about this and it seemed really cool
+
+[2022-06-23T15:00:43] Cdogg:
+  The issue of aggressive authoritarian governments that are effectively impossible to hold accountable is a massive issue that resonates with people in many countries all over the world. Had some really insightful conversations with my friend @temitope8944 from Nigeria about this over the past week.
+
+[2022-06-23T15:06:52] Cdogg:
+  The Cardano community has gotten the conversation rolling in Africa specifically around digital ID, providing basic financial services for unbanked areas and I believe their greater vision revolvers around better infrastructure for governance as well. Looking forward to finding someone to pick their brains, and learn from their work so far
+
+[2022-08-19T13:47:21] Cdogg:
+  Changed this channel's name to "whitepaper"
+
+[2022-08-19T13:48:07] Cdogg:
+  We should pviot this conversation and initiative to the whitepaper as the next logical step
+
+[2022-08-19T13:48:22] Cdogg:
+  Thoughts?
+
+[2022-08-19T17:21:09] LukaBloomRox:
+  Sounds good to me, let the ideating begin !
+
+[2022-08-24T19:39:04] Cdogg:
+  DGOV3: A Blockchain-based Governance System that combines
+  Direct and Representative Voting Methodologies
+  by former Ottawa mayor Larry O'Brien. It seems this was to be presented at the blockchain futurist conference, but I personally didn't catch it
+
+  [ATTACHMENT: dgov3-white-paper.pdf]
+
+[2022-08-25T19:46:23] LukaBloomRox [replying to msg 1012144042219413534]:
+  Careful : ```Vote weighting mathematical formulas will be defined before implementing the DGOV3 system.``` this means the "one person one vote" tenant that is at the heart of LiquidFeedback doesn't appear to be respected.   Look for the term "voter attenuation" in the LiquidFeedback white paper.  Also, it doesn't appear possible for any voter to present their own proposal or alternative proposal, the voters only vote the choices that are handed to them, sounds like there isn't enough power in the hands of the people.    Also there is no mention of any kind of delegated democracy, which essentially torches the scalability of such a system.   The fact that the paper even seriously discusses "first past the post" makes it lose credibility in my mind.  The section 8) talking about quantum security is definitely an area we need to pay attention to (I brought up this very point in my recent discussion with the former CTO of Suterusu).  No details on digital ID or privacy.  No details on specific algorithms to use.  LiquidFeedback appears an order of magnitude more advanced.  But, these guys have a patent application underway, so yay for them.
+
+[2022-08-25T20:02:43] Cdogg:
+  Good eye and analysis. This is where CanaDAO comes in 😎
+
+[2022-08-25T20:03:11] LukaBloomRox:
+  I'm slowly digesting the LiquidFeedback white paper, it's a slog but I'm getting there ...
+
+[2022-09-09T10:53:25] Cdogg:
+  Deliberation
+
+[2022-09-09T10:53:28] Cdogg:
+  Polling
+
+[2022-09-09T10:53:33] Cdogg:
+  Liquid Democracy
+
+[2022-09-16T10:35:47] Cdogg:
+  DID
+
+[2022-09-16T11:00:25] devv [replying to msg 1012144042219413534]:
+  is this the latest version of the whitepaper
+
+[2022-09-16T11:03:40] Cdogg:
+  No that's a different organization. See #Working Session 17
+
+[2022-09-24T12:23:57] ARK-RAY:
+  I made a rough outline for the white paper based on the information given on your website. I think it's a good starting point but needs more details about the blockchain technology, the method of liquid democracy, and so on.
+
+  [ATTACHMENT: CanaDAO_White_Paper.docx]
+
+[2022-09-24T12:34:47] Cdogg [replying to msg 1023268566943924304]:
+  Nicely done!! I think there’s lots of pieces from this that can be included in the whitepaper. For anyone else interested in working on CanaDAO, visit our Voice chat channel on Fridays 10:00am ET for our weekly working sessions!
+
+[2022-09-25T13:16:26] ARK-RAY [replying to msg 1023271292213923861]:
+  Sounds good, I'll try to make it to the next one so we can collaborate on ideas
+
+[2022-09-30T10:23:51] Cdogg:
+  https://openparliament.ca/bills/44-1/C-249/
+
+[2022-09-30T11:03:42] Cdogg:
+  https://drive.google.com/drive/folders/1EajR-3eBIFEZzuI_5Zz2jgtULTwipNpG?usp=sharing repost - from @ARK-RAY
+
+[2022-09-30T11:23:49] Gramma'J [replying to msg 1023644162068840498]:
+  Great meeting today possible with the working whitepaper you've created!
+
+[2022-09-30T11:27:29] Gramma'J [replying to msg 1025422698412769350]:
+  So happy that we're on course again and with added contributions. Such a great meeting. @LukaBloomRox @Cdogg
+
+[2022-09-30T11:52:12] Cdogg:
+  Absolutely, shoutout to the members!! @ARK-RAY @Oasis Cover Band
+
+[2022-09-30T11:56:45] Oasis Cover Band:
+  Cheers y'all! Pretty exciting to see this level of passion early on.
+
+[2022-09-30T14:17:30] ARK-RAY:
+  Had a great time too!
+
+[2022-09-30T14:19:12] ARK-RAY:
+  you should take a look at the CannaCoin cryptocurrency built on the Stellar XLM block chain. I attached their white paper here. Their websites are https://stellarcannacoin.org/ and https://linktr.ee/stellarcannacoin. I have their app and have started collecting their coins as well. They have a very friendly and supportive team that helped me get started and they constantly give away free coins to people on their subreddit page https://www.reddit.com/r/StellarCannaCoin/
+
+  [EMBED: Welcome to Stellar Cannacoin, the fastest cannabis crypto] Crypto and Cannabis collide with a Canna-Friendly Community coin. Taking the Cannabis community by storm! Try Stellar Cannacoin today
+  [URL: https://stellarcannacoin.org/]
+  [EMBED: r/StellarCannaCoin] 
+  [URL: https://www.reddit.com/r/StellarCannaCoin/]
+
+  [ATTACHMENT: Stellar_Cannacoin_WhitePaper.pdf]
+
+[2022-10-03T06:57:32] LukaBloomRox:
+  We gotta up our game - take a look at this white paper : https://uploads-ssl.webflow.com/61e55a05ff9ce033ad45f7fa/62e7cc2493f3fb5fe28ffd08_Neos%20Whitepaper%20Version%201.06.pdf
+
+[2022-10-04T08:55:08] ARK-RAY:
+  I found an interesting article on liquid democracy and contacted the author for a copy, i think it gives a good intro to the political side of things. She said she was interested in how it applies to DAOs as well so i might follow up with her and maybe we can contact her again in the future for an interview or collab or something.
+
+  [ATTACHMENT: Liquid_Democracy.pdf]
+
+[2022-10-06T21:49:34] Gramma'J:
+  https://madisonmilesmedia.com/8-simple-steps-for-writing-an-amazing-white-paper/
+
+  [EMBED: 8 Simple Steps for Writing an Amazing White Paper] White papers are in-depth, authoritative reports that are usually several pages long and educate audiences on particular topics. When done right, white papers can bring in new potential customers and entice them to consider your products and services.
+  [URL: https://madisonmilesmedia.com/8-simple-steps-for-writing-an-amazing-white-paper/]
+
+[2022-10-07T12:08:52] Cdogg:
+  https://www.interdependence.online/declaration
+  A Declaration of the Interdependence of Cyberspace
+
+  [EMBED: A Declaration of the Interdependence of Cyberspace] Collectively authored and backed by the citizens of the Pluriverse
+  [URL: https://www.interdependence.online/declaration]
+
+[2022-10-10T13:26:25] LukaBloomRox:
+  An example of a fabulously written whitepaper : https://layerzero.network/pdf/LayerZero_Whitepaper_Release.pdf
+
+[2022-10-11T19:18:07] Cdogg:
+  https://otonomos.substack.com/p/from-violence-to-volition-bootstrapping
+  
+  Interesting read, the thumbnail describes an interesting model for DIDs in a nation state setting
+
+  [EMBED: From Violence to Volition: Bootstrapping New Nations on Blockchain] This post is written as a fictitious dialogue between Alice and Bob of early crypto fame, about if and how a new nation can be bootstrapped on blockchain.
+  [URL: https://otonomos.substack.com/p/from-violence-to-volition-bootstrapping]
+
+[2022-10-11T19:22:19] Cdogg:
+  Also, a new proposal coming through the Aragon forum here discusses allocating funds to build an on-chain credit scoring mechanism: pretty familiar product stack we are seeing here with Bright ID, Gitcoin ID, Notebooklabs and other being implemented
+
+[2022-10-11T19:22:22] Cdogg:
+  https://forum.aragon.org/t/financial-proposal-chelo-finance-credit-scoring-and-real-world-testing-proposal/3819
+
+  [EMBED: Aragon Forum] Build unstoppable organizations on Ethereum
+  [URL: https://forum.aragon.org/t/financial-proposal-chelo-finance-credit-scoring-and-real-world-testing-proposal/3819]
+
+[2022-10-11T19:22:41] Cdogg:
+
+  [ATTACHMENT: IMG_7144.png]
+
+[2022-10-12T17:09:45] Gramma'J [replying to msg 1029534445792923668]:
+  Man, I hate being judged and graded. I read of one where the person themselves controlled what was shared, to who, and how much. That, I felt more comfortable with.
+
+[2022-10-29T20:41:37] LukaBloomRox:
+  In a self-custodial digital id, others can update metadata on your public identity (such as achievement of a certification or signing up as a member of an association), but the user can choose not to expose these badges / metadata publicly.  Doing so may mean they can no longer access certain services (such as those that require an active membership badge as a key to the door).     Experience metadata is less of an issue since it is very objective (course X completed on date Y).  I think the point @Gramma'J is making is that subjective metadata (like LinkedIn where others rate you on individual skills you have) can be misleading (case in point : spambots creating sock puppet identities that create thousands of positive reviews and skew an Amazon product rating to no longer represent the sentiment of real customers.    I wonder if badges themselves could have some kind of certification, for example we wouldn't accept a badge unless we recognize the identity as one that KYC has been done and we're reasonably sure it is a legit publisher.  Also, not everybody likes bad credit appearing on your score, but it is still possible to have erroneous/out of date information stricken from a traditional credit report, and it's always possible to make changes to ensure bad scores don't keep on coming in, gradually improving the score over time.   In other words, the owner of the identity would control PRESENTATION/scope/visibility, but NOT content of the metadata/badges.   They could choose to hide a bad credit rating badge, but this would limit access to some services (such as a crypto-based automotive loan).
+
+[2022-11-08T21:04:22] Gramma'J:
+  As of this date, I have copied all the posts from #⌨︱software-dev , #⚖︱governance , #🧐︱research , #🧠︱learn and categorized them for the #📩︱whitepaper Deliberation, Polling, DID, Liquid Democracy and another I created, Database on the Blockchain.
+
+[2022-11-10T16:12:17] Cdogg:
+  Thank you @Gramma'J!! Unreal 🙂
+
+[2022-11-11T13:28:52] ARK-RAY:
+  Hi guys, sorry I couldn't make the past few sessions. If there's anything you want help with regarding the whitepaper, writing, graphic design, or content creation then just let me know and I would be happy to help.
+
+[2022-11-14T22:33:30] LukaBloomRox [replying to msg 1039722086433816686]:
+  Effort really appreciated !
+
+[2023-01-11T11:03:22] LukaBloomRox:
+  https://coinmarketcap.com/alexandria/article/how-to-read-and-analyze-a-white-paper .  One interesting takeaway : apparently many high performing teams document their white paper in  https://www.gitbook.com/
+
+  [EMBED: How to Read and Analyze a White Paper? | CoinMarketCap] Don't want to be a victim of rug pulls? Read the white paper before investing! Not sure how to analyze a white paper? Let us make it easy for you!
+  [URL: https://coinmarketcap.com/alexandria/article/how-to-read-and-analyze-a-white-paper]
+  [EMBED: GitBook - Where technical teams document.] GitBook makes it easy to research, plan and document products, from start to ship.
+  [URL: https://www.gitbook.com/]
+
+[2023-01-11T12:03:12] Monkins [replying to msg 1062763662651162654]:
+  Yes, as you probably already know, the ability to just click on a section on a gitbook site and do a pull request on github, you get an email to say theres a pending request, you can open a discussion on github and once everyone agrees, and its reviewed it can be integrated.  This is a lot more capable than say opening a google doc and sharing it and let people comment.
+
+[2023-01-11T22:18:21] Gramma'J [replying to msg 1062778721972523150]:
+  And @LukaBloomRox this is possibly what kind of system I've been looking for
+
+[2023-01-12T03:20:56] Monkins [replying to msg 1062933528238628874]:
+  heres an example, this link is to a website welcoming you.
+  https://wiki.verus.io/#!information/verus-welcome.md
+  if you wanted to add in something you can go to the source here:
+  https://github.com/Oink70/Wiki/blob/master/information/verus-welcome.md
+  Then click the 🖋️ at the top and add in you comment.
+
+[2023-01-12T03:21:19] Monkins:
+
+  [ATTACHMENT: image.png]
+
+[2023-01-12T03:22:36] Monkins:
+  now you can comment on this request if you dont agree
+  https://github.com/Oink70/Wiki/pull/5
+
+[2023-01-14T19:20:06] Gramma'J:
+  Gitbook offers a variety of plans. The Individual one is free but if we would want all docs and record of updates the Plus plan looks affordable although it costs monthly for each individual.   https://www.gitbook.com/pricing
+
+  [EMBED: GitBook - Where technical teams document.] GitBook makes it easy to research, plan and document products, from start to ship.
+  [URL: https://www.gitbook.com/pricing]
+
+[2024-04-02T18:10:26] gregoryarago:
+  What's the current status of the White Paper? Is there anything ready that can be looked at?
+
+[2024-04-02T23:01:36] Gramma'J [replying to msg 1224843416441983036]:
+  Hi @gregoryarago I saw and heard your attendance in the twitter x-space so I know that you are aware of the current status of the whitepaper being in the research phase. 
+  There is much needed discussion required to be able to flesh out the problem and how we can possibly resolve it.
+  The audio cut out on me in the twitter space so I'll have to go back and listen to it later so I have no idea at this time the depth of conversation.
+  If you're interested, we meet on Fridays and would welcome your input and further discussion.
+
+[2024-04-03T08:59:25] LukaBloomRox [replying to msg 1224916687976009768]:
+  Until I purchase enough gear to run the Verus chain in a standalone form factor so I can move forward on on-chain voting / prototyping, I will focus on fleshing out the whitepaper but I'm going to need a lot of assistance.  There are both social, technical and political aspects to what we are doing.  I can ensure the technical details are correct and well-researched but we must make arguments why we think our tool is needed that transcend mere technical aspects.
+
+[2024-04-03T09:26:51] gregoryarago [replying to msg 1224916687976009768]:
+  Thanks for reaching out, Gramma'J. Unfortunately, I did not receive the confidence and clarity needed last night and remain unwilling to risk association with a project that still to me has the appearance of (at least potentially) sedition. Until I see something offically written down that clearly shows otherwise about this proposed 'DAO,' the project cannot receive my attention.
+  
+  The project I'm working on does not risk sedition. We only started a few of months ago, yet I believe we're already more advanced than what Miles has been doing over the last 2 years (technical research). I also believe it will be able do almost everything that CanaDAO is trying to do, and in a much more engaging, and even fun way than the technical 'solution to government' Miles has been researching for 2 years.
+
+[2024-04-04T00:41:27] Gramma'J [replying to msg 1225074039320740002]:
+  Thank you for your response although I am very disappointed. I was hoping the twitter space would generate discussion and interest. 
+  I will consider your words while I listen to the full recording of the twitter space discussion.
+
+[2024-04-05T09:00:48] gregoryarago [replying to msg 1225304206924058734]:
+  It seems that, unfortunately, about 45 min was cut from the recording, so it finished abruptly. Did you find that also? 😢  
+  
+  It missed recording 1Love's input & also some constructive conversation that came afterwards, closer to the end.
+
+[2024-04-05T10:00:57] Gramma'J [replying to msg 1225792260197711892]:
+  When I went looking for it, I received an error that it couldn't find it at all. 
+  I didn't persist at the time because what I did hear initially, I've been thinking deeply about. 
+  The meeting is in one minute so I wanted to be prepared for it with my own questions.
+
+[2024-04-28T17:59:01] LukaBloomRox:
+  On the topic of multichain scalability : 
+  
+  I asked on the Verus Discord what scaling figures they have for their fractal blockchain based architecture, and they said that, as of 2018 they could sustain 10,000 financial payment transactions per second due to their Komodo provenance , beating out VISA's true throughput at the time: 
+  
+  https://medium.com/@OliverWestbrook/komodo-platform-just-out-performed-visa-9e250dae8b4b
+  
+  They are now capable of 20,000 transactions per second, rivaling the throughput of Radix DLT:
+  
+  https://komodoplatform.com/en/blog/komodo-platform-new-scalability-solution/
+
+  [EMBED: Komodo Platform Just Out-Performed Visa] The Komodo Team Believes Blockchain Scaling Can Be Simple, Secure, Straightforward…And They Just Demonstrated It.
+  [URL: https://medium.com/@OliverWestbrook/komodo-platform-just-out-performed-visa-9e250dae8b4b]
+  [EMBED: Blockchain Scalability Solutions Offered Within The Komodo Ecosystem] All projects built with Komodo technology receive an independent blockchain. Here's how our solution solves blockchain scalability.
+  [URL: https://komodoplatform.com/en/blog/komodo-platform-new-scalability-solution/]

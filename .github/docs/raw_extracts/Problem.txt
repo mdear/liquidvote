@@ -1,0 +1,15 @@
+Channel: Problem
+Category: 📩︱whitepaper
+Message count: 3
+Date range: 2022-06-03 to 2022-06-08
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Problem/982301973250461756.json
+================================================================================
+
+[2022-06-03T11:18:35] Cdogg:
+  Addressing the problems with current democracy, add anything related in this thread
+
+[2022-06-03T14:06:36] RyanCoordinator:
+  one problem: representatives accountability is modeled on multi-year timelines, when technology exists to do delegation on the order of days and hours.
+
+[2022-06-08T17:43:14] Cdogg:
+  The "Email your MP" is a highly ineffective mechanism for holding leaders accountable for their decisions.

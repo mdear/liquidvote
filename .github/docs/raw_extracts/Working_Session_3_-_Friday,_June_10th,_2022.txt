@@ -1,0 +1,52 @@
+Channel: Working Session 3 - Friday, June 10th, 2022
+Category: 📝︱working-session-notes
+Message count: 13
+Date range: 2022-06-08 to 2022-06-10
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 3 - Friday, June 10th, 2022/984278748557881374.json
+================================================================================
+
+[2022-06-08T22:15:07] Cdogg:
+  Begin construction of the open letter
+
+[2022-06-08T22:17:36] Cdogg:
+  see #📩︱whitepaper
+
+[2022-06-09T20:05:36] Cdogg:
+  @LukaBloomRox @RyanCoordinator @landphil 
+  Add in anything else you see fit but I think its a pretty focused agenda tomorrow: Discuss and piece together open letter
+
+[2022-06-10T12:28:16] Cdogg:
+  CanaDAO Working Session #3 Notes
+
+[2022-06-10T12:28:22] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_3_General.pdf]
+
+[2022-06-10T12:35:56] Cdogg:
+  @LukaBloomRoxOn our topic of how implementation would play out with regards to interacting with the existing government system, I added a small piece in the notes. I'm thinking CanaDAO may be forced to have a branch that is actively working with the existing government to represent Canadians, and therefore identify itself as an independent "party" effectively. 
+  Reason being that if we do want to have an influence, us individuals shouldn't be deciding which politicians/parties CanaDAO works with. Also, I think politicians have more to gain from a relationship with CanaDAO than the CanaDAO stakeholders and citizens. Staying completely independent is I guess the driving factor. Let me know what you think, great discussion!🇨🇦
+
+[2022-06-10T18:17:10] RyanCoordinator [replying to msg 984858467288371242]:
+  Sorry I couldn't be there today. 
+  Direct involvement with positions, parties, and politicians today would likely lead to a series of mis-steps.
+  If we focus on building a viable dual-power system, we will not be distracted or derailed by existing conundra.
+
+[2022-06-10T18:18:03] RyanCoordinator:
+  “You never change things by fighting the existing reality. To change something, build
+  a new model that makes the existing model obsolete.” - Buckminster Fuller
+
+[2022-06-10T18:19:06] RyanCoordinator:
+  I would say that a different 'problem' would assist progress - it's not about holding existing anyone accountable.
+  The problem is a collective action and information problem - members of the electorate do not know and cannot let others know their position on any topic with any kind of acceptable clarity or speed.
+
+[2022-06-10T18:19:24] RyanCoordinator:
+  'preference aggregation' is the term of art
+
+[2022-06-10T18:20:19] RyanCoordinator:
+  The current method of preference aggregation coalesces the positions of members of the electorate around a handful of questions at intervals of years
+
+[2022-06-10T18:20:55] RyanCoordinator:
+  A next generation system will allow preference revelation and aggregation in real time
+
+[2022-06-10T18:20:57] RyanCoordinator:
+  ❤️

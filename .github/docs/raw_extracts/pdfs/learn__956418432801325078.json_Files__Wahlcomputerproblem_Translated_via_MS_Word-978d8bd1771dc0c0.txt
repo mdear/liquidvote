@@ -1,0 +1,1690 @@
+Source PDF: /mnt/c/DiscordExport/CanaDAO🇨🇦/🧠︱learn/956418432801325078.json_Files/Wahlcomputerproblem_Translated_via_MS_Word-978d8bd1771dc0c0.pdf
+Pages: 56
+================================================================================
+
+--- Page 1 ---
+ 
+ 
+ 
+ 
+  Translated via MS Word from the original on A ug 21/2022 :  https://wahlcomputer.ccc.de/doku/nedapReport54.pdf
+  
+  
+ 
+Description and evaluation of 
+the investigations  
+on NEDAP voting computers  
+ 
+ 
+Constanze Kurz, Frank Rieger, 
+Rop Gonggrijp  
+ 
+ 
+ 
+  
+ 
+   
+ 
+ 
+Berlin, 30.   May 2007  
+ 
+    
+ 
+   
+ 
+1 
+
+--- Page 2 ---
+1. Introduction  4  
+2. Analysis   of the   
+software 5  
+2.1 How   the  
+software   works  in the   
+voting computer  5  
+2.2 Steps   for  
+creating   manipulated   
+ software  6  
+2.3 Analysis   of the   
+original   software  7
+ 
+2.4 Innovation   and  
+inventiveness   of software   
+8  
+2.5  Creating a   Test Program   
+–  NEDAP   
+Chess  9  
+3. Methods   of manipulating  
+ the  software
+11  
+3.1 Creation   of manipulated   
+voting software  11  
+ 
+3.2 How   manipulated   
+ software   works 13  
+3.3  Detecting   Test Choice Attempts
+13  
+3.4 Replacement   of  
+software   in the   
+voting computer   in  
+ practice 14  
+3.5 Checksums  18  
+3.6 Application    
+to  the  
+Integrated   Choice  
+System   (IWS)
+--- Page 3 ---
+19  
+4. Possibilities   of  
+hardware   manipulation
+21  
+4.1 Replacement   of  
+original chips   with   
+manipulated   chips
+21  
+4.2 Manipulation   of  
+input   and  
+output devices  25  
+4.3 Angri  ff  
+to  the  
+voice memory module  27  
+4.3.1 Reprogramming   the  
+Memory Module 27  
+4.3.2 Secret   backdoor   
+to configuration   menu
+31  
+4.3.3 Hardware replacement   in  
+memory module  32  
+5. Physical   safeguards
+33  
+5.1 Key 33  
+5.2 Seals   and  
+seals  34  
+5.3 "Protected   Environments"
+38  
+6. Interpretation   of  
+technical   analysis
+40  
+6.1 Practice  of  
+certification  40  
+6.2 Requirements   according to   
+BWahlGV  41  
+--- Page 4 ---
+6.3 Security   by  
+Obscurity  41  
+6.4 Trade secrets  42  
+6.5 Practical   relevance  
+of manipulation   possibilities
+43  
+6.6 Internal perpetrators   in  
+ practice 44  
+7. Other   manipu
+lation options  45  
+7.1 Non-technical   manipulation
+45  
+7.2 Passive   radiation   
+as a  new  
+risk 45  
+8. Dynamics   of  
+new  methods 
+49  
+9. Verifiability   of the   
+election  by  
+the  voter
+51  
+10. International   situation
+ 52  
+11. Conclusion  54  
+--- Page 5 ---
+4  1. Introduction  
+This report documents and explains the technical studies carried out by  the   Chaos 
+Computer Club in cooperation with the Dutch foundation "Wij vertrouwen 
+stemcomputers niet"  on  security and   Manipulability of NEDAP voting computers.   
+Through election observa tions in several German cities ,  the Chaos Computer Club  
+has gained an idea  of  the actual practice in the use of voting computers in the 
+municipalities. Particular attention was therefore paid to the practical  relevance of the 
+results of the technical a nalysis.  
+ 
+Through our investigations ,  extensive new information and insights   have been 
+gained, which  provide  a detailed insight into the previously unknown inner workings 
+of the Allow NEDAP voting computers.   This makes it   possible for the first time to 
+realistically assess the suitability of these voting computers with regard  to the  
+requirements  for  tamper -proof, comprehensible and transparent elections that apply in 
+a democracy . 
+ 
+After a basic description of how the  NEDAP voting  computers  work , the analysis and 
+work steps for creating manipulated voting software are explained .  Methods   for 
+introducing  the manipulated software, ways to avoid the detection  of  manipulation 
+and the necessary effort are documented.   Other manipul ation methods, such as the 
+replacement of hardware components of the voting computer, are also considered.   
+Particular attention will be  paid to the   effectiveness  of the measures applied  in the 
+past and at present to protect against unauthorised access  to voting computers.  
+ 
+When  considering the  possibilities of manipulation ,  a distinction  is made  according to 
+the type of attacker. It also explains the threat posed by internal perpetrators, which has so 
+far been neglected by the manufacturer and the authorities . 
+ 
+The effectiveness of  the current certification and approval procedures to ward off realistic 
+approaches will be analysed and evaluated  on the basis of the  knowledge gained.   
+Reflections on  the fundamental problems of voting computers in the traceability and 
+transparency of the electoral process for the voter, on the risks of newly emerging problems  
+and onmanipulations that do not require direct intervention  in the  voting computer  , form  
+the conclusion of the report.  
+--- Page 6 ---
+5  2. Analysis of the  software  
+2.1 How the software works  in the  voting computer  
+The function- determining element of the voting computer is the software stored in  the  
+base device .  The NEDAP voting computer is   a rather  "ancient" uni - versalen 
+Computer1, which  is programmed  only by means of this specific software for counting 
+votes. Voting is done by pressing a slide button on the front of the device.   The buttons 
+for the various choice opt ions are labeled by means of a paper tray that is  placed  over 
+the foil keys .  
+The software in the examined devices is programmed in such a way that it saves a 
+keystroke after commissioning and activation. The software -side assignment  of the 
+candidates and  parties to the keys is carried out with  the  help of a configuration that  is 
+carried out  in a memory module with  the  help of the programming software 
+"Integrated Selection System" (IWS) in    easy -to-interpret  form . 2 
+ 
+Storing the assignment of candidates/partsto keys in the memory module is called 
+"preparation". A key press on the keypad, followed by the confirmation key, is counted as a 
+vote and stored individually in the same memory module in which the configuration dat a 
+isstored. This means that a separate entry is generated in the memory menu for each "vote" 
+cast. On the display of the voting computer, the voter is confirmed accordingly. At the end of the election, each of these votes is counted by the software and com bined into a result. 
+This result is output via a printer.
+ 
+ 
+The evaluation of the election results in the central election office is usually carried out by reading out the memory modules on which the votesare stored. This, in turn, is done with the help of the IWS software. The IWS software is then used to calculate the overall result with seat distribution, etc.
+ 3 
+ 
+  
+ 
+  
+ 
+ 
+1 The hardware of the NEDAP voting computers corresponds to the state of the  art  for industrial 
+computer systems from around the end of the 80s.  
+2 The results of the analysis on the Dutch NEDAP voting computers ES3B can be transferred one -to-one to 
+the devices approved in Germany. Seealso the report of the Dutch certification authority TN O (Nederlandse 
+Organisatie voor toegepast -natuerwetenschappelijk onderzoek) on the similarity of construction and the 
+usability of NEDAP types used in Germany in elections in the Netherlandsin Appendix 1.  
+3 See the general description of the NEDAP voting s ystem from the German importer.  
+http://hsg -wahlsysteme.de/IWS/System.htm  
+--- Page 7 ---
+6   
+ View of the computer module he hints at the  cover plate  
+ 
+2.2 Steps to create  manipulated  software  
+In the  course of the investigation, various manipulated software versions were  generated  
+for the NEDAP voting computers .  For this purpose, the software was  read  from the 
+fixed memory of an NEDAP voting computer and the exact functionality was analyzed. 
+With the help of the newly gained findings ,  software  was programmed that 
+implements the desired manipulation functions in addition to the existing voting 
+computer functionality.   This manipulated software was then  transferred to identical 
+memory blocks, which  were  plugged into the voting computer so that the manipulated 
+software could be executed.  
+
+--- Page 8 ---
+7   
+Reading the original NEDAP software from an EPROM (Erasable Programmable Read Only  Memory)  
+ 
+2.3 Analysis of the original software  
+NEDAP,  Groenendaal B.V.   (Bureau voor Verkiezingsuitslagen), HSG Wahlsysteme 
+GmbH (HSG) and the Physikalisch- Technische Bundesanstalt (PTB) have so far  refused  
+to release the source code and other detailed documentation of the NEDAP voting 
+computers with refere nce to the alleged "trade secrets" of the companies involved and the 
+security of the system.  
+ 
+In order  to gain a detailed insight into  how it works and  to check  the actual 
+possibilities for electronic election fraud, it was therefore necessary to turn t he executable 
+code (so -called "binary") read from the fixed memory of the NEDAP voting computer 
+back into code that can be read and understood by humans. For this purpose, a process called Decompile (Disassembly) was used. This semi -automatic 
+method revers es the 
+process of compiling4. 
+ 
+The tool used for this analysis step was the commercially available software "IDA Pro" 
+from DataRescue. In an interactive process, the markers for the individual functions and 
+variables were reco nstructed and program and data flow diagrams were created that 
+enabled an understanding of how the software worked. The overall effort for this was low. 
+As a result, a  
+ 
+ 
+ 
+4 Compilation translates a program written in a programming language that is underst andable to humans into 
+code executable on the computer's processor.  
+
+--- Page 9 ---
+8  Sufficiently detailed reconstruction of a readable source code5 for the software of the 
+NEDAP voting computers, which formed the basis for all subsequent examination steps 
+and the creation of manipulation software.  
+ 
+With this step it was shown that keeping the source code secret does not bring any usefulgain. An attacker can gain possession of all the necessary information for successful electronic election fraud with manageable effort, even without knowledge of the original source code. Keeping the source code secretthus only requires an independent verification of the functioning of a voting computer. The secrecy of the source code is not a significant hurdle for a voter.
+ 
+ 
+This proof is consistent with internationally gained knowledgein the analysis of voting 
+computers  from  other manufacturers.   There, too ,    the manufacturers tried 
+unsuccessfully to avoid  an analysis of their  products by the interested  public at all costs . 
+ 
+2.4 Innovation and inventiveness of software  
+An essential result  of  this first analysis step was the realization that the software of the 
+NEDAP voting computers is extremely simple  and  works  without special innovations.   
+In essence, an "electronic tally list" is  kept  for each keystroke recorded  .   The 
+argument that the source code cannot  be  created  to protect  operating secretslacks any 
+factual basis. The  methods and programming methods used  in the software are trivial 
+and only state of the  art  from  the  beginning of the 90s.  
+ 
+Jan Groenendaal, the manufacturer of the software of the NEDAP voting computers, correctly describes the functionality as follows: "The machine is not a magic box. The coordinates 
+of a keystroke are set in a memory [...].   On completion, all matching 
+determinations are  'counted  with dashes'.   That's  all."  6 
+ 
+From the point of view of a programmer or computer scientist, the software -technical  
+mapping  of a strictly codified process, such as  an electoral act,  is  anyway a simple task 
+that can be "downprogrammed" without the need for innovation . That's exactly what the 
+manufacturer has done.  
+ 
+ 
+ 
+ 
+ 
+5 The source code obtained by decompiling can  be viewed  under 
+http://www.wijvertrouwenstemcomputersniet.nl/ES3B_V02_12_disassembly . 
+6 "Election News" of HSG Wahlysteme GmbH, Statement by Jan Groenendaal, August 2006.  
+http://www.wahlsysteme.de/Wahlnachrichten/2006_WIRVERTRAUENWAHLMASCHINENNICHT.pdf  
+--- Page 10 ---
+9  Summa ry: 
+Even without knowledge of the source code, it was possible with excessiveeffort to carry 
+out the analysis of the detailed mode of operation of the NEDAP software and hardware necessary for the creation of manipulated software. As a result of the analys is, it was 
+found that the software is simple in nature and does notcontain any innovations that would justify secrecy of the source code as a "trade secret".  
+ 
+2.5 Creating a Test Program – NEDAP Chess 
+The manufacturer of the software of the NEDAP voting computers, Jan Groenendaal, had made the following claim in a press publication, which was also distributed by the German importer HSG on its website:
+ 
+ 
+"I would like to be shown the proof for the stateme nt that youcan also play chess with your 
+voting machine [...] Our voting machine, on the other hand, is a so- called Dedicated 
+Special Purpose Machine, i.e. a machine that has been set up exclusively for the purpose of an election and nothing else."
+ 7 
+ 
+Theterm "Dedicated Special Purpose Machine" describes a mechanism that is built exclusively and unchangeably for a narrowly defined purpose. Jan Groen-  endaal is 
+therefore trying to give the impression that NEDAP voting computers  could in no 
+caseperform functions other than those intended.
+ 
+ 
+In order to dispel the legend of the "Dedicated Special Purpose Machine" once and for all and to validate our findings from the analysis of the system, the chess program "Tom Kerrigan's Simple Chess Program" was translated for the NEDAP voting computer.
+ 8 Due 
+to the relatively scarce memory, the more complex endgame library in the voting computer 
+unfortunately had to be omitted. With the exception of this limitation, it was possible  to 
+run a fully functional chess program on the NEDAP voting computer.   To    make 
+operation easier, a chessboard with magnetic fields was placed on the keys actually used for voting.    
+  The own gamemoves are  communicated to  the computer by pressing down 
+the piece on the chess field and thus successfully pressing the slide button below. The moves of the computer are shown in the display of the voting computer .
+ 
+ 
+  
+ 
+  
+ 
+7 "Election News" of HSG Wahlysteme GmbH, Statement by Jan Groenendaal, August 2006.  
+http://www.wahlsysteme.de/Wahlnachrichten/2006_WIRVERTRAUENWAHLMASCH INENNICHT.pdf 
+8 http://home.comcast.net/~tckerrigan/  
+--- Page 11 ---
+10   
+NEDAP dial computer with  chess program  
+
+--- Page 12 ---
+11   
+Display of chess moves in the  display  
+ 
+Summary:  
+NEDAP voting computers are freely programmable universal computers. The 
+preliminary analysis of the software is complete in that a completely new program has been created for the voting computer that uses all system functions. Thes proves that arbitrarily manipulated election software can be used.  
+ 
+3. Methods of manipulating  the  software  
+3.1 Creation  of a manipulated  voting software  
+On the basis of the knowledge gained from the analysis, separate  functions  were  inserted 
+into the program sequence of the origina l software  and existing functions were 
+modified.   As a rule ,    the structure of the original software  has  not  been  significantly 
+changed. Only at critical points (e.g. triggering the " count",  displaying the checksum for 
+the software  , etc.)   Jump commands to newly programmed functions in the fixed 
+memory, which  execute the manipulation handles.  9th 
+ 
+   
+ 
+ 
+9 Jump commands refer to instructions in a computer program in which the otherwise linear flow of the 
+program (one command is executed after another) is changed by a jump to another place in the program code. 
+Jump instructions are ofte n conditional, i.e. they are only executed when a certain conditionistrue.  
+
+--- Page 13 ---
+12   Greatly simplified program schedule for 
+NEDAP dial computers  Highly simplified program schedule for 
+manipulated NEDAP  voting computers  
+ 
+ 
+ 
+ 
+ 
+Unchanged (left) and manipulated (right) program schedule, greatly simplified and without  display of test 
+choice recognition  
+ 
+With this method, it is easyto modify the software of the voting  computer in such a way 
+that  there is no possibility of detecting manipulation  from  the outside.   Through the  
+ 
+ for  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Y
+ 
+ 
+ 
+ 
+ 
+ 
+final 
+ the 
+k tk
+ 
+ for  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Y
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+gefäls  
+ 
+ 
+ the 
+k tk
+ 
+final 
+--- Page 14 ---
+13  Using the output and input functions available in the original software reduces the effort 
+required to create the manipulated software to a few days.  
+ 
+3.2 How the manipulated  software  works 
+In the simplest case of manipulation, some additional functions have been  integrated  into 
+the part of the software that takes over the "counting" of the stored key actuations at the end of the election
+. 
+ 
+As a preset parameter, these additional functions are given a party or data  name, which  is  
+to be favored.   Knowledge of the list position of the party or the candidate is not 
+necessary for this ,  as this information  can be read from  the electionconfiguration of the 
+voting memory module. The manipulation function then changes the votes cast accordingly before they are saved. ==References== 
+ a vote cast for party A  is  manipulated in such a 
+way that it  is  written to the voting memory module as a vote for party B.   The voter 
+does not become aware of this covert process, for him the display of the voting 
+computer  looks  as if his vote  was  for the party A   preferred by him ==References==  
+Since the other accompanying i nformation is not changed, manipulation cannot be detected  
+in any way by analyzing the voice memory module during the evaluation.  
+ 
+In an extended variant of manipulation, the votes earmarked for falsification were first 
+cached until the electoral process w as completed. This allows the manipulation to be 
+designed in such a way that preset percentages for the final result are achieved. For example, the software favors a party A in such a way that its percentage election result is already determined before the start of the election.
+ 
+The storage of the "real" votes in an internal memory of the voting computer makes it possible tostore and print the correct vote result on the voice memory module in the case of a mere test choice (see chapter below) and thus to av oid a detection of manipulation.
+ 
+As soon as a real choice has been made, the manipulated result is written to the memory module and displayed on the printer. If a test choice is suspected, the actually selected votes are written unchanged to the memory module and printed.
+ 
+ 
+3.3  Detecting Test Choice Attempts  
+In  order to increase safety and to improve functionality, the manufacturer proposes a 
+test choice before the actual election. In order to further reduce the risk of detection for the 
+manipulation of the software   , a recognition logic was created that contains certain input patterns, such as those used for example.
+  B.  in a test of the voting computer  . 
+For example, a test election is carried out by the returning officer to verify the correct 
+output of t he elected votes before an actual election  .  
+--- Page 15 ---
+14  If typical patterns of a test election, such as the casting of many votes in a short time or a 
+sequence of commissioning, shutdown and recommissioning of the voting computer, are 
+detected,  th e manipulation function is  not carried out  at the  end of the election . The 
+correct result isoutput and placed on the memory module  without the examiner  being  
+able to recognize whether the tested voting computer is manipulated or not.   This 
+method with the recognition logic allows  the manipulated voting computer to easily  
+survive  a test election without detection.   For the tester of the  voting computer, the 
+device behaves  perfectly normally.  
+ 
+Test elections on a random sample of voting computers had been proposed by the manufacturer to detect manipulated voting computers. The shown "cleve - more" 
+manipulation software with recognition logic makes it clear that such a sample test choice can be ci rcumvented relatively easily without the manipulation being detected. The 
+patterns to be detected by the manipulation software indicating that a test is taking place can be adapted at will to the expected test procedures .
+ 
+ 
+Summary:  
+With little effort, it w as possible to create a practical manipulated election software that 
+has no external, recognizable features of the manipulation. The software is able to recognize test choices and output unmanipulated results in order to avoid detection of manipulation.  
+ 
+3.4 Replacement of the software in the voting computer in  practice  
+==References==   a modification of the software thus allows a significant, completely 
+hidden change in the functioning of the device.   A logical step for  election 
+manipulation is now the replacement  of  the software in the voting computers in 
+practice.  
+The software is located   in a erasable and reprogrammable fixed memory, a so-called 
+fixed  memory . EPROM (Erasable Programmable Read Only Memory). This memo ry can 
+be removed from the voting computer using simple, commercially available tools, read out , 
+deleted and rewritten.  
+--- Page 16 ---
+15   
+Programming the manipulation software into a new  EPROM  
+ 
+The NEDAP voting computers contain two EPROMs, each with a s torage capacity of 128 
+kilobytes. Due to the design of the computer, the function- determining software is 
+programmed in these EPROM s in such a waythat the even- numbered and the odd-
+numbered memory addresses are each stored in one EPROM. The EPROMs therefo re 
+inevitably always form a pair and must be treated together.  
+ 
+ Original of a NEDAP -EPROM  
+Tools for removing, reading, deleting and programming EPROMs were purchased for less 
+than 500 euros in normal trading. New EPROMs were  purchased  for about 10 euros per 
+pair.  The replacement of the original EPROMs with pre -programmed,  manipulated 
+EPROMs requires only a basic knowledge of the now publicly known mechanical 
+structure of the device and  a  little bit of  Fingerpit-  zen feeling. Even a less technically 
+experienced person can, after a short workout, have a  
+
+--- Page 17 ---
+16  Perform EPROM replacement10 in less than five minutes. Experienced attackers have 
+shown that the exchange of the EPROM can be completed in about one minute . 
+ 
+Removing a memory module with  the  help of a simple  pliers tool  
+ 
+  
+ 
+  
+ 
+ 
+ 
+  
+ 
+  
+ 
+10 See Appendix 2, DVD -Video Sequence No.   1, EPROM  exchange.  
+
+--- Page 18 ---
+17   
+  
+ 
+     
+ 
+EPROM with manipulated  software  
+ 
+For the programming of the EPROM fixed memories with a manipulated software version, 
+no skills beyond the level of a normal computer hobbyist are required.  
+ 
+NEDAP has recentlyintroduced the use of once writable memory blocks, so- called 
+PROMs (Programmable Read Only Memory), for the storage of software. This is intended to prevent the overwriting of the original memory modules with a manipulated software. Inpractice, however, an approach more mature would not be able to reprogram the original 
+building blocks. Deleting and rewriting takes about 15 minutes. A direct exchange for 
+prepared components with the manipulated software, on the other hand, can be carried out in less than five minutes and has fewer risks, since there is no need to handle computers and pr ogramming devices . The PROM devices used by NEDAP are also easily available 
+in free trade like EPROMs and can be described with the same tools.
+ 
+ 
+ PROM with manipulated software  
+On the  basis of this  example,   the  remoteness of NEDAP's security measures  is  once 
+again revealed . An "improvement" has been introduced that sounds good to the 
+technically less experienced customer, but does not bring  any eectivesecurity gain against 
+real methods . 
+
+--- Page 19 ---
+18  3.5 Checksums  
+EPROMs occasionally have memory errors that can cause the  software stored  on them  to  
+malfunction.   The memory errors usually manifest themselves as so -called "tilting" of 
+individual memory locations, i.e. where a 0 was previously stored, there is a 1 af ter the 
+error, or vice versa. These errors occur  
+ e.g.  due to environmental impacts or material defects in the building block.   In order  
+to prevent failure of the software due  to  such errors ,  the NEDAP voting computers 
+carry out a so -called "NEDAP voting computer "  during commissioning  .   Checksum 
+calculation.   All  memory points  are combined  by a special part of the program in a 
+standardized procedure to a test sum, which is displayed on the s creen. After  the 
+"preparation",  the  voting computer is accompanied by a printout on which the  correct  
+checksums for the corresponding software version  are  noted.   Furthermore, the 
+checksums  are recorded on the election results printouts.  
+ 
+Checksums on election result printouts, "Checksum g" and "Checksum u" for both EPROMs with the even 
+and odd locations  
+ 
+At the polling station, the returning officer should now compare the checksums on the 
+screen and on the printout when the device is put into operat ion to ensure that no 
+memory error has occurred during storage and transport.  11 
+In the   election observations carried out by the Chaos Computer Club in Cottbus,  Zerbst ,  
+Zeitz ,  Roßlau and Neuss , among others,  not a single  case  of  this checksum comparison  
+was carried out at the polling station .  The election boards relied  on this to  be  done 
+during the preparation of the voting computers in the central electoral authority.   The  
+election boards interviewed had no  knowledge  of the significance of the audit. A 
+review therefore did not take place in practice.  
+ 
+ PTB has  argued  in the past that by comparing   the checksum ,  manipulated  software 
+in the voting computers  could  be detected.   It did not take into accou nt that the 
+checksum  is   only  calculated by software  that  is just as interchangeable as the part of 
+the software that counts the votes .  A manipulated  
+ 
+ 
+11 See Appendix 3: NEDAP Quick Start Guide for the Electoral Board, page  1. 
+
+--- Page 20 ---
+19  Software version would therefore be programmed in such a way that it does not calculate 
+the checksum, but simply displays the "correct" result noted on the supplied printout. This manipulation of the part of the program that calculates the checksumwould al so go 
+unnoticed.
+ 
+ 
+Summary:  
+The creation of software manipulating the voting result for the NEDAP voting computers was possible with little effort without any knowledge of the source code. The software can be designed in such a way that it is not possible t o detect the manipulation from the 
+outside. The insertion of the manipulated software into the election computer can also be carried out by technically less experienced persons in a few minutes. The existing checksum verification is notsuitable for recogni zing a manipulated software on the voting 
+computer. In practice, the checksum is not or only insufficiently compared anyway.  
+ 
+3.6 Access to the Integrated Choice System (IWS) 
+The configuration of the memory modules before the election andthe reading of the vot ing 
+memories collected from the polling stations at the end of the election and the calculation of the final result are carried out with the help of the software "Integrated Voting System" (IW S) supplied by NEDAP and Groenendaal B.V. with the voting computers. The IWS software was not part of PTB's audit. This means that this software, which is used to determine the distribution of seats at the end of the election, has not even been subjected to a simple examination. TheIWS merely lists the permission to u se the voting computer 
+by the Federal Ministry of the Interior (BMI) pursuant to § 35 (2) sentences 4 and 5 of the Federal Electoral Act for the 2005 Bundestag election as initialisation software with the name "iws.exe", although it is a central componentof the voting computer system.
+ 
+As the Chaos Computer Club discovered during the election observations on site, this 
+software  runs  on a normal PC, which  is  otherwise  used  for other tasks in the 
+community.  
+Connected is a programming and readout device,  wh ich   is essentially  the computer 
+board of a NEDAP dial computer without keyboard and display . The memory module is 
+plugged into this device and read out or deleted and programmed there.  
+ 
+Asuccessful application to the IWS software allows the attacker to manipulate the electoral configuration on the memory modules for an entire constituency. Furthermore, he can manipulate the "counting" and thecalculation of seat distributions (cumulation, panashing, etc.) at will , 
+ which can no longer be calculated by hand for most people. Theoretically a 
+recognition of some, but not all manipulation variants would be possible if  the configuration and result printouts in the polling stations actually systematically with the resul ts from the memory modules
+ 
+--- Page 21 ---
+20  would be compared. In practice, according to our election observations, this comparison 
+was made only sporadically or not at all.  
+ 
+Since only a dutchversion of IWS was available for analysis and the previously e xamined 
+attacksagainst the NEDAP voting computers had already revealed serious possibilities for manipulation, the implementation of practical appeal 
+ demonstrations against the IWS has so 
+far been dispensedwith. However, the basic structure of the softwar e has been analyzed. No 
+significant security mechanisms were found that would prevent manipulation of the software at runtime.
+ 
+Mechanisms thatcould electronically detect or prevent  an exchange of the software on the 
+computer for a manipulated version were also not available . 
+ 
+In practice, it is easy to imagineagainst the IWS softwareagainst a manipulated version on the delivery route (CD -ROM or download) or on the computer on site.
+ 
+ 
+A  manipulated version can either be  installed  manually on the computer by an internal 
+perpetrator,  or the computer can  be   openedexternally in  a  "classic" way via the 
+Internet.   In the  election observations carried out by  the  Chaos Computer Club , it  
+became  clear  partly through questioning and partly through direct observation that  the 
+computers on which the IWS is operated with  were  connected to the Internet. As a 
+rule, Microsoft Windows 2000 was used as the operating system, which  is  now 
+cons idered completely unacceptable from  a  security point of view.   This   operating 
+system has onlylimited resistance to local or  Internet  applications . Furthermore, it was 
+observed that election results   were sent  to the state election authorities by unencr ypted, 
+not electronically signed e -mail . 
+ 
+There are clear and proven rules for the use of computers with sensitive data in the public sector, which are laid down in the IT Baseline Protection Manual of the Federal Office for Information Security (BSI)
+12. These rules prescribe protective measures and access 
+restrictions for sensitive computer systems. In view of the  public ignorance of the electoral 
+authorities of even the most elementary principles of computer security, a syst ematic 
+consideration of the security criteria according to the IT Baseline Protection Manual  was  
+dispensed with here.  
+ 
+ 
+  
+ 
+ 
+12 BSI: IT -Grundschutz -Kataloge 2006.  
+http://www.bsi.bund.de/gshb/deutsch/download/it -grundschutz -kataloge_2006_de.pdf  
+--- Page 22 ---
+21  Summary:  
+With a successful attack against the programming and evaluation software IWS, the 
+result of an entire constituency or constituency can be manipulated with minimal effort with a slightly increased risk of detection. The software usually runs on completely unsecured, vulnerable PCs with An Internet connecti on and has no serious security 
+features.  
+ 
+4. Possibilities of hardware manipulation  
+4.1 Exchange of original chips for manipulated chips 
+Modern microchips can only be identified externally by the printed  labeling.   In   practice,  
+this  means that an attacker  can  exchange  one  or more of  the  chips installed in the 
+NEDAP voting computers for manipulated chips.   The central chips in the NED AP 
+voting computer are based on so- called " NEDAP".  Chip bases attached.   These sockets 
+allow  easy removal and replacement of the chips  for maintenance purposes.   For the 
+attacker, such an exchange is just as easily possible.  
+ 
+Main processor and PROMs o n chip sockets  
+ 
+In order to exchange a chip in the voting computer, an attacker would  imitate  an 
+existing chip externally, but would integrate additional functions for manipulation. The  easiest way to do this is with
+ the  help of a so -called "so -called " so-called".   
+Microcontrollers.         These microcontrollers are very small computer processors, such 
+as those  used in mobile phones.   The range of functions of a modern mobile phone, 
+which is controlled by such a microcontroller, is many times more extensive than  
+
+--- Page 23 ---
+22  that of a NEDAP voting computer. These microcontrollers arenow so powerful  that they 
+e.g.  B.  be able to easily control and manipulate   the function of the  entire voting 
+computer . 
+ 
+Modern microcontrollers are very small, but the chips used in the voting computer are 
+comparatively very large due to their age. An attacker can stick such a microcontroller programmed by him into the housing of an original chip, as itwas installed in the computer. A replica of the original package of the chip to be counterfeited is also easily possible.
+ 
+ 
+Size comparison of the main processor of the NEDAP dial computer with a current  mobile phone  
+ 
+A chip, such as e.g.   B.  Main processor or EPROM in the voting computer, is  not 
+visible from the outside, which functions it actually  performs.   A manipulation chip 
+will have all  the    characteristics of a standard main processor or  a  normal EPROM 
+with the correct software , even  during electrical testing and reading for testing 
+purposes.  can. When used in the voting computer, however, it will run an arbitrarily 
+complex manipulation program  .  The  manipulation function would be  triggered by a 
+specific key -press sequence  kn own only  to  the election forger.  
+
+--- Page 24 ---
+23   
+ 
+ 
+  
+ 
+    
+ 
+  
+ 
+Chip in closed  package  
+   
+ 
+ 
+  
+ 
+  
+ 
+   
+ 
+Chip with visible  chip core  
+ 
+Only a grinding of the chip in the cleanroom could give indications of an exchange. 
+Micrometically, the chip is removed layer by layer with special tools. A microscope image is then taken of each layer, from which conclusions can be drawn about the function of the chip using sophisticated computer methods. The cost of a single proof of manipulation by grinding is several thousand euros and can only be carried out in very few specialized laboratories .
+ 
+ 
+A proposed method to make chip replacement more difficult is to apply external security features, such as holograms. It is believed that an attacker would have trouble mimicking these features
+.  In  practice, however, this would not bring a significant gain in safety. The 
+massive problems of the major chip manufacturers (Intel and AMD) with counterfeit main processor chips, in which such security features are imitated by commercial counterfeiters, which have been going on for decades, show that they do not really work.
+ 
+
+--- Page 25 ---
+24  The technical feasibilit y of this manipulation method was tested and planned . The 
+technical development effort for the attacker is about 6 person -months and several tens of 
+thousands  of  euros for material and rental of machines.   For this, he receives  a 
+manipulation method that   de facto has no risk of detection andcan be applied on a 
+large scale without any problems.  
+ 
+Summary:  
+According to our state of knowledge, the exchange of chips for manipulated chips as a 
+manipulation procedure for none of the elections previously carried  out with NEDAP 
+voting computers canbe ruled out beyond doubt. None of the test methods used or proposed by the manufacturer or PTB would detect such manipulation.  
+--- Page 26 ---
+25   
+4.2 Manipulation of input  and output devices  
+Another tested possibility for manipulation, which does not require replacement of the 
+software of the voting computer, is the installation of additional electronics that are placed between the computer's receiver board and the keypad and the display. With  a small 
+electronic board, which is inserted into the signal path between the keypad or display and the actual voting computer, a button press other than the one actually performed by the voter can be simulated. The display is thencontrolled accordingly to suggest to the voter 
+that the computer behaves correctly.
+ 
+ 
+Schematic structure of the NEDAP  voting computer  
+(greatly simplified)  Schematic structure of the NEDAP voting computer with 
+inserted manipulation electronics  
+(greatly simplified ) 
+ 
+ 
+ 
+ 
+ 
+ 
+from the Voter  
+expected  
+Display signals 
+ 
+ 
+ 
+ 
+Button signals 
+ 
+Schematic representation of the function of the inserted  manipulation electronics  
+ 
+For the voter, the voting computer is a "black box". The only clue he  has for a correct or 
+incorrect functioning of the voting computer is the display on the display. An effektive 
+control of the correct recording of his voters' will is in fact not possible for him.  
+ 
+Display signals  
+Button signals  
+Computer Unit 
+ 
+ 
+ 
+ 
+Option key field  
+ 
+ 
+ 
+ 
+ 
+Option key field  
+ 
+ 
+Manipulation electronics  forged key 
+signals  
+Display signals 
+with a fake  
+Voice  
+Computer Unit 
+--- Page 27 ---
+26  For an  internal offender,  the  installation  of the described additional electronics, e.g.   B.  
+during normal maintenance procedures on the voting computer. The costs for such 
+manipulation electronics in small series production are about 50 euros per piece. The  time 
+required for installation depends on the exact location of the placement,but with careful 
+design of the board with appropriate sockets, cable assemblies and mounting options, it 
+takes less than 30 minutes. A predestined and suitable installation loca tion is located in the 
+machine cover under the key plated or in the dis -play housing. Since there is no regular 
+maintenance requirement here and the unmanipulated appearance of the electronics is 
+therefore not known to the responsible employees, there is hardly any chance for a visual 
+discovery.  
+ 
+In order to prevent detection during any functional tests or test choices,  the manipulation 
+function of the additional electronics  is only activated when, for example ,  B.  a 
+specific key sequence is typed on the keypad .  An attacker can therefore start the 
+manipulation function during an election by means of a key combination.  
+Alternatively, it is also possible to activate the previously installed manipulation 
+electronics via radio signal.  
+ 
+A discovery of such manipulations would only be possible bya continuous dismantling of each individual device by carefully trained personnel. It must be taken into account that over the construction period of the NEDAP optional computers, different electronic variants were also installed within the same type series. This makes the training to recognize an inserted additional board even more difficult. The detection of an exchange of chips for manipulated chips is not possible by visual inspection .
+ 
+ 
+Summary:  
+Manipulation of the i nput and outputsystems (keypad, display) of the election computer 
+also represents a realistic attack path that cannot be recognized by the voter and the persons involved in the preparation and execution of the election.  
+--- Page 28 ---
+27  4.3 Extension to the Stimm memory module  
+ 
+NEDAP voting computer and voice memory module  (blue) 
+ 
+4.3.1 Reprogramming the  Memory Module  
+ 
+The keys on the voting computer are assigned to vote recordings for candidates by means 
+of configuration entries in the memory module in which the votes are also stored during 
+the election. The memory module is provided with the corresponding entries with the help of the IWS software during election preparation. The storage module is then plugged into the dial computer and locked with the help of a lock switch to be operated with the locking key "A154".
+ 
+
+--- Page 29 ---
+28   
+Memory module (blue) in the  German NEDAP  dial computer  
+ 
+The voice configuration as well as the voices are stored on the memory module in an 
+easy-to-analyze format that can be easily manipulated. 13 ofthe voices are placed 
+individually on the memory module in a quasi -random order. To protect against memory 
+failures, each voice is stored several times.  
+ 
+There are no secure safeguards in place to ensure  the non-availability of the voice 
+configuration or the election result on the memory module. An election forger who gains access to the memory module can therefore easily write the voting configuration and the election result with the appropriate technical aids.
+  The only measure currently being used 
+to make such manipulation more difficult is that the result of the "counting" is issued with the cash receipt -type printer at the end of the election and this printout is sent to the polling 
+station to the election documents.
+ 
+ 
+ 
+13 Description of the structure of the data on the memory module, see Appendix 5. 
+
+--- Page 30 ---
+29   
+ 
+ 
+  
+ 
+    
+ 
+  
+ 
+  
+    
+ 
+  
+ 
+ 
+Voice Memory Module  
+ 
+During the election observations carried out by the  Chaos Computer Club ,   we were  
+usually given  access to the rooms where the merging and calculation  of the election 
+results from the individual polling stations by reading the memory modules, categorically 
+refused by the respective district election management. The reasoning has always been 
+that from an observation of the reading  of  the memory modules  
+"nothing inthe electoral law"  would be written.  
+
+--- Page 31 ---
+30  Only in one case did we succeed  in  observing this process  through friendly insistence . 
+It was found that the printouts of the "counting" from the electoral languages were not 
+compared with the results of the reading of the memory modules. One - umpteen of the 
+results read from the memory modules were used. In addition  , it was found that the 
+municipal employee was alone and unobserved for a long time with the memory 
+modules in  the  evaluation room before the observation of the chaos Compu-   
+==References====External links== Upon entering the evaluation room, it was then documented 
+that  the key for the programming shaft was in the  programming  and 
+evaluation unit .  To read out the memory module  , the use of the programming slot 
+jedoch is not required.  
+ 
+Readout unit in an election observation, programming key (red), although this should not be required for 
+reading  
+ 
+The Chaos Computer Club has developed a miniaturized programming device to demonstrate  manipulation possibilities on the memory module
+,  with which the  
+contents of the memory module can be read out and changed. The programmer per forms a  
+predefined series of manipulations on the contents of a plugged in memory module  
+
+--- Page 32 ---
+31  through. It is possible, for example, to change the key configuration. This ensures that a 
+key is evaluated differently than its label on the voting computer, i.e. the votesare counted for another candidate. Furthermore, this programming device makes it possible to save a complete election result on the memory module. With such a device, an election fraudster can carry out manipulations
+ in several  places of election preparation and executionin a 
+simple and unnoticed manner . 
+ 
+ Miniaturized programmer for NEDAP  memory module  created  by Chaos Computer Club 
+ 
+4.3.2 Secret backdoor to the  configuration menu  
+ 
+A worrying but undocumented function of the memory module was discovered during the analysis of the software of the Dutch NEDAP voting computer and later verified during the analysis of the IWS software. If an attacker identifies himself againstthe analyzed IWS software with the password "SECRET", one can
+ 
+among other things, create a memory module that has the eight -digit module identification 
+"SERVICE". If such a module is plugged into the NEDAP voting computer, the service mode is activated.
+ 
+ 
+Normally, this service mode is only accessible if a special, borrowed switch  inside the normally sealed with a paper sticker
+ 
+
+--- Page 33 ---
+32  Computer unit is folded down.  14   Service mode can be used to change parts of th e 
+configuration of the voting computer and, above all, to overwrite all log files . 15 With  
+the  help of such a service module ,  an attacker can therefore easily  erase traces of 
+manipulations, should they possibly have arisen. However, as has been shown in the 
+previous sections, even without this intervention,  there  are plenty of trace -free 
+manipulation methods available.  
+ 
+Mechanisms such as "SECRET/SERVICE" access are referred to as   "backdoors"  in 
+computer security researc h.  Backdoors generally  refer to non -documentary ways  of  
+circumventing security mechanisms that  are  only known  to  the manufacturer  . 
+However, access control mechanisms are only trustworthy if they are fully documented 
+and universally valid. The use of  the locked  back door also bypasses  the  sealing of the 
+computer unit in the voting computer, which is to be protected from unauthorized access  by the sealing
+.  So the  backdoor allows easy and unprotected access to the 
+configuration mode and  deletion of  the log files.  
+ 
+4.3.3 Hardwareexchange in the  memory module  
+ 
+Another way of approachingthe memory module is to completely replace the hardware in  
+the  memory module  with   another board with a microcontroller that  simulates the normal 
+function of the memory module andcontains additional manipulation functions.  
+ 
+The electronics of the memory module are built into a simple, two- part plastic shell that does 
+not allow any insight into the inner workings. To replace the  electronics, an attacker 
+therefore only has to open  the plastic sleeve, insert his own manipulated electronic board and 
+close the plastic sleeve again.  
+With a little more effort, an attacker can also reproduce the plastic sleeve and then insert his fake mo dule into the computer instead of the original module. To do this, he does not 
+even have to overcome the seal of the computer unit, since the memory module is only secured by the key lock in the voting computer (see the following chapter). Such an exchange  is  easy 
+ to  carry out  at any point in the preparation of the election and does not 
+require  any  technical expertise.  
+ 
+ 
+14 See Chapter 5.2 Seals and  seals.  
+15 The  log files  document   events: commissioning, election completion,  printouts, memory module full, 
+memory module unreadable, memory module removed in operation ,  voice not stored correctly.    
+Logging is carried out without recording a time, since the NEDAP dial computers do not contain  an  
+internal battery -pumped clock a nd can  therefore only measure the time since  switching on.  This means 
+that the protocols are only of extremely limited value for the detection of manipula tions  anyway .  Since 
+they can    be easily overwritten, they are in practice worthless even for forensic analysis.  
+--- Page 34 ---
+33  The risk of detection for this manipulation method is extremely low, an internal perpetrator  
+could  even  return the original memory modules after the election if necessary, thus  
+rendering  a natural forensic examination of memory modules ineffective.  
+ 
+5. Physical  safeguards  
+The physical protection of the voting computers against manipulation is to be ensured 
+by various precautions such as keys, seals and seals, but also regulations for handling . 
+ 
+5.1 Key 
+The security of the voting computers against unauthorized operation is to be improved by mechanical keys. The use of the function and locking key, the lock locking key and the 
+programming lock key enables the release of the voting computer, the removal of the voice memory module and the reading as well as the change of the configuration of the 
+voicememory. These physical keys are of the same type for all voting computers in 
+Germany, the Netherlands and Ireland.
+ 
+ 
+The examined computer ES3B of the company NEDAP, which is used in the Netherlands, 
+as well as thecomputer ESD1 used in Germany for the function and lock locking lock uses the type "C&K YL Series 4 Tumbler Camlock".
+  This lock always has the same keys of 
+the type "A126".  16 The lock locking key has the designation 'A154'. The quality of both 
+locks in terms of security falls into the category of "letterbox lock" due to the simplicity of the locking mechanisms. However, a letterbox lock has the advantage over the NEDAP 
+voting computers that notall mailboxes can be opened with the same key.
+ 
+ 
+A total of four different keys are used for the German ESD1 voting computers. In addition to the alread y mentioned function and locking key "A126" and the lock lockingkey 
+"A154", the program locking key "A384" is also used. In addition, the coff isused to determine the species
+ 
+"S0" . 
+Since   all specified keys are  easily available  for a price of about one euro , regardless of the 
+lock  , and are also  used  on all voting computers  of  a type  , the access  to the device is  
+possible  by unlocking the Locks without  
+ 
+ 
+ 
+ 
+16 Available with  the product number  115140126.  
+http://www.rsonline.de/elektronische -bauelemente -de/1/775310894- Ersatzschuessel -115140126.html  
+The key "A126" and the code "S0" are enclosed in  Appendix 6.  
+--- Page 35 ---
+34  more possible. None of the keys can be regarded as a security precaution that prevents 
+access to the voting computer.  17 
+ 
+5.2 Seals and  seals  
+ Unlike the Dutch computer examined ,    some NEDAP voting  computers used in 
+Germany are equipped with seals  to prevent  unnoticed access . The trustworthiness of a 
+voting computer depends essentially on   whether  such an unauthorized access  is  
+effectively  prevented  by internal and external perpetrators, or at least does not go 
+unnoticed.  
+ 
+The appearance and destruction properties of a seal are intended to   ensure that it  
+cannot  be  removed undamaged  and  re -affixed after  manipulation. Faraway, a seal 
+should be forgery- proof and have authenticity features.   Just as  important as the 
+physical security of the seals in  practice  is the training of the users, because it is their 
+responsibility to detect damage or manipulation of the seals and ,  if necessary,  to prevent 
+them from being  damaged .  Take action  .  
+In Germany, the inner seal is applied to the edges of the lid of the grey metal box inside the 
+voting computer, which contains the electronics.  
+As with the locks, the manufacturer NEDAP has opted for the cheapest  brand available 
+on the market.  
+ 
+ 
+ 
+ 
+  
+ 
+   
+ 
+  
+ 
+   
+ 
+   
+ 
+   
+ 
+17 Even HSG offers the keys for everyone to buy.   http://www.wahlsysteme.de/  
+--- Page 36 ---
+35   
+"Seal" on the computer module of a German NEDAP  voting computer  
+ 
+It is a printed paper sticker that is very easy to overcome. According to the specifications 
+of the BMI, it must be ensured that the seals are checked before commissioning and regularly before using the voting computer on election day.
+ 
+The verifiable featu res of the paper sticker are its serial number, its positioning on the 
+metal box and a signature.   During the  election observations carried out  by the Chaos 
+Computer Club in Cottbus, Zeitz, Zerbst, Roßlau and  
+
+--- Page 37 ---
+36  Neuss was found that some of  the seals were not even signed. Furthermore, it was 
+observed that in none of the polling stations e was carried outin comparison of the 
+positioning, serial number and signature of the paper sticker with separate control  records  . 
+Obviously, such control records were also not available, which points to fundamental misconceptions about the principle of action of the security features of seals. The verifiable features, which were already inadequate in themselves, were therefore not even used. Any damage to t he paper glue could therefore not be detected at all. In addition,the prevailing 
+attitude of trust towards the election computers among the observed election boards already ensured that anyobviousseal manipulation would not have been noticed.
+ 
+ 
+ Detailed v iew of paper stickers  
+No protective mechanisms are applied to the P apier sticker that could make reproduction 
+more difficult. These seals of a simple nature are easy to forge and replace and  do not  
+represent  tamper protections.   The paper stickers  used  
+
+--- Page 38 ---
+37  can either be replaced and reused or replaced by new, counterfeit seals  after 
+manipulation.  
+ 
+For voters ,  the paper stickers  are not visible anyway ,  as they  are hidden  behind the 
+cover flap on the back of the voting computer. The voter also does not have access to 
+control records with serial numbers, positioning and subscribing  samples that    could  be 
+used to trace authenticity .  He can therefore notcheck whether the paper sticker is 
+uninjured and correct.  
+ 
+There are still no measures to seal the chips (e.g. the EPROMs) within the electronic unit 
+of the voting computer, which would at least slightly complicate an exchange,although this is prescribed in Annex 1 to § 2 Bundeswahlgerätverordnungg (BWahlGV). The lid with the keyboard and display unit was also not sealed in any observed case.
+ 
+ 
+In the mayoral elections in Cottbus, in the wakeof the publication of the possibilities of manipulation  of the NEDAP devices by the Chaos Computer Club, the voting computers were additionally provided with external seals before delivery to the polling stations, which would allow an unauthorised accessto the should be prevented. The seals were cheap offers, such as those available from the Internet servi ce provider 'plombe -24.de'. 
+Again, not even the authenticity of the cheap seal was checked by the election boards, as theobservations of the Chaos Computer Club revealed. In view of the very simplenature of the situation, however, a forgery would hardly ha ve been recognisable as such.
+ 
+ 
+Even the consistent use of high- quality seals instead of the current paperand cheap seals 
+would not lead to a significant improvement in the situation. A recognized state of international security research is that there are p ractically no seals that cannot be 
+overcome by a motivated attacker within a few minutes withlittle effort.
+ 
+The most extensive study of this topicwas carried out by the working group of Roger G. Johnston in the USA.
+ 18 One st udy examined 244 seals available on the market for security 
+applications.  19 It was found that all the seals examined could be wound or falsified within 
+a few minutes with little material input. The results of the studyshow t hat seals are not 
+suitable for making an inherently insecure system secure. Seals can only  be used  in a 
+disciplined manner with meticulously maintained control records  
+ 
+ 
+ 
+18 Roger G. Johnston: The real deal on seals - Effectiveness of security seals, Ame rican Society for Industrial 
+Security, 1997.  
+19 Roger G.   Johnston, Jon S.   Warner: Anti -Evidence Seals, 
+2006.  http://pearl1.lanl.gov/external/c -
+adi/seals/images/AE_seals.pdf  
+--- Page 39 ---
+38  regularly trained, attentive users make it difficult to access an already well -secured system  
+– but nothing more.  
+ 
+5.3 "Protected Environments"  
+  On the part of the BMI, it is claimed that a secure storage of the voting computers  
+effectively prevents manipulation. Reference is made to Paragraph 16(2) of the BWahlGV, 
+according to which the electoral of ficer, the municipalauthority and the district returning 
+officer must ensure that the voting computers are not accessible to unauthorised persons. However, the BWahlGV and its annex do not contain a clear obligation to monitor 
+ the 
+voting computers  in a co nsistently protected manner.  In  practice ,  the election 
+observations of the Chaos Compu ter Club have also shown that   there is  no effective 
+access security on the ground.  
+ 
+Member of the Chaos Computer Club alone with unguarded German NEDAP voting com puter during an 
+election observation beforeopening the polling station 
+ 
+The HSG Managing Director, Herbert Schulze Geiping ,who realistically assesses the 
+manipulation possibilities  of the NEDAP election  users   , admits: "If you look  at  them  
+
+--- Page 40 ---
+39  [the voting computers] now detaches from this protected environment and tries to 
+manipulate it, there is a high probability that this will succeed." 20 Since those 'protected 
+environments' are neither precis ely defined nor practically observable anywhere, there is 
+nothing to prevent the manipulation of the voting computers. In the 2005 Bundestag elections, a lax handling of the transport and storage of the voting computers was observed.
+  
+The   "protected envi ronments" claimed today were invented only after thepublication of 
+the possibilities of manipulation in October 2006 as an attempt at an emergencysolution, which remains ineffective in practice.
+  This is also shown by the current election 
+observations of t he Chaos Computer Club in April and May 2007, in which, for 
+example,open windows in the storage room of the NEDAP election userswere documented  
+at night.  
+ 
+However, if physical safeguards were to be improved and serious requirements were placed on the so- called 'protected environments', this would only make it more difficult 
+for external perpetrators to intervene. Against an internal perpetrator, these measur es 
+promise no success anyway.
+ 
+ 
+The unattended transport of the voting computers is another  problem.   In particular, 
+international lending to the Netherlands is common practice here. For the city of Dortmund, the responsible head of the city administration  Ernst -Otto Sommerer confirmed 
+this loan: "There was an additional, initially indefinite, need for equipment that could no 
+longer be satisfied in the Netherlands. More than 290 devices have now been loaned to 
+HSG -Wahlgeräte."
+ 21 The voting computers were converted accordingly by HSG for the 
+Netherlands municipalities and distributed to the municipalities. After the Dutch election, 
+the voting computers  were  again converted for use in Germany under t he direction of 
+HSG.  
+ 
+With this loan and the resulting reprogramming and reprogramming, the remaining traces of possible software manipulation in previous electionshave been overwritten. Even a forensic analysis would no longer show any results here.
+ 
+ 
+Whet her a voting computer remained unchanged during a transport and was always 
+guarded throughout the entire transport period is notdocumented. The security against manipulation during transport is therefore questionable and contradicts the 
+alleged 
+"protected environments". As  early as 2004 , the Irish Commission for Electronic Wah - len 
+stated: "There is a potential risk to the security of voting equipment (hardware and 
+embedded software) that is unaccompanied and/or unattended while in  
+ 
+20 "Election News", Statement by the HSG Managing Director, Herbert Schulze Geiping, October 2006.  
+http://www.wahlsysteme.de/Wahlnachrichten/2006_Niederlaender_hacken_Wahlgeraet01.pdf  
+21 Heise online: Alles legal – election objection rejected in Cottbus, 21.11.2006.  
+http://www.heise.de/newsticker/meldung/81327  
+--- Page 41 ---
+40  transit from the Manufacturers by road and sea internationally and also during local 
+delivery to individual Returning Officers."  22 
+ 
+Summary:  
+There are neither effective physical security mechanisms against internal perpetrators 
+nor sufficient provisionsfor protection against external perpetrators. The absence of manipulation of the NEDAP voting computers is not guaranteed by the totality of the  
+physical backups.  
+ 
+6. Interpretation of technical  analysis  
+6.1 Practice of certification  
+PTB recommends that the BMI approve or reject the NEDAP election candidates.   It tests 
+the computers provided   prototypically by means of hardware and software tests to 
+determine whether they meet the criteria specified by the legislator.    This is    a mere type 
+test.  The IWS software was  not checked.  
+ 
+The guidelines for these tests were developed in close cooperation between PTB and the manufacturer NEDAP in  the run- up to the formal test order. Independent 
+third parties 
+were not consulted.  
+ 
+The PTB test report does not reveal any details of the tests carried out. Dieter Richter from PTB explains: "Test reports are not designed as a description of how the test  was 
+carried out in order to make it comprehensible and comprehensible to third parties, or that outsiders can evaluate the quality or content of the test ."
+ 23 
+Details and detailed descriptions of the tests carried out are no t visible to thepublic, the 
+BMI and PTB keep them under lock and key. This lack of transparency is not compatible with the principle of the verifiability of the electoral system by thefederal government. Of course, transparency would be far more appropriat e in this sensitive area of democracy.
+ 
+ 
+  
+ 
+ 
+22 Commission on Electronic Voting: First Report, 2004, Appendix 7a.  
+http://www.cev.ie/htm/report/first_report.htm  
+"There is a potential risk to the security of the voting  computers (hardware and embedded software) if 
+they are  unaccompanied and/or unguarded during transport by the manufacturer,  internationally by 
+road or  ship, and also if they  are   locally  be  delivered to the individual returning officers."  
+23 c't - Magazin für Computertechnik, 24/2006, p. 72: Eine neue Situation - E-Voting in Deutschland nach 
+dem Wahlmaschinen -Hack.  
+--- Page 42 ---
+41  6.2 Requirements according to BWahlGV  
+In Annex 1 to § 2 BWahlGV, the requirement for  a voting machine u.   a.  defined:24 
+ 
+Construction  
+The design of the dialer corresponds to the general state of the art and is  designed in 
+compliance  with  the rules of  technology recognized  for systems with serious damage 
+consequences in the event of misconduct (high criticality).  
+The dialer is designed so that a change in the technical structure and ,  in the case of 
+computer -controlled devices, also in the installed software by unauthorized third parties 
+does not go unnoticed.  
+ 
+The  studies carried out show  that: 
+ 
+1. the NEDAP voting computers do not correspond to the state of the art for 
+systems of hig h criticality,  
+2. the installed software can be changed unnoticed by third parties  and 
+3. the technical structure  can  be changed unnoticed by third parties . 
+ 
+The authorisation to use the NEDAP voting computers should  never  have been  granted  in 
+the light  of the simple requirements described above.  
+ 
+The BWahlGV offenbart here very clearly why computers as voting machines are 
+basically not to be secured.   To th is day,  computer security research is  not aware of  
+any system with which an unnoticed exchange of software or hardware in a computer system that  is in the hands of an attacker Can be detected without  carrying out an individual individual analysis by m eans of computer forensics
+. 
+ 
+6.3 Security by  Obscurity  
+In practice, it is impossible to verify whether a computer used in elections is identical to 
+the prototype approved by PTB. There is only a declaration of equality of construction 
+from the manufacturer NED AP, a further testis not possible.  
+ 
+Like  most  manufacturers of voting computers, the NEDAP devices work  according to 
+the principle  of Security By Obscurity.  25 That principle states that  the security of a system  
+is based  on a monopoly on knowledge and the hiding of information and that the 
+security measures applied are not publicly disclosed.   are.  For the NEDAP voting 
+computers  
+ 
+24 Ordinance on the Use of Voting Machines in Elections to the German Bundestag an d the Members of the 
+European Parliamentfrom the Federal Republic of Germany, Annex 1 (to § 2), Guidelines for the Design of 
+Voting Machines.  
+25 Also: Security Through  Obscurity.  
+--- Page 43 ---
+42  in concrete terms, this means that the technical details of the devices as well as the source 
+code of the software are kept secret. A claim of thepublicto access this source code does not yet exist. The NEDAP voting computers are therefore completely propr ietary and 
+therefore not meaningfully verifiable.
+ 
+The principle of Security By Obscurity is not recognized as a serious security concept in 
+the IT industry, because if a system is actually secure, there is no reason to hide information about it.
+ 
+ 
+In the fi eld of computer  security , it  has not only been clear since standard work26 by 
+computer securityexpert Bruce Schneier that the principle  of security by obscurity does not 
+work. Rather, the security of a system is determined by which recognized, verifiable 
+security technologies  are  applied.   By no means will  the application of the proven 
+impractical principle  of  security by  obcurity increase the security of an el ection, but 
+additionally reduce it, as has been demonstrated in the previous chapters.   
+ 
+PTB Director Dieter Richter admits that Security By Obscurity is not a justifiable principle and "from an IT security point of view is not the ideal concept".
+ 27 The Irish Electronic 
+Voting Commission also considers Security By Obscurity to be an unacceptable concept: 
+'This is a mantra for IT security experts. It's a how -not-to-do-it mantra. Security Through 
+Obscurity is the computational equivalent of hiding the key under the mat."  28 
+ 
+6.4 Operationalsecrets  
+The construction plans, hardware and software of the examined voting computers are declared by PTB to be "trade secrets" of the manufacturers NEDAP and Groenendaal B.V. In view of the technicalreliability of the NEDAP voting computers described in the previous chapters, it is questionable what kind of "operating secrets" might be protected here at all. The Chaos Computer Club could not uncover any secret worth  
+protecting from the simple hardware and software of the NEDAP votingcomputers.
+ 
+ 
+ 
+ 
+ 
+26 Bruce Schneier: Secrets & Lies. IT Security in a Connected World, Wiley Computer Publishing, New 
+York, 2001.  
+27 c't - Magazin für Computertechnik, 24/2006, p. 72: Eine neue Situation - E-Voting in Deutschland nach 
+dem Wahlmaschinen -Hack.  
+28 Charlie Daly, David Gray, Michael Scott, Renaat Verbruggen: Review of Hardware, Software Security and 
+Testing, in: Commission on Electronic Voting, First Report on the Secrecy, Accuracy and  Testing of 
+the Chosen Electronic Voting System, Dublin (2004); A ppendix 2B, p. 145.  
+http://www.cev.ie/htm/report/first_report.ht m 
+"This is a mantra for IT security professionals. It's a 'ho w not to do it' mantra. In the real world, 'Security 
+Th rough Obscurity' is comparable to hiding your front door key under the doormat."  
+--- Page 44 ---
+43  The protection of these "trade secrets" is disproportionate to the damage that can be done 
+to democra cy if it abandons the fundamental principles of accountability and transparency 
+of elections.  
+ 
+6.5 Practical relevance of manipulativepossibilities  
+ In computer security research , an attacker with certain realistic motivations, abilities and 
+access rights  is  usually modeled for a security assessment  in order to  mimic  the 
+actual effectiveness of securitymeasures . Len. For the investigation, the focus is onangri 
+ffmethods that are feasible for an attacker in practice.  
+ In practice, the potential main interested parties in  electoral fraud are a candidate  or a 
+party standing  for election  .   stakeholders associated   with them . 
+ 
+The election results in  recent years have often  shown  close results of the elections.   
+This means that only a small number  of fake  votes are  needed   to win the election . It is 
+therefore likely that even the manipulation of a few polling stations can change the outcome 
+of a Bundestag election. The narrower the expected  result, the fewer voting computers 
+have to  be manipulated  for  successful election fraud.   A smaller number of manipulated 
+devices thus reduces  the  organizational effort to be operated by  the  attacker and 
+reduces the  risk  of detection . 
+ 
+  Close   election results  also  mean  that  manipulation that  falsifies only a few voices  
+cannot be detected  on  the basis  of obvious statistical deviations .  The results of the 
+opinion research institutes before major elections also do not allow any meaningful 
+conclusions to  be  drawn about  possi ble  manipulations, as the distinction between poll 
+values and election results has been quite considerable in recent years .  
+ 
+As explained above,  the financial and  organisational resources required   for a successful 
+electoral computer manipulationare n ot very extensive. Compared to the 
+election campaign budgets of  parties, only small expenditures are  necessary  for 
+successful election fraud.  
+ 
+For a motivated election forger, it is possible without difficulty to find the technical personnel for the crea tion of the means of manipulation (software or hardware). The  
+ 
+manipulation system can be designed in such a way that it  can also  be used  by technically  
+unverified perpetrators on site without  leaving  traces.  
+ 
+Access to the voting computers can  be  provided by members and sympathisers in the 
+municipal administrations, who prepare the voting computers for an election or  who can 
+otherwise gainwidely concealed access to the voting computers. The  employees involved  
+in  the preparation of the elections in the municipalities are subject in practice  to 
+--- Page 45 ---
+44  no special monitoring or control.   They have free, barely controlled access to the voting 
+computers, as the election observations of the Chaos Computer Club showed.  
+ The introduction of checks  and controls of access through multi -person arrangements 
+would not  be helpful  in  practice, since  internal perpetrators  acting in a group continue to 
+work without problems.   the  employees assigned  to  the control cannot distinguish 
+technical manipulat ion from regular maintenance work.  
+ 
+ Another possible group of internal perpetrators are all persons who can  gain access to 
+the storage rooms where the voting computers  are  kept.   As   noted in the  observations  
+, the "protected environment" in which the BMI  says  the voting computers are to  be  
+stored usually consists of  a simple  Storage room in the town hall, which is closed with a 
+simple locking cylinder in DIY store quality  .  Obtaining a secondary key for the 
+storage room   is  no problem   for a moti fourth inner offender. The acts of manipulation 
+depicted take  only a few  minutes  per voting computer, i.e.   h.  even a perpetrator who is 
+not involved in the preparation  of the  election  can realistically assume that he  can  
+proceed  without  a great risk of discovery . 
+ 
+6.6 Internal perpetrators in  practice 
+The threat repeatedly assumed by the BMI and the manufacturer by the lonely outside 
+perpetrator who tries to carry out a manipulation does not correspond to the actual threat scenarios. Previously uncovered cases of electoral fraudhave been carried out exclusively by internal perpetrators who had access to the electoral resources.
+ 
+ 
+An example here is  the case of the municipality  of  Landerd in the Netherlands.   
+Elections were held there in March 2006 with  the  help of NEDAP voting computers.   
+This resulted  in a previous election result that was completely contradictory. The only 
+beneficiary was Guus te Meerman, the electoral board at the polling station in question .  
+The manipulation took place by simply exploiting the ignorance of the voters, as they later 
+put on record. They were askedto cast their vote by "forgetting" the hint to press  the     
+confirmation button after selecting the candidate . The election fraudster then deleted the 
+vote selection and later cast votes  in  his favor until the total number  of registered voters  
+was  reached.   The alleged perpetrator Guus te Meerman, however ,  was  acquitted  in 
+the  first  instance  for lack of  evidence , as no forensic evidence could be secured on the 
+voting computers  .  The manipulation of the election c ould therefore no longer  be  
+technically traced, as voting computers do not allow this.  29 
+ 
+ 
+29 Report on the case of Guus te Meerman of the Ministerie van Justitie Nederlands Forensisch Instituut.  
+http://www.wijvertrouwenstemcomputersniet.nl/imag es/6/60/NFI_rapport_Te_Meerman.pdf  
+--- Page 46 ---
+45   The claim that an internal perpetratorscenario is unlikely  cannot be  upheld.    On the 
+contrary ,  there is no evidence in the literature  of  attempts to falsify elections   
+attempted by external perpet rators.   All  attempts that have become  known  have been  
+committed or substantially supported by internal perpetrators with access to the means of 
+voting . 
+ In general crime, too , complex acts  of fraud  comparable to  election fraud are  
+predominantly inte rnal crimes. Financial institutions, for example, assume from experience 
+that fraudattempts are predominantly committed by internal perpetrators and align their 
+security procedures accordingly.  
+We can therefore accept the internal perpetratorscenario as th e practical threat against 
+which the security measures of an electoralsystem must be effective . 
+ 
+7. Further manipulation possibilities  
+7.1 Non-technical  manipulation  
+In elections abroad, it has repeatedly been observed that by administrative decision, voting 
+computers with certain functional limitations were assigned to certain constituencies. Typically, these are restrictions such as low speed of voting, small or poor ly readable 
+candidate labels, more frequent failures of the voting computers and similar problems that impair the efficiencyof the electoral process. This reduced the number of votes castin these constituencies, which usually led to the disadvantage of the  stronger party in this 
+district. For such manipulation, it was sufficient to recognize or subtly promote the adverse properties of certain voting computers. The manipulation of e.g. the software in favor of a party was not then necessary.
+ 30 
+ 
+7.2 Passive radiation as a new risk 
+Another experiment carried out, in addition to testing manipulation possibilities, was the 
+investigation of electromagnetic radiation, which  allows  conclusions to  be drawn  about 
+voting .  In contrast  to  a  paper -and-paper voting procedure, electromagnetic radiation from 
+computers creates new risks to voter secrecy.  
+ 
+Computers, including the NEDAP voting computers, work with electrical signals in the 
+high- frequency range. These signals generate weakel el ectromagnetic radiation, which can 
+be captured and analyzed with appropriate receivers.  
+ 
+ 
+ 
+30 Greg Palast: An Election Spoiled Rotten – A Million Votes In The Electoral Trash Can, 2004.  
+http://www.gregpalast.com/an -election -spoiled- rotten/  
+--- Page 47 ---
+46  These radiations are also known under theterm "compromising emissions" or "van eck 
+radiation".  
+ 
+On the ES3B voting computers available for the investigation, which only have male design deviations from the ESD1 and ESD2 used in Germany
+31, radiation was detected 
+with the help of simple, commercially available amateur radio receivers, which allowed conclusions to be drawn about the voting from a distance of about 25 meters.
+ 32 
+ 
+Spectrum of a captured electromagnetic signal from an NEDAP voting computer. The differences in the 
+signal are clearly visible for two different parties A and B in the display.  
+ 
+ 
+ 
+ 
+31 See Annex 1, Report of the Dutch CertificationAuthority TNO.  
+32 See Ann ex 4, report of the Netherlands domestic intelligence service AIVD, which traced and confirmed 
+the radiation measurements, and Annex 2, DVD -Video sequences No 2 and No 3 to illustrate the effects of 
+the radiationin practice.  
+
+--- Page 48 ---
+47   
+ 
+ 
+Recogniti on of display content. The two spectra in the upper half of the image show the signal for the same 
+display content, the lower two for different display content. By means of this technique, thesignal patterns 
+caused by the various display contents (selected  candidates) can be distinguished remotely. When modern 
+signal processing techniques are used, the process  can be automated.  
+ 
+  PTB has stated that  radiation was detected within the framework of the German type 
+approvals  and was  prevented by  structural measures.   An independent verification of  
+this claim was not possible for us , since  the test protocols with reference  to  the "trade 
+secret" of the manufacturer to be protected  are  not published.  However ,  the NEDAP 
+dialling computers are not included in the list of radiation -tested devices published by the 
+BSI.  33 
+ 
+This means that the test at PTB wasobviously not carried out in accordance with the  BSI  
+guidelines applicable  to sensitive systems , but only in ac cordance with the general standards 
+for electromagnetic compatibility (EMC) for household appliances, etc. PTB Director Dieter Richter confirmed this approach, saying that electromagnetic radiation was only "subject to the objective of establishing conform ity with
+ 
+ 
+33 Bundesamt für Sicherheit in der Informationsechnik: Technische Guideline für staatliche VS zugelassene 
+abstrahlsichere/-arme Hardware, 2005.  
+http://www.bsi.de/literat/doc/vshardw/TL_03305 .pdf 
+
+--- Page 49 ---
+48  the relevant standards for electromagnetic radiation"34. EMC standards ensure that 
+radiation is restricted or prevented,  e.g.   B. could  lead to  misconduct of neighboring 
+devices.  
+For the voting computers, however, such measurements are not meaningful. In order  to 
+detect  radiation  that endangers  the secret of choice,  characteristics  of a signal  would 
+have to be measured in order to be able to make statements about information security .  In 
+addition ,  the radiation intensities  sufficient to  determine  information about the internal 
+state of the voting computer are orders of magnitude below the defined EMC s tandard 
+standard.  
+ 
+In principle, in the assessment of safety against unwanted information outflow by 
+electromagnetic radiation ,  the distance at which an information -containing signal  can  
+still be collected with conventional receivers is used as an evalu ation criterion. 
+adopted.   The BSI uses a zone model in which devices with higher radiation  are  
+installed in the building core.   As a result, potentially compromising signals have to 
+pass through several walls or walls.   Specially installed shielding devi ces arrive and 
+are to be dampened to such  an  extent that an evaluation is no longer possible. For 
+polling stations, which are usually located in schools and other public institutions  , 
+compliance with  the prescribed zone model is inconceivable.  
+ 
+The ar ea of protection against compromising electromagnetic emissions is a highly 
+complex area.   Even minor changes to  devices that  are actually well shielded against the 
+escape of radiation can lead to a multiplication  of the radiated signal.   An example of 
+this is a cover plate of a voting computer  that does not  close completely .  Manipulations 
+that would not normally be regarded as offensive or critical can thus lead to an outflow of 
+information that endangers the secrecy of the election.  
+ 
+  The dimension o f compromising emissions is another  example  of  the  complexity 
+that voters  can no   longer oversee and verify ,  which  is  introduced into the electoral 
+process with  election computers . .  The fact that his election decision can possibly   be 
+picked up  wirelessly by a van on the street in front  of the  polling station is not even 
+comprehensible to the voter .  Nor  do he  have the means and methods at  his  disposal 
+to ensure that  the  voting computer  he uses is properly shielded.  
+ 
+The further development of the available reception technology, which has accelerated 
+dramatically in recent years, can also lead to unforeseeable improvements in the reception quality of weak signals, which can still be regarde d as adequate today.
+ 
+ 
+34 c't - Magazin für Computertechnik, 24/2006, p. 72: Eine neue Situation - E-Voting in Deutschland nach 
+dem Wahlmaschinen -Hack.  
+--- Page 50 ---
+49  Make shields obsolete in a few years. There are no suitable methods and processes in the 
+civilian environment to reliably detect and prevent the further development of threats of this kind.
+ 
+ 
+ Until publication35 of the report  on the ES3B voting computer , it  was generally 
+assumed  that the evaluation of information from compromising electromagnetic 
+radiation was only possible with very expensive special measuring devices. It was 
+overlooked that commercially available receiver technology  has     been  significantly  
+improved  in recent years  . In addition, high- quality measuring instruments for little geld  
+come  onto the  market through used dealers  , which until recently  were unaffordable for 
+the private buyer .  This trend will  continue and is expected to  accelerate.  
+ 
+8. Dynamics  of new methods of application  
+The introduction of computerized electoral procedures leads to a dynamic development of angriffs and  manipulation possibilities.
+  For elections with paper and pen  , poss ible 
+manipulation methods have been known for more than a hundred years  and  are   
+prevented  by very easy to follow and logically accessibleprocedural methods .  The easy 
+verifiability of paper -and-pin elections by any voter is a major  security factor that  in 
+the past  allowed  the detection of election fraud even under adverse  circumstances.  
+For example, the Organization for Security and Co- operation in Europe (OSCE) regularly 
+sends international election observers to identify any irr egularities in the course of an 
+electoral process. Anefficientcontrol of the electoral process is  no longer possible with the 
+use of voting computers.  
+ 
+The development of angriffs and manipulation methods in  computer technology is a highly dynamic process  in which new findings are generated  at very short intervals
+. 
+These new findingsoften render the previous assumptions about the necessary security measures obsolete. The continuous monitoring of the latest 
+developments, the 
+understanding of the applicatio nmethods and the assessment of the risk development 
+for the specific application can  only be provided by experts .  This requires 
+considerable expenditure and, in practice, only leads to limited success.   The 
+verifiability of any protective measures by the  voter cannot be realized.  
+ 
+Inthe case of voting computers, for example, the publication of a new procedureshortly before a Bundestag election could lead to the short -term need to retrofit or retire voting 
+computers, which would not be logistically feasibl e in the short time   available.
+   Such a 
+situation arose in the Netherlands at the  last 
+ 
+35 Rop Gonggrijp, Willem -Jan Hengeveld: Nedap/Groenendaal ES3B voting computer - A security analysis, 
+2006.  http://www.wijvertrouwenstemcomputersniet.nl/images/9/91/Es3b -en.pdf  
+--- Page 51 ---
+50  Parliamentary elections.  After the security deficiencies of the election computers of 
+the companies NEDAP and SDU  used  there became known, the execution of  the  
+election  was  endangered. The practically widespread use of voting computers in the 
+Netherlan ds created  the situation that  a constitutional crisis in  which the state 
+emergency law would have been applied was within the realm of possibility. As an 
+emergency measure, the Dutch government initially had 100,000 pencilsconfiscated.  
+Despite the know n serious problems , the NEDAP voting computers were expressly only 
+provisionally  readmitted in order to  ensure  the timely execution of the election  .   The 
+OSCE  then  decided  to  send  election observers  to  the Netherlands.   The voting 
+computers of the  company SDU, which  were  only in  use  in smaller numbers, were  
+deprived of their approval .  The city of Amsterdam and several other municipalities 
+then voted again with paper and pen.  
+ 
+The German company HSG markets the NEDAP voting computers in Germany. The owners of the company are Herbert Schulze Geiping and the Dutch company Groenendaal B.V. Groenendaal B.V. provides the software of the NEDAP voting computers and the IWS for calculat ing the election results   .
+  here.   She is also  responsible  for the maintenance of the 
+software . 
+ 
+In the Netherlands ,  it was only because  of  this monopoly position of the voting 
+computer software manufacturer shortly before the election that the precar ious situation  
+arose  that the company owner Jan Groenendaal sent an e -mail to the  Dutch Ministry of 
+the Interior of 10.   November 2006 with the immediate cessation  of all work on the 
+election software.   The Dutch state therefore makes the functioning of its democracy  
+dependent on  a small  company and its owner ,  without whose activity and willingness 
+it  cannot  hold elections.  36   Germany also  becomes similarly  dependent as soon as 
+NEDAP voting computers  are  used in  a n increasing number of constituencies.   
+ 
+The  independent commission  set up by the  government  after the possibilities of  
+manipulation  of the N EDAP election  computers  in the Netherlands became  known   
+"Commissie Besluitvorming Stemmachines" presented i ts first report in April 2007 .  It   
+documents and criticises the emergence of the dependence of the election on the 
+cooperation of the software manufacturer Groenendaal . 37 
+In the   light  of the  studies presented here , the tests carried out by PTB for the type approval  
+of the  NEDAP dialling computers  are a representative  
+ 
+ 
+ 
+36 Resulting from official documents obtained by the Netherlands Freedom of Information Act.   
+http://www.wijvertrouwenstemcomputersniet.nl/English/Groenendaal  
+37 Commissie Besluitvorming Stemmachines: Stemmachines, een verweesd dossier, April 2007.  
+http://www.minbzk.nl/aspx/download.aspx?file=/con tents/pages/86914/rapportstemmachineseenverweesdd 
+ossier.pdf  
+--- Page 52 ---
+51  This is an exampleof how quickly security assumptions are overtaken by the reality of 
+possible attackswithout an adequate, rapid response.  
+ 
+The fundamental dynamics of investment developmentareone of the main risk factors of computer -aidedelectoral procedures. In contrast to the tried and tested procedure, 
+previously unknown, unforeseeable methods of intervention can be developed at any timethat remain undetected and enable elect ion fraud. Even a very basic certification 
+process does not make it possible to eliminate this risk factor and does not replace verifiability by the voter.
+ 
+ 
+9. Verifiability of the election by the  voter  
+The need to use voting computers essentially results from the desire of the municipalitiesfor a quick result while reducing the effort required to carry out the election. In order to reconcile these objectives with the basic requirements of a democratic election, it is necessary that the electoral procedure be verifiable by the voter at the polling station without technical knowledge. Any need generated by the use of technology to delegate actual verifiability inevitably means that possibilities for undetectable manipulation arise. In the present case of the NED AP
+ voting computers, this is comprehensibly proven.  
+ 
+From the point of view of security analysis, it seems to be the only sensible way that a vote on paper is defined as the final expression of the will of the voters, the recount of whichcan be cancelled b y anyone at any time. Electronic means of voting are only 
+justifiable as an aid to achieving a quick preliminary result if it is unequivocally regulated that the computer result is only of a provisional nature and, in the event of any kind of doubt on the part of the voters, can demand a count of the paper result , which is then final.
+ 
+ 
+In contrast to the proven election procedure with paper and pen, a computer -aided election 
+is no longer comprehensible and verifiable by the voter. Through the vom BMI practiced delegation of the review to an authority, the voter is deprived of the right to convince himself of the correctness of the election. He should
+ place  his trust  in  those who are   most 
+likely to be considered as internal perpetrators.  
+ 
+The BMI takes the position that –  as in so many areas of society –  the citizen should cede 
+his possibilities of review to experts and authorities. This seems inappropriate and highly problematic in view of the fundamental importance of elections fordemocracy.  The reasons 
+put forward for the introduction of voting computers do not even begin to carry the same weight as the right to transparent and verifiable elections.
+  The idea of voting computers is 
+typical of  a 
+"Fair -weather democracy", which indulges in the  illusion of never having   to fend off  an 
+extremist opponent who uses  its institutions and the will of the electorate  
+--- Page 53 ---
+52  Distorted. However, an electoral procedure must be  designed in such a way that it  functions 
+and remains  verifiable  under all circumstances, including under adverse circumstances.  
+Even under the conditions of the GDR ,  the ino  fficial proof of electoral fraud was 
+possible by observing the counting in the polling stations, compiling the results from the 
+indiv idual polling stations and comparing them with the    Numbers possible.   
+Courageous citizens tried  to expose the systematic electoral fraud in the GDR . This  
+would  not have been possible with voting computers ,  the results could have already  
+been  manipul ated invisibly in the computers.  
+ 
+The interest of totalitarian states in voting computers is an indication of the numerous and 
+problem -free possibilities of manipulation. The OSCE's ODIHR Working Group, which 
+is responsible for elections and election obser vation, therefore calls for no more voting 
+computers to be used without a paper result that can be verified by voters.  38 Germany has 
+a role model role for many young democracies and for the democratic opposition in totalitar ian states, so it should have comprehensible, transparent standards for its 
+elections .
+ 
+ 
+10. International  situation  
+Direct Recording Electronic (DRE) refers to a class of voting computers, including  NEDAP voting computers
+,  which  requires an exclusively elec tronic counting of 
+voters' votes   without paper voting documents.  indents.   A meaningful possibility for an 
+observation of the counting of the votes or an independent recount  of the votes is 
+therefore not provided.   DRE electoral computers  therefore  do not  meet  the 
+CRITERIA39  of transparency and verifiability of elections required  by  the OSCE . 
+ 
+The  reports  of   national and international  institutions published  in recent  months  have 
+made clear recommendations regarding DRE voting computers. The OSCE report of the 
+Office for Democratic Institutions and Human Rights (ODIHR) states: "Software dependent vote recording mechanisms which do not permit an indepen-  dent check on 
+their opera tion should be phased out."
+ 40 
+ 
+ The EU Council also finds clear  words  in its recommendations on electronic elections : 
+"Bearing in mind that the right to vote is one of the primary foundations of democracy, and that, conseque ntly, e -voting system procedures shall comply with the principles of 
+democratic elections and referendums; [...] that only those e -voting systems which are
+ 
+ 
+ 
+38 Office for Democratic Institutions and Human Rights: Election Assessment Mission Report  (2007), p.   16. 
+39 OSCE/ODIHR: The ODIHR Election Observation Handbook, 1999, Warsaw, p.   3. 
+40 Office for Democratic Institutions and Human Rights: Election Assessment Mission Report (2007), p.   16. 
+"Software -dependent mechanisms for recording votes that do not allow independent control of their 
+functioning should be withdrawn from circulation."  
+--- Page 54 ---
+53  secure, reliable, efficient, technically robust, open to independent verification and eas ily 
+accessible to voters will build the public confidence which is a pre -requisite for holding 
+e-voting."  41 
+ 
+ 
+ 
+  
+ 
+    
+ 
+ 
+ 
+  
+  
+    
+ 
+ 
+ 
+ 
+ 
+  
+ 
+  
+ 
+   
+ 
+  
+ 
+41 Council Of Europe: Recommendation Rec(2004)11 and Explanatory Memorandum of the Committee of 
+Ministers to Member States on Legal, Operational and Technical Standards for E- Voting, Strasbourg  2004.  
+"Bearing in mind that the right to vote is one of the fundamental foundations of democracy, and 
+consequently the procedures of electronic voting systems should comply with the principles of democratic 
+elections and referendums; [...] only those electricalv oting systems that are secure, reliable, efficient, 
+technically robust, opento independent verification and easily accessible will build the publicconfidence that 
+is a prerequisite for conducting electronic voting."  
+--- Page 55 ---
+54  11. Result  
+The analysis of  the NEDAP voting computers has led to a refutation of the claims of the  
+manufacturer,  the BMI and PTB about the security of the system.   In the course of the 
+investigations ,  several very different angriffs classes were found and implemented, 
+each of whi ch should have led   to the  withdrawal of the  type approval on its own. The 
+study has shown that:  
+ 
+• the software of the voting computers  can be  easily manipulated , 
+• Manipulating  the hardware  is  easily possible , 
+• the programming and evaluation software  is  easily  vulnerable , 
+• the approval and testing procedures are unsuitable for  detecting  manipulation , 
+• the assumptions of the BMI and  PTB about possible election fraudsters  are  unrealistic , 
+• the requirements and measures resulting fr om these assumptions ("protected  
+environments") are ineffective,  
+ 
+• seals and seals do not  provide  effective protection , 
+• it  is  no  longer possible  for the  voter  to control and verify the election , 
+• new risks and approaches  are  constantly emerging,  
+• in an internationalcomparison, abolitionrather than the introduction of electoral  
+computers is considered useful, and  
+ 
+• a manipulation of the voting computers for the 2005 Bundestag election cannot be 
+ruled out with certainty.  
+ 
+The study exempli fies the fundamental difficulties in the use of voting computers, 
+regardless of the design. None of the problems can be solved on a technical basiswith 
+sufficient reliability, as more technical security measures inevitably lead to more complex systems that  can be verified by even fewer people. If the low benefits and the considerable 
+risks are objectively transferred, it seems sensible to refrain from using electoral users in the future and to stick to the comprehensible and proven election procedure with paper and pen.
+ 
+--- Page 56 ---
+55  Participation in this  report:  
+ 
+Ingo Albrecht, Andreas Bogk, Wolfgang Coy, Dirk Engling, Verena Hafner, 
+Willem -Jan Hengeveld, Jan Krissler, Stephanie Lange, Felix Lindner, Pavel  
+Mayer, Hannes Mehnert, Sam Nemeth, Henryk Plötz, Tim Pritlove, Frank Rosengart, Pascal Scheffers, Lisa Thalheim, Barry Wels, Harald Welte and Maurice Wessling.
+ 

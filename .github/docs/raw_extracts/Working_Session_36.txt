@@ -1,0 +1,58 @@
+Channel: Working Session 36
+Category: 📝︱working-session-notes
+Message count: 8
+Date range: 2023-02-03 to 2023-02-04
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 36/1071073322772742154.json
+================================================================================
+
+[2023-02-03T09:23:46] Cdogg:
+  suggest agenda items
+
+[2023-02-03T10:59:15] Gramma'J:
+  https://therulesofcivilconversation.org/
+
+  [EMBED: The Rules of Civil Conversation] Let's reframe our conversation so we're working toward a shared understanding.
+  [URL: https://therulesofcivilconversation.org/]
+
+[2023-02-03T11:04:36] Gramma'J:
+  https://www.linkedin.com/in/nicholas-lyons-20015230/?original_referer=
+
+[2023-02-03T12:04:46] LukaBloomRox:
+  Minutes from Feb 3/2023 meeting
+  In attendance : Darcy, Monkins, Judi, Myles
+  
+  Discussed zero knowledge proofs, Myles asked about the differences between the notebooklabs KYC which is tied to their zero knowledge proof circuits.  Monkins said that their KYC had nothing to do with their zero knowledge proofs, which are more on the zcash side.  
+  
+  Myles talked about geofencing, geolocation features that are important to have.
+  For example, show me all environmental inuitiatives that impact my local area, at all levels of government. 
+  Include initiatives that would be from normally private organization that I have authorized access to (trade guilds, nursing associations, school board districts) as well as all public initiatives (at municipal, provincial, federal levels) that either impact my local geography (decisions of environmental impact contractor selection for building of a local bridge, setting forestry  policy for a local provincial park, discuss immigration policy our local urban area)
+
+[2023-02-03T12:04:52] LukaBloomRox [replying to msg 1071114035057147935]:
+  Identity must  have liveness bit - only live people can vote.  Only approved coroner's office can flip that bit to dead.  
+  
+  How to validate people are legitimate voters, Darcy investigated the client, unsure about voting tokens so far but will continue digging.
+  
+  Myles is still chipping away at @Blain Cellars 's  LiquidFeedback installation VPS, and intends on fixing the LiquidFeedback container so it will be able to send emails properly (for things like password resets, etc).
+  
+  Using IDs that aren't necessarily KYC IDs, using existing system, signed by an authority that people may trust.  
+  Nursing organizations membership digital badge can be contingent on having a valid registration, issued by body authorized by government to regulate the nursing profession.  If that license lapses, so does the local nursing organization membership badge.
+  
+  Hockey club can give you a badge if you show up with the approved gear.
+  
+  Governments need full KYC which is more in-depth and requires a KYC organization such as https://valu.earth to participate.
+  Shout out to https://valu.earth for monetizing your digital data via Verus, they have KYC procedures they use.  Myles gave example of Mr Beast and Mark Rober competing to clean 30 million pounds of trash from Earth's beaches and oceans.  Participants could have gotten badges for these accomplishments certified by the organization.
+  
+  Myles brought up parallels between web2 certificate authorities and the root of trust of various badges, if you trust the root, you will trust any assertions made by that root.
+
+  [EMBED: Valu] 
+  [URL: https://valu.earth/]
+
+[2023-02-04T00:25:27] Gramma'J:
+  Hi @Monkins From what I understand, you introduced Nicholas Lyons LinkedIn profile which I didn't catch. Can you give us a little intro here? Much appreciated. I enjoyed your pictures that you shared.  I've been wondering how you're doing in that part of the world.
+  https://www.linkedin.com/in/nicholas-lyons-20015230/?original_referer=
+
+[2023-02-04T04:41:56] Monkins [replying to msg 1071300435014602772]:
+  Hi yes Nick is one of the people who share our vision, he is the CEO of valu and arkeytyp these companies are building on verus.  Please see this https://valu.earth/img/VALUGURU.pdf
+
+[2023-02-04T04:42:46] Monkins:
+  Companies still need to exist, but their model needs to change, I.e. they should offer a verifiable and valuable service, with privacy preservation

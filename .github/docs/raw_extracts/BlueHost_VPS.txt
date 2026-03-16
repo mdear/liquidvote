@@ -1,0 +1,15 @@
+Channel: BlueHost VPS
+Category: testing
+Message count: 3
+Date range: 2022-10-13 to 2022-10-14
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/BlueHost VPS/1030194927256211516.json
+================================================================================
+
+[2022-10-13T15:06:50] Cdogg:
+  Mdear's testing
+
+[2022-10-13T15:07:12] Cdogg:
+  Check it out 🙂 drop your findings here @LukaBloomRox
+
+[2022-10-14T05:56:12] LukaBloomRox:
+  VPS has been created, and will hang off https://mpwrware.ca,  installation of LiquidFeedback will occur over the next few weeks.  Stay tuned to this channel and I'll add more as I build this server.

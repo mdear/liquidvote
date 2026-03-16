@@ -1,0 +1,553 @@
+CHANNEL SUMMARY
+================================================================================
+
+Channel: 💬︱general-chat (Category: Community)
+  Messages: 743
+  Date range: 2022-03-09 to 2026-03-11
+  Directory: 💬︱general-chat
+
+Channel: 👉︱start-here (Category: Start Here)
+  Messages: 5
+  Date range: 2022-03-09 to 2022-03-23
+  Directory: 👉︱start-here
+
+Channel: 🔗︱official-links (Category: Start Here)
+  Messages: 5
+  Date range: 2022-03-09 to 2022-03-31
+  Directory: 🔗︱official-links
+
+Channel: ⬜︱macro-ideas (Category: CanaDAO Brainstorm)
+  Messages: 112
+  Date range: 2022-03-10 to 2026-03-10
+  Directory: ⬜︱macro-ideas
+
+Channel: ▫︱micro-ideas (Category: CanaDAO Brainstorm)
+  Messages: 28
+  Date range: 2022-03-10 to 2024-01-14
+  Directory: ▫︱micro-ideas
+
+Channel: 🔧︱crypto-toolbox (Category: Community)
+  Messages: 7
+  Date range: 2022-03-10 to 2022-03-22
+  Directory: 🔧︱crypto-toolbox
+
+Channel: 🙋︱introduce-yourself (Category: Community)
+  Messages: 171
+  Date range: 2022-03-23 to 2023-04-16
+  Directory: 🙋︱introduce-yourself
+
+Channel: 🍁︱alberta (Category: Provincial Level Discussions)
+  Messages: 9
+  Date range: 2022-03-24 to 2024-01-22
+  Directory: 🍁︱alberta
+
+Channel: 🍁︱british-colombia (Category: Provincial Level Discussions)
+  Messages: 29
+  Date range: 2022-03-24 to 2024-02-26
+  Directory: 🍁︱british-colombia
+
+Channel: 🍁︱manitoba (Category: Provincial Level Discussions)
+  Messages: 3
+  Date range: 2022-03-24 to 2024-01-25
+  Directory: 🍁︱manitoba
+
+Channel: 🍁︱new-brunswick (Category: Provincial Level Discussions)
+  Messages: 1
+  Date range: 2022-03-24 to 2022-03-24
+  Directory: 🍁︱new-brunswick
+
+Channel: 🍁︱newfoundland-labrador (Category: Provincial Level Discussions)
+  Messages: 4
+  Date range: 2022-03-24 to 2022-03-24
+  Directory: 🍁︱newfoundland-labrador
+
+Channel: 🍁︱northwest-territories (Category: Provincial Level Discussions)
+  Messages: 6
+  Date range: 2022-03-24 to 2022-03-31
+  Directory: 🍁︱northwest-territories
+
+Channel: 🍁︱nova-scotia (Category: Provincial Level Discussions)
+  Messages: 1
+  Date range: 2022-03-24 to 2022-03-24
+  Directory: 🍁︱nova-scotia
+
+Channel: 🍁︱nunavut (Category: Provincial Level Discussions)
+  Messages: 1
+  Date range: 2022-03-24 to 2022-03-24
+  Directory: 🍁︱nunavut
+
+Channel: 🍁︱ontario (Category: Provincial Level Discussions)
+  Messages: 7
+  Date range: 2022-03-24 to 2024-02-07
+  Directory: 🍁︱ontario
+
+Channel: 🍁︱prince-edward-island (Category: Provincial Level Discussions)
+  Messages: 1
+  Date range: 2022-03-24 to 2022-03-24
+  Directory: 🍁︱prince-edward-island
+
+Channel: 🍁︱quebec (Category: Provincial Level Discussions)
+  Messages: 1
+  Date range: 2022-03-24 to 2022-03-24
+  Directory: 🍁︱quebec
+
+Channel: 🍁︱saskatchewan (Category: Provincial Level Discussions)
+  Messages: 1
+  Date range: 2022-03-24 to 2022-03-24
+  Directory: 🍁︱saskatchewan
+
+Channel: 🍁︱yukon (Category: Provincial Level Discussions)
+  Messages: 1
+  Date range: 2022-03-24 to 2022-03-24
+  Directory: 🍁︱yukon
+
+Channel: 🧠︱learn (Category: Community)
+  Messages: 114
+  Date range: 2022-03-24 to 2024-05-10
+  Directory: 🧠︱learn
+
+Channel: ⚖︱governance (Category: working groups)
+  Messages: 96
+  Date range: 2022-03-28 to 2024-05-19
+  Directory: ⚖︱governance
+
+Channel: 🏦︱treasury (Category: working groups)
+  Messages: 29
+  Date range: 2022-03-30 to 2023-09-27
+  Directory: 🏦︱treasury
+
+Channel: 💼︱legal-and-tax (Category: working groups)
+  Messages: 33
+  Date range: 2022-03-31 to 2024-01-14
+  Directory: 💼︱legal-and-tax
+
+Channel: ⚙︱dao-tooling-configuration (Category: working groups)
+  Messages: 30
+  Date range: 2022-04-06 to 2023-04-10
+  Directory: ⚙︱dao-tooling-configuration
+
+Channel: ⌨︱software-dev (Category: working groups)
+  Messages: 115
+  Date range: 2022-04-09 to 2024-10-11
+  Directory: ⌨︱software-dev
+
+Channel: 🎊︱events (Category: working groups)
+  Messages: 8
+  Date range: 2022-04-24 to 2022-09-24
+  Directory: 🎊︱events
+
+Channel: ❓︱questions-suggestions (Category: Community)
+  Messages: 66
+  Date range: 2022-05-03 to 2024-01-01
+  Directory: ❓︱questions-suggestions
+
+Channel: 🌐︱other-orgs (Category: Community)
+  Messages: 317
+  Date range: 2022-05-06 to 2024-11-14
+  Directory: 🌐︱other-orgs
+
+Channel: 🤝︱partnerships (Category: working groups)
+  Messages: 15
+  Date range: 2022-05-16 to 2024-03-21
+  Directory: 🤝︱partnerships
+
+Channel: Working Session Week 1 (Category: 💬︱general-chat)
+  Messages: 17
+  Date range: 2022-05-19 to 2022-05-23
+  Directory: Working Session Week 1
+
+Channel: CanaDAO Working Group Session Week 2 (Category: 💬︱general-chat)
+  Messages: 2
+  Date range: 2022-05-27 to 2022-06-02
+  Directory: CanaDAO Working Group Session Week 2
+
+Channel: moderators (Category: Moderation)
+  Messages: 21
+  Date range: 2022-05-28 to 2025-12-05
+  Directory: moderators
+
+Channel: 📝︱working-session-notes (Category: Community)
+  Messages: 213
+  Date range: 2022-05-29 to 2024-08-26
+  Directory: 📝︱working-session-notes
+
+Channel: 📩︱whitepaper (Category: Community)
+  Messages: 84
+  Date range: 2022-06-03 to 2024-04-28
+  Directory: 📩︱whitepaper
+
+Channel: Problem (Category: 📩︱whitepaper)
+  Messages: 3
+  Date range: 2022-06-03 to 2022-06-08
+  Directory: Problem
+
+Channel: Relax (Category: 💬︱general-chat)
+  Messages: 2
+  Date range: 2022-06-03 to 2022-06-03
+  Directory: Relax
+
+Channel: 🐥︱tweets (Category: Community)
+  Messages: 22
+  Date range: 2022-06-08 to 2022-10-10
+  Directory: 🐥︱tweets
+
+Channel: 📣︱announcements (Category: Community)
+  Messages: 43
+  Date range: 2022-06-08 to 2025-08-23
+  Directory: 📣︱announcements
+
+Channel: Working Session 3 - Friday, June 10th, 2022 (Category: 📝︱working-session-notes)
+  Messages: 13
+  Date range: 2022-06-08 to 2022-06-10
+  Directory: Working Session 3 - Friday, June 10th, 2022
+
+Channel: CanaDAO Working Session 4 - Friday, June 17th, 2022 (Category: 📝︱working-session-notes)
+  Messages: 1
+  Date range: 2022-06-10 to 2022-06-10
+  Directory: CanaDAO Working Session 4 - Friday, June 17th, 2022
+
+Channel: 💰︱fundraising (Category: working groups)
+  Messages: 17
+  Date range: 2022-06-16 to 2024-02-26
+  Directory: 💰︱fundraising
+
+Channel: Hello guys my name is Amin currently (Category: 🙋︱introduce-yourself)
+  Messages: 5
+  Date range: 2022-07-01 to 2022-07-02
+  Directory: Hello guys my name is Amin currently
+
+Channel: Decentralized Blockchains (Category: 💬︱general-chat)
+  Messages: 4
+  Date range: 2022-07-12 to 2022-07-12
+  Directory: Decentralized Blockchains
+
+Channel: 📅︱calendar (Category: Community)
+  Messages: 35
+  Date range: 2022-07-15 to 2023-03-17
+  Directory: 📅︱calendar
+
+Channel: Working Group Session 9 (Category: 📝︱working-session-notes)
+  Messages: 3
+  Date range: 2022-07-21 to 2022-07-22
+  Directory: Working Group Session 9
+
+Channel: Working Group Session 10 (Category: 📝︱working-session-notes)
+  Messages: 8
+  Date range: 2022-07-22 to 2022-07-29
+  Directory: Working Group Session 10
+
+Channel: Working Group Session 11 (Category: 📝︱working-session-notes)
+  Messages: 19
+  Date range: 2022-08-04 to 2022-08-12
+  Directory: Working Group Session 11
+
+Channel: Working Group Session 12 (Category: 📝︱working-session-notes)
+  Messages: 7
+  Date range: 2022-08-05 to 2022-12-11
+  Directory: Working Group Session 12
+
+Channel: Content Suggestions (Category: 🐥︱tweets)
+  Messages: 3
+  Date range: 2022-08-14 to 2022-08-14
+  Directory: Content Suggestions
+
+Channel: 🗣︱social-media-pr (Category: working groups)
+  Messages: 19
+  Date range: 2022-08-16 to 2022-10-05
+  Directory: 🗣︱social-media-pr
+
+Channel: Working Group Session 13 (Category: 📝︱working-session-notes)
+  Messages: 37
+  Date range: 2022-08-16 to 2022-08-19
+  Directory: Working Group Session 13
+
+Channel: Hello mdear3795 not sure if I have done (Category: 🙋︱introduce-yourself)
+  Messages: 3
+  Date range: 2022-08-17 to 2022-09-19
+  Directory: Hello mdear3795 not sure if I have done
+
+Channel: 🧐︱research (Category: Community)
+  Messages: 111
+  Date range: 2022-08-21 to 2024-06-07
+  Directory: 🧐︱research
+
+Channel: Working Group Session 14 (Category: 📝︱working-session-notes)
+  Messages: 2
+  Date range: 2022-08-25 to 2022-08-26
+  Directory: Working Group Session 14
+
+Channel: Working Group Session 15 (Category: 📝︱working-session-notes)
+  Messages: 5
+  Date range: 2022-09-01 to 2022-09-21
+  Directory: Working Group Session 15
+
+Channel: Working Group Session 16 (Category: 📝︱working-session-notes)
+  Messages: 4
+  Date range: 2022-09-09 to 2022-09-16
+  Directory: Working Group Session 16
+
+Channel: Deliberation (Category: 📩︱whitepaper)
+  Messages: 25
+  Date range: 2022-09-09 to 2022-10-02
+  Directory: Deliberation
+
+Channel: Polling (Category: 📩︱whitepaper)
+  Messages: 14
+  Date range: 2022-09-09 to 2022-11-08
+  Directory: Polling
+
+Channel: Liquid Democracy (Category: 📩︱whitepaper)
+  Messages: 37
+  Date range: 2022-09-09 to 2023-01-02
+  Directory: Liquid Democracy
+
+Channel: Working Session 17 (Category: 📝︱working-session-notes)
+  Messages: 8
+  Date range: 2022-09-15 to 2022-09-21
+  Directory: Working Session 17
+
+Channel: DID (Category: 📩︱whitepaper)
+  Messages: 144
+  Date range: 2022-09-16 to 2023-01-16
+  Directory: DID
+
+Channel: CanaDAO Website Edits (Category: 🗣︱social-media-pr)
+  Messages: 2
+  Date range: 2022-09-16 to 2022-09-16
+  Directory: CanaDAO Website Edits
+
+Channel: Working Session 19 (Category: 📝︱working-session-notes)
+  Messages: 8
+  Date range: 2022-09-29 to 2022-10-07
+  Directory: Working Session 19
+
+Channel: Working Session 20 (Category: 📝︱working-session-notes)
+  Messages: 8
+  Date range: 2022-10-06 to 2022-10-07
+  Directory: Working Session 20
+
+Channel: Testing Forum (Category: testing)
+  Messages: 6
+  Date range: 2022-10-10 to 2022-10-14
+  Directory: Testing Forum
+
+Channel: Aragon (Category: testing)
+  Messages: 26
+  Date range: 2022-10-10 to 2022-10-21
+  Directory: Aragon
+
+Channel: BlueHost VPS (Category: testing)
+  Messages: 3
+  Date range: 2022-10-13 to 2022-10-14
+  Directory: BlueHost VPS
+
+Channel: Working Session 21 (Category: 📝︱working-session-notes)
+  Messages: 12
+  Date range: 2022-10-13 to 2022-10-26
+  Directory: Working Session 21
+
+Channel: Working Session 22 (Category: 📝︱working-session-notes)
+  Messages: 17
+  Date range: 2022-10-20 to 2022-10-22
+  Directory: Working Session 22
+
+Channel: Snapshot (Category: testing)
+  Messages: 76
+  Date range: 2022-10-21 to 2023-01-18
+  Directory: Snapshot
+
+Channel: NotebookLabs DID (Category: testing)
+  Messages: 5
+  Date range: 2022-10-26 to 2022-11-04
+  Directory: NotebookLabs DID
+
+Channel: Working Session 23 (Category: 📝︱working-session-notes)
+  Messages: 11
+  Date range: 2022-10-27 to 2022-10-28
+  Directory: Working Session 23
+
+Channel: Working Session 24 (Category: 📝︱working-session-notes)
+  Messages: 4
+  Date range: 2022-11-03 to 2022-11-04
+  Directory: Working Session 24
+
+Channel: Vocdoni (Category: testing)
+  Messages: 8
+  Date range: 2022-11-04 to 2023-03-24
+  Directory: Vocdoni
+
+Channel: Database on the Blockchain (Category: 📩︱whitepaper)
+  Messages: 55
+  Date range: 2022-11-08 to 2025-08-18
+  Directory: Database on the Blockchain
+
+Channel: Working Session 25 (Category: 📝︱working-session-notes)
+  Messages: 3
+  Date range: 2022-11-10 to 2022-11-11
+  Directory: Working Session 25
+
+Channel: Working Session 26 (Category: 📝︱working-session-notes)
+  Messages: 4
+  Date range: 2022-11-17 to 2022-11-18
+  Directory: Working Session 26
+
+Channel: Working Session 27 (Category: 📝︱working-session-notes)
+  Messages: 3
+  Date range: 2022-11-24 to 2023-01-10
+  Directory: Working Session 27
+
+Channel: 🖼︱art-design (Category: working groups)
+  Messages: 1
+  Date range: 2022-11-30 to 2022-11-30
+  Directory: 🖼︱art-design
+
+Channel: Working Session 28 (Category: 📝︱working-session-notes)
+  Messages: 11
+  Date range: 2022-12-01 to 2022-12-02
+  Directory: Working Session 28
+
+Channel: Working Session 29 (Category: 📝︱working-session-notes)
+  Messages: 21
+  Date range: 2022-12-08 to 2022-12-09
+  Directory: Working Session 29
+
+Channel: Working Session 30 (Category: 📝︱working-session-notes)
+  Messages: 2
+  Date range: 2022-12-15 to 2022-12-16
+  Directory: Working Session 30
+
+Channel: Working Session 31 (Category: 📝︱working-session-notes)
+  Messages: 1
+  Date range: 2022-12-22 to 2022-12-22
+  Directory: Working Session 31
+
+Channel: Working Session 32 (Category: 📝︱working-session-notes)
+  Messages: 1
+  Date range: 2023-01-05 to 2023-01-05
+  Directory: Working Session 32
+
+Channel: Discussion with Peter Kim, Radix Liquid Democracy Developer, on Radix Personas and Rage Quitting (Category: 🙋︱introduce-yourself)
+  Messages: 2
+  Date range: 2023-01-07 to 2023-01-07
+  Directory: Discussion with Peter Kim, Radix Liquid Democracy Developer, on Radix Personas and Rage Quitting
+
+Channel: Discussion with Peter Kim, Radix Liquid Democracy Developer, on KYC and identities (Category: 🙋︱introduce-yourself)
+  Messages: 3
+  Date range: 2023-01-07 to 2023-01-07
+  Directory: Discussion with Peter Kim, Radix Liquid Democracy Developer, on KYC and identities
+
+Channel: Bridge (Category: 📩︱whitepaper)
+  Messages: 4
+  Date range: 2023-01-12 to 2023-01-12
+  Directory: Bridge
+
+Channel: Gitbook (Category: 📩︱whitepaper)
+  Messages: 5
+  Date range: 2023-01-14 to 2023-01-15
+  Directory: Gitbook
+
+Channel: Working Session 33 (Category: 📝︱working-session-notes)
+  Messages: 4
+  Date range: 2023-01-14 to 2023-01-16
+  Directory: Working Session 33
+
+Channel: StressTesting (Category: testing)
+  Messages: 10
+  Date range: 2023-01-17 to 2023-03-24
+  Directory: StressTesting
+
+Channel: Working Session 34 (Category: 📝︱working-session-notes)
+  Messages: 1
+  Date range: 2023-01-19 to 2023-01-19
+  Directory: Working Session 34
+
+Channel: Verus (Category: 🌐︱other-orgs)
+  Messages: 20
+  Date range: 2023-01-25 to 2023-04-29
+  Directory: Verus
+
+Channel: Working Session 35 (Category: 📝︱working-session-notes)
+  Messages: 8
+  Date range: 2023-01-26 to 2023-02-03
+  Directory: Working Session 35
+
+Channel: Working Session 36 (Category: 📝︱working-session-notes)
+  Messages: 8
+  Date range: 2023-02-03 to 2023-02-04
+  Directory: Working Session 36
+
+Channel: Working Session 37 (Category: 📝︱working-session-notes)
+  Messages: 8
+  Date range: 2023-02-09 to 2023-02-11
+  Directory: Working Session 37
+
+Channel: Working Session 38 (Category: 📝︱working-session-notes)
+  Messages: 6
+  Date range: 2023-02-17 to 2023-02-17
+  Directory: Working Session 38
+
+Channel: Working Session 39 (Category: 📝︱working-session-notes)
+  Messages: 1
+  Date range: 2023-02-23 to 2023-02-23
+  Directory: Working Session 39
+
+Channel: Working Session 40 (Category: 📝︱working-session-notes)
+  Messages: 2
+  Date range: 2023-03-03 to 2023-03-03
+  Directory: Working Session 40
+
+Channel: Working Session 41 (Category: 📝︱working-session-notes)
+  Messages: 3
+  Date range: 2023-03-09 to 2023-03-10
+  Directory: Working Session 41
+
+Channel: Working Session 42 (Category: 📝︱working-session-notes)
+  Messages: 3
+  Date range: 2023-03-16 to 2023-03-20
+  Directory: Working Session 42
+
+Channel: Jitsi Meet (Category: 📝︱working-session-notes)
+  Messages: 12
+  Date range: 2023-04-14 to 2023-10-26
+  Directory: Jitsi Meet
+
+Channel: Requests (Category: 📝︱working-session-notes)
+  Messages: 2
+  Date range: 2023-07-06 to 2023-07-06
+  Directory: Requests
+
+Channel: Subject Requests (Category: 📝︱working-session-notes)
+  Messages: 1
+  Date range: 2023-09-18 to 2023-09-18
+  Directory: Subject Requests
+
+Channel: Topics of Discussion (Category: 📝︱working-session-notes)
+  Messages: 4
+  Date range: 2023-11-01 to 2023-11-10
+  Directory: Topics of discussion
+
+Channel: Topics (Category: 📝︱working-session-notes)
+  Messages: 5
+  Date range: 2023-11-14 to 2023-11-30
+  Directory: Topics
+
+Channel: Topics of discussion: (Category: 📝︱working-session-notes)
+  Messages: 2
+  Date range: 2023-12-07 to 2023-12-07
+  Directory: Topics of discussion_
+
+Channel: Suggested topics (Category: 📝︱working-session-notes)
+  Messages: 1
+  Date range: 2024-01-04 to 2024-01-04
+  Directory: Suggested topics
+
+Channel: Suggested Topics for discussion (Category: 📝︱working-session-notes)
+  Messages: 5
+  Date range: 2024-02-29 to 2024-03-01
+  Directory: Suggested Topics for discussion
+
+Channel: Meeting Notes & Followup (Category: 📝︱working-session-notes)
+  Messages: 3
+  Date range: 2024-05-31 to 2024-05-31
+  Directory: Meeting Notes & Followup
+

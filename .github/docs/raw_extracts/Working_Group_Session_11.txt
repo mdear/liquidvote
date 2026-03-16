@@ -1,0 +1,76 @@
+Channel: Working Group Session 11
+Category: 📝︱working-session-notes
+Message count: 19
+Date range: 2022-08-04 to 2022-08-12
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Group Session 11/1004929792770056252.json
+================================================================================
+
+[2022-08-04T21:52:13] Cdogg:
+  Agenda for tomorrow's meeting! Post anything you would like to discuss!
+
+[2022-08-04T21:56:25] Cdogg:
+  @Gramma'J Not sure why, but it keeps giving me:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-08-04T22:01:31] Gramma'J:
+  @Cdogg It's a Gsheet. Maybe I should copy the original to my Dropbox
+
+[2022-08-04T22:04:25] Cdogg:
+  For tomorrow imo would be nice to 
+  - continue building out documentation
+  -- problem statement
+  - continue hashing out a roadmap
+  - discuss what we should externally communicate (getting back on twitter now that the MVV is clear)
+  - discuss areas for others to get involved and take leadership on
+
+[2022-08-04T22:04:54] Cdogg [replying to msg 1004932135926366329]:
+  Is it possible to download it and save as a pdf?
+
+[2022-08-04T22:12:23] Gramma'J:
+  @Cdogg try the following link, it's a google spreadsheet. I will be able to make it into a PDF next week. I took the spreadsheat out of a file, directly into the drive to make it simpler for google. Also made it so anyone with the link can edit it to get rid of any restrictions. Once it's opened, save a copy to your drive so you have the original.  link in the following message.
+
+[2022-08-04T22:12:28] Gramma'J:
+  https://docs.google.com/spreadsheets/d/1JCEp3hLua1eaRTf-eCRZNmZWQV-p4jm7vNY0dm5hc3g/edit?usp=sharing
+
+  [EMBED: Copy of Wallet Security Comparison] Results
+
+Zeitstempel,Please enter your company name,Where is the headquarters of your company?,What is the name of your wallet/solution?,Which technology stacks are supported by your wallet/solution (e.g. did methods, AIP v.x? W3C/anoncreds/BBS+)?,Which SSI agents do you use (e.g. ACA-py, ACA.go)...
+  [URL: https://docs.google.com/spreadsheets/d/1JCEp3hLua1eaRTf-eCRZNmZWQV-p4jm7vNY0dm5hc3g/edit?usp=sharing]
+
+[2022-08-04T22:14:05] Cdogg:
+  Same thing happens. No worries, its good resource to have around for the long term so no rush
+
+[2022-08-04T22:18:28] Gramma'J:
+  https://docs.google.com/spreadsheets/u/0/d/1JCEp3hLua1eaRTf-eCRZNmZWQV-p4jm7vNY0dm5hc3g/htmlview
+
+[2022-08-05T11:23:55] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_11.pdf]
+
+[2022-08-05T11:24:58] Cdogg:
+  @Gramma'J Appreciate you sticking around even without a mic!
+
+[2022-08-05T11:33:16] Gramma'J:
+  @Cdogg Man, now everybody will know!
+
+[2022-08-05T12:02:45] Cdogg [replying to msg 1005136418961629255]:
+  lolol everyone will know the obstables overcame to attend🦾
+
+[2022-08-11T00:57:41] LukaBloomRox:
+  I wanted to make a note that the Conservative Party has an awful ranked voting algorithm whereby if the candidate we vote for doesn't make the final list, our vote is actually applied to the next most popular candidate !?!?!?   WTF?   I don't want my vote to be applied to anybody else than the ones I specifically denote on my ballot.   Our system should never have this as an option.   This sounds like the outcome is already decided, and the PCs are just choosing the ranked voting algorithm that will best serve to get their favorite candidate to the top.
+
+[2022-08-11T14:07:42] Gramma'J:
+  @LukaBloomRox fixed voting, fixed pricing, fixed and manipulated with the perception that things are 'normal'. It's hard when your aware of the reality now. A blow to the mind everytime just the same as it's hard to believe how and how much we've been deceived.
+
+[2022-08-11T16:55:53] Cdogg [replying to msg 1007150793255813222]:
+  That is wild. Is that the protocol for each party’s elections or just PC?
+
+[2022-08-12T12:22:23] Gramma'J:
+  @LukaBloomRox  looking forward to seeing the lyrics you mentioned
+
+[2022-08-12T12:56:12] LukaBloomRox:
+  @Gramma'J , Posted to the Voice Channel chat.  https://discord.com/channels/950816037853626438/950816037853626442
+
+[2022-08-12T12:59:58] Gramma'J:
+  @LukaBloomRox  thanks, I saw that you did but didn't know where. 😜

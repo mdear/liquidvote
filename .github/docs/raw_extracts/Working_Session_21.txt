@@ -1,0 +1,50 @@
+Channel: Working Session 21
+Category: 📝︱working-session-notes
+Message count: 12
+Date range: 2022-10-13 to 2022-10-26
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 21/1030195450281730049.json
+================================================================================
+
+[2022-10-13T15:10:33] Cdogg:
+  - Research findings: notebook labs etc
+  - Aragon Client demo & testing
+  - Anything we can include to whitepaper
+
+[2022-10-13T15:17:08] Cdogg:
+  Here is the meeting link for tomorrow so I can share my screen and we can have a super smooth audio/video experience for the Aragon Client demo and testing 
+  https://meet.google.com/uas-cnwg-pfx
+
+  [EMBED: Meet] Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.
+  [URL: https://meet.google.com/uas-cnwg-pfx]
+
+[2022-10-14T11:02:52] LukaBloomRox:
+  It was a good session today, looking forward to trying to connect to the CanaDAO test DAO on the Mumbai testnet.  Please post the token address when you can so I can add it to my Metamask.
+
+[2022-10-14T11:03:33] LukaBloomRox:
+  I am working to deploy LiquidFeedback to my web2 server, will post to #Testing Forum when I have some actionable links.
+
+[2022-10-14T11:13:43] Cdogg:
+  Thank you for everyone sticking through our first demo day, learned a lot process-wise. @LukaBloomRox  @RyanCoordinator  @Gramma'J. We weren't however able to decide what will be next, we will have to come to consensus the old fashioned-way, unless we would like to finish with Aragon Client next week, and make our decision on there? Let me know your thoughts
+
+[2022-10-14T11:14:07] Cdogg:
+  Would be good to talk about how things unfolded today the old fashion way but still finish with Aragon Client. My vote 😊 - Judi
+
+[2022-10-14T11:14:30] Cdogg:
+  Pulling these from the #Testing Forum ^^
+
+[2022-10-14T11:16:51] Cdogg:
+  I would also vote that we finish with Aragon Client, finalizing our decision there. Half of the team didn't get to actually test it, and I think we may have the same confusion next week if we jump over to something new. Would also like to continue the discussion on "how" relating to what specifically CanaDAO will "provide"
+
+[2022-10-14T11:19:32] Cdogg:
+  IMO our role could be proving documentation and demo viability of a product stack composed of a variety of many different solutions/applications, and ultimately get Canadians using this product stack for a variety of different voting/polling uses cases, and being able to gain feedback from others to continuously iterate the product stack as new products emerge, and for increasingly large and consequential decisions
+
+[2022-10-14T11:19:46] Cdogg:
+  Notes from today
+
+  [ATTACHMENT: Working_Session_21.pdf]
+
+[2022-10-24T14:27:41] Blain Cellars [replying to msg 1030496087863210126]:
+  I'm back from a successful AGM.  It went well, and the hoped opportunity to implement democratic reform is available.  How are you making out with LiquidFeedback?  Are there other platforms that people can start beta testing?
+
+[2022-10-26T00:04:18] LukaBloomRox [replying to msg 1034171340304957542]:
+  Juggle juggle juggle, I'll post back when there's a usable demo.

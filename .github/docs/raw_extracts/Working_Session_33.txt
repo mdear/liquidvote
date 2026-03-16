@@ -1,0 +1,40 @@
+Channel: Working Session 33
+Category: 📝︱working-session-notes
+Message count: 4
+Date range: 2023-01-14 to 2023-01-16
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 33/1063454358370525286.json
+================================================================================
+
+[2023-01-14T19:36:22] Gramma'J:
+  Great meeting!  @LukaBloomRox if you could write a brief summary of your discussions would be very much appreciated.
+
+[2023-01-15T23:47:40] LukaBloomRox:
+  We spoke with Chris (@Monkins) for two hours, he was very gracious to allow us this.  In attendance were @LukaBloomRox , @Gramma'J , @darcy (DM), and @Monkins.  We discussed a range of topics and discovered:
+  
+  - The Verus chain has hierarchical identities (@Monkins created a CanaDAO identity, which in theory could have multisig components to mitigate hacking our identity), this identity could spawn any number of sub-identities, each of which could spawn multiple sub-sub-identies and so on.
+  
+  - Their identity subsystem meets all our requirements from what I can tell
+  
+  - An identity is tied in with a chain, so each CanaDAO deliberation/voting instance would occupy a different sub-identity (such as @Deleted User.CityOfThunderBay or @Deleted User.ProvinceOfOntario) that would each run on tis own chain.
+  
+  - CanaDAO tokens could be placed in a Liquidity Pool to encourage investment, we could decide our own tokenomics, it could be not only a utility token but a way to power gas fees to allow transactions to occur
+  
+  - Their lead developer is a former Microsoft Fellow and had a hand in creating Windows 95.
+  
+  - Their blockchain consensus is a unique blend of Proof of Work and Proof of Stake, apparently to mitigate the downsides of each.  When I review their white paper I'll comment further.
+  
+  - They have DeFi bridges to other popular chains (ie. Ethereum)
+  
+  - They allow an identity to contain metadata (ie. badges) that can be written to by others (ie. achievement of a university degree, etc).
+  
+  - Users can actually mine on their cell phones if they want!  Apparently mining is less resource-intensive than Bitcoin.  Miners can choose what chains they mine (ie. CanaDAO, CanaDAO.CityOfHamilton, etc as detailed earlier).  
+  
+  - Users don't have to be a miner to use the system.
+
+[2023-01-15T23:55:05] LukaBloomRox [replying to msg 1064405557194272768]:
+  - @Darcy had some questions regarding REST API access to the blockchain layer, which @Monkins answered by indicating any node running a miner also provides the interface.  
+  
+  - There are no "dapps" per se on this platform, we would have typical web2 internet-facing nodes providing front and back end services across a load balancer that would allow scaling out.  Each node would run a miner and would keep a LiquidFeedback database in our case.  The replicated database is intended on being populated solely from on-chain data.  We are still evaluating various replicated database options to lay on top of Verus.
+
+[2023-01-16T16:22:35] Gramma'J [replying to msg 1064407424037036042]:
+  Great meeting!

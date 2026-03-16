@@ -1,0 +1,40 @@
+Channel: Bridge
+Category: 📩︱whitepaper
+Message count: 4
+Date range: 2023-01-12 to 2023-01-12
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Bridge/1063065384833523722.json
+================================================================================
+
+[2023-01-12T07:02:20] Peter Kim:
+  @Monkins So basically bridge is PoS and PoW, you can bridge data from another chain, but can you bridge data "to another chain"?
+
+[2023-01-12T07:08:02] Monkins:
+  yes, in each transaction (theres a limit) is deserilized into a json object, identities underpin the whole process e.g.
+  ```json
+  {
+    "version": 1,
+    "currencyvalues": {
+     "iSojYsotVzXz4wh2eJriASGo6UidJDDhL2": 3591.70109574
+    },
+    "flags": 65,
+    "crosssystem": true,
+    "exportto": "iCtawpxUiCc2sEupt7Z4u8SDAncGZpgSKm",
+    "feecurrencyid": "iCtawpxUiCc2sEupt7Z4u8SDAncGZpgSKm",
+    "fees": 0.00300000,
+    "destinationcurrencyid": "iCtawpxUiCc2sEupt7Z4u8SDAncGZpgSKm",
+    "destination": {
+     "address": "0x5dc7d4a30d9fce6f875818dbc78ec43b4928987c",
+     "type": 9
+    }
+   }```
+  this is a CrossChainExport Transaction.  The`iSo` id is a 20byte hex identity of the currency which is VRSCTEST coin. and the value.
+  The flags are that its a crosschain, conversion, etc.
+  the exportto is the system `iCtaw` is `vETH` so its an export from vrsctest to veth.
+  the destiantion is type 9 which is a ETH address.  so you can see how theres rolled up serilaited transactions that are simplified
+
+[2023-01-12T07:09:37] Monkins:
+  for data like the NFT metadata or the tokenID , you just add a flag to the destination, and you get extra objects that are just vectors of bytes that contain information
+
+[2023-01-12T07:46:33] Monkins:
+  If you wanted to leverage Verus's abilities, you can take the open source bridge smart contracts run them on another VM blockchain like radix then there would be a bridge, miners and stakers, notarisers and exporters all get paid for processing the transactions.  people would have to choose to run the bridge software but if there are fees paid for doing it its a self sustaining process..
+  For centralized systems if they want to connect to like stable coins, data.  you can define the currency as not needing proofs, so whoever has control of the keys can mint and burn tokens, but you can still have control of the sub-id's on that currency.

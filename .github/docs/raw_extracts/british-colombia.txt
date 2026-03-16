@@ -1,0 +1,121 @@
+Channel: 🍁︱british-colombia
+Category: Provincial Level Discussions
+Message count: 29
+Date range: 2022-03-24 to 2024-02-26
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/🍁︱british-colombia/956372485715165194.json
+================================================================================
+
+[2022-03-24T01:02:05] Deleted User:
+  :BC:
+
+[2022-10-24T14:53:14] djpsantos:
+  Hello
+
+[2022-10-26T00:31:06] LukaBloomRox:
+  I lived half my life in BC, I miss the mountains and oceans of Vancouver (I was back there in April of this year)
+
+[2022-10-28T23:39:46] djpsantos:
+  Hi I am also from BC
+
+[2023-05-02T16:40:32] kage92.:
+  Is there only 3 people in this group?
+
+[2023-05-07T22:39:36] LukaBloomRox:
+  Small but mighty!
+
+[2023-05-17T14:46:36] djpsantos:
+  Quick question should we have an YouTube channel ?
+
+[2023-05-17T14:46:50] djpsantos:
+  Or tumble for that matter and push out content to engage people ?
+
+[2023-05-22T20:30:32] LukaBloomRox:
+  Being a small volunteer organization at present, I don't think we would have the capacity to create videos for YouTube.  We did have a number of Twitter spaces when we started last year, and I'd like to see CanaDAO more active on Twitter.  I expect when we get closer to defining our product in our white paper that we will attract a lot more attention.  At present, we are just winding down our research phase and soon commencing an analysis phase when we really figure out how LiquidFeedback features behave, and then a building phase when we cut away portions of LiquidFeedback and graft on Verus identities / fractal chains and Mangroves DB over blockchain.
+
+[2023-09-02T19:42:14] djpsantos:
+  Let me know if and how I can help
+
+[2023-09-04T08:19:27] LukaBloomRox:
+  Please take a look at some of the latest ideas I have had with regards to engaging AI Video to produce educational content that will allow CanaDAO users to gamify their experience of learning how to vote on civic, provincial and federal initiatives.  I propose a juxtaposition of Zapier automation and Synthesia AI video, all controlled from a script kept in a git repository that itself is hooked up to our CanaDAO tool so changes to the content may themselves be deliberated and voted on.  Please consider joining our weekly call at 7A PDT / 10A PDT as we continue to build out this excellent tool, hopefully before all h**l breaks loose in this country.
+
+[2023-09-04T08:21:37] LukaBloomRox:
+  Right now, Zapier knows nothing about Synthesia, Synthesia knows nothing about Zapier, and they are telling me to hire a partner to connect them.  Synthesia has an automation interface but doesn't invest much in it, in other words, it's the Wild West and we're on our own.  I forsee the possibility of creating a CI/CD pipeline where a single push to the git repo (ie. changing of wording of a course, changing of the avatar's behavior when delivering the course - ie, wink or other subverbal cue) would result in a new AI video being automatically rendered and published into our corpus.
+
+[2023-09-04T08:22:01] LukaBloomRox:
+  And (I should have led with this, sorry) @djpsantos what are your main areas of interest and skill that you bring to the table ?
+
+[2023-09-04T08:24:03] LukaBloomRox:
+  I'm proposing to attract high school teachers from around the country who are interested in creating a corpus of political science videos that may be accepted by legislators as prerequisites that people wanting to vote on particular initiatives must pass.  Passing a course would result in a badge written into your decentralized Verus identity, and it may come with an expiration date (ie. need to refresh training)
+
+[2023-12-15T04:21:29] djpsantos [replying to msg 1148231494045810818]:
+  Hi sorry for the delay I work in the cybersecurity field. But I can code python 🐍
+
+[2023-12-16T20:15:03] LukaBloomRox [replying to msg 1185149623388606504]:
+  Fantastic!  Thanks for letting us know.  I myself have been a Python developer for eight years, having learned directly from Raymond Hettinger, one of the Python core developers, in the Cisco pyATS project, as a former C/C++ programmer, Python was like a breath of fresh air!   As somebody with cybersecurity background, I would entreat you to look at the list of criteria we laid out for a decentralized digital identity provider who could handle verifiable zero-knowledge PII assertions and let us know whether you feel Verus.io was a good choice as our foundational tech we plan on building on.  
+  
+  Please follow the chain leading to the following post to get a flavor : https://discord.com/channels/950816037853626438/956382438186172456/1062151177095086120
+
+[2023-12-16T22:26:10] djpsantos:
+  Amazing history man wow !! Yes I will take a look. Question do we have someone in politics that could push this at any level ? I think we need those guys if we are ever to have this implemented.
+
+[2023-12-17T01:54:01] LukaBloomRox:
+  I continue trying to seek a political liaison but there is little interest thus far. I think the people of Canada will need to demand better of their government. See my posting on shadow governments.   https://discord.com/channels/950816037853626438/1011114967463886910/1062554258324598824       We also have @Blain Cellars  in Calgary who is intimately involved in local politics.
+
+[2024-02-01T01:27:13] Gramma'J [replying to msg 1147677901072891994]:
+  Hi   we have a weekly meeting at 7 am bc time  on friday   would love it if you can join us- link below taking you to the invite. Looking forward
+
+[2024-02-01T01:27:27] Gramma'J [replying to msg 1202500385529397249]:
+  https://discord.com/channels/950816037853626438/980226428660502569/1202379724928589874
+
+[2024-02-06T11:37:43] LukaBloomRox:
+  Regarding https://discord.com/channels/950816037853626438/971158798339297320/1161024052580843600 , I found the following link regarding verifiable credentals from the BC Government that I'll explore and summarize : 
+  
+  https://diacc.ca/2021/10/20/bc-governments-verifiable-credential-issuer-kit-proof-of-concept-report/
+  
+  https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/id-services/credentials
+  
+  https://digital.gov.bc.ca/digital-trust/
+
+  [EMBED: BC Government’s Verifiable Credential Issuer Kit Proof of Concept R...] The intent of this report is to communicate the project drivers, what the POC demonstrated, the experience and learning of the participants, and how governments might proceed to implement digital identity in their own programs. This report uses a narrative approach to summarize the results of this POC. This report provides strategic and operatio...
+  [URL: https://diacc.ca/2021/10/20/bc-governments-verifiable-credential-issuer-kit-proof-of-concept-report/]
+  [EMBED: Digital credentials] Digital credentials
+  [URL: https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/id-services/credentials]
+  [EMBED: Digital Credential Services] 
+  [URL: https://digital.gov.bc.ca/digital-trust/]
+
+[2024-02-07T13:51:04] LukaBloomRox:
+  Is anybody available to check this open source code for BC Wallet and compare/contrast it with https://verus.io ?  
+  
+  https://www2.gov.bc.ca/gov/content/governments/government-id/bc-wallet
+
+  [EMBED: Verus - Truth and Privacy for All] Use Verus scalable public infrastructure and blockchain technology to create products, services and systems. Or start earning in the global network economy.
+  [URL: https://verus.io/]
+  [EMBED: BC Wallet] BC Wallet overview
+  [URL: https://www2.gov.bc.ca/gov/content/governments/government-id/bc-wallet]
+
+[2024-02-08T01:36:14] djpsantos [replying to msg 1202500385529397249]:
+  I don’t see the link sure I will attend
+
+[2024-02-09T01:50:24] Gramma'J [replying to msg 1205039371409948722]:
+  https://discord.com/channels/950816037853626438/980226428660502569
+
+[2024-02-09T01:51:23] Gramma'J [replying to msg 1205039371409948722]:
+  **Working Session 81
+  Friday, February 9, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-02-09T12:57:26] LukaBloomRox [replying to msg 1205039371409948722]:
+  We'd love to have you at upcoming meetings, @djpsantos  !
+
+[2024-02-16T00:16:26] Gramma'J [replying to msg 1205405571583315978]:
+  Same link every week 🙂
+
+[2024-02-26T21:53:30] djpsantos:
+  Every Friday ?
+
+[2024-02-26T23:19:36] Gramma'J [replying to msg 1211868686760022097]:
+  Yes, every Friday

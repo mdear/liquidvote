@@ -1,0 +1,24 @@
+Channel: Working Session 24
+Category: 📝︱working-session-notes
+Message count: 4
+Date range: 2022-11-03 to 2022-11-04
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 24/1037783668367835166.json
+================================================================================
+
+[2022-11-03T13:42:46] Cdogg:
+  Agenda: 
+  - Continue testing with Snapshot!
+
+[2022-11-03T13:44:03] Cdogg:
+  - Evaluate Snapshot
+  - Select our next polling solution for testing
+
+[2022-11-03T13:50:34] Cdogg:
+  Meeting Link: https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2022-11-04T11:17:41] Cdogg:
+
+  [ATTACHMENT: Working_Session_24.pdf]

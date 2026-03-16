@@ -1,0 +1,1975 @@
+Channel: 🌐︱other-orgs
+Category: Community
+Message count: 317
+Date range: 2022-05-06 to 2024-11-14
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/🌐︱other-orgs/971158798339297320.json
+================================================================================
+
+[2022-05-06T06:56:58] LukaBloomRox:
+  Do you think this could be a like-minded organization ? https://discord.gg/lobby3
+
+[2022-05-06T13:35:06] Cdogg [replying to msg 972089589290389584]:
+  Yea to a certain degree it’s aligned. Non-idiotic crypto regulation in countries all over is needed. In the US surely if anywhere tbh imo
+
+[2022-05-06T13:54:08] landphil:
+  Lobby3 is great, but their approach is about joining the lobbying forces which is the US model. 
+  
+  I think this is a decent approach for them especially when paired with Yangs other efforts
+  
+  Canada is a different political landscape and we don't have a figure like Yang in the conversation. I think the approach for anything in Canada should be different
+  
+  Great initiative, good project with very good intentions, I'd say similarly minded based on what I've read here. Not a model to draw from in terms of approach imo 
+  
+  (I supported it at mid tier)
+
+[2022-05-14T14:23:11] LukaBloomRox:
+  What are your experiences with https://web3canada.ca/?  They just crossed my desk.
+
+[2022-05-20T01:25:53] LukaBloomRox:
+  Interesting project : censorship resistant decentralized document storage - apparently this strengthens IPFS and adds permanence (permaweb).  Proof of access instead of proof of work/stake.  Necessary for any decentralized governance, don't you think?  https://ipfs2arweave.com/    https://arwiki.wiki/#/en/main  https://www.newsbtc.com/all/have-you-heard-of-proof-of-access-if-not-its-time-you-did/
+
+  [EMBED: Have You Heard of "Proof of Access"? If Not, It's Time You Did | Ne...] Blockchain has long been praised for its secure structure and extreme resistance to hackers and corrupt parties. In fact, some would even go as far as to Arweave is working on a new way to validate blocks on a blockchain, called Proof of Access. It’s similar to Proof of Work, but it comes with a few important differences.
+  [URL: https://www.newsbtc.com/all/have-you-heard-of-proof-of-access-if-not-its-time-you-did/]
+  [EMBED: Arweave Wiki] A decentralized wiki for Arweave.
+  [URL: https://arwiki.wiki/]
+
+[2022-05-20T14:20:25] RyanCoordinator:
+  IPFS and Protocol Labs are %100 legit and built to last
+
+[2022-05-20T14:20:48] RyanCoordinator:
+  Arweave's model fundamentally doesn't make sense from my POV.
+
+[2022-05-20T16:05:13] LukaBloomRox [replying to msg 977274615476944966]:
+  I'd love to know your reasons why, @RyanCoordinator, not that I have a strong opinion, I'm just trying to promote discussion.
+
+[2022-05-23T14:52:40] LukaBloomRox:
+  Reprogram your destiny !  https://odysee.com/@TheGreaterReset:4/RamiroRomaniTGR3:c
+
+  [EMBED: Reprogram Your Destiny: Tech Strategy for Parallel Systems - Ramiro...] On January 29, 2022, Ramiro Romani spoke at The Greater Reset 3: Integration on Day 4: Take Back Our Tech.
+
+Ramiro Romani is a technologist, activist, educator, and entrepreneur who dropped his corpor...
+  [URL: https://odysee.com/@TheGreaterReset:4/RamiroRomaniTGR3:c]
+
+[2022-05-27T10:01:32] RyanCoordinator [replying to msg 977300989512155196]:
+  My personal opinion after evaluating and using their tech and working with their teams
+
+[2022-05-27T13:44:32] LukaBloomRox:
+  I'l checking out https://humanityunchained.org/, I'll post back if anything interesting there.
+
+[2022-05-30T17:05:58] Gramma'J:
+  https://wiki.hyperledger.org/plugins/servlet/mobile?contentId=10846210#content/view/10846210
+  Would the Aries project be compatible with CanaDAO?
+
+[2022-05-31T11:39:08] Cdogg:
+  https://web3canada.ca/
+
+  [EMBED: Canadian Web3 Council] Advocating for the growth of Web3 in Canada
+  [URL: https://web3canada.ca/]
+
+[2022-05-31T11:41:14] Cdogg:
+  Came across this interesting initiative, seems similar to Lobby3 but for Canada. I like it! Maybe opportunity for collaboration in the future. They might be getting a big grant from Gitcoin this month
+
+[2022-06-02T21:54:07] Gramma'J:
+  This video is of Paul Marek who initially developed a simple voting endeavor  whereas people could initiate any subject and responders would rate on a scale good or bad type thing. Being ethically inclined, he has established a company totally transparent providing the tools for people to own their data and Muuvers being their agent. His company, a DAO, Muuvers uses/works with BluInk Canada, Digital Identity. 
+  <iframe width="640" height="360" scrolling="no" frameborder="0" style="border: none;"gb src="https://www.bitchute.com/embed/9p0NVrCN60MB/"></iframe>
+
+[2022-06-02T22:17:55] Gramma'J:
+  Link to Bluink
+  https://bluink.ca/about
+
+  [EMBED: About Us | Bluink] Learn about Bluink Ltd. and meet the Bluink team.
+  [URL: https://bluink.ca/about]
+
+[2022-06-03T00:40:16] Cdogg:
+  Interesting! Thanks for sharing. I believe the provincial digital IDs for Canada are developed by bluink as well. Maybe we could get a quote on building one for CanaDAO that was self-sovereign. 
+  
+  It would then be pretty difficult to dismiss the legitimacy of our infrastructure if it was built by the same software. However, it would likely not be decentralized enough for what CanaDAO is trying to build.
+
+[2022-06-03T13:35:10] Gramma'J [replying to msg 982141648689565746]:
+  Thank you, I have been researching the different SSI wallets trying to figure out the best one. Bluink doesn't mention the Blockchain at all and uses Amazon and Google for storage.   So your right, it wouldn't be secure at all. They give a good spin stating that they only save the email address and everything else is saved encrypted on the mobile phone. 
+  Thanks for saving me from the pot of hot water. 🐸
+
+[2022-06-05T20:47:59] LukaBloomRox:
+  This organization just crossed my desk, I'm comparing it against democracy.earth's Proof of Humanity project : https://proofofpersonhood.com/   This project is backed by Gitcoin and relies on multiple third-party identity verifiers to "stamp your passport".
+
+  [EMBED: Proof of Personhood Passport] A transportable proof of personhood for the web3 space.
+  [URL: https://proofofpersonhood.com/]
+
+[2022-06-05T20:48:34] Colin K [replying to msg 977079699450785862]:
+  I was reading about this not too long ago. Interesting innovation
+
+[2022-06-05T20:52:53] LukaBloomRox [replying to msg 979746181523583037]:
+  Sorry to push, @RyanCoordinator , do you have any more specific points which you don't think make sense about Arweave?   For example, they have much more lightweight validation mechanisms than Bitcoin, requiring only a random old block from their blockchain as I understand it.  Are there any other frameworks that make more sense to you?   I'm looking at a lot of possible decentralized identity frameworks and your input could be very valuable for us.
+
+[2022-06-06T12:29:36] RyanCoordinator [replying to msg 983171591418548224]:
+  "Pay once, receive services without cost forever thereafter" (Arweave) just seems fundamentally unsustainable and untrustworthy to me.
+
+[2022-06-06T12:30:16] RyanCoordinator:
+  IPFS has a value proposition I understand and that makes sense to me as sustainable
+
+[2022-06-06T12:31:30] RyanCoordinator:
+  I'd be happy to be wrong about Arweave - but ask yourself (and explain here to help your ideas get clear) What are Arweave's failure modes? What can allow them to deliver services without cost forever? Are there any other services in this, or any other industry, ever, that have ever been able to do that?
+
+[2022-06-08T20:24:15] LukaBloomRox [replying to msg 983407799830712351]:
+  Well, after further reading, Arweave claims that, due to their claim that storage costs are exponentially decreasing, they appear convinced they have nailed the cost of storing a MB of data sustainably with proper economic incentives for 200 years.  I lack the depth and maturity in this space to properly evaluate this statement.  I wonder if it's kind of like the economic model of a cemetery, in which they have me pay up front for a stone or plaque, which comes with perpetual groundskeeping.  The economic model would have to account for them making a profit while still meeting their obligations.  Maybe their model assumes a certain entrance rate of newcomers purchasing storage to continue to fund the kitty.  Not sure if this would Ponzi-out after a while.  All discussion welcome/encouraged.  @sc0tt, you're our resident economist, any pearls of wisdom to share here ?    https://coinmarketcap.com/alexandria/article/profit-sharing-communities-a-deep-dive-by-arweave  https://arwiki.wiki/#/en/storage-endowment (the latter link being more mathematical).  New users contribute to the storage endowment by purchasing storage space, the endowment is drawn from from time to time to ensure miners get a predictable reward.
+
+  [EMBED: Profit Sharing Communities: A Deep Dive by Arweave | CoinMarketCap] Contributor: profit sharing communities are a totally new business model for Web 3.0 — how can using them benefit founders, developers and users?
+  [URL: https://coinmarketcap.com/alexandria/article/profit-sharing-communities-a-deep-dive-by-arweave]
+  [EMBED: Arweave Wiki] A decentralized wiki for Arweave.
+  [URL: https://arwiki.wiki/]
+
+[2022-06-09T02:27:31] LukaBloomRox:
+  @RyanCoordinator what is your take on the possible utility of https://www.radixdlt.com/ Babylon as an alternative to Ethereum to build our DAO?  Too early? Do you see any promise with this technology, which purports to be hugely more scalable than ETH?  They say that their Scrypo language is built to be radically simpler than Solidity.
+
+  [EMBED: Radix DLT | Radically Different DeFi] A decentralized network where developers will build quickly without security risks, where code contributors get rewarded, and where scale is never a bottleneck.
+  [URL: https://www.radixdlt.com/]
+
+[2022-06-09T10:18:02] RyanCoordinator [replying to msg 984342966950830120]:
+  Doesn't pass the smell test for me, and also we're not DeFi so it would be a mistake to align that way
+
+[2022-06-09T11:10:59] LukaBloomRox [replying to msg 984461376611299349]:
+  It is true that they are focusing on DeFi instead of the general case, I just wanted to go on the record stating that this is an Eth alternative that is massively scalable for DeFi.
+
+[2022-06-09T13:17:22] RyanCoordinator [replying to msg 984474701722169374]:
+  drifting away from the mainstream and eth would seem to be a strategic mistake
+
+[2022-06-11T13:39:07] LukaBloomRox [replying to msg 984506505611083826]:
+  @RyanCoordinator Just to add to the discussion, EVM on Radix is being actively worked on in https://www.notoros.io/, Radix appears to offer some compelling scalability features, but I'm just scratching the surface here.  More as I discover it.  This system is called "Ethereum Prime".  https://www.notoros.io/docs/NotorosFAQ.pdf.  It implements a generic protocol that supports EVM that can run on a variety of underlying blockchains.  In its first release, it will run on the Radix Cerberus blockchain, but will not use all the DeFi capabilities of Cerberus including its tokenization primitives.    Hear from the founders of Radix and Notoros yourself : https://www.youtube.com/watch?v=8nR46jN59xw        Demo of their new GUI with Etherium Prime module : https://www.youtube.com/watch?v=A6RL1uoebUE
+
+  [EMBED: Welcome] Notoros.io Landing Page
+  [URL: https://www.notoros.io/,]
+  [EMBED: Welcome] Notoros.io Landing Page
+  [URL: https://www.notoros.io/docs/NotorosFAQ.pdf.]
+  [EMBED: Notoros: Build ANYTHING on Radix DLT] Join Piers Ridyard in this episode of the DeFi Download as he interviews Andrew Brick and Brendan Laiben, the founders of Notoros DLT. 
+
+They discuss what it’s like to build on top of Radix DLT, sharding, scalability and how to solve the problems of the blockchain.
+
+Notoros has developed a protocol that makes it possible to build any application...
+  [URL: https://www.youtube.com/watch?v=8nR46jN59xw]
+  [EMBED: Notoros Beta UI Demo] The first-ever walkthrough of the Notoros UI, currently in Beta
+Website: https://www.notoros.io/
+Twitter: https://twitter.com/NotorosDLT
+  [URL: https://www.youtube.com/watch?v=A6RL1uoebUE]
+
+[2022-06-12T10:04:48] LukaBloomRox:
+  Check this one out : compound governance, decentralized delegation of voting rights, perhaps a tool we could leverage.  https://medium.com/compound-finance/compound-governance-5531f524cf68
+
+  [EMBED: Compound Governance] Steps towards complete decentralization
+  [URL: https://medium.com/compound-finance/compound-governance-5531f524cf68]
+
+[2022-06-12T14:58:03] Gramma'J [replying to msg 985545208953458768]:
+  To be able to vote in the DAO, does one have to pay? Or contribute in some way?
+
+[2022-06-12T16:38:52] LukaBloomRox:
+  I found the following DAO enabler - looking into it : https://daohaus.club/.  Minions===helper contract, boost===plugin.  Reportedly more for civil (more loosely based) DAOs rather than technical more academic DAOs.    https://www.radixdlt.com/podcast/daohaus-the-borderless-social-movement-of-dao-governance
+
+  [EMBED: DAOhaus | DAOhaus] Daohaus Docs: Learnin' and burnin'
+  [URL: https://daohaus.club/]
+  [EMBED: DAOhaus: the borderless social movement of DAO governance  |  Podca...] Spencer Graham is the Project Lead of DAOhaus. DAOhaus is a community-owned and operated no-code platform for launching and operating Decentralized Autonomous Organizations. Its framework is based on the open-source code of Moloch.
+  [URL: https://www.radixdlt.com/podcast/daohaus-the-borderless-social-movement-of-dao-governance]
+
+[2022-06-18T07:43:54] LukaBloomRox:
+  Hmmm, interesting, perhaps one or more of us could go to this conference to represent CanaDAO : https://www.futuristconference.com/   I personally am only 5 hours away from this venue.  Any thoughts to having CanaDAO as a community partner?  Too early for this?  https://www.futuristconference.com/community-partners
+
+  [EMBED: Blockchain Futurist Conference 2022 | Toronto, CA] Blockchain Futurist Conference is the largest Blockchain and Cryptocurrency conference in Toronto, Canada, from August 9-10, 2022, at Rebel and Cabana.
+  [URL: https://www.futuristconference.com/]
+  [EMBED: Community Partners  | Blockchain Futurist Conference 2022] Blockchain Futurist Conference is the largest Blockchain and Cryptocurrency conference in Toronto, Canada, from August 9-10, 2022, at Rebel and Cabana.
+  [URL: https://www.futuristconference.com/community-partners]
+
+[2022-06-18T08:02:19] LukaBloomRox:
+  Check out this decentralized digital id provider : https://animo.id/
+
+  [EMBED: Home | Animo] Self-sovereign identity development and consultancy with an expertise in open source and Hyperledger Aries.
+  [URL: https://animo.id/]
+
+[2022-06-24T11:43:31] Gramma'J:
+  A valuable source of information from an independent body that studies the interaction between information technology and society.  https://www.fipr.org/
+
+[2022-06-25T11:53:36] Gramma'J:
+  I don't understand, if Waves is decentralized, how is it influenced by usdn? https://blockworks.co/waves-founder-holding-500m-debt-to-avoid-usdn-depeg/
+
+  [EMBED: Waves Founder Holding $500M Debt To Avoid USDN Depeg - Blockworks] Waves’ market platform is among a recent string of DAOs voting to centralize control of major debt positions.
+  [URL: https://blockworks.co/waves-founder-holding-500m-debt-to-avoid-usdn-depeg/]
+
+[2022-06-25T23:48:53] Gramma'J:
+  a strategic template 
+  https://tykn.tech/decentralized-id-model/
+
+  [EMBED: How to create an effective Decentralized ID Model [Free Template]] The Decentralized ID Model is a strategic template used by Tykn to effectively develop an organisation’s Decentralized ID ecosystem.
+  [URL: https://tykn.tech/decentralized-id-model/]
+
+[2022-06-26T12:35:52] Gramma'J:
+  @everyone I would love to know your thoughts on Yohan Tengra views on government, personal choice where your taxes are used and if thing like this should be considered in regards to DAO and if it's even possible.  https://www.youtube.com/watch?v=CdThzFBaFAM
+
+  [EMBED: Conspiracy Theorist EXPOSES Vaccine Trials | Dostcast 113 w/ @Anarc...] Yohan Tengra is one of the founders of Awaken India Movement and the host of Anarchy For Freedom India. In this podcast, Vinamre and Yohan talk about bio-hacking, nutrition science, Libertarianism and Anarchism, individual rights, Covid19, Conspiracy theories, Defunding the State, Banned Books, Bill Gates, The truth about Vaccines, and how taxat...
+  [URL: https://www.youtube.com/watch?v=CdThzFBaFAM]
+
+[2022-06-26T16:21:32] Gramma'J:
+  @everyone 
+  https://discord.gg/2gk6p2Xy6N
+  May be worth checking out
+
+[2022-06-26T19:07:15] Cdogg:
+  Will check these out thanks @Gramma'J! 🙏
+
+[2022-06-26T19:10:48] Gramma'J [replying to msg 990755152346615838]:
+  Great! @_Clus_ from tr3butor has joined our group. Find him in  Introduce yourself
+
+[2022-06-27T00:05:09] LukaBloomRox [replying to msg 990713445672427521]:
+  My quick reaction to this site : assists companies and DAOs in recruiting web3 workers, may be useful when CanaDAO starts hiring people.
+
+[2022-06-27T00:05:48] Gramma'J:
+  Sounds good 😊
+
+[2022-06-29T09:42:40] Gramma'J:
+  the WHO has contracted German-based Deutsche Telekom subsidiary T-Systems to develop a global vaccine passport system, with plans to link every person on the planet to a QR code digital ID.
+  https://brownstone.org/articles/the-who-treaty-is-tied-to-a-global-digital-passport-and-id-system/
+
+  [EMBED: The WHO Treaty Is Tied to a Global Digital Passport and ID System ⋆...] The WHO recently announced plans for an international pandemic treaty tied to a digital passport and digital ID system.
+  [URL: https://brownstone.org/articles/the-who-treaty-is-tied-to-a-global-digital-passport-and-id-system/]
+
+[2022-06-29T15:41:15] Gramma'J:
+  https://blog.aragon.org/10-industries-being-disrupted-by-daos/
+
+  [EMBED: 10 Industries Being Disrupted by DAOs] Are DAOs the next Industrial Revolution?
+  [URL: https://blog.aragon.org/10-industries-being-disrupted-by-daos/]
+
+[2022-07-05T14:46:11] Gramma'J:
+  https://www.patreon.com/posts/finding-meaning-68697374?utm_medium=post_notification_email&utm_source=post_link&utm_campaign=patron_engagement
+
+[2022-07-06T19:06:41] Gramma'J:
+  Has anyone researched BrightID and able to recommend it? 
+  https://www.brightid.org/about-us
+
+  [EMBED: About Us] 
+  [URL: https://www.brightid.org/about-us]
+
+[2022-07-09T11:56:26] Gramma'J:
+  Qortal is a completely decentralized Blockchain being built, it is not a DAO itself but it's security gives it the best assurance to build a DAO on. What do you think? 
+  https://qortal.org/qortal-is-not-a-dao/
+
+  [EMBED: Qortal Is Not A DAO - Qortal] Decentralized Autonomous Organizations (DAOs) in the blockchain space are designed to work without any hierarchical structure and utilize a voting system to determine outcomes. DAOs often include weighted votes that are based on staking the project’s asset (coin/token). The first “DAO” was actually called “The DAO” and built on Ethereum in 2016....
+  [URL: https://qortal.org/qortal-is-not-a-dao/]
+
+[2022-07-15T15:35:28] Gramma'J:
+  https://discord.gg/xe3XD6GVeR
+
+[2022-07-15T15:37:38] Gramma'J:
+  @Cdogg link above as requested. From there, you can also join their Telegram group
+
+[2022-07-15T15:38:16] Cdogg:
+  Awesome thanks @Gramma'J !
+
+[2022-07-15T15:41:16] Gramma'J [replying to msg 997587929788600420]:
+  YW, their links can be found under Official Links
+
+[2022-07-15T17:57:18] LukaBloomRox:
+  @Cdogg Google Votes / Liquid Democracy project documented in #📝︱working-session-notes looks quite similar to what we want to achieve.  They built it in 2015 on an internal corporate system and not on any kind of web3 platform.  Search term : delegative democracy or "delegate proxy", FYI.   The following document contains a plethora of other references : https://www.tdcommons.org/cgi/viewcontent.cgi?article=1092&context=dpubs_series
+
+[2022-07-15T19:29:28] Cdogg [replying to msg 997622917464608838]:
+  Quite similar indeed. If this was built in 2015, would love to track down those minds and see were there thoughts are on this today
+
+[2022-07-15T23:26:05] LukaBloomRox:
+  I've placed a technical developer-level video on Google Votes in the #⌨︱software-dev channel.
+
+[2022-07-17T13:28:18] Gramma'J:
+  https://youtu.be/ihaB8AFOhZo
+
+  [EMBED: Bertrand Russell - Message To Future Generations (1959)] "And if we are to live together and not to die together, we must learn a kind of charity and a kind of tolerance, which is absolutely vital to the continuation of human life on this planet." Bertrand Russell in this capture
+In 1959, Bertrand Russell (1872-1970), the Nobel Prize-winning philosopher, mathematician and peace activist was just short...
+  [URL: https://www.youtube.com/watch?v=ihaB8AFOhZo]
+
+[2022-07-17T19:37:54] landphil [replying to msg 998279996982431876]:
+  This was great
+
+[2022-07-18T00:24:27] LukaBloomRox:
+  Amen !
+
+[2022-07-21T12:54:17] Gramma'J:
+  A Kyle Kemper start-up 
+  https://raze.finance/
+
+  [EMBED: Raze] The RAZE fintech platform enables you to tokenize and fractionalize shares, royalties, and distributions empowering you to self-fundraise quickly and safely using our flagship Dynamic Security Tokens (DSTs).
+  [URL: https://raze.finance/]
+
+[2022-07-22T23:58:13] Cdogg:
+
+  [ATTACHMENT: IMG_6731.png]
+  [ATTACHMENT: IMG_6732.png]
+
+[2022-07-23T00:00:20] Cdogg:
+  Pretty interesting project in the US actually getting bills passed. Really seem to be getting it done the old fashion way.  Now that seems impossible, good for them lol not sure how yet. 
+  
+  https://represent.us/
+
+  [EMBED: End Corruption, Defend the Republic.] We bring together conservatives, progressives, and everyone in between to pass powerful laws that fix our broken elections and stop political bribery
+  [URL: https://represent.us/]
+
+[2022-07-23T00:01:18] Cdogg:
+  Here’s a video that touches on their purpose and intentions https://youtu.be/U6w9CbemhVY
+
+  [EMBED: Evidence: US is not a democracy | Princeton University study] US / Western propaganda always says that the US bombs and invades other countries in order to promote democracy and freedom. They apply brutal sanctions that deprive innocent people of medicines and food. They overthrow other nations' governments by secretly working with extremists and separatists in those nations and install pro-US regimes. The...
+  [URL: https://www.youtube.com/watch?v=U6w9CbemhVY]
+
+[2022-07-23T10:29:30] Gramma'J:
+  "By holding an open, nonpartisan primary, all candidates ran on the same ballot and all voters got to participate - for the first time ever. "
+  https://act.represent.us/sign/was-2022-alaska-primary-most-democratic-election-ever/
+
+  [EMBED: Alaska's new election system isn't wild. It's a model for the future.] 
+  [URL: https://act.represent.us/sign/was-2022-alaska-primary-most-democratic-election-ever/]
+
+[2022-07-23T10:47:22] Gramma'J:
+  "Our strategy is built around the idea that winning state laws will build towards federal reform."
+  https://act.represent.us/sign/2018-election-just-made-history/
+
+  [EMBED: The 2018 Election Just Made History] 
+  [URL: https://act.represent.us/sign/2018-election-just-made-history/]
+
+[2022-07-29T11:16:23] LukaBloomRox:
+  https://www.nft3.com/   another identity network solution, can anybody check them out and report back ?
+
+  [EMBED: NFT3 | The First Unified Virtual Identity Network for Web3] 
+  [URL: https://www.nft3.com/]
+
+[2022-07-29T23:24:20] Gramma'J:
+  @LukaBloomRox  I'm reading the whitepaper, I'll list the pros and cons and report back
+
+[2022-08-02T01:35:09] LukaBloomRox:
+  To consolidate other posts, here are some possible decentralized digital identity providers we are considering partnering with, but we need to better understand pros/cons/points of difference and comparison, and weigh how much each solution would dovetail with our own solution.  https://passport.gitcoin.co/ or democracy.earth https://www.proofofhumanity.id/ or https://blog.polygon.technology/introducing-polygon-id-zero-knowledge-own-your-identity-for-web3/
+
+  [EMBED: Proof Of Humanity] A system combining social verification with video submission to create a Sybil-proof list of humans.
+  [URL: https://www.proofofhumanity.id/]
+  [EMBED: Introducing Polygon ID, Zero-Knowledge Identity for Web3 — Polygon ...] At Polygon, we believe that putting people firmly in control of their digital identities is at the core of Web3’s promise to empower users over networks. We have been working behind the scenes to fulfill this promise and today are proud to introduce Polygon ID, the self-sovereign, decentralized and private identity for the next iteration […]
+  [URL: https://blog.polygon.technology/introducing-polygon-id-zero-knowledge-own-your-identity-for-web3/]
+
+[2022-08-02T16:56:24] Gramma'J [replying to msg 1003898733743837354]:
+  This would be very worthwhile doing. I'm visualizing a spreadsheet with the features listed checking the ones that have it. Is that what you see?
+
+[2022-08-02T17:29:16] LukaBloomRox [replying to msg 1004130572408459395]:
+  Pretty much, also architectural differences, places where each framework would play well, pros, cons, etc.
+
+[2022-08-03T10:43:47] Gramma'J:
+  @LukaBloomRox I have a copy of a comparison spreadsheet of different ID passports in the making on my Gdrive. Where would be the best place to share the link?
+
+[2022-08-03T11:32:53] Gramma'J:
+  https://cryptopotato.com/what-is-the-merge-what-you-need-to-know-about-the-transition-to-ethereum-2-0/
+
+  [EMBED: What is the Merge? What You Need to Know About the Transition to Et...] The Merge is one of the hottest topics among the cryptocurrency community as of late. Here's everything you need to know about it and when will Ethereum 2.0 come to life.
+  [URL: https://cryptopotato.com/what-is-the-merge-what-you-need-to-know-about-the-transition-to-ethereum-2-0/]
+
+[2022-08-06T00:30:39] Gramma'J:
+  Link supplied from the Qortal Project Official Discord channel, # voting-system
+  http://merkle.com/papers/DAOdemocracyDraft.pdf
+
+[2022-08-13T10:22:22] LukaBloomRox:
+  Important and concerning news : we were looking at mixing tech as a way of separating a private part of one's digital identity from a public part, but Tornado users just got criminalized.  https://cryptobriefing.com/us-treasury-sanctions-ethereum-mixing-tool-tornado-cash/        https://medium.com/suterusu/why-suterusus-privacy-preserving-defi-solution-based-on-zk-consnark-is-superior-to-the-existing-dbc0af45bb0c
+
+  [EMBED: U.S. Treasury Sanctions Ethereum Mixing Tool Tornado Cash] The U.S. Treasury Department has sanctioned the frontend website and multiple smart contracts for Ethereum's top mixing tool, Tornado Cash.
+  [URL: https://cryptobriefing.com/us-treasury-sanctions-ethereum-mixing-tool-tornado-cash/]
+  [EMBED: Why Suterusu’s privacy-preserving DeFi solution based on ZK-ConSNAR...] One of the closest project to Suterusu is perhaps Tornado.cash, which is an anonymous payment layer solution for the Ethereum ecosystem…
+  [URL: https://medium.com/suterusu/why-suterusus-privacy-preserving-defi-solution-based-on-zk-consnark-is-superior-to-the-existing-dbc0af45bb0c]
+
+[2022-08-13T10:28:25] LukaBloomRox:
+  Our government is already using toolchains such as https://nationbuilder.com/, might be interesting to compare/contrast what we plan to build with the status quo.
+
+[2022-08-13T10:30:11] Gramma'J:
+  Know Your Rights documentation lists available may help in defining our values and respect to the individual:
+
+[2022-08-13T10:30:16] Gramma'J:
+  https://gameoncanada.org/your-rights/
+
+  [EMBED: Your Rights] 
+  [URL: https://gameoncanada.org/your-rights/]
+
+[2022-08-13T10:34:42] LukaBloomRox:
+  To be investigated for alignment with out values/mission : @gregoryarago 's debate platform he was promoting in last month's working groups : https://munkdebates.com/
+
+  [EMBED: Home | Munk Debates] The semi-annual Debates were established in 2008 as a charitable initiative of the Aurea Foundation co-founders Peter and Melanie Munk. The Debates take place in Toronto in the evening in front of an audience of 3,000 people at Roy Thomson Hall.
+  [URL: https://munkdebates.com/]
+
+[2022-08-13T13:25:22] Cdogg [replying to msg 1008017679782789200]:
+  Wow, the users criminalized?
+
+[2022-08-14T10:10:11] LukaBloomRox:
+  As previously stated (referring to the posting in #💬︱general-chat  talking about Kleros, PoH and Tornado), I think Suterusu has the potential to provide tools to help us securely differentiate between an authorized public (avatar) digital ID taken on by anybody who votes, who is duly authorized to do so, and still allowing a private digital ID linked intrinsically to the public ID but not allowing the user's privacy to be compromised.  In other words, I want to know the voting record and avatar of anybody who is allowed to vote on an issue, including their voting history and pertinent public details, including reputation scores (subjective) and appropriately tagged expertise scores (objective, what things do they have expertise on), but there should be no way any member of the public not authorized to find their way to access private details from the private digital ID, including bank accounts, investments and where their kids go to school.      https://www.youtube.com/watch?v=GZLZ_t5CuU4    https://eprint.iacr.org/2021/540.pdf
+
+  [EMBED: Efficient Range Proofs with Transparent Setup from Bounded Integer ...] Paper by Michael Reichle, Michael Klooß, Geoffroy Couteau, Huang Lin presented at Eurocrypt 2021
+See https://iacr.org/cryptodb/data/paper.php?pubkey=30859.
+
+The conference program is at https://eurocrypt.iacr.org/2021/program.php
+  [URL: https://www.youtube.com/watch?v=GZLZ_t5CuU4]
+
+[2022-08-14T10:24:54] Cdogg [replying to msg 1008376998499991683]:
+  That sounds awesome! We gotta get some more software native Canadians in here to bounce this stuff off^
+
+[2022-08-14T10:26:34] LukaBloomRox [replying to msg 1008380704821882951]:
+  True, I feel like a caveman poking at a computer with a stick (last year I was hitting it with a club).  We need more artists who have the kind of depth we need.  Continuing to send invitations to connect to key players who I think could help us.
+
+[2022-08-14T10:50:47] Gramma'J:
+  @mdear would you have a moment to give me your quick impression of the following post copied from Surge's Discord announcement https://discord.gg/TAkEubee
+   based on my comments and recent reply in CanaDAO's governance channel:
+  Happy Tuesday Surgers heart 
+  
+  mega We have a couple of fun announcements!
+  
+  1. Season 2: NEW perk alert! Excited to share that @zerion_io will provide Surge holders a new perk this season.fire
+  
+  Zerion is the wallet for Web3, where you can manage your crypto portfolio in one place - including DeFi, NFTs, swaps, bridges, etc. 
+  
+  All Surge holders will get fee-free trading on L2 networks using the Zerion wallet.partying_face
+  
+  To get this perk, you should also hold the Zerion DNA NFT, which you can for free once you install your Zerion wallet!
+  
+  Zerion DNA NFT evolves with your activity and serves as proof of your on-chain reputation. rocket Pretty neat, we love seeing NFTs implemented in this way! 
+  
+  Learn more about Zerion and Zerion DNA herepoint_down_tone3
+  
+  https://zerion.io/dna/
+  
+  Claim the perk herepoint_down_tone3 and let us know if you have any questions at all!
+  
+  https://www.premint.xyz/zerion-surge/
+  
+  2. Join us tomorrow for an AMA Twitter Space with Hashport! dancer
+  
+  Learn more about their story and get the chance to ask questions! point_down_tone3
+  
+  10am EST - Aug 10th calendar_spiral
+  https://twitter.com/i/spaces/1BdxYwErkpZGX
+
+  [EMBED: Zerion Dynamic NFT Avatar] We're excited to announce Zerion DNA, a first-of-its-kind living NFT that evolves as you explore Web3. Every wallet action will change your DNA. Zerion DNA goes beyond transaction hashes and Etherscan links to show off who you are on-chain.
+  [URL: https://zerion.io/dna/]
+
+[2022-08-14T14:53:22] Gramma'J:
+  https://www.jccf.ca/the-growing-threat-of-digital-id-technologies-in-canada/
+
+  [EMBED: Workshop: The growing threat of Digital ID technologies in Canada |...] Did you know that Canadian governments increasingly use Digital ID technologies to monitor and track your physical and financial behaviors? In certain cases, governments use what they know about you to unconstitutionally limit your Charter-protected rights and freedoms. New technologies emerge in Canada every day, and Canadians must be informed ...
+  [URL: https://www.jccf.ca/the-growing-threat-of-digital-id-technologies-in-canada/]
+
+[2022-08-14T16:08:37] Gramma'J:
+  https://reclaimthenet.org/former-health-worker-sues-digital-id-company-over-privacy-concerns/
+
+  [EMBED: Former health worker sues digital ID company over privacy concerns] The pushback against digital ID.
+  [URL: https://reclaimthenet.org/former-health-worker-sues-digital-id-company-over-privacy-concerns/]
+
+[2022-08-15T23:34:22] LukaBloomRox [replying to msg 1008376998499991683]:
+  Transcript from an interview from the Suterusu protocol founder : https://www.bsc.news/post/suterusu-ama-transcript-2
+
+[2022-08-15T23:58:55] LukaBloomRox [replying to msg 1008941767934087239]:
+  Additional Suterusu reading : https://medium.com/suterusu
+
+  [EMBED: Suterusu – Medium] Bring the truly layer-2 anonymous transaction solution in Defi, to crypto, and the world.
+  [URL: https://medium.com/suterusu]
+
+[2022-08-19T02:57:52] LukaBloomRox:
+  I'm not sure if this digital ID system has been brought up before, pasting here to ensure it's not lost :  https://www.global.id
+
+  [EMBED: Home Page] Your ID, just better in every way 
+Take back control of your data. 
+The future of digital identity.  
+Your ID, just better in every way Get a Demo Why
+  [URL: https://www.global.id/]
+
+[2022-08-19T19:54:30] LukaBloomRox:
+  Note for us to follow up on : check out Voatz FAQ and see how somebody implemented mobile voting using the innate security infrastructure of modern mobile phones.  Compare / contrast against our system.  https://voatz.com/faq/  This organization uses a private Hyperledger blockchain (not the same as the public blockchain) and currently works with many US election authorities at all levels of government.
+
+[2022-08-20T15:41:51] Gramma'J:
+  https://youtu.be/vs8WQh2k-Ow
+
+  [EMBED: The ULTIMATE Second Brain Setup in Notion] 🧠 Get Ultimate Brain for Notion: https://thomasjfrank.com/brain - Use UBLAUNCH at checkout to get 50% off!
+
+In this video, I'll show you my complete Notion system for life organization and productivity. This handles note, web clips & highlights, tasks, projects, goals, and much more.
+
+🐦CONNECT WITH ME:
+Twitter ➔ https://twitter.com/tomfrankly (I...
+  [URL: https://www.youtube.com/watch?v=vs8WQh2k-Ow]
+
+[2022-08-22T00:20:11] LukaBloomRox:
+  Unstoppable domains introduces badges : https://www.crowdfundinsider.com/2022/06/191913-unstoppable-domains-introduces-profile-badges-verified-by-on-chain-activity/
+
+  [EMBED: Unstoppable Domains Introduces Profile Badges, "Verified" By On-Cha...] Unstoppable Domains, the Web3 digital identity platform and NFT domain name provider, launches Profile Badges "verified by on-chain activity."
+  [URL: https://www.crowdfundinsider.com/2022/06/191913-unstoppable-domains-introduces-profile-badges-verified-by-on-chain-activity/]
+
+[2022-08-22T00:22:43] LukaBloomRox:
+  https://blog.dock.io/web3-identity/    Another web3 id solution I came across
+
+  [EMBED: Own and Control Your Web3 Identity: Dock Launches Web3 ID] Dock launches Web3 ID, a blockchain-based authentication and authorization system that puts user privacy first.
+  [URL: https://blog.dock.io/web3-identity/]
+
+[2022-08-22T00:24:02] LukaBloomRox:
+  Proof of Digital Reputation Protocol - we need something like this for our public identities (avatars) https://www.aid.technology/?ref=cryptocurrencyjobs.co    This may be similar to LinkedIn recommendations from other skilled peers
+
+  [EMBED: Digital Reputation for Web3] Decentralised Digital ID Infrastructure to Facilitate Onchain Reputation via Proof of Reputation Protocol (PoR)
+  [URL: https://www.aid.technology/?ref=cryptocurrencyjobs.co]
+
+[2022-08-22T00:24:38] LukaBloomRox:
+  web3 digital id with "humanity verification" https://egg.fi/blog/defi/web3-digital-id-introducing-humanity-check/
+
+  [EMBED: Web3 Digital ID: Introducing Humanity Check – 100% Opt-In - EGG.FI ...] In Web3, digital ID isn't just about technology. Ironically, it's an opportunity to be more human. Learn more about the features of digitak identity
+  [URL: https://egg.fi/blog/defi/web3-digital-id-introducing-humanity-check/]
+
+[2022-08-26T12:38:17] Cdogg:
+  https://digital.gov.bc.ca/digital-trust/projects-and-initiatives/credentials-for-people/
+
+  [EMBED: Verifiable Credentials for People] 
+  [URL: https://digital.gov.bc.ca/digital-trust/projects-and-initiatives/credentials-for-people/]
+
+[2022-08-26T12:38:35] Cdogg:
+  https://sobol.io/
+
+  [EMBED: Sobol - Your DAO Operations Hub] New paradigms of work require new ways to visualize and run organizations.
+  [URL: https://sobol.io/]
+
+[2022-08-26T12:39:03] Cdogg:
+  https://messari.io/tool/82fa25bb-00c4-41e9-ac42-822d06e5a495
+
+  [EMBED: Colony - Messari] Colony enables DAO to manage operations such as payment, reputation management, access managerment through their platform.
+  [URL: https://messari.io/tool/82fa25bb-00c4-41e9-ac42-822d06e5a495]
+
+[2022-08-26T12:39:06] Cdogg:
+  colonyDAO
+
+[2022-08-26T12:39:51] Cdogg:
+  https://www.spruceid.dev/
+
+  [EMBED: SpruceID] The Toolkit for Decentralized Identity
+  [URL: https://www.spruceid.dev/]
+
+[2022-08-26T12:40:00] Cdogg:
+  @LukaBloomRox ^ links from today
+
+[2022-08-26T13:03:04] Gramma'J [replying to msg 1012762923531239535]:
+  British Columbia has been at the forefront with Self-Sovereign Identity and supporting infrastructure. In the Manning Published book, Self-Sovereign Identity written by Alex Preukschat and Drummond Reed plus 54 other leading identity experts , contains a chapter titled - Canada: Enabling self-sovereign identity, Chapter 23
+
+[2022-08-26T15:13:56] Gramma'J:
+  I've joined a Discord group that focuses on SSI on the Aries Blockchain:
+  https://discord.com/channels/945280657091874826/945324473891061800/946748569422032917
+
+[2022-08-26T19:28:05] Gramma'J:
+  Terminology used in Web3:
+  https://unstoppabledomains.com/blog/the-web3-glossary
+
+  [EMBED: The Web3 Glossary] The ultimate resource for all of Web3's slang, acronyms, and terminology.
+  [URL: https://unstoppabledomains.com/blog/the-web3-glossary]
+
+[2022-08-27T11:12:57] Gramma'J:
+  Meetings calendar for Hyperledger, Indy, Identity
+  https://wiki.hyperledger.org/plugins/servlet/mobile?contentId=2392132#dashboard/popular
+
+[2022-08-28T23:44:34] LukaBloomRox [replying to msg 1012769160884932688]:
+  This is the organization that's powering the BC self-sovereign identity provider : https://sovrin.org/
+
+  [EMBED: Home - Sovrin] 
+  [URL: https://sovrin.org/]
+
+[2022-08-29T16:35:03] Gramma'J:
+  Ethereum's merge, opinion 
+  https://www.printfriendly.com/p/g/GwySDA
+
+  [EMBED: Ethereum’s Great Leap Forward] 
+  [URL: https://www.printfriendly.com/p/g/GwySDA]
+
+[2022-08-29T16:37:13] Gramma'J [replying to msg 1013655375729414164]:
+  I was on the CRA sign in page today and noticed that Albertans and British Columbia have the option of signing in with their Digital ID.
+
+[2022-08-29T17:01:09] Gramma'J:
+  https://www.adn.com/politics/2022/08/17/ranked-choice-voting-in-first-test-in-alaska-is-already-under-attack/
+
+  [EMBED: Ranked choice voting, in first test in Alaska, is already under attack] In interviews after election day, voters and politicians gave mixed reviews to ranked voting. Experts predict a battle in the Legislature next year over a proposed repeal of the system.
+  [URL: https://www.adn.com/politics/2022/08/17/ranked-choice-voting-in-first-test-in-alaska-is-already-under-attack/]
+
+[2022-08-30T15:03:24] Gramma'J:
+  hey come check out Discord with me, Animo is a group that works on SSI on the Aries Blockchain.  https://discord.gg/6Fmm4TS3
+
+[2022-09-01T11:55:36] LukaBloomRox:
+  A few other orgs along the same lines as democracy.earth Proof of Humanity : https://www.idena.io/    https://www.brightid.org/
+
+  [EMBED: IDENA: Proof-of-Person blockchain] Join the mining of the first human-centric cryptocurrency
+  [URL: https://www.idena.io/]
+  [EMBED: BrightID] BrightID is a social identity network. It allows people to prove to applications that they’re only using one account.
+  [URL: https://www.brightid.org/]
+
+[2022-09-02T10:42:05] Cdogg:
+  https://ethelo.net/admin/login
+
+[2022-09-02T11:22:17] Gramma'J [replying to msg 1015270397257728100]:
+  Only option on ethelo was the login page, no sign-up option so I wasn't able to get past the initial page. 😦
+  Do you think we have to sign up with OWIN to gain access to the dot net site? The following link provides the details:
+  
+  https://medium.com/@uppilivasanthi/web-api-token-based-authentication-using-microsoft-owin-77ab0645f156
+
+  [EMBED: Web API Token Based Authentication using Microsoft OWIN] What is Token based Authentication?
+  [URL: https://medium.com/@uppilivasanthi/web-api-token-based-authentication-using-microsoft-owin-77ab0645f156]
+
+[2022-09-02T11:30:06] Gramma'J [replying to msg 1014926509619806268]:
+  I found a few discord servers asking for a person's brightID to be verified which stopped me from engaging as I haven't decided what digital ID i prefer. I don't like the idea of having more than one. 
+  Although I felt the same about wallets, which I've learned more than one is needed. But I was reassured that valuables are kept in a hard wallet. 
+  I'm committed to working on the digital ID spreadsheet this week!
+
+[2022-09-02T15:01:30] Gramma'J:
+  Beechat is a company that produces hardware that attaches to an android smartphone. Access through their downloaded App, your able to talk to others without internet or cell connection.  https://beechat.network/
+
+  [EMBED: Home] 
+  [URL: https://beechat.network/]
+
+[2022-09-03T19:17:00] Gramma'J:
+  https://worldcoin.org/the-worldcoin-protocol
+
+  [EMBED: Privacy-Preserving Proof-of-Personhood Protocol] We are building what we call a Privacy-Preserving Proof-of-Personhood Protocol (PPPoPP). We originally set out with the goal of airdropping a token to a billion people. Along the way, we found that we had to develop a lot of foundational infrastructure not only on the hardware side (which became the Orb), but also on the crypto/protocol side.
+  [URL: https://worldcoin.org/the-worldcoin-protocol]
+
+[2022-09-06T16:13:51] Gramma'J:
+  https://tnc.news/2022/09/05/ucp-ballot/
+
+  [EMBED: How the UCP ranked ballot works] United Conservative Party members voting for Alberta’s next Premier will begin receiving their mail-in ballots soon and they’ll have the chance to rank all seven candidates on the preferred ballot.
+  [URL: https://tnc.news/2022/09/05/ucp-ballot/]
+
+[2022-09-07T02:30:00] Gramma'J:
+  https://reclaimthenet.org/italian-town-introduces-social-credit-style-scheme/
+
+  [EMBED: Italian town introduces social credit style scheme] Social conditioning.
+  [URL: https://reclaimthenet.org/italian-town-introduces-social-credit-style-scheme/]
+
+[2022-09-08T05:50:45] LukaBloomRox [replying to msg 1016958499676233778]:
+  Scary
+
+[2022-09-09T14:20:10] Gramma'J:
+  https://youtu.be/L1HCG3BGK8I
+  take care of you in this traumatic time
+
+  [EMBED: Vagus Nerve Exercises To Rewire Your Brain From Anxiety] In this video I show you three vagus nerve exercises to rewire your brain from anxiety. I also share what anxiety actually is (and the surprising reason why it’s good for you) as well as what to do when anxiety hits.
+
+Note: this content is for informational purposes only and is not intended as medical advice, or as a substitute for the medical a...
+  [URL: https://www.youtube.com/watch?v=L1HCG3BGK8I]
+
+[2022-09-09T22:33:10] Gramma'J:
+  Portable Apps is a great tool keeping your computer uncluttered and carry with you, option to save data to the cloud, your computer or ex-drive. A new app available, RetroShare, an encryped connection.  https://portableapps.com/apps/internet/retroshare-portable
+
+  [EMBED: RetroShare Portable (secure communications suite) | PortableApps.com] 
+  [URL: https://portableapps.com/apps/internet/retroshare-portable]
+
+[2022-09-14T21:38:01] Gramma'J:
+  Wow. Powerful. I needed to hear. Answers to my dilemmas, confusion and exhaustion. Personal code of ethics, live it, embrace  uncertainty. Opened my mind to think and write my own guide.
+  
+  https://thehighwire.com/videos/inside-the-mind-of-the-masses/
+
+  [EMBED: INSIDE THE MIND OF THE MASSES] Clinical Psychologist and Professor, Mattias Desmet, joins Del in studio to discuss his new book, The Psychology of Totalitarianism, and how we can help break out of the current global ‘mass formation’. #MattiasDesmet #MassFormationPsychosis #ThePsychologyofTotalitarianism POSTED: September 9, 2022
+  [URL: https://thehighwire.com/videos/inside-the-mind-of-the-masses/]
+
+[2022-09-17T19:45:04] Colin K:
+  Excellent podcast with Eric Kryski, Bidali CEO and long-time Canadian crypto entrepreneur. Eric has a deep understand of crypto regulations in Canada, and he knows what it takes to build a successful company. Amazing discussion in this podcast from someone who truly understands the space as he's been in it since 2015.  https://www.youtube.com/watch?v=VutNkiHVeSU
+
+  [EMBED: Eric Kryski: The State of Web3 & Crypto in Canada | GCW3 Ep. 3] Eric Kryski is the CEO of Bidali. Bidali is a Canadian web3 company that helps save you money and helps businesses increase sales, reduce fees, and eliminate fraud with next generation payments and gift cards.
+
+Eric has been in the industry since 2015 and has plenty to talk about as an early adopter of cryptocurrency and a long-standing entrepre...
+  [URL: https://www.youtube.com/watch?v=VutNkiHVeSU]
+
+[2022-09-17T22:23:07] Gramma'J [replying to msg 1020842861392048209]:
+  I really enjoy your informative videos. Eric gave a calm and rational perspective when working with government heads which I feel would be a good outlook to adopt.
+
+[2022-09-18T18:56:50] Gramma'J:
+  https://corbettreport.substack.com/p/the-controlled-demolition-of-the
+
+  [EMBED: The Controlled Demolition of the Economy] by James Corbett corbettreport.com June 19, 2022 In case you haven't noticed, the wheels are falling off the global economy right now. We've all started to feel the pinch of supply chain disruptions and rising energy costs and economic uncertainty and inflation—not to mention
+  [URL: https://corbettreport.substack.com/p/the-controlled-demolition-of-the]
+
+[2022-09-20T18:20:34] Gramma'J:
+  https://apnews.com/article/cryptocurrency-biden-technology-united-states-ae9cf8df1d16deeb2fab48edb2e49f0e
+
+  [EMBED: Treasury recommends exploring creation of a digital dollar] WASHINGTON (AP) — The Biden administration is moving one step closer to developing a central bank digital currency , known as the digital dollar, saying it would help reinforce the U.S.
+  [URL: https://apnews.com/article/cryptocurrency-biden-technology-united-states-ae9cf8df1d16deeb2fab48edb2e49f0e]
+
+[2022-09-30T12:17:32] LukaBloomRox:
+  Unsure if there may be some requirements we could suss out from the gaming polling/voting industry : https://dashboard.twitch.tv/extensions/categories/51aa177b-797d-42bb-a8bc-b547551a650a
+
+  [EMBED: Polling and Voting] Get feedback from your audience.
+  [URL: https://dashboard.twitch.tv/extensions/categories/51aa177b-797d-42bb-a8bc-b547551a650a]
+
+[2022-10-05T12:17:13] Gramma'J:
+  https://vocdoni.app/
+  A Voting App, DAO
+  Obtained from Twitter feed, retweeted by CanaDAO
+
+  [EMBED: Easy and secure solution for all your governance needs] Vocdoni is a secure, private & universally verifiable voting system for any organization.
+  [URL: https://vocdoni.app/]
+
+[2022-10-05T12:19:18] Gramma'J:
+  Vocdani DAO is powered by Aragon
+  https://aragon.org/
+  As service where you can build a DAO
+
+  [EMBED: Govern better, together. Build your DAO now.] Build your Decentralized Autonomous Organization on open-source infrastructure with governance plugins.
+  [URL: https://aragon.org/]
+
+[2022-10-05T20:39:22] Gramma'J:
+  > At StableNode, we are working on a DAO maturity model that aims to provide the first common framework for assessing DeFi governance standards. If you have contributed to multiple DAOs & want to further help advance the space, we would be happy to receive feedback from you on our early models in this survey: https://forms.gle/C8XoB72qa6LCZL2PA
+  > 
+  > *DAOs have quickly become one of the most popular forms of decentralized organizations, and it is not hard to see why. DAOs offer a number of advantages over traditional companies, including increased transparency, improved security, and enhanced flexibility. However, DAOs also come with their own unique set of challenges, one of which is the lack of standardization in DAO governance. This lack of standardization makes it difficult to compare DAOs on a level playing field, leading to confusion and disagreement within DAOs themselves. In order to address this issue, we have been working on a DAO maturity model that aims to provide a common framework for assessing DAO governance standards. This model consists of several key dimensions we're still ironing out. We believe this model can help DAOs better understand their strengths and weaknesses and identify areas in which they need to improve.*
+  Copied from Tr3butor
+  https://discord.com/channels/904364135670775808/1002610879868702861/1025029928615428096
+
+  [EMBED: DeFi DAO Maturity Categorization Survey] The goal of this survey is to determine whether a particular implementation of the considerations/categories below is important for determining the maturity of a DAO. 
+For the sake of this survey, maturity is defined as: 
+Stages and processes associated as capabilities needed for achieving an organization's objectives.
+Some examples of mature DA...
+  [URL: https://forms.gle/C8XoB72qa6LCZL2PA]
+
+[2022-10-10T19:12:21] Gramma'J:
+  https://youtu.be/gKiFIzWivN0
+
+  [EMBED: Patrick Dunlop: Decentralized Privacy & Security is a Human Right |...] Patrick Dunlop is the co-founder and CEO of Jackal Protocol and Jackal Labs. Jackal Protocol is a decentralized protocol that operates under the Cosmos ecosystem. It has been coined, the "Decentralized Dropbox - Where you can store all of your personal data and storage. 
+
+In this podcast, we dive deep into Jackal Protocol's mission to deliver th...
+  [URL: https://www.youtube.com/watch?v=gKiFIzWivN0]
+
+[2022-10-10T19:14:14] Gramma'J [replying to msg 1029169549347655690]:
+  👆 similar to Dropbox storage solution but decentralized! Kickoff date October 28
+
+[2022-10-11T16:31:54] LukaBloomRox [replying to msg 1029170023572451368]:
+  How does Jackal compare to Sia SkyNet (short term decentralized storage) and Arweave (decentralized 200 year archival storage) ?
+
+[2022-10-12T13:13:49] Gramma'J [replying to msg 1029491556153049098]:
+  They answered that question saying that the difference is one is archival, meaning it is not accessible or retrievable instantly whereas Jackal is.
+
+[2022-10-12T14:02:35] LukaBloomRox:
+  Does anybody know about this organization?  They did some research around why London, Ontario opted out of ranked-choice voting in 2020.  https://www.unlockdemocracy.ca/    https://www.cbc.ca/news/canada/london/ontario-moves-to-axe-ranked-ballots-from-municipal-elections-1.5770209#:~:text=Ontario%20moves%20to%20axe%20ranked%20ballots,2018%20municipal%20council%20election.%20Social%20Sharing.&text=Ontario%20moves%20to%20axe,council%20election.%20Social%20Sharing.&text=to%20axe%20ranked%20ballots,2018%20municipal%20council%20election.       Cambridge and Kingston have also shown interest in ranked choice balloting : https://www.cbc.ca/news/canada/london/london-ontario-ranked-ballot-study-1.5418114
+
+  [EMBED: Unlock Democracy Canada] A national campaign for democratic renewal and proportional government in Canada.
+  [URL: https://www.unlockdemocracy.ca/]
+
+[2022-10-13T17:25:51] Gramma'J:
+  Sovryn’s global financial operating system for providing individual self-sovereignty and financial autonomy to people around the world.      https://www.analyticsinsight.net/sovryn-raises-5-4m-a-step-closer-to-building-a-global-financial-ecosystem/
+
+[2022-10-13T17:41:42] Gramma'J [replying to msg 1029816370164138004]:
+  London adopted the ranked ballot system during the 2018 civic election, but other municipalities including Cambridge and Kingston had signaled they would join London in holding a ranked ballot vote in 2022
+  In October 2020, a new bill released by the Conservative government on Tuesday focuses on liability protection for workers and businesses against COVID-19 exposure-related lawsuits. It includes changes to the Municipal Elections Act, 1996, which would remove the ranked ballot options for municipal council elections, if passed.
+  The proposed change is disappointing for electoral reform advocates. 
+  
+  "There was a lot of pride in London to be the first to ditch the first-past-the post and for the city to be innovative and try something new. For the provincial government to take that away from a democratic elected council is really inappropriate." said Dave Meslin, creative director of Unlock Democracy Canada, an electoral reform advocacy group. 
+  
+  "This overturns London city council's democratic choice to use ranked ballots, it overturns the democratic result of referendums in Kingston and Cambridge, and it robs all 444 municipalities of Ontario of being able to experiment locally and try a new system." 
+  
+  I assume Ford got the bill passed so that London can not continue using ranked-choice voting.  London had been visited by Toronto City councillors to put pressure on them not to do it in the first place. 
+  
+  I did not find anything controversial about the group Unlock Democracy Canada
+
+[2022-10-13T17:49:34] Cdogg:
+  https://blog.holochain.org/daos-why-sovereign-accountable-commons-might-be-better/
+
+  [EMBED: DAOs: Why Sovereign Accountable Commons Might Be Better] Mutual accountability between the individual and the community attempts to balance the following contradictions:
+  [URL: https://blog.holochain.org/daos-why-sovereign-accountable-commons-might-be-better/]
+
+[2022-10-13T18:06:58] Gramma'J [replying to msg 1030235880440479754]:
+  This blows my mind but accountability is something I can get behind. I like it.
+
+[2022-10-13T18:12:09] Cdogg 📌:
+  It seems there are many organizations, (many that are Canadian surprisingly too) that are working on adjacent pieces of this puzzle we are trying to build. It won't be feasible to be an expert in everything or to build this entire ecosystem ourselves. Hoping that over the next couple of weeks we can narrow down exactly where we can fit into all of this. What can our group specifically be the best at? Once we start excelling in our own niche, it will be easy to connect with these other orgs and leverage their smart minds and resources, and visa-versa
+
+[2022-10-13T18:13:41] Cdogg 📌:
+  I'm thinking simply finding a super secure censorship resistant and sustainable DID solution with polling is an attainable contribution we can deliver, at least to start!
+
+[2022-10-13T18:14:44] Gramma'J [replying to msg 1030241562728333343]:
+  That would be amazing and super exciting
+
+[2022-10-13T18:15:06] Cdogg:
+  Lets do it 🙂
+
+[2022-10-13T18:15:40] Gramma'J [replying to msg 1030242304306458675]:
+  We're on our way!
+
+[2022-10-14T05:54:03] LukaBloomRox [replying to msg 1030235880440479754]:
+  Very interesting.  Following.
+
+[2022-10-17T22:11:28] LukaBloomRox:
+  This reference from Blaine Cellers at Calgary Co Parenting Center :  https://represent.me
+
+  [EMBED: Represent: Everyday Democracy] Represent: Everyday democracy
+  [URL: https://represent.me/]
+
+[2022-10-18T00:28:17] Blain Cellars:
+  Hi everyone.  From the info that's still on the represent.me website it will be difficult to get a sense of what the program is like.  Back in December 2019 they had a link to something that you could sign into and do things in.  That got taken down a few months later.  Earlier this year, I was able to connect with the creator, Ed Dowding.  He ran out of time and money, trying to make this thing fly, but still wants it to.  He provided me with a link to the demo:  https://demo.represent.me/access/signin/  I discovered just now that you can actually still register as a new user and sign in.  New users are limited in what they are permitted to do.  I did enough stuff back in 2019 to be able to do more things.  If people are interested in doing a Zoom meeting, I could screen share and explore those things with people.
+
+  [EMBED: {{viewTitle}}] {{viewDescription}}
+  [URL: https://demo.represent.me/access/signin/]
+
+[2022-10-27T18:44:02] Blain Cellars:
+  Has anyone heard of 300k.ca or mycva.ca?  300k seems to have been the precursor to mycva.ca, Canadian Voters Association.  They are going to need a platform for members to engage with one another on.
+
+[2022-11-04T22:35:41] Gramma'J:
+  https://www.jccf.ca/new-zoom-workshop-on-contemporary-threats-to-freedom-of-expression-in-canada/
+
+  [EMBED: New Zoom workshop on “Contemporary Threats to Freedom of Expression...] English Event: December 6, 2022, at 6:00 p.m. ET (French Event: December 1, 2022, at 12 :00 p.m. ET – Click Here for French Event information) Censorship in the 21st century is shaping up to be technical and deceptively benevolent. After a couple of decades of trial and error, Western governments and corporations have finally found ways to contr...
+  [URL: https://www.jccf.ca/new-zoom-workshop-on-contemporary-threats-to-freedom-of-expression-in-canada/]
+
+[2022-11-05T15:57:44] Gramma'J:
+  I've been following the Qortal Blockchain development for over a year now and plan on maintaining a dedicated node for minting maybe sooner than later since running one on an android is possible. In our group interest, they have developed the tech on their chain to be able to detect if a machine is running more than one node and the following link describes the how, what and why pertaining to their voting system. That's my gist anyway. 
+  The name to look for is MemPoW in the community newsletter published in Medium:
+  https://medium.com/@chzurvita/qortal-newsletter-update-october-2022-edition-34e85bf786e9
+
+  [EMBED: Qortal Newsletter Update -October 2022 edition] Greetings Qortians! As development continues to knock out new additions like the madmen of raw talent they are, Qortal introduces a…
+  [URL: https://medium.com/@chzurvita/qortal-newsletter-update-october-2022-edition-34e85bf786e9]
+
+[2022-11-06T09:21:31] Gramma'J:
+  Everyone who supports PR is welcome to join this event. You do not need to be a Green Party member or supporter.
+  
+  By registering for this webinar, you are giving Fair Vote Canada permission to send you campaign updates. You can unsubscribe at any time.  
+  https://us02web.zoom.us/webinar/register/WN_X2ZE0MHZRC6W24BWvGnfGQ?s=33
+
+  [EMBED: Welcome! You are invited to join a webinar: Democracy Roundtable wi...] On November 19, the Green Party will elect a new leader. Six candidates are competing to lead the party, with two pairs running on a co-leadership model.
+
+While electoral reform has always been in Green election platforms and of critical importance to many party members, we all know how much the leadership of a party matters!
+
+Each candidate wil...
+  [URL: https://us02web.zoom.us/webinar/register/WN_X2ZE0MHZRC6W24BWvGnfGQ?s=33]
+
+[2022-11-08T14:09:01] Gramma'J:
+  https://www.reddit.com/r/Bitcoin/comments/yplbri/lncapital_bolt_12_is_a_sleeping_giant_but_99_of/?utm_source=share&utm_medium=android_app&utm_name=androidcss&utm_term=13&utm_content=share_button
+
+  [EMBED: r/Bitcoin - LN.capital: "BOLT 12 is a sleeping giant. But 99% of Bi...] 120 votes and 17 comments so far on Reddit
+  [URL: https://www.reddit.com/r/Bitcoin/comments/yplbri/lncapital_bolt_12_is_a_sleeping_giant_but_99_of/?utm_source=share&utm_medium=android_app&utm_name=androidcss&utm_term=13&utm_content=share_button]
+
+[2022-11-10T09:59:50] Gramma'J:
+  the ruling implies that companies create an unregistered security when they pre-mine cryptocurrency tokens (mine or create a certain quantity of cryptocurrency tokens before launching them to the public).  https://reclaimthenet.org/lbry-loses-sec-case/
+
+  [EMBED: Destructive ruling against LBRY "sets an extraordinarily dangerous ...] LBRY's CEO warned that this standard could result in "almost every cryptocurrency" being classed as a security.
+  [URL: https://reclaimthenet.org/lbry-loses-sec-case/]
+
+[2022-11-10T16:14:24] adamgolding.ca:
+  Can CanaDAO send a representative to this: https://adamgolding.substack.com/p/open-invitation-exposure-death-town-hall ?
+
+[2022-11-16T21:24:41] Gramma'J:
+  "The tech ecosystem owes much of its unmitigated power to unparalleled market control, stifled public discourse, shrinking public institutions, and atomized dissent.
+  To counter this, the network’s strategy is one of collective action and collaboration, designed to provide communities with tools and techniques for resisting corporate tech and imagining pro-public futures." 
+  https://www.mctd.ac.uk/tech-impact-network/
+
+  [EMBED: Tech Impact Network] The Minderoo Centre for Technology and Democracy is a proud member of the Tech Impact Network.
+  [URL: https://www.mctd.ac.uk/tech-impact-network/]
+
+[2022-11-18T13:35:30] Gramma'J:
+  VPS stands for Virtual Private Server. It is a hosting solution between shared servers and dedicated servers that provide the same user experience as dedicated servers at the same price as shared servers. Anonymous VPS is hosting that you can buy Anonymously with cryptocurrencies and perfect money and hide your identity as a buyer.  https://cloudzy.com/anonymous-vps/
+
+  [EMBED: Anonymous vps hosting] Anonymous Hosting, Anonymous Payment Anonymous VPS Hosting Windows VPS Linux VPS Free Setup - No Contract. Minimum Requirements  $ 7 .95 /month 2CPU
+  [URL: https://cloudzy.com/anonymous-vps/]
+
+[2022-11-18T13:36:21] LukaBloomRox [replying to msg 1043233003805081661]:
+  Interesting
+
+[2022-11-18T17:34:16] Gramma'J [replying to msg 1043233215978156042]:
+  Affordable too?
+
+[2022-11-18T20:31:50] Gramma'J:
+  https://docs.alchemy.com/docs/welcome-to-the-road-to-web3
+
+  [EMBED: Welcome to the Road to Web3] Learn about Alchemy's Road to Web3 series, a 10-week, self-paced web3 developer program to help new blockchain devs go from beginner to advanced.
+  [URL: https://docs.alchemy.com/docs/welcome-to-the-road-to-web3]
+
+[2022-11-19T12:25:16] Gramma'J:
+  Signed up for a Swisscows email, encrypted, the free version. I plan on downloading to my computer via Thunderbird which also services the PGP service. Here's the link if you'd like to check it out:
+  https://swisscows.email/en/help
+
+[2022-11-20T00:41:58] LukaBloomRox [replying to msg 1043577715212689539]:
+  I also recommend ProtonMail (Switzerland), community advocates often use it via TOR (Deep Web) and NordVPN (Geographical obfuscation) for heightened privacy.
+
+[2022-12-02T19:48:56] Gramma'J:
+  Gasless social (?)
+  https://lenstube.xyz/watch/0x28a2-0x029b
+
+  [EMBED: Introduction to Lens for Developers ~ Lenstube] In this video, you'll learn what Lens Protocol is, how it works, and how to get started building...
+  [URL: https://lenstube.xyz/watch/0x28a2-0x029b]
+
+[2022-12-02T20:00:24] Gramma'J:
+  Multi-chain wallet compatible with Ethereum https://zerion.io//
+
+  [EMBED: Web3 Crypto Wallet With NFT & DeFi Portfolio Tracker - Zerion] Zerion Wallet is a smart wallet app for all your crypto wallets. Track your crypto portfolio with a built-in NFT wallet and DeFi tracker. Find best swaps with DEX DeFi aggregator.
+  [URL: https://zerion.io//]
+
+[2022-12-02T20:15:46] Gramma'J:
+  Canadian, commission-free, e-transfer funds, fintrac regulated.  https://shakepay.com/
+
+  [EMBED: Shakepay - Buy/Sell Bitcoin in Canada] Shakepay allows Canadians to buy/sell bitcoin and pay their friends. We're on a mission to create open access to building wealth.
+  [URL: https://shakepay.com/]
+
+[2022-12-03T04:50:09] LukaBloomRox [replying to msg 1048407164802318366]:
+  I evaluated them but ultimately went with Netcoins and Bitcoin Well.
+
+[2022-12-03T18:54:44] Gramma'J [replying to msg 1048536612398702694]:
+  What in the world were you up so early for?
+
+[2022-12-04T14:15:37] goodtech:
+  Is anyone talking with https://www.linkedin.com/in/dontapscott/ ?
+
+[2022-12-04T20:56:29] Gramma'J [replying to msg 1049041307621924934]:
+  @Cdogg @LukaBloomRox @RyanCoordinator @Ryan Makes D!scord Deprecated @Blain Cellars
+
+[2022-12-04T22:50:43] LukaBloomRox [replying to msg 1048749161266282507]:
+  lol, I fall asleep in my desk chair much too often these days, curse you Hayworth Fern !?!?  I even tried to adjust up the back tension to make it a little more uncomfortable ...
+
+[2022-12-04T22:56:38] LukaBloomRox [replying to msg 1049041307621924934]:
+  Not a bad idea, I've sent him an InMail on LinkedIn inviting him to check us out.
+
+[2022-12-06T21:38:00] Gramma'J:
+  https://www.fairvote.ca/05/12/2022/robarts-centre-for-canadian-studies-and-fair-vote-canada-co-present-a-webinar-with-electoral-reform-expert-dennis-pilon-to-launch-his-new-work/
+
+  [EMBED: Webinar with Dennis Pilon on electoral reform -] Robarts Centre for Canadian Studies and Fair Vote Canada present a webinar with electoral reform expert Dennis Pilon to launch his new work: Myths, damn myths and voting system change. How Canadian political scientists misrepresent democratic reform
+  [URL: https://www.fairvote.ca/05/12/2022/robarts-centre-for-canadian-studies-and-fair-vote-canada-co-present-a-webinar-with-electoral-reform-expert-dennis-pilon-to-launch-his-new-work/]
+
+[2022-12-07T11:45:14] Blain Cellars:
+  It seems to me that moving from FPTP to PR is, at best, like going from horse and buggy to a Model-T.  The Fair Vote Canada discussion group is amazingly active, but they ignore the tail wagging the dog problem, and they have been completely uninterested in my suggestions that some form of liquid democracy would be FAR superior.
+
+[2022-12-07T18:18:42] Gramma'J:
+  https://www.alchemy.com/dapps
+
+  [EMBED: Alchemy Dapp Store - Discover Web3] Explore 1000s of decentralized applications and web3 developer tools across the most popular blockchain ecosystems including Ethereum and Solana.
+  [URL: https://www.alchemy.com/dapps]
+
+[2022-12-13T09:23:27] LukaBloomRox [replying to msg 1050090624759648358]:
+  Sorry, can you explain some of your acronyms FPTP and PR?  Thanks.
+
+[2022-12-13T09:36:36] goodtech [replying to msg 1052229271709569065]:
+  First Past The Post & Proportional Representation https://www.youtube.com/watch?v=s7tWHJfhiyo
+
+  [EMBED: Minority Rule: First Past the Post Voting] Help support videos like this: https://www.patreon.com/cgpgrey
+
+**CGPGrey T-Shirts for sale!**: http://www.cgpgrey.com/t-shirt
+
+Watch the full series of Politics in the Animal Kingdom here: http://www.cgpgrey.com/politics-in-the-animal-kingdom/
+
+If you would like to help me make more videos please join the discussion on:
+
+Google+: http://plus.go...
+  [URL: https://www.youtube.com/watch?v=s7tWHJfhiyo]
+
+[2022-12-22T03:29:41] Gramma'J:
+  https://openai.com/blog/chatgpt/
+
+  [EMBED: ChatGPT: Optimizing Language Models for Dialogue] We’ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests. ChatGPT is a sibling model to InstructGPT, which is trained to follow an instruction in
+  [URL: https://openai.com/blog/chatgpt/]
+
+[2022-12-22T04:29:24] Gramma'J:
+  A site to make a wide range of interactive charts and story:    https://flourish.studio/examples/
+
+  [EMBED: Examples] Data visualization examples – see our data visualization collection that showcases Flourish, a powerful and free data visualization tool.
+  [URL: https://flourish.studio/examples/]
+
+[2022-12-23T11:42:58] deeehm [replying to msg 1012763115726852226]:
+  Colony.io (https://colony.io/) has some governance already and their project is on GitHub, I don't like that its built on ethereum but we could get some ideas or borrow code.
+
+  [EMBED: The best way to build your DAO | Colony] Colony makes it easy for people all over the world to build organizations together, online.
+  [URL: https://colony.io/]
+
+[2022-12-25T00:59:25] Gramma'J:
+  Posting this just in case someone finds it informative   https://twitter.com/PatrickAlphaC/status/1606219302855745538?t=gEMgB5EGk1urJhjzeC0HNQ&s=33
+
+  [EMBED: ] 🐸 I created the world's most unstoppable website using Decentralized Storage. 
+
+After T-Cash got banned, I wanted to answer the following:
+
+"How can I make a website as resilient as a smart contract?"
+
+Here is how we did it 👇
+  [URL: https://twitter.com/PatrickAlphaC/status/1606219302855745538?t=gEMgB5EGk1urJhjzeC0HNQ&s=33]
+
+[2022-12-25T01:25:01] Gramma'J:
+  @LukaBloomRox   I'm confused about Radix' privacy policy as it sounds similar to a centralized org, not a decentralized  ?   https://www.radixdlt.com/privacy-policy
+
+  [EMBED: Privacy Notice | Radix DLT] The Radix Privacy Policy. Radix is an open source, public, decentralised ledger. Built to provide unlimited scale.
+  [URL: https://www.radixdlt.com/privacy-policy]
+
+[2022-12-29T09:31:36] LukaBloomRox [replying to msg 1056457523613405184]:
+  Please connect with the Radix DLT Discord server https://discord.gg/radixdlt and ask this question.  I have been asking it for quite some months (check out a search "mentions: mdear#3795 ").  Maybe if more people ask there will be more impetus to answer.
+
+[2023-01-01T12:55:21] Gramma'J [replying to msg 1058029526866722887]:
+  Attached screenshot is the response I received from Radix
+
+  [ATTACHMENT: Screenshot_20230101-094554.png]
+
+[2023-01-02T18:17:54] LukaBloomRox:
+  Here's an online discussion/voting tool called Loomio : https://www.loomio.com/
+
+  [EMBED: Loomio: decide together] 
+  [URL: https://www.loomio.com/]
+
+[2023-01-02T18:52:57] LukaBloomRox:
+  Here's a test site for Adhocracy+ : https://adhocracy.plus/test/
+
+  [EMBED: adhocracy+/Testorganisation] In the test organisation, you can set up and publish a project on a trial basis. This way you can see what the adhocracy+ modules look like after publication and you can simulate being a participant yourself. (Access: username = testinitiator, password = testinitiator)You can edit the test organisation (dashboard) when you log in and click on th...
+  [URL: https://adhocracy.plus/test/]
+
+[2023-01-02T19:58:03] LukaBloomRox:
+  I'd be remiss if I didn't include a link to the excellent research organization https://interaktive-demokratie.org/.   I'll add to this post as I learn more.
+
+  [EMBED: Association for Interactive Democracy · Interaktive Demokratie e. V.] Supporting participation projects worldwide.
+The Association for Interactive Democracy is dedicated to promote the use of electronic media for democratic processes.
+  [URL: https://interaktive-demokratie.org/]
+
+[2023-01-02T20:06:29] LukaBloomRox:
+  Here's an excellent video describing LiquidFeedback in a little more detail, showing the front end of the tool : https://www.youtube.com/watch?v=y0e9_-IeRt8&list=PLGOed0zgpR_wYLqpRwZYFA9LJT5CAYkmK
+
+  [EMBED: LiquidFeedback 4.0 · Introduction (English)] LiquidFeedback is a proposition development and decision making system for the democratic self-organization of large scale groups such as political parties, civil society organizations, or as an additional channel between citizens and their administration.
+
+https://liquidfeedback.com
+https://interaktive-demokratie.org
+
+#LiquidFeedback #LiquidDem...
+  [URL: https://www.youtube.com/watch?v=y0e9_-IeRt8]
+
+[2023-01-04T00:15:49] Blain Cellars [replying to msg 1059611524970315848]:
+  Thanks for sharing this Myles.  My notes indicated that I looked into this a bit back on September 7, 2020.  I'll look into it a bit more.  My notes indicate "Monthly and annual charges.", so maybe that's why I didn't look into it any further.
+
+[2023-01-04T00:16:54] LukaBloomRox [replying to msg 1060063986642591785]:
+  Thanks, I just want to make sure we don't leave any stone unturned.
+
+[2023-01-04T00:18:41] Blain Cellars [replying to msg 1059620345709088808]:
+  I played around with this one a few years ago.  You have to have an "organization".  I used the Canadian Co-Parenting Centres.  I don't recall what my impressions were, but if the group wants to review it, I'll refresh my memory.
+
+[2023-01-05T00:33:46] Gramma'J:
+  https://twitter.com/DaoCanadian/status/1610709970714083369?t=oGTxA1WqsqlUhrpkK1Q3zQ&s=33
+
+  [EMBED: ] We had @JacobRobinsonJD on the show. He's a 🇨🇦 lawyer, & also has his own podcast - 'Law of Code', where he focuses on the legal framework being built around blockchains, crypto, NFTs, & DAOs. 
+
+https://t.co/Q9EuxZixHL
+
+🇨🇦🇨🇦
+  [URL: https://twitter.com/DaoCanadian/status/1610709970714083369?t=oGTxA1WqsqlUhrpkK1Q3zQ&s=33]
+
+[2023-01-05T11:58:51] LukaBloomRox:
+  Here's another online voting platform  - I haven't looked into it yet. https://www.agora.vote/
+
+  [EMBED: Agora] 
+  [URL: https://www.agora.vote/]
+
+[2023-01-06T18:25:23] LukaBloomRox:
+  I just tried to connect with Beth Simone Noveck, 
+  Prof and Author, Solving Public Problems. Director, The Governance Lab and The Burnes Family Center at Northeastern Univ, Chief Innovation Officer, State of New Jersey.  She directs https://en.wikipedia.org/wiki/The_GovLab , and was referenced from Anya Adler's Ph. D thesis entitled "Liquid Democracy in Deutschland".
+  
+  https://en.wikipedia.org/wiki/Beth_Simone_Noveck
+
+  [EMBED: The GovLab] The GovLab is an operations research center based at New York University’s Tandon School of Engineering. It was founded by Beth Simone Noveck and Stefaan Verhulst in 2012 with the goal of providing solutions that improve the ability of institutions to work more openly and efficiently through the usage of modern technologies including blockchains...
+  [URL: https://en.wikipedia.org/wiki/The_GovLab]
+  [EMBED: Beth Simone Noveck] Beth Simone Noveck (born 1971) is New Jersey's first chief innovation officer, at Northeastern University where she directs the Burnes Center for Social Change, the Governance Lab and its MacArthur Research Network on Opening Governance. She is also affiliated faculty with the Institute for Experiential AI. She is the author of Solving Public Pr...
+  [URL: https://en.wikipedia.org/wiki/Beth_Simone_Noveck]
+
+[2023-01-07T05:55:59] LukaBloomRox:
+  I've mentioned a few times on this server that I think it to be a good idea for the creator of an initiative to require potential voters complete one or more quizzes in order to qualify.  This could be an offchain tool that, if passed, would result in a particular cryptographically verifiable qualification badge written to a user's identity asserting what quiz and version of quiz was passed, when, and with what score.  The creator of an initiative could require prospective voters to have recently passed one or more quizzes in order to be eligible (ie. they might have to retake a quiz if they completed it more than a year ago).  
+  
+  Ideally, any quiz provider would allow a larger number of questions (which could be evergreen, meaning that questions could be added or updated over time, but versioned so it's clear what version of questions a user was certified against), but a smaller number of questions served up at random from the larger pool of questions.
+  
+  By the way, failing a quiz is not necessarily a bad thing, it impels the eager and persistent potential voter to self-educate so they can pass.  There are no negative consequences to failing other than being denied that particular vote.  
+  
+  Some possible partners could include (in no particular order) :
+   
+  https://www.flexiquiz.com/ 
+  
+  https://www.ispringsolutions.com/ispring-quizmaker#a_aid=6177fc868960a
+  
+  https://www.proprofs.com/quiz-school/
+  
+  https://www.testportal.net/?utm_source=myelearningworld&utm_medium=partner&utm_campaign=Top_21_Free_&_Cheap_Online_Quiz_Makers_&_Test_Creators_for_2022
+  
+  https://www.fyrebox.com/?ref=6No5enYeN
+  
+  https://www.quiz-maker.com/
+  
+  https://www.classmarker.com/
+  
+  https://www.easytestmaker.com/
+  
+  https://www.surveymonkey.com/
+  
+  https://www.adobe.com/products/captivate.html?clickref=1101lwtvjDW2&mv=affiliate&mv2=pz&as_camptype=&as_channel=affiliate&as_source=partnerize&as_campaign=jarapublishing
+
+  [EMBED: Free Test Generator - easily create an online quiz] FlexiQuiz is powerful online test generator that will automatically mark and grade your quizzes. Create, send and start analyzing the results now.
+  [URL: https://www.flexiquiz.com/]
+  [EMBED: Quiz Maker Software | Create Quizzes, Tests & Assessments Online] Delightfully easy online quiz maker. Create quizzes & assessments in minutes. Easy quiz software with free templates & 100K ready-to-use questions
+  [URL: https://www.proprofs.com/quiz-school/]
+  [EMBED: Testportal: Skills and knowledge assessment platform] Assess people's skills and knowledge online. Create your own test.
+  [URL: https://www.testportal.net/?utm_source=myelearningworld&utm_medium=partner&utm_campaign=Top_21_Free_&_Cheap_Online_Quiz_Makers_&_Test_Creators_for_2022]
+  [EMBED: Create a quiz - Fyrebox] Create a quiz to generate leads or teach your students. Fyrebox makes it easy to create interactive quizzes for your website. Do more with a susbscription. Send the contact information Do More with your Quizzes with a Subscription.
+  [URL: https://www.fyrebox.com/?ref=6No5enYeN]
+  [EMBED: #1 Quiz Maker: Create Quizzes and Tests Super Easily | iSpring] Make interactive quizzes and tests with 14 question types. Set time and attempt limits to prevent cheating. Publish quizzes for the web and LMS.
+  [URL: https://www.ispringsolutions.com/ispring-quizmaker]
+
+[2023-01-07T17:15:33] LukaBloomRox:
+  I have reached out to a very interesting web3-savvy software architect friendly to emergent democracy who I saw referenced in Anya Adler's "Liquid Democracy in Deutcheland (2017)" : https://joi.ito.com/  Here's a few of his papers that I found that looks interesting : https://joi.ito.com/static/emergentdemocracy.html  https://dspace.mit.edu/bitstream/handle/1721.1/116994/emergent-democracy.pdf?sequence=1&isAllowed=y
+
+  [EMBED: Joi Ito's Web] Joi Ito's conversation with the living web.
+  [URL: https://joi.ito.com/]
+
+[2023-01-07T17:30:16] joi:
+  Thanks for the invite. Very interesting initiative!
+
+[2023-01-07T19:17:56] Gramma'J [replying to msg 1061411479372439562]:
+  Welcome!
+
+[2023-01-08T18:11:40] joi:
+  Are you in touch with Joshua from Metagov? https://twitter.com/joshuaztan
+
+[2023-01-08T18:11:50] joi:
+  Seems like a fair amount of overlapping interests
+
+[2023-01-08T18:12:54] LukaBloomRox [replying to msg 1061411479372439562]:
+  Thanks so much for taking a look, @joi , much appreciated.
+
+[2023-01-08T18:14:37] joi:
+  I'm also trying to draw Lessig (as well as Yochai Benkler) into the DAO stuff. Here's a talk that Lessig gave at my conference last month: https://youtu.be/6HPk775Rm4k
+
+  [EMBED: Why "Smart contract" is a stupid name | Lawrence Lessig | NCC2022] 
+  [URL: https://www.youtube.com/watch?v=6HPk775Rm4k]
+
+[2023-01-08T18:14:56] LukaBloomRox [replying to msg 1061784326829772870]:
+  I haven't reached out to https://www.linkedin.com/in/joshuaztan/ but I look forwards to doing so now that you have made me aware of him.  Thanks for the referral.
+
+[2023-01-08T18:14:58] joi:
+  I'm trying to rally some of the old timers who working on Internet governance to take a fresh look at whats going on.
+
+[2023-01-08T18:15:25] joi:
+  Joshua came out of a project that Lessig started at Harvard around governance in games, which has a natural connection to DAOs
+
+[2023-01-08T19:44:50] LukaBloomRox:
+  Lawrence Lessig recommends this Zoom-like massively scalable deliberation platform :  https://www.deliberations.us/  https://youtu.be/6HPk775Rm4k?t=1584
+
+  [EMBED: DELIBERATIONS.US] Beginning nonpartisan, national conversations on American political issues.
+  [URL: https://www.deliberations.us/]
+  [EMBED: Why "Smart contract" is a stupid name | Lawrence Lessig | NCC2022] 
+  [URL: https://www.youtube.com/watch?v=6HPk775Rm4k&start=1584]
+
+[2023-01-11T09:27:21] LukaBloomRox:
+  This is hot hot hot!   🔥  After a very productive meeting with the lead developer at Verus, I'm currently digging in.  This may be the base infrastructure and digital identity solutions we have been looking for.  I'll bring more back to the team as I dig in further.    https://verus.io/verusid  https://valu.earth/  https://coincentral.com/komodo-platform-beginner-guide/   Simply put, the ecosystem is a fork of Komodo, which is a fork of zcash, which itself is a fork of bitcoin, except they use a 50% Proof of Work and 50% Proof of Stake consensus (a compelling and interesting combination).  The lead developer responded skillfully and well to every question posed to him.
+
+  [EMBED: VerusID] VerusID is the self-sovereign identity and namespace protocol for Verus.
+  [URL: https://verus.io/verusid]
+  [EMBED: Valu] 
+  [URL: https://valu.earth/]
+  [EMBED: What Is the Komodo Platform (KMD)? | All You Need to Know] 
+  [URL: https://coincentral.com/komodo-platform-beginner-guide/]
+
+[2023-01-12T17:36:03] Gramma'J:
+
+  [ATTACHMENT: Fkf8YB_XoAAGqI9.png]
+
+[2023-01-12T18:50:07] deeehm:
+  DogeCoin decided against proof of stake, here's the post about it:
+  https://github.com/dogecoin/dogecoin/discussions/2835
+
+  [EMBED: Why Proof of Stake is the antithesis of cryptocurrency · Discussion...] Current proposal: Hybrid ASIC/CPU mining. Start with 90% scrypt and 10% randomx/yespower and over the years slowly equalizing the percentages. More discussion: https://np.reddit.com/r/dogecoindev/c...
+  [URL: https://github.com/dogecoin/dogecoin/discussions/2835]
+
+[2023-01-15T05:43:41] Monkins:
+  https://www.youtube.com/watch?v=qN30YmG3nEg Hopefully this synopsis resonates with our community.
+
+[2023-01-16T17:35:00] Monkins:
+
+  [ATTACHMENT: IMG_0173.png]
+
+[2023-01-16T17:36:19] Monkins:
+
+  [ATTACHMENT: 11E4BEF5-0BC1-49F1-81D8-448435B73EE6.png]
+
+[2023-01-16T17:58:30] Monkins:
+  Regarding dragon chain looks like a closed source eco system, they used to have roadmaps on what they was doing but can’t figure out.  Seems all private
+
+[2023-01-16T18:39:48] Monkins:
+  No code to review so I can’t verify
+
+[2023-01-17T04:11:10] LukaBloomRox [replying to msg 1064690466332868618]:
+  I had three separate meetings set up with Dragonchain and for various reasons I had to miss them all. I’m taking this as a higher power gently encouraging us to walk on by this one and not peruse the goods.
+
+[2023-01-18T17:08:28] LukaBloomRox:
+  This organization "Validator Commons"  was just referred to me by Joshua Tan, co-founder and executive director of the Metagovernance Project, regarding a researcher, Manon, at MIT who is studying liquid democracy and how it could be improved.  Validator Commons is implementing a set of experiments/improvements.  https://validatorcommons.org/
+
+  [EMBED: Validator Commons] The Validator Commons is cryptopolitical party of aligned validators and allies. We believe that governance matters.
+  [URL: https://validatorcommons.org/]
+
+[2023-01-19T00:19:53] deeehm [replying to msg 1065392260134473849]:
+  Another great find.
+
+[2023-01-19T01:17:44] LukaBloomRox [replying to msg 1065392260134473849]:
+  Validator Commons passed the referral on to Manon Revel, MIT graduate student who is studying Liquid Democracy and ways it could be improved.  https://idss.mit.edu/staff/manon-revel/  .  I've reached out to her via LinkedIn.
+
+  [EMBED: Manon Revel - IDSS] Manon Revel earned her BNG in Mathematics from Ecole Centrale in Paris, France in 2017 and her SM in Technology and Policy from MIT in 2019. Manon studied the challenges…
+  [URL: https://idss.mit.edu/staff/manon-revel/]
+
+[2023-01-22T00:36:53] Gramma'J:
+  decentralized file system in space:  https://www.theblock.co/post/202745/filecoin-foundation-set-to-test-ipfs-based-communication-in-space
+
+  [EMBED: Filecoin Foundation set to test IPFS-based communication in space] Filecoin Foundation will deploy IPFS aboard a Lockheed Martin spacecraft this year to test decentralized storage in space.
+  [URL: https://www.theblock.co/post/202745/filecoin-foundation-set-to-test-ipfs-based-communication-in-space]
+
+[2023-01-24T12:21:36] deeehm:
+  IPFS might be something non-crypto (not tokenized) but decentralized, and that we could potentially leverage
+
+[2023-01-24T15:30:22] Monkins:
+  I guess you have to keep the community incentivised to pin the files on IPFS else they will be deleted. ```there is an assumption that people interested in sharing content will keep it pinned and available. If they stop, it's only a matter of time before it gets garbage-collected from caches and ceases to be available. Filecoin in one answer to that: it's supposed to be a way to pay other people on the network to pin your content for you (in a verifiable way, so they can't cheat), so you can publish something on IPFS and keep it pinned for some period of time without having to run a node yourself.```
+
+[2023-01-25T13:56:25] LukaBloomRox [replying to msg 1067541898702631044]:
+  https://www.arweave.org/ is another contender, $ changes hands once to store a chunk of information in perpetuity (for at least 200 years at least), and then the ecosystem is incentivized to do just that.
+
+  [EMBED: arweave] arweave is a global, permanent hard drive built on two novel technologies: the blockweave, a derivative of the blockchain, and proof of access, a custom incentivised proof of work algorithm. These innovations provide truly permanent data storage for the very first time and at a massive scale.
+  [URL: https://www.arweave.org/]
+
+[2023-01-25T13:58:10] Monkins [replying to msg 1067880641045213224]:
+  yes Ive used arweave, i prefer it to IPFS
+
+[2023-01-25T14:00:11] Monkins:
+  the data in this bio is all held on arweave, https://verus.io/verusid-lookup/mike@
+  and the link to the bio is held int he Identity `mike@` so its a unstoppable, permanent, opensource system
+
+[2023-01-25T14:03:07] Monkins:
+  this is how the bio is made up : using 20byte key values which are hashes of the name space:
+  https://github.com/hellcatz/vrsc_profile_viewer/blob/main/www/examples/example_proof_profile.json
+
+[2023-01-26T15:10:52] Gramma'J:
+  https://newsletter.securitypills.news/p/security-pills-issue-31
+
+  [EMBED: Security Pills - Issue 31 | Security Pills Newsletter] A weekly newsletter for smart and curious people interested in security, technology, and smartcontracts
+  [URL: https://newsletter.securitypills.news/p/security-pills-issue-31]
+
+[2023-01-28T04:24:16] LukaBloomRox [replying to msg 1061785107129712720]:
+  Joshua put us in contact with Manon Revel through Validator Commons and Metagov.  I gave her an invitation to join us here.  I look forward to her contributions.  https://idss.mit.edu/staff/manon-revel/
+
+  [EMBED: Manon Revel - IDSS] Manon Revel earned her BNG in Mathematics from Ecole Centrale in Paris, France in 2017 and her SM in Technology and Policy from MIT in 2019. Manon studied the challenges…
+  [URL: https://idss.mit.edu/staff/manon-revel/]
+
+[2023-01-29T00:28:11] Gramma'J:
+  Has anyone ever heard of the World Citizen Government, a non-profit located in Washington DC?     https://worldcitizengov.org/
+
+[2023-01-29T03:26:12] Gramma'J:
+  https://www.documentarymania.com/video/The+Great+Hack/
+
+  [EMBED: The Great Hack] A film about the Facebook–Cambridge Analytica data scandal.  Have you ever filled out an......
+  [URL: https://www.documentarymania.com/video/The+Great+Hack/]
+
+[2023-01-29T14:32:51] Gramma'J:
+  Not running on a public Tezos -    https://blockworks.co/news/california-pilots-blockchain-car-title-management-system-on-tezos
+
+  [EMBED: California Pilots Blockchain Car Title Management System on Tezos Fork] Department of Motor Vehicles in California collaborates with Tezos and Oxhead Alpha on project with rollout expected in the second quarter
+  [URL: https://blockworks.co/news/california-pilots-blockchain-car-title-management-system-on-tezos]
+
+[2023-01-29T20:12:59] LukaBloomRox [replying to msg 1069126794638282752]:
+  I haven't heard of them, I sent them a request for contact.  Thanks for bringing them up.
+
+[2023-01-29T22:49:59] Gramma'J:
+  The IPFS Desktop app offers menubar/tray shortcuts and an easy interface for adding, pinning, and sharing files — plus a full IPFS node ready for heavy-duty hosting and development.     https://ipfs.tech/
+
+  [EMBED: IPFS Powers the Distributed Web] The InterPlanetary File System is a peer-to-peer hypermedia protocol designed to preserve and grow humanity's knowledge by making the web upgradeable, resilient, and more open.
+  [URL: https://ipfs.tech/]
+
+[2023-01-29T22:59:24] Gramma'J:
+  An article linked on the World Citizen Government site, written by David Gallup in March 2022         https://worldcitizengov.org/2022/03/01/the-dao-and-the-dao-finding-a-path-to-govern-the-world/
+
+[2023-01-29T23:00:06] Gramma'J [replying to msg 1069466840067227678]:
+  In Chinese philosophy, the Dao is defined as the path, the natural interaction of everything in the universe, and the mathematical and scientific order of things.
+
+[2023-01-30T23:35:19] LukaBloomRox [replying to msg 1069464470516154401]:
+  It's also possible to run an IPFS node as part of the Brave browser, it was frictionless to set up, now I can browse links like ipfs://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq/wiki/Vincent_van_Gogh.html
+  
+  https://brave.com/ipfs-support/
+
+  [EMBED: IPFS Support in Brave | Brave Browser] Over the past several months, the Brave team has been working with Protocol Labs on adding InterPlanetary File System (IPFS) support in Brave. This is the first deep integration of its kind and we’re very proud to outline how it works in this post.
+  [URL: https://brave.com/ipfs-support/]
+
+[2023-02-10T11:22:27] Gramma'J [replying to msg 1068823820691050546]:
+  https://democracynet.eu/activities/ldws2022/
+  https://www.schneier.com/blog/about/
+  https://www.schneier.com/iword/attendees/
+  https://sites.google.com/modelingtalks.org/entry/modeling-democratic-innovations-the-case-of-transitive-delegations?pli=1
+  https://manrev.github.io/manon/#media
+
+  [EMBED: Liquid Democracy Workshop] 
+  [URL: https://democracynet.eu/activities/ldws2022/]
+  [EMBED: About Bruce Schneier] 
+  [URL: https://www.schneier.com/blog/about/]
+  [EMBED: Attendees] 
+  [URL: https://www.schneier.com/iword/attendees/]
+  [EMBED: Modeling Talk Series - Modeling Democratic Innovations: The Case of...] Manon Revel @ MIT
+Video Recording
+Slides
+  [URL: https://sites.google.com/modelingtalks.org/entry/modeling-democratic-innovations-the-case-of-transitive-delegations?pli=1]
+
+[2023-02-10T15:00:45] LukaBloomRox [replying to msg 1073640102150021130]:
+  Appreciate the links.  As time permits, could you update this thread with key takeaways / descriptions when you go through them?  Thanks !
+
+[2023-02-11T01:44:30] deeehm [replying to msg 1067541898702631044]:
+  Good to know, but if we were to run the database on IPFS then I imagine we'd have and promote nodes and pin the data. This would not be for voting results IMO, that would be kept on chain.
+
+[2023-02-19T00:47:57] deeehm [replying to msg 1068823820691050546]:
+  For general awareness, the metagov website has many resources - https://metagov.org/
+
+  [EMBED: Metagov] The Metagovernance Project is an interdisciplinary research collective. We build standards and infrastructure for digital self-governance.
+  [URL: https://metagov.org/]
+
+[2023-02-19T13:56:28] Monkins:
+  One thing I've noticed that if you want to build a new revolutionary  system, you are going to have to build new things that don't exist. I've yet to see systems already out there that are the complete decentralised solution, we need the mind set of let's start building.. and I'm glad to see we've started that and have no problem sharing code when new modules come in that fit things like, login, privacy etc..😀
+
+[2023-02-19T20:00:48] Gramma'J [replying to msg 1076741917234184214]:
+  Great resource!
+  In fact they are having a seminar this coming Wednesday discussing liquid democracy:
+
+  [ATTACHMENT: image0.png]
+
+[2023-02-19T20:23:12] Gramma'J:
+  This paper identifies six types of barriers to data sharing (technical, motivational, economic, political, legal, and ethical), examines strategies to overcome these barriers in different autonomous systems, and proposes recommendations to address them     https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4331311
+
+  [EMBED: Data Sharing in Disruptive Technologies: Lessons from Adoption of A...] 
+  [URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4331311]
+
+[2023-02-19T21:27:51] LukaBloomRox [replying to msg 1077037676189995038]:
+  Thanks, @Gramma'J !  Could you go over this paper and summarize it for the group, pulling out things that you think would be most helpful to us?
+
+[2023-02-23T22:43:05] Gramma'J:
+  Things to consider when building your community
+  https://www.bitchute.com/video/axuPdV2Pfqk0/
+
+  [EMBED: The Importance of Communities] Howard Corbett - Howard provides operational and research leadership at CC TeleHealth. His main focus is on developing the organizational capacity to learn, operationalize and scale treatments so that under-treated diseases like COVID-19 and Post Va…
+  [URL: https://www.bitchute.com/video/axuPdV2Pfqk0/]
+
+[2023-02-28T16:57:06] Monkins:
+  https://twitter.com/0xpolygondevs/status/1630291923553353732?s=61&t=oSEVDCSbbFPepd8fBFDmdQ
+
+  [EMBED: ] The Self-Sovereign Identity (SSI) movement is revolutionizing the way personal data is controlled and managed. 
+
+#PolygonID is the first identity solution that allows users to generate ZK proofs to prove statements on-chain based on real-world documents. 🔗
+  [URL: https://twitter.com/0xpolygondevs/status/1630291923553353732?s=61&t=oSEVDCSbbFPepd8fBFDmdQ]
+
+[2023-02-28T16:58:30] Monkins:
+  First????? We was doing zeroknowledge proofs in messages 3 years ago, oh dear. They’ll say anything
+
+[2023-03-01T09:17:27] Monkins:
+  https://override.solutions/
+
+  [EMBED: [PROJECT]:OVERRIDE.] FIX VOTING, TAXATION,& GOVERNMENT.                   : Override by the 'people for the people.'                                                                                                                                                                                                                                              QUORUM@       ...
+  [URL: https://override.solutions/]
+
+[2023-03-01T09:18:44] Monkins:
+  A project building on Verus, see user @projectoverride
+  #9628
+
+[2023-03-01T09:19:30] Monkins:
+  https://www.youtube.com/watch?v=17h8zc4CziE
+
+  [EMBED: Episode 10: Blockchain & Distributed Ledger] Chapters:
+0:52 - Episode 10 Intro 
+1:31 - Blockchain and Distributed Ledger Overview 
+2:39 - Censorship Resistance and Transactions Per Second (TPS) 
+5:33 - Decentralized Autonomous Organization (DAO) 
+7:47 - Constitutional Committee 
+11:14 - Decentralized Applications (dApps) 
+17:26 - DAO with the DAZ 
+24:46 - What Protocol to Build the Decentr...
+  [URL: https://www.youtube.com/watch?v=17h8zc4CziE]
+
+[2023-03-06T12:10:41] Gramma'J:
+  https://www.mintscan.io/cosmos/proposals/202
+
+  [EMBED: Interchain Explorer by Cosmostation] Interchain block explorer and data analytics for sovereign blockchain networks.
+  [URL: https://www.mintscan.io/cosmos/proposals/202]
+
+[2023-03-07T20:09:24] Gramma'J [replying to msg 1080494014425485393]:
+  Hey @Monkins question: are Verus and Qortal hooking up?
+
+[2023-03-21T14:20:44] Gramma'J:
+  Qortal is much more than another blockchain with a coin. Qortal is INFRASTRUCTURE with a focus on true decentralization (P2P)!
+  
+  Qortal's 'mainnet' Genesis block was launched June 29th 2020. The Trade Portal was first launched August 6th 2020.
+  
+  The Qortal Data Network (QDN) was launched on January 14th 2022: 'the internet of the new world' with truly decentralized web hosting and data storage. Come help us build the sovereign future!     https://wiki.qortal.org/doku.php?id=home
+
+[2023-03-22T10:24:01] Monkins:
+  Qortal could use verus's Z-transactions for sure.
+
+[2023-03-23T08:25:36] LukaBloomRox:
+  I just found another possible lead for a governmental liason, I'm approaching https://www.taxpayer.com/ on behalf of CanaDAO in the hopes of making a connection.  Stay tuned, intrepid warriors.
+
+  [EMBED: Canadian Taxpayers Federation] A citizens advocacy group dedicated to lower taxes, less waste and accountable government.
+  [URL: https://www.taxpayer.com/]
+
+[2023-03-24T02:23:00] Gramma'J:
+  Blockworks has a Grantfarm that we may be interested in utilizing in the future
+  https://discord.gg/E5Dd5TwJ
+
+[2023-03-24T09:59:23] LukaBloomRox [replying to msg 1088709537126682694]:
+  Please help us understand what this is, @Gramma'J .  Thanks.
+
+[2023-03-24T10:16:41] Blain Cellars [replying to msg 1088438400094310400]:
+  FYI, I've had dealings with Franco Terrazzano, Federal Director.
+
+[2023-03-24T13:36:38] Gramma'J [replying to msg 1088824388448698458]:
+  Blockworks Grantfarm is described as a platform listing up-to-date grants available across the crypto space giving the opportunity to find grants, bounties, and RFPs. 
+  https://blockworks.co/grants
+
+  [EMBED: Grantfarm: Crypto Grants Directory - Blockworks] Projects launch grant programs to reward teams and individuals to build in their ecosystem. Blockworks is compiling a real-time directory list of all grants, RFPs, and Bug Bounties. Apply here for available crypto grant programs.
+  [URL: https://blockworks.co/grants]
+
+[2023-04-06T14:35:32] LukaBloomRox [replying to msg 1088438400094310400]:
+  I just spoke to Franco Terrazzano and gave him the CanaDAO pitch (if Canadian taxpayers had a tool that did ... and ... and .... would they think it useful and would they use it, and what would be the best way to encourage use, and how could the votes cast by the system be made to have "teeth" (ie. votes really make things happen, and are not merely advisory) ?
+  
+  He says the tool sounds interesting, and that for the time being The Canadian Taxpayers Federation prefers to look on from afar.  He would be looking for real world reactions and experiences from the taxpayers who use our tool when it is deployed in its first test site.
+
+[2023-04-28T16:21:33] Gramma'J:
+  This article sets out to explain why many functions of decentralized identity systems can be moved off-chain and onto a more lightweight consensus network called KERI, which will make the identity systems that use it simpler, more modular, easier to secure, and faster to scale.  https://medium.com/spherity/introducing-keri-8f50ed1d8ed7
+
+  [EMBED: KERI: A more Performant Ledger for Trusted Identities] Securing the control of decentralized identifiers at the root with ambient verifiability
+  [URL: https://medium.com/spherity/introducing-keri-8f50ed1d8ed7]
+
+[2023-05-04T13:51:16] Gramma'J:
+  https://snapshot.mirror.xyz/-uSylOUP82hGAyWUlVn4lCg9ESzKX9QCvsUgvv-ng84
+
+  [EMBED: Snap the scams out!] In the crypto world, attacks, hacks, and scams are unfortunately all too common. Phishing links can be found everywhere - on Twitter, in seemingly harmless blog posts, and in personal emails. We’ve not been immune to them either! As a popular tool for decentralized decision-making, Snapshot.org is an attractive target for scammers looking to man...
+  [URL: https://snapshot.mirror.xyz/-uSylOUP82hGAyWUlVn4lCg9ESzKX9QCvsUgvv-ng84]
+
+[2023-06-15T21:18:38] Gramma'J:
+  LexDAO is a cutting-edge, decentralized collective of forward-thinking lawyers, dedicated to shaping the next generation of smart contracts. Join us on our mission to revolutionize the legal landscape through the power of Ethereum and cyberpunk ethos.
+  https://www.lexdao.coop/
+  They also have a Discord channel. I joined it to learn best practices but to get the full benefit of their knowledge and insight, they offer a membership which they charge a fee.
+
+  [EMBED: LexDAO - Home] 
+  [URL: https://www.lexdao.coop/]
+
+[2023-06-16T13:35:55] Gramma'J [replying to msg 1119073519075069972]:
+  LexDAO has a blog on Substack with interesting articles
+  https://lexdao.substack.com/p/how-do-you-join-lex-dao
+
+  [EMBED: How do you join Lex DAO?] It's easy, so what's keeping you from joining?
+  [URL: https://lexdao.substack.com/p/how-do-you-join-lex-dao]
+
+[2023-06-18T15:43:02] LukaBloomRox [replying to msg 1119319460499697685]:
+  Thanks!  I've reached out to them to see if they might help us with some of our legal questions.
+
+[2023-06-19T00:23:31] Gramma'J:
+  That's great!
+
+[2023-07-01T13:02:08] LukaBloomRox:
+  Hmmm, sounds like somebody is copying https://verus.io fractal scaling ideas.  @Monkins  ?  https://blog.matter-labs.io/introducing-the-zk-stack-c24240c2532a
+
+  [EMBED: Verus - Truth and Privacy for All] Use Verus scalable public infrastructure and blockchain technology to create products, services and systems. Or start earning in the global network economy.
+  [URL: https://verus.io/]
+  [EMBED: Introducing the ZK Stack] Your framework for building modular, sovereign, ZK-powered Hyperchains
+  [URL: https://blog.matter-labs.io/introducing-the-zk-stack-c24240c2532a]
+
+[2023-07-17T21:06:44] LukaBloomRox:
+  Update : changed lumen5.org to lumen5.com, apologies.  
+  
+  Check out https://lumen5.com , https://discord.com/channels/950816037853626438/951330484930093076/1130666689118343258
+
+  [EMBED: Social video marketing made easy. A video maker that turns text int...] Lumen5 is a video creation platform designed for brands and businesses
+    to produce social video content for driving audience engagements online. The platform is powered by artificial
+    intelligence and enables anyone without training or experience to easily create engaging video content within minutes.
+  [URL: https://lumen5.com/]
+
+[2023-07-19T12:58:30] Gramma'J [replying to msg 1130666935693090938]:
+  The link goes to the message: cannot be found
+
+[2023-07-21T05:42:17] LukaBloomRox [replying to msg 1131268843017351352]:
+  ? The link works for me?!?  Please  find the linked article, right click, generate link and compare the URLs..
+
+[2023-07-27T02:33:25] Gramma'J [replying to msg 1131883843796860930]:
+  I tried again but received the same message. Screenshots attached
+
+  [ATTACHMENT: image0.png]
+  [ATTACHMENT: image1.png]
+
+[2023-07-28T09:57:26] LukaBloomRox [replying to msg 1131268843017351352]:
+  Cross posting details on Synthesia AI video production - this looks to be more advanced than Lumen5.
+  
+  https://discord.com/channels/950816037853626438/951330484930093076/1134483199557382264
+
+[2023-10-09T15:35:04] LukaBloomRox:
+  I reached out to a few organizations who had received federal government funding for digital verifiable credentials (I'll post back here if they respond) :
+  https://ised-isde.canada.ca/site/innovative-solutions-canada/en/innovative-solutions-canada-awarded-companies
+  
+  https://github.com/canada-ca/ucvdcc
+  
+  
+  https://www.linkedin.com/in/brianrichter3   (Brian responded personally and agreed to meet with me !)
+  
+  https://www.linkedin.com/company/aviary-technologies-inc/
+  
+  https://bluink.ca/    info@bluink.ca   
+  
+  https://www.credivera.com/ support@credivera.com
+  
+  https://www.trustscience.com/ marketing@trustscience.com
+
+  [EMBED: Funded projects] Discover the small and medium enterprises that have won our challenges.
+  [URL: https://ised-isde.canada.ca/site/innovative-solutions-canada/en/innovative-solutions-canada-awarded-companies]
+  [EMBED: GitHub - canada-ca/ucvdcc: User-Centric Verifiable Digital Credenti...] User-Centric Verifiable Digital Credential Challenge - GitHub - canada-ca/ucvdcc: User-Centric Verifiable Digital Credential Challenge
+  [URL: https://github.com/canada-ca/ucvdcc]
+  [EMBED: Canadian identity verification and digital ID | Bluink eID-Me] eID-Me is an identity verification and digital ID platform made in Canada for Canadian residents.
+  [URL: https://bluink.ca/]
+
+[2023-11-08T22:30:45] heisMar:
+  From Lassonde Blockchain Association
+  
+  Join us with The Graph to “Learn, Hack, and Grow with Web3”! 🚀
+  
+  📅 Date: Tuesday, November 21st
+  🕒 Time: 5:00 PM - 8:00 PM
+  📍 Location: Room 313, Bergeron Centre, York University
+  🎉 Perks: food will be provided as well as swags!
+  
+  Learn the fundamentals of blockchains, web3, and The Graph's role.
+  Build a Decentralized Application (DApp) with The Graph.
+  Networking opportunities!!
+  
+  The event is open to all on campus — students, professors, and beyond blockchain clubs and labs, encouraging anyone curious about The Graph and web3 integration to attend!
+  
+  Mark your calendars and get ready to dive into the world of web3~ 😎  📌💡
+  
+  Register at https://events.mlh.io/events/10661-the-graph-learn-hack-and-grow-with-web3
+
+  [EMBED: The Graph - Learn, Hack, and Grow with Web3 | Major League Hacking] We are officially kicked off with a promising workshop about web3 and TheGraph, an indexing protocol for organizing blockchain data with GraphQL. 
+
+Graph Campus Tour:
+
+The Graph Foundation pres...
+  [URL: https://events.mlh.io/events/10661-the-graph-learn-hack-and-grow-with-web3]
+
+[2023-11-19T00:10:30] Gramma'J:
+  There is an irony to Aragon’s struggles. The project’s founders designed Aragon to revolutionize how organizations ran, but in the end, encountered some of the same struggles that it aimed to help other operations to overcome.
+  
+  Aragon is not shutting down, however. A new entity called the Product Council will take control of Aragon’s IP, infrastructure, and “operational runway.”
+  
+     https://thedefiant.io/aragon-to-return-usd115m-of-treasury-assets-to-ant-holders
+
+  [EMBED: Aragon Association Dissolves and Returns $115M to ANT Holders] Token Holders Can Redeem ANT for ETH While New ‘Product Council’ Will Continue Building Out Aragon’s DAO Tooling
+  [URL: https://thedefiant.io/aragon-to-return-usd115m-of-treasury-assets-to-ant-holders]
+
+[2023-11-30T14:41:38] Gramma'J:
+  https://discord.com/channels/682960432272506907/955990495039991848/1179061628847783996
+  The following is copied text from the above link to LexDAO, a group that focuses on the legal end of DAOs. The link will also provide you with the described  download to the research paper:
+  
+  hey everyone, my initial research paper on Risk Management for DAOs came out yesterday as part of the Crypto Valley Association Research Journal and I created an easier to read version here. I am looking for DAOs and DAO members interested to evolve this discussion, and I would like to suggest a study group presentation on this if people are interested. Thank you! 🙏
+
+[2023-12-06T10:13:10] LukaBloomRox:
+  In the spirit of transparency, I have reached out to Zapier to help put some technical foundation stones in place for our political science training pipeline : 
+  
+  Hello Myles!
+  
+  Thanks for reaching out! The project for Canadao.org sounds both innovative and impactful, focusing on integrating a liquid democracy application with a video generation pipeline. The concept of using AI-generated training videos as prerequisites for voting on complex political science issues is quite forward-thinking.
+  
+  Given the complexity and uniqueness of this project, I have a few questions to better understand your needs and to ensure we can provide the most effective solution:
+  
+  Application Development Stage: Since the deliberation/voting/liquid democracy app is not yet built, could you share any progress or plans for its development? Understanding its architecture and functionalities will be crucial for integration.
+  
+  Git-Like Interface Details: Could you elaborate on the git-like interface you envision? How do you see it interacting with the rest of the system, particularly in terms of handling script commits?
+
+[2023-12-06T10:13:29] LukaBloomRox:
+  Synthesia Integration: Are there specific requirements or constraints for integrating with Synthesia’s backend that we should be aware of?
+  
+  Content Delivery Network (CDN) Integration: Do you have a preferred CDN, or are you looking for recommendations? Additionally, what are the expected requirements for video hosting and delivery?
+  
+  Video Script Management: How do you plan to manage and maintain thousands of scripts? Will there be a version control system or a specific workflow for updating scripts?
+  
+  User Interface and Experience: What is the expected user interface and experience for the end-users who will be interacting with these videos?
+  
+  Compliance and Security: Given the nature of the content (political science training), are there any compliance or security considerations we should be aware of?
+  
+  Scalability and Performance: As you're planning for a large volume of videos, how important are scalability and performance in your project requirements?
+  
+  Support and Maintenance: Are you looking for ongoing support and maintenance services post-development?
+  
+  Timeline Flexibility: You've mentioned a flexible timeline. Do you have any specific milestones or deadlines we should consider?
+
+[2023-12-06T10:13:34] LukaBloomRox:
+  Given your budget and the project's innovative nature, this integration seems well within our scope of expertise. To further discuss, I recommend scheduling a call with us at your earliest convenience. You can do this by visiting www.lowcodeengineers.com/xray.
+  
+  We are excited about the possibility of working with you on this cutting-edge project for Canadao.org and look forward to contributing to this novel approach in political science education and engagement.
+  
+  Thank you!
+  
+  Kate Catsam
+  XRay.Tech, Inc.
+  
+  
+  On Tue, Dec 5, 2023 at 5:02 PM PartnerPage <no-reply@partnerpage.io> wrote:
+  
+      Vendor logo
+      Hi XRay Tech team
+      Please allow us to introduce you to Myles Dear (cc'd), who is in search of a Zapier expert. Please find the request details below.
+      Customer name
+      Myles Dear
+      Customer website
+      https://canadao.org
+      Service requested
+      Custom Work
+      Budget
+      $1001 - 5000
+      Timing
+      flexible
+      Project details
+      https://canadao.org AI training video generation pipeline
+      We want to integrate our deliberation/voting/liquid democracy app (not built yet) through a git-like interface so that when commits go in for a video script, it flows to a Synthesia backend and the updated video is populated into a Content Delivery Network. We plan on maintaining scripts for thousands of political science training videos meant to be prequisites to being allowed to vote on particular issues that require some demonstratable background.
+      Please let Myles Dear know if you are available and willing to provide assistance with their request.
+      Thanks!
+      Zapier team
+
+[2023-12-07T01:41:09] Gramma'J [replying to msg 1181976635977760768]:
+  Let's talk about this on the Friday meeting
+
+[2023-12-27T15:32:44] LukaBloomRox [replying to msg 1181976719498952755]:
+  I responded today:
+  
+  >> pplication Development Stage: Since the deliberation/voting/liquid democracy app is not yet built, could you share any progress or plans for its development? Understanding its architecture and functionalities will be crucial for integration.
+  >>
+  >> [mdear] As this is a volunteer project, I expect progress will be slow yet steady.  Once we can demonstrate some small working prototypes building on the foundation blocks we have chosen, I am quite certain more skilled volunteers will come onboard.  I will serve as system architect but all decisions will be decentralized (we plan to "eat our own dog food" and run the project using our own decentralized deliberation and voting tools).   Right now, most of the architecture and functionalities are in my head, I have done my best to expound on many different aspects of our functionality in our Discord server ( https://discord.gg/sas3QHSK ), but have not yet coalesced our work over the past year into a white paper. 
+  >>
+  >>
+  >> Git-Like Interface Details: Could you elaborate on the git-like interface you envision? How do you see it interacting with the rest of the system, particularly in terms of handling script commits?
+  >> [mdear] For more details on Liquid Feedback's git integration, please see the following article : https://liquid-democracy-journal.org/issue/4/The_Liquid_Democracy_Journal-Issue004-01-Democratic_Revision_Control_with_LiquidFeedback.html 
+  We aim to stand on the shoulders of giants and uplift / adapt this excellent tool using modern techniques of censorship resistant and privacy-retaining digital identity technologies not available when LiquidFeedback was created.   We aim to remove the "sock puppet voter" (creation of unverified fake voters in an attempt to skew the voting results) problem seen when LiquidFeedback was first rolled out in Germany. 
+  >>
+
+[2023-12-27T15:33:10] LukaBloomRox [replying to msg 1189667205483344004]:
+  >>
+  >> Synthesia Integration: Are there specific requirements or constraints for integrating with Synthesia’s backend that we should be aware of?
+  >>
+  >> [mdear] Unsure.  We're caught in the middle.  We want to use Zapier to connect our custom application with the Synthesia (or potentially HeyGen) backends (both have Zapier support according to https://zapier.com/apps/synthesia/integrations and https://zapier.com/apps/heygen/integrations ).  We have no hands-on experience with Synthesia other than reviewing marketing material, and I've created a free avatar on Heygen and had a chance to review this level of service.  Any integration may always meet headwinds as we have specific ideas on what we would need an AI generated video service to accomplish.  I really think we may need to try both and pick the one that meets our needs the best.  
+  >>
+  >> Right now, from what I know, Heygen has a free avatar service that is lower quality and both platforms have access to collections of higher quality avatars created for a variety of use cases.  I haven't seen Heygen say that they allow in-line microgestures (such as frowning, smiling, winking, etc) while Synthesia definitely supports this.  Heygen says in their marketing materials that their lip syncing is more realistic, but I'd like to make that determination myself.  It appears that Synthesia regards their Zapier integration as "as-is" as they appear unwilling to support it to any great extent but do provide it, a little odd there.
+  >>
+  >> Content Delivery Network (CDN) Integration: Do you have a preferred CDN, or are you looking for recommendations? Additionally, what are the expected requirements for video hosting and delivery?
+  >>
+  >>
+  >> [mdear] Again, unsure.  The best architecture would be distributed, but it would also have to be performant and easily updatable from our pipeline (ie. check a script change into a Git repository, trigger a resynthesis of the affected training video(s) and deploy to CDN). 
+  >>
+
+  [EMBED: Synthesia Integrations | Connect Your Apps with Zapier] Instantly connect Synthesia with the apps you use everyday. Synthesia integrates with 6,000 other apps on Zapier - it's the easiest way to automate your work.
+  [URL: https://zapier.com/apps/synthesia/integrations]
+  [EMBED: HeyGen Integrations | Connect Your Apps with Zapier] Instantly connect HeyGen with the apps you use everyday. HeyGen integrates with 6,000 other apps on Zapier - it's the easiest way to automate your work.
+  [URL: https://zapier.com/apps/heygen/integrations]
+
+[2023-12-27T15:33:44] LukaBloomRox [replying to msg 1189667311947370647]:
+  >> I know Radix DLT had a "Radflix" distributed application running on their massively scalable and sharded Cassandra testnet, I've reached out to the Radix community for more details as this was a year ago and the demo doesn't appear to be online.  The community responded and said that there is a large-scale global scope test being done on Cassandra in the New Year where they hope to push it to its limit, so I'm encouraged.  Their use of Proof of Stake (as opposed to Proof of Work) consensus may lead to oligarchical interferance so we're also considering use of https://verus.io fractal blockchains to act as CDN as well. 
+  >>
+  >> I'm also paying attention to Permaweb solutions such as Interplanetary File System (IPFS) and long term archival solutions such as https://arweave.medium.com/welcome-to-the-permaweb-ce0e6c73ddfb   https://www.arweave.org/   but fear that these may not be performant enough because they are designed and built for long-term archival primarily.
+  >>
+  >> Video Script Management: How do you plan to manage and maintain thousands of scripts? Will there be a version control system or a specific workflow for updating scripts?
+  >> [mdear] We will have a git repository that only authorized personnel will be able to check into, and only when proposed changes have been presented, deliberated and voted on by stakeholders using our very own tool.  We will also look for ways to distribute said git repository. 
+  >>
+  >>
+
+  [EMBED: Verus - Truth and Privacy for All] Use Verus scalable public infrastructure and blockchain technology to create products, services and systems. Or start earning in the global network economy.
+  [URL: https://verus.io/]
+  [EMBED: Welcome to the Permaweb] Today we’re happy to announce the official launch of the permaweb: an immutable, decentralised web that puts the power back in the hands…
+  [URL: https://arweave.medium.com/welcome-to-the-permaweb-ce0e6c73ddfb]
+  [EMBED: Arweave - A community-driven ecosystem] Store data permanently on the decentralized web with Arweave.
+  [URL: https://www.arweave.org/]
+
+[2023-12-27T15:33:53] LukaBloomRox [replying to msg 1189667456554377296]:
+  >> User Interface and Experience: What is the expected user interface and experience for the end-users who will be interacting with these videos?
+  >> [mdear] Here's the basic flow : A user installs our app and chooses at which level they wish to operate (municipal, provincial, federal, or a combination of these.   They must provide digital credentials that authorizes them to cast votes that lead back to a credential provider (ie. I'm a resident of city X in province Y in country Z).  They also enter a list of areas of interest (ie. park and green space management, defense of northern borders, immigration, foreign ownership of property, etc).
+  >>
+  >> They are presented with a list of active initiatives that are currently being deliberated.  If they wish they can select an initiative and pull power away from their elected rep and give it to another individual they trust more.  Or, they can start deliberating and eventually voting themselves instead of delegating their vote.  Of note : this is not a system that encourages anarchy - rather, we wish our elected reps to do their jobs running the country and only intervene in specific and key instances where we want to take over the reins. 
+  >>
+  >>
+  >> Greyed-out initiatives are also presented that require the user to "level up" in order to qualify to deliberate/vote on the issue.  They do so by passing one or more prerequisite online courses.  Passing an online course also gives you the right to vote to change the course material itself, using the usual deliberation/voting process.  Thus, the only barrier to entry is that people have to gradually grow their knowledge to be able to productively contribute to resolving the issues at hand.
+  >>
+  >>
+  >> Certain credentials gained from passing a course may requier periodic recertification to keep their standing current.  This means retaking the course (which may have evolved since the first time they took it).
+
+[2023-12-27T15:34:24] LukaBloomRox [replying to msg 1189667492805746758]:
+  >>
+  >>
+  >> Compliance and Security: Given the nature of the content (political science training), are there any compliance or security considerations we should be aware of?
+  >>
+  >> [mdear] We are not beholden to any regulatory agency, since our government in its current form neither has asked for nor wants our brand of censorship-resistant democracy and will likely fight us tooth and nail and try to take us down since we are removing power from them and carefully redistributing it to the voting public who wish to participate. 
+  >>
+  >>
+  >> Security considerations are of primary importance, as we must prevent hackers from trying to take our system down and we expect the attacks will be continual and ferocious (hence the year-and-a-half we have spent in research).   There are powerful forces who do not want our project to succeed, yet this will help usher in government by the people, for the people.   We have selected the https://verus.io digital identity system (called a "Verus ID") that allows personally identifiable information to be carefully presented or withheld in a self-custodial zero-knowledge identity, for example, I can use Verus technology to prove that I am over the age of 21 without telling you who I am and how old I am, while ensuring that the verification is rapid and goes all the way back to the source of the chain of trust, for example a provincial provider of birth certificate certifications. 
+  >>
+  >> Scalability and Performance: As you're planning for a large volume of videos, how important are scalability and performance in your project requirements?
+  >>
+  >> [mdear] Scalability and performance are critically important.  If we run a referendum, for example, and need people to level up we may have tens of millions of people accessing the training video.
+  >>
+
+  [EMBED: Verus - Truth and Privacy for All] Use Verus scalable public infrastructure and blockchain technology to create products, services and systems. Or start earning in the global network economy.
+  [URL: https://verus.io/]
+
+[2023-12-27T15:34:33] LukaBloomRox [replying to msg 1189667623881941053]:
+  >> Support and Maintenance: Are you looking for ongoing support and maintenance services post-development?
+  >>
+  >> [mdear] To be negotiated
+  >>
+  >> Timeline Flexibility: You've mentioned a flexible timeline. Do you have any specific milestones or deadlines we should consider?
+  >>
+  >> [mdear] Not at this time as we are just coming out of our research phase
+  >>
+  >> Given your budget and the project's innovative nature, this integration seems well within our scope of expertise. To further discuss, I recommend scheduling a call with us at your earliest convenience. You can do this by visiting www.lowcodeengineers.com/xray.
+  >>
+  >> We are excited about the possibility of working with you on this cutting-edge project for Canadao.org and look forward to contributing to this novel approach in political science education and engagement.
+  >>
+  >> Thank you!
+  [mdear] Thanks very much for your well-considered and thoughtful questions.  I look forward to speaking with you.
+
+[2023-12-28T15:58:19] Gramma'J:
+  The following link is an informative discussion on qortal, a decentralized blockchain as an identity provider intigrating with gitcoin passport at gitcoin governance, ideas and open discussion between @quickmythril and @erich https://gov.gitcoin.co/t/qortal-as-an-identity-provider/16237
+
+  [EMBED: Qortal as an Identity Provider] I am a supporter of both Idena, recently added to the Gitcoin Passport, as well as Qortal.  They are the only two blockchain projects I have found, aside from Neuralium which has been discontinued, which attempt to limit mass account farming, without requiring any sort of KYC.  Qortal requires new community members to get a “minting key” from an...
+  [URL: https://gov.gitcoin.co/t/qortal-as-an-identity-provider/16237]
+
+[2023-12-28T22:15:14] Gramma'J:
+  the way forward discussion for our national citizen inquiry (nci) in canada,  https://nationalcitizensinquiry.ca/live/
+
+  [EMBED: NCI Live - National Citizen's Inquiry - Canada's Response To Covid-19] Upcoming and past live events with the volunteers of the National Citizens Inquiry. Check here often for updates, and follow NCI !
+  [URL: https://nationalcitizensinquiry.ca/live/]
+
+[2024-01-02T22:47:33] Gramma'J:
+  Web3Privacy Now is ongoing research: aggregation (we are here now) - audit - scoring,  https://github.com/web3privacy/web3privacy/tree/main/ZKprivacylandscape#Infrastructure
+
+  [EMBED: web3privacy/ZKprivacylandscape at main · web3privacy/web3privacy] Web3Privacy Now is a research project aimed at building a culture of privacy industry in web3: the most extensive database of privacy-enhancing solutions, the framework for PEDApps ideation, use-ca...
+  [URL: https://github.com/web3privacy/web3privacy/tree/main/ZKprivacylandscape]
+
+[2024-01-12T00:32:25] Gramma'J:
+  https://empowered-canadians.myshopify.com/products/reconnect-with-canada-a-five-week-civics-refresher
+
+  [EMBED: Reconnect With Canada: a Five-Week Civics Refresher - February Course] Reconnect with Canada: A Five-Week Civics Refresher  Course Overview: Embark on an exploration of Canadian civics! Over five weeks, immerse yourself in the intricacies of Canadian politics, governance, judiciary and the power of participation. By the end, you'll be inspired and ready to contribute meaningfully to Canad
+  [URL: https://empowered-canadians.myshopify.com/products/reconnect-with-canada-a-five-week-civics-refresher]
+
+[2024-01-12T00:32:52] Gramma'J [replying to msg 1195238836394008606]:
+
+  [ATTACHMENT: GDnU43Zb0AAfTp5.jpg]
+
+[2024-01-23T12:28:52] LukaBloomRox [replying to msg 1161024052580843600]:
+  I'm reaching out to try to get a digital birth certificate from Ontario : 
+  
+  https://www.ontario.ca/page/ontarios-digital-id-technology-and-standards
+
+  [EMBED: Ontario’s Digital ID: Technology and standards] The technology that enables digital ID is constantly evolving and improving. Learn about the principles that guide our choices and the technology we are starting with to support them.
+  [URL: https://www.ontario.ca/page/ontarios-digital-id-technology-and-standards]
+
+[2024-01-23T14:37:58] Gramma'J [replying to msg 1199405406515109969]:
+  I'll look forward to the next meeting to hear how that works out for you
+
+[2024-01-31T17:21:48] Gramma'J:
+  "Yggdrasil was created in order to build a decentralised routing scheme for mesh networks that can potentially operate at a global scale, motivated in particular by significant performance and scaling issues that were present in cjdns at the time."   https://yggdrasil-network.github.io/about.html
+
+  [EMBED: About] End-to-end encrypted IPv6 networking to connect worlds
+  [URL: https://yggdrasil-network.github.io/about.html]
+
+[2024-01-31T23:59:14] LukaBloomRox [replying to msg 1202378228245856286]:
+  Hmmm, an interesting idea, but routing through keyspace appears to be highly inefficient, although efficiency doesn't appear to be its design goal, but rather reliability.
+
+[2024-02-14T18:42:37] Gramma'J:
+  https://web3canada.ca/advocating-for-web3-growth-our-submission-to-the-federal-budget-2024-consultation/
+
+  [EMBED: Advocating for Web3 Growth: Our Submission to the Federal Budget 20...] Consultation On February 9, 2024, CW3 submitted to the Federal 2024 budget consultation. Below is an overview of our submission and key recommendations, where we reiterated the urgent need for a national strategy, stablecoin regulation and blockchain adoption in government services:  Recommendation 1 Begin thorough consultations with industry w...
+  [URL: https://web3canada.ca/advocating-for-web3-growth-our-submission-to-the-federal-budget-2024-consultation/]
+
+[2024-02-23T14:06:49] LukaBloomRox:
+  I've registered at https://evolveblockchain.io/, apparently they have a crypto coin that they claim is well backed.  
+  
+  https://discord.com/channels/950816037853626438/950816037853626441/1208543212386390056
+
+[2024-02-23T14:12:40] LukaBloomRox [replying to msg 1207471994048741459]:
+  I reached out to WEB3 Canada, inviting discussion.
+
+[2024-03-07T14:50:20] Gramma'J:
+  "Boost is a protocol and a new feature in beta on Snapshot, crafted to drive voter participation in specific proposals by offering ERC-20 token rewards. It allows anyone to enhance a proposal with rewards for voters, setting the stage for increased engagement" https://snapshot.mirror.xyz/AVfD_0bMmL_jJMUJGhOb7hOouo90FYEuvsqSLYr9cqY
+
+  [EMBED: Introducing Boost: governance rewards made easy] Did you know that the average voter turnout in DAOs is alarmingly low, often dipping below 20%? This lack of engagement, known as voter apathy, threatens the very essence of decentralized governance. Introducing Boost: a direct response to this challenge. It incentivizes members to vote on proposals by offering rewards, making participation not ...
+  [URL: https://snapshot.mirror.xyz/AVfD_0bMmL_jJMUJGhOb7hOouo90FYEuvsqSLYr9cqY]
+
+[2024-04-06T19:30:59] LukaBloomRox:
+  @gregoryarago had mentioned the organization in the most recent Twitter/X space https://coinsurvey.io
+
+  [EMBED: CoinSurvey: Create rewarding surveys and quizes] Surveys and quizzes that reward everyone for every question and BOOST your response & conversion rate. Sign up for FREE and get 50 responses
+  [URL: https://coinsurvey.io/]
+
+[2024-04-14T22:59:28] LukaBloomRox:
+  #Cdogg recommends https://truevote.org/  secured by Bitcoin.  They snapshot voting results to BTC periodically, encrypting until voting results are allowed to be made public, then they are published.  They have a Voting Explorer (along the lines of a Blockchain explorer).   They consider registration and identity verification to be outside their protocol, but do connect with registrars via a foreign key (a term that comes from relational databases in which rows in one table contain a pointer to another table and do not copy the data).  They claim this mechanism provides defense against Sybil (sock puppet) attacks.  They do rely on zero-knowledge proofs.   They claim that they may work with other digital identification services (such as Microsoft) but as a word of warning I saw at least half of the scholarly papers I reviewed on this topic described technologies with built-in "back doors".  We at CanaDAO have a policy : NO BACK DOORS.  
+  
+  They specify both public REST and GraphQL APIs (very modern, nice).  They define bulk download tool of all non-voter-identifying data.  
+  
+  They define several possible attack surfaces and they present mitigation strategies (such as CloudFlare to mitigate DDoS attacks).  
+  
+  They discuss Man in the Middle and DNS spoofing risks.
+  
+  They also mention voter intimidation / coercion which is less of a technical problem and more of a social problem, but one that can have very real effects on the voting outcome.  They propose a "decoy ballot" feature to help mitigate this kind of fraud.  Sounds really interesting.  
+  
+  They propose working from private elections out to larger and larger elections.
+  
+  The white paper doesn't make it clear how well their solution scales.
+
+  [EMBED: Home] 
+  [URL: https://truevote.org/]
+
+[2024-04-15T00:22:44] LukaBloomRox:
+  Civic engagement app being used in Manitoba Provincial Election, run by CBC (which automatically makes me pause, why would the regime media be supporting this?)
+  
+  It appears to do some political profiling after asking you questions on a questionnaire.  @gregoryarago says this inspired his app.
+  
+  https://votecompass.com/
+  
+  This app is created by https://www.voxpoplabs.com/
+
+  [EMBED: Vote Compass] Vote Compass is an award-winning application, showing you how your views align with those of the candidates running for election.
+  [URL: https://votecompass.com/]
+  [EMBED: Vox Pop Labs] We create data-driven products that help people navigate complex choices.
+  [URL: https://www.voxpoplabs.com/]
+
+[2024-04-26T06:49:29] LukaBloomRox:
+  Once again,  https://www.internetofvoters.com has crossed my desk (see #💬︱general-chat  for the first time in 2022) and am seeking contact. They appear to have abandoned their blockchain base due to scalability concerns.  Their "Corporatopoly" board game looks pretty cool : https://www.internetofvoters.com/corporatopoly
+
+  [EMBED: Internet of Voters, people powered] IOV proposes a decentralised voting platform which can sever the link between lobbying and politics. Internet of Voters (IOV) will utilise a blockchain based digital platform to distribute civic administration across local leaders, moving away from centralised government.
+  [URL: https://www.internetofvoters.com/]
+  [EMBED: Corporatopoly | Internet of Voters] The Trillion Dollar Game
+
+An attempt to understand the chaos of geopolitics, economics, and crony capitalism.
+  [URL: https://www.internetofvoters.com/corporatopoly]
+
+[2024-04-28T19:44:01] LukaBloomRox:
+  Note to self : check out https://www.dock.io/ and compare/contrast
+
+  [EMBED: Issue, Verify and Monetize Reusable Digital Identities] Turn verified ID data into trusted Reusable Digital ID Credentials, instantly verify their authenticity and get paid when they are verified by trusted 3rd parties.
+  [URL: https://www.dock.io/]
+
+[2024-04-28T19:59:44] LukaBloomRox:
+  @Gramma'J  @gregoryarago Here is my report based on research into the ecosystem CanUBlockchain builds on against the goals/mission/values of the CanaDAO project and its current platform verus.io:
+  
+  - CanUBlockchain uses BSV Teranode as its platform.  Its reliance on Proof of Work consensus tends towards centralization as the expenses involved in purchasing the GPU/ASIC power required inevitably cause miners to group together into larger mining pools for economic advantage.  I do note that there are evolving protocols meant to push responsibility down from the pool to its individual members (Stratum V2) in the Bitcoin space, but no such push seems to exist within the BSV community.  I maintain that the Proof of Power consensus used by Verus fits the mission/vision/goals of our project more closely.
+  
+  - Verus uses quantum resistant technology (very important for our project) and encourages mining/validation to be done on lower power devices, even to the extent of normalizing and reducing the advantage of running more expensive hardware, thus pushing the ecosystem further towards decentralization (and thus censorship resistance).  I see no adoption of quantum resistant or mining decentralization technologies in the BSV/Teranode ecosystem.  In fact, BSV/Teranode seems to encourage centralization by increasing the block size and thus the computational power required to process transactions, leading to reliance on more expensive hardware.  Verus allows us to configure our own max block size.
+  
+  - Teranode appears to be highly focused on massive horizontal scalability (which is commendable)  but does not appear to have an equivalent of Stratum V2, so centralization risks remain.
+  
+  - Teranode seems to be an enterprise-grade ecosystem and the cost to entry may rise over time as the main focus seems to be raw scaling without seeing centralization as a risk (unlike us).  We hope to have regular citizens maintain the network via at-home servers primarily.
+
+[2024-04-29T00:13:35] Gramma'J:
+  Looking at Zulip, if self hosted, there are no limitations except push notifications for up to 10 people. Somewhat contradictory, would have to clarify if this is a tool that is suitable to use. Otherwise, they do offer a free community plan that we could apply for seeing as we do fit the criteria as far as I can see.  Over ten users, they are considered guests, and we have more than ten. also, from my impression, they just can't 'drop in' like they do in D iscord https://zulip.com/help/self-hosted-billing#free-community-plan
+
+  [EMBED: Self-hosted Zulip billing | Zulip help center] This page describes how to manage your self-hosted plan, and answers some common questions about plans and billing for self-hosted organizations. Please refer to Self-hosted Zulip plans and pricing for plan details. If you have any questions not answered here, please don't hesitate to reach out at sales@zulip.com. | For businesses with up to 10 ...
+  [URL: https://zulip.com/help/self-hosted-billing]
+
+[2024-04-29T08:36:32] LukaBloomRox [replying to msg 1234293004244750448]:
+  I think my AI assistant did a pretty good job of positioning ETH, BSV Teranode and Verus, from the perspective of dapp handling/storage/execution/positioning, I invite you to take a look:
+  
+  **Verus.io Overview**
+  Verus.io is a lesser-known but innovative blockchain platform that emphasizes privacy, security, and scalability. It is designed to support public blockchains, private blockchains, and decentralized finance (DeFi) applications. Verus uses a unique consensus mechanism called Proof of Power, a combination of Proof of Work (PoW) and Proof of Stake (PoS), to ensure network security and decentralization.
+  
+  **Key Features Relevant to Dapps and Computation**
+  
+  Smart Contract Capabilities: Unlike BSV, Verus.io supports more advanced smart contract capabilities, somewhat akin to Ethereum. However, Verus.io focuses on providing these capabilities in a more scalable and secure manner, with additional features like automatic cross-chain conversions and multi-currency support.
+  
+  Decentralized Finance Focus: Verus.io is built with a strong focus on DeFi applications. It aims to provide a platform for creating customizable DeFi solutions that can operate across multiple chains with high interoperability.
+
+[2024-04-29T08:38:08] LukaBloomRox [replying to msg 1234483460601806928]:
+  **Comparison with Ethereum and BSV Teranode**
+  
+  Ethereum: Ethereum remains the leader in terms of the breadth and depth of Dapps and smart contract functionalities. Its Turing-complete language (Solidity) and the EVM allow developers to create a wide range of decentralized applications directly on-chain. However, Ethereum faces challenges with scalability and high transaction fees, although improvements like Ethereum 2.0 aim to address these.
+  
+  BSV Teranode: BSV's approach is drastically different. It focuses on massive scalability through larger block sizes and higher transaction throughput but offers limited smart contract capabilities compared to Ethereum. Dapps on BSV are less complex in terms of on-chain logic and are often supplemented by off-chain computations.
+  
+  Verus.io: Positioned between these two, Verus aims to offer robust smart contract capabilities with enhanced scalability and security features. Its unique consensus mechanism and focus on interoperable DeFi solutions position it as a versatile platform for developers looking to build secure and scalable Dapps.
+
+[2024-04-29T08:38:36] LukaBloomRox [replying to msg 1234483861740851220]:
+  **Specifics on Dapps and Computation**
+  
+  Ethereum Dapps: Fully on-chain, leveraging the power of the EVM for executing complex smart contracts. Ideal for developers seeking a mature environment with extensive support and tools but at the cost of potential scalability issues and higher operational costs.
+  
+  BSV Teranode Dapps: Primarily focused on recording data and simple transactions on the blockchain. Complex computations and state management are handled off-chain, which can limit the types of applications but greatly enhance transaction processing efficiency.
+  
+  Verus.io Dapps: Offers a balance by supporting more complex smart contracts than BSV but with a focus on scalability and security that might surpass Ethereum's current offerings. Verus.io’s emphasis on cross-chain functionality and multi-currency support also offers unique advantages for building DeFi applications.
+  
+  **Conclusion**
+  Each of these platforms serves different segments of the blockchain market. Ethereum is ideal for developers needing a comprehensive, Turing-complete smart contract environment. BSV is suitable for applications requiring high transaction throughput with simpler on-chain requirements. Verus.io offers a promising middle ground with its advanced DeFi capabilities, enhanced security, and scalability, making it an attractive choice for those developing interoperable and multifaceted Dapps.
+
+[2024-05-02T22:19:05] gregoryarago:
+  In response to @LukaBloomRox: “Here is my report based on research into the ecosystem CanUBlockchain [CUB] builds on against the goals/mission/values of the CanaDAO project and its current platform verus.io.” 
+  
+  First, I’m not sure why he included this partial ‘report’ here. He and I spoke privately about CUB, but I stressed to him that it was explicitly not meant as part of the CanaDAO conversation, due to legal concerns. In short, neither I nor CUB can or will be part of a parallel political voting dapp platform in Canada that runs the risk of sedition against the Canadian government, which is how LukaBloomRox’s (surely well-meaning) vision still appears to me (see his words in #💬︱general-chat).
+  
+  I believe LukaBloomRox is largely aware of this problem ("we should be looking at new systems that can render the current one obsolete." - Kyle Kemper, CanaDAO Booklet #1), at least in principle. Yet he has not (yet) produced what would be needed to directly answer the concerns raised: basic documentation with a clear explanation. Instead, he’s just orally waved away the repeated warnings, while still preparing to make a largely technical solution to a political problem, meanwhile without documenting what’s “in his head” in a compact, readable and relatable way for Canadians.
+
+[2024-05-02T22:20:39] gregoryarago:
+  Second, @LukaBloomRox seems to have chosen the very low volume Verus blockchain largely on his own, with some network input (someone recommended it to him here), yet still without a basic technical or a business White Paper, or even Lite Paper, to explain why he chose it. 
+  
+  Kyle Kemper, whose CanaDAO idea inspired LukaBloomRox, said this in the recent X-Spaces session: “**It might be Verus that is the right solution; [but] there might be some other ones**. At this stage, we really want to define the challenge statement.” 
+  
+  Thus, there currently isn’t a consensus on the blockchain technology base for CanaDAO, according to the original founder-visionary of CanaDAO, even though Myles claims to have already decided the most appropriate technology for CanaDAO. Thus, for example, when he wrote about ‘complexity of smart contracts,’ without saying how and when smart contracts will be used in CanaDAO, and for what purpose, I’m left unconvinced that he has found a solution.
+
+[2024-05-14T00:46:46] Gramma'J:
+  Tickets available till May 15 for the third annual Reclaiming Canada Conference to be hosted in Victoria, BC by We Unify in June. https://weunify.ticketspice.com/rcc24?utm_source=substack&utm_medium=email
+
+  [EMBED: ​Reclaiming Conference] Get tickets online for ​Reclaiming Conference 2024 here.
+  [URL: https://weunify.ticketspice.com/rcc24?utm_source=substack&utm_medium=email]
+
+[2024-05-24T12:04:09] LukaBloomRox:
+  https://discord.com/channels/950816037853626438/980226428660502569/1243594360872898703   Netgral identified as a possible privacy consultant
+
+[2024-06-28T10:51:45] LukaBloomRox:
+  This just in : The former CEO of Stability AI, Emad Mostaque, has stepped down from his company and started a new venture to weld together web3 and AI for the purpose of helping us create more personalized and culturally aware AI technologies, rather than relying on centralized one-size-fits-all megabrain technologies such as those being offered by Google, Meta and OpenAI.
+  
+  Watch this space as this new project unfolds : 
+  
+  https://x.com/SchellingAI
+  
+  PS. A Schelling Point can be thought of a place that people end up meeting each other without communicating that that place is where they wanted to go (ie. gas station, grocery store, movie theatre).  It's a point of convergence where people subconsciously drift in their lives, sometimes even without realizing it.
+  
+  A more comprehensive definition may be found in game theory : https://www.lesswrong.com/posts/yJfBzcDL9fBHJfZ6P/nash-equilibria-and-schelling-points
+
+  [EMBED: Schelling AI (@SchellingAI) on X] May we have your attention.
+  [URL: https://twitter.com/SchellingAI]
+  [EMBED: Nash Equilibria and Schelling Points — LessWrong] A Nash equilibrium is an outcome in which neither player is willing to unilaterally change her strategy, and they are often applied to games in which…
+  [URL: https://www.lesswrong.com/posts/yJfBzcDL9fBHJfZ6P/nash-equilibria-and-schelling-points]
+
+[2024-06-29T10:25:48] LukaBloomRox:
+  How Guatemala used Bitcoin to secure / notarize key election documents by hashing them to the chain and thus providing verifiable evidence of when each election tally sheet was stamped.
+  
+  https://en.coinotag.com/a-new-documentary-illuminates-how-bitcoin-contributed-to-guatemalas-presidential-elections/
+
+  [EMBED: Gain Insight into Bitcoin's Role in Guatemala's Election Security |...] The new documentary 'Immutable Democracy' details the unique use of Bitcoin & OpenTimestamps in verifying Guatemala's elections.
+  [URL: https://en.coinotag.com/a-new-documentary-illuminates-how-bitcoin-contributed-to-guatemalas-presidential-elections/]
+
+[2024-10-28T21:39:24] LukaBloomRox:
+  I just saw an interesting video by Sam Altman's world coin and I asked my AI to compare and contrast Worldcoin's multi-party computation (MPC) with Verus Zero Knowledge Proofs (ZKP) and Verus still holds up very well.
+  
+  
+  Zero-knowledge technology in Verus IDs and decentralized multi-party computation (MPC) in Worldcoin both aim to enhance privacy, but they approach it differently in terms of user data handling, trust assumptions, and verification processes.
+  
+  Zero-Knowledge Technology in Verus IDs
+  Privacy Mechanism: Zero-knowledge proofs (ZKPs) enable a user to prove they possess certain knowledge or a credential without revealing the underlying data. For example, a Verus ID might allow users to prove identity ownership or access rights without disclosing their identity details, enhancing anonymity.
+  
+  Trust Model: In ZKP-based systems, users don’t need to rely on intermediaries to keep their data safe since only the proofs are shared. Verus IDs use a fully decentralized and cryptographic approach, removing the need for centralized trust or verification parties. This limits data exposure, minimizing attack vectors from third-party leaks.
+  
+  Data Retention: Verus IDs typically only reveal the minimum data required for validation purposes and rely on cryptographic proofs, which can be short-lived or unique to each session, thereby reducing persistent data exposure.
+  
+  Scalability and User Control: Verus’ zero-knowledge proofs generally require smaller, local computation, which users control, allowing scalability. Users retain control over their data, deciding what information to reveal while maintaining privacy over the rest.
+
+[2024-10-28T21:39:32] LukaBloomRox [replying to msg 1300635065792991338]:
+  Decentralized Multi-Party Computation in Worldcoin
+  Privacy Mechanism: Multi-party computation (MPC) enables several parties to jointly compute a function while keeping their individual inputs private. In Worldcoin, MPC might be used to compare or authenticate users without fully revealing individual biometrics. The computation itself ensures that no single party has access to complete data.
+  
+  Trust Model: Worldcoin’s decentralized MPC model distributes trust among multiple parties, which may include independent or federated nodes that collaboratively compute without revealing the underlying data. However, unlike ZKP, there is a reliance on the correct execution of each MPC participant, and a breach in any one party’s security can still impact privacy.
+  
+  Data Retention: Worldcoin’s approach often involves fragmenting user data among various parties, which are then re-assembled for computation. While this can enhance privacy, the reconstitution process and storage of data fragments by different nodes may introduce vulnerabilities if any party is compromised or colludes maliciously.
+  
+  Scalability and User Control: MPC generally requires more computation and communication overhead compared to ZKP, potentially limiting scalability. Additionally, users in MPC systems may have less visibility or control over how and where data fragments are stored, and the system’s privacy can be affected if nodes are unreliable or attacked.
+
+[2024-10-28T21:40:24] LukaBloomRox [replying to msg 1300635098886180894]:
+  Verus IDs use zero-knowledge proofs (ZKP), which allow users to prove knowledge or ownership without revealing underlying data. This means that only minimal information is shared for validation, protecting user privacy and minimizing data exposure. The trust model here is fully decentralized, removing the need for any third-party verification. As a result, users maintain control over what data is revealed, making the approach scalable and secure, with only limited computation needed on the user’s device.
+  
+  In contrast, Worldcoin employs a decentralized multi-party computation (MPC) model, where multiple parties collaborate to perform computations without revealing individual inputs. This allows for decentralized verification but relies on multiple participants following correct protocols. While MPC fragments user data among various nodes to maintain privacy, reconstitution of these fragments for computation can introduce vulnerabilities if a node is compromised or acts maliciously. Due to the higher computation and communication overhead needed in MPC, scalability may be more limited, and users have less control over data fragment handling. The distributed nature also broadens the attack surface, though it strengthens privacy in collaborative scenarios.
+  
+  In summary, Verus IDs offer stronger user control, less data retention, and a smaller attack surface, focusing on efficient privacy with fewer trust dependencies. Worldcoin’s MPC model, meanwhile, distributes trust across multiple nodes, which can enhance anonymity but also introduces complexity and potential vulnerabilities, especially in cases where data fragments are reassembled.
+
+[2024-11-13T10:14:53] LukaBloomRox:
+  I just found an excellent reference to an organization who worked in the decentralized digital credential space a few years back. 
+  
+  https://github.com/uport-project/uportlandia
+
+  [EMBED: GitHub - uport-project/uportlandia] Contribute to uport-project/uportlandia development by creating an account on GitHub.
+  [URL: https://github.com/uport-project/uportlandia]
+
+[2024-11-13T11:05:52] LukaBloomRox:
+  https://medium.com/uport/welcome-to-uportlandia-2302e0d2ceb1
+
+  [EMBED: Welcome to uPortlandia!] uPortlandia is our vision of the future of data and identity management. The near future, even. Like, within one or two years if we all…
+  [URL: https://medium.com/uport/welcome-to-uportlandia-2302e0d2ceb1]
+
+[2024-11-14T15:35:37] LukaBloomRox:
+  Not unsuprisingly, Buenos Aires under Javier Milai is introducing Self Sovreign Identities to access government services.  A must-read !
+  
+  https://www.biometricupdate.com/202410/buenos-aires-moves-from-centralized-to-decentralized-digital-identity-with-quarkid
+
+  [EMBED: Buenos Aires’ moves from centralized to decentralized digital ident...] The capital of Argentina is incorporating a blockchain-based self-sovereign identity protocol into its digital identity app.
+  [URL: https://www.biometricupdate.com/202410/buenos-aires-moves-from-centralized-to-decentralized-digital-identity-with-quarkid]

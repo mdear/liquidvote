@@ -1,0 +1,249 @@
+Channel: Liquid Democracy
+Category: 📩︱whitepaper
+Message count: 37
+Date range: 2022-09-09 to 2023-01-02
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Liquid Democracy/1017809999059235037.json
+================================================================================
+
+[2022-09-09T10:55:45] Cdogg:
+  Liquid Democracy Thread
+
+[2022-09-09T13:00:35] Gramma'J:
+  https://www.youtube.com/watch?v=fg0_Vhldz-8
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/956418993378443294
+
+  [EMBED: Liquid Democracy In Simple Terms] A video file to download for editing purposes can be found at http://lab.jochmann.me
+This video is free to use for educational purposes. Translate it from English into your language, add subtitles, edit it, whatever, just please give reference to me if you do derivative work: jochmann.me
+___
+Script:
+Did you know the word politics comes from anci...
+  [URL: https://www.youtube.com/watch?v=fg0_Vhldz-8]
+
+[2022-09-21T21:36:19] Gramma'J:
+  Not too much precedent for liquid democracy nor many experts, but here is an awesome video where 12 people who have been studying this vigorously having a great discussion on this. Getting some people like this to come speak in our group and lend advice would be massive! Liquid Democracy—A Transatlantic Affair
+  For anyone still curious on what we are trying to build or what liquid democracy is, this video should answer most questions^
+  https://youtu.be/AiZPbVcsdTY
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/998767313065103370
+
+  [EMBED: Liquid Democracy—A Transatlantic Affair] On both sides of the Atlantic, liquid democracy continues to strike a chord in the field of democratic self-organization. By embracing individual freedom of choice, it seeks to reconcile the idealistic appeal of pure democracy with the practicality of representation. Liquid democracy is of particular interest for democratic governance in civil s...
+  [URL: https://www.youtube.com/watch?v=AiZPbVcsdTY]
+
+[2022-09-21T21:47:23] Gramma'J:
+  This book looks awesome!  I'm going to read it and will report back.  https://liquidfeedback.com/en/book-the-principles-of-liquidfeedback.html   It discusses the software https://liquidfeedback.com/en/
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/999106323683758130
+
+  [EMBED: LiquidFeedback - The Democracy Software] The official home page of the LiquidFeedback project.
+  [URL: https://liquidfeedback.com/en/book-the-principles-of-liquidfeedback.html]
+  [EMBED: LiquidFeedback - The Democracy Software] The official home page of the LiquidFeedback project.
+  [URL: https://liquidfeedback.com/en/]
+
+[2022-09-21T22:26:35] Gramma'J:
+  Here's a copy of the bibliography from the Google Votes white paper, for those intrepid members who have enough time to dive into them.  For my part, I'm reviewing the LiquidFeedback paper and will post back learnings here.
+  Linked from mdear:
+  https://discord.com/channels/950816037853626438/956418432801325078/1001680147331682335
+
+[2022-09-21T22:29:10] Gramma'J:
+
+  [ATTACHMENT: GoogleVotesBibliography.txt]
+
+[2022-09-21T22:31:05] Gramma'J:
+  And ... the copy of the bibliography from the LiquidFeedback white paper.
+
+[2022-09-21T22:32:30] Gramma'J:
+
+  [ATTACHMENT: LiquidFeedbackBibliography.txt]
+
+[2022-09-21T22:33:29] Gramma'J:
+  That's Blockchain or Shardspace!!!  Page 48, Chapter 3 "Open Ballot vs. Secret Ballot"```First of all, it has to be noted that verifying one’s own ballot isn’t as easy as it appears. If you use a computer to cast your vote, and if this computer has been manipulated by an attacker, then it is not suﬃcient to use your own computer to verify that your ballot has been published (and counted) correctly because an attacker could manipulate any information displayed. Instead of using only your own computer for veriﬁcation, various channels should be used to publish the cast ballots. To verify that your own vote is counted correctly you’d need to ensure that the ballot data shown to you is the same as the ballot data shown to other voters, who verify their own votes. Assuming disciplined behavior of all participants, it is thus possible for each voter to verify that his or her vote has been counted correctly and that there were no malicious extra ballots inserted to the count.```
+
+[2022-09-21T22:34:16] Gramma'J:
+  Chapter 3 also talks about enabling everybody to validate the correctness of voting results.  I see that this could be done through a smart contract (ie. open source visible by all) that analyzes a given set of voting results and does validity checks against them.  Then, in in a more positive spin of the tradition of "script kiddies" https://en.wikipedia.org/wiki/Script_kiddie  anybody could press the button and have the contract do the validity check.  If any bugs are discovered in the smart contract then pull requests could be submitted as is done with any open source software to ensure better and better trustworthiness in the validation code may be built up over time.
+
+  [EMBED: Script kiddie] A script kiddie, s'kiddie, or skid is a relatively unskilled individual who uses scripts or programs, such as a web shell, developed by others to attack computer systems and networks and deface websites, according to the programming and hacking cultures. It is generally assumed that most script kiddies are juveniles who lack the ability to write...
+  [URL: https://en.wikipedia.org/wiki/Script_kiddie]
+
+[2022-09-21T22:35:20] Gramma'J:
+  Disclaimer : LiquidFeedback was never designed to be operated within a Parliament, but their white paper in Chapter 6 does discuss its use by political parties (I'll provide notes when I read this chapter).
+
+[2022-09-21T22:35:53] Gramma'J:
+  The LiquidFeedback team also warns : ```We would like to advise our readers to be cautious when read-ing about promises made by the vendors of secret electronic vot-ing solutions. We also want to repeat: When judging these sys-tems, it is important to not only consider the presumed math-ematical properties but also the assumptions leading to these properties as well as the voter’s ability to verify their correct application.  ... LiquidFeedback is not implementing secret voting but only aims for those use cases where a recorded vote is intended.     ...    Thus LiquidFeedback solely relies on the “open electronic ballot” as method to decide on issues or to rate proposals.```
+
+[2022-09-21T22:40:02] Gramma'J:
+  Figure 3.1 shows the connundrum that CanaDAO is trying to fix : we want a system that guarantees anonymity and verifiability achieved via the use of digital technology.
+
+[2022-09-21T22:42:50] Gramma'J:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-02T13:41:23] Gramma'J:
+  Check out this technical video on the algorithms behind Google Votes (liquid democracy internal implementation - not made public) : https://www.youtube.com/watch?v=7UqV3eN9Pa8&t=0s     Update: I've attempted to contact the original three developers of Google Votes via email and LinkedIn in the hopes to connect them to this project.  Fingers crossed.    https://www.tdcommons.org/dpubs_series/79/Y
+  Copied from:
+  https://discord.com/channels/950816037853626438/956382894702596106/997705863353602068
+
+  [EMBED: Voting Methods with Google Votes] Google Tech Talk
+March 3, 2014
+(show more for more details)
+Presented by Steve Hardt
+
+ABSTRACT
+Learn the ins-and-outs of common voting methods and algorithms for group-decision-making with illustrated examples in Google Votes.  Google Votes is a Google-internal voting platform used for decisions like food selections, cafe names, t-shirt designs,...
+  [URL: https://www.youtube.com/watch?v=7UqV3eN9Pa8&start=0]
+
+[2022-10-02T13:48:10] Gramma'J:
+  Technical Disclosure Commons
+  Google Votes: A Liquid Democracy Experiment on a Corporate Social N...
+  This paper introduces Google Votes, an experiment in liquid democracy built on Google's internal corporate Google+ social network. Liquid democracy decision-making systems can scale to cover large groups by enabling voters to delegate their votes to other voters. This approach is in contrast to direct democracy systems where voters vote directly...
+  Copied from:
+  https://discord.com/channels/950816037853626438/956382894702596106/997705863353602068
+
+[2022-10-02T13:50:57] Gramma'J:
+  A fairly technical post on Aragon liquid democracy algorithms.  I'll go through this and post back findings here.  https://forum.kleros.io/t/liquid-voting-complexity/71
+  Copied from:
+  https://discord.com/channels/950816037853626438/956382894702596106/1000613151089381396
+
+  [EMBED: Liquid Voting Complexity] Following this post on Aragon. My thought on how to implement liquid voting.  Definitions  First let’s define the variable we will use to compute complexity of a voting round.  n: The amount of accounts.  d: The amount of delegation/undelegation in this round.  r: The amount of accounts required for the proposal to win. For example imagine there...
+  [URL: https://forum.kleros.io/t/liquid-voting-complexity/71]
+
+[2022-10-02T14:04:37] Gramma'J:
+  Another video discussing similar voting algorithms as the Google Votes video (please note errata in description)    https://youtu.be/HoAnYQZrNrQ?list=PLa6IE8XPP_glwNKmFfl2tEL0b7E9D0WRr    https://www.reddit.com/r/math/comments/6hh9sb/comment/diyft53/ 
+  Copied from:
+  https://discord.com/channels/950816037853626438/956382894702596106/1011031061741977651
+
+  [EMBED: Voting Systems and the Condorcet Paradox | Infinite Series] Viewers like you help make PBS (Thank you 😃) . Support your local PBS Member Station here: https://to.pbs.org/donateinfi
+
+What is the best voting system? Voting seems relatively straightforward, yet four of the most widely used voting systems can produce four completely different winners. Get 10% off a custom domain and email address by going to...
+  [URL: https://www.youtube.com/watch?v=HoAnYQZrNrQ]
+  [EMBED: r/math - Comment by u/bwsullivan on ”Voting Systems and the Condorc...] 108 votes and 14 comments so far on Reddit
+  [URL: https://www.reddit.com/r/math/comments/6hh9sb/comment/diyft53/]
+
+[2022-10-07T12:21:16] Gramma'J:
+  https://liquidfeedback.com/en/open-source.html
+
+  [EMBED: LiquidFeedback - The Democracy Software] The official home page of the LiquidFeedback project.
+  [URL: https://liquidfeedback.com/en/open-source.html]
+
+[2022-11-08T15:57:06] Gramma'J:
+  Some interesting links I just found in a Github search : https://github.com/alej0varas/django-liquidfeedback   and https://github.com/trufae/docker-liquidfeedback
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1022155918508576839
+
+  [EMBED: GitHub - alej0varas/django-liquidfeedback: Django clone of LiquidFe...] Django clone of LiquidFeedback. Contribute to alej0varas/django-liquidfeedback development by creating an account on GitHub.
+  [URL: https://github.com/alej0varas/django-liquidfeedback]
+  [EMBED: GitHub - trufae/docker-liquidfeedback: Docker image to run the Liqu...] Docker image to run the LiquidFeedback voting system - GitHub - trufae/docker-liquidfeedback: Docker image to run the LiquidFeedback voting system
+  [URL: https://github.com/trufae/docker-liquidfeedback]
+
+[2022-11-08T15:59:06] Gramma'J:
+  Official Mercurial LiquidFeedback Core : https://www.public-software-group.org/mercurial/liquid_feedback_core/file    and Frontend : https://www.public-software-group.org/mercurial/liquid_feedback_frontend/file      I'm still slowly going over their white paper and subsequent research publications - it's fascinating reading but very complex and deep, so I'm having to digest it slowly.
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1022157936941858886
+
+[2022-11-08T18:53:24] Gramma'J [replying to msg 1022335399194001448]:
+  Ok, I've finished reading the LiquidFeedback white paper, it has appendices that show all the algorithms they use to sort issues up for debate, as well as suggestions within these issues, to ensure minorities get a voice but noisy minorities are filtered.   It also has a "polling mode" that actually lets you add additional initiatives if you don't like the polling questions, so badly worded poll questions would be able to be mitigated and voter sentiment more accurately captured.    Now, onto the Liquid Democracy Journal, which has some articles on porting LiquidFeedback to blockchain ...  I'll post those observations on the 🧐︱research channel. 
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956418432801325078/1036364096574079047
+
+[2022-11-08T19:10:04] Gramma'J:
+  Going to slap this up on our Twitter soon. But check out this article from Aragon on TAO voting. A variation of liquid democracy with a limited set of parameters
+  https://documentation.aragon.org/aragon/about-dao/tao-voting
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382671943135252/1009238946938634402
+
+  [EMBED: TAO Voting] 
+  [URL: https://documentation.aragon.org/aragon/about-dao/tao-voting]
+
+[2022-11-08T19:13:56] Gramma'J:
+  A cautionary tale to always codify DAO shutdown protocols.  This is the wild wild west and the right thing to do is not always clear.  https://newsletter.banklesshq.com/p/the-biggest-shutdown
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382671943135252/1011411836970733599
+
+  [EMBED: The Biggest Shutdown] The biggest merger in DeFi history has taken a turn for the worst. Here's what you need to know.
+  [URL: https://newsletter.banklesshq.com/p/the-biggest-shutdown]
+
+[2022-11-08T19:15:08] Gramma'J:
+  Will read later, but I 100% agree. DAOs are super consequential software that should include a decentralized stop option. At Aragon we are going through some interesting times as our current DAO structure is possibly unsuitable for decentralizing the Aragon Association into. Talks of amending our charter, dissolving our DAO or forking it: Really interesting discussion https://forum.aragon.org/t/clarifying-the-path-towards-evolving-aragon-network-governance/3733
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382671943135252/1011621616054173726
+
+  [EMBED: Aragon Forum] Build unstoppable organizations on Ethereum
+  [URL: https://forum.aragon.org/t/clarifying-the-path-towards-evolving-aragon-network-governance/3733]
+
+[2022-11-08T19:16:05] Gramma'J:
+  https://forum.aragon.org/t/current-dao-unsuitable-for-fund-transfer/3566/44 Here's the original forum thread on all the problems/drama etc. DAOs are still so new, so many growing pains left to work through. For context: Aragon has been around since 2017, but the Aragon Network DAO is only~1y old
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382671943135252/1011622432039243866
+
+  [EMBED: Aragon Forum] Build unstoppable organizations on Ethereum
+  [URL: https://forum.aragon.org/t/current-dao-unsuitable-for-fund-transfer/3566/44]
+
+[2022-11-08T19:17:34] Gramma'J:
+  DGOV3: A Blockchain-based Governance System that combines
+  Direct and Representative Voting Methodologies
+  by former Ottawa mayor Larry O'Brien. It seems this was to be presented at the blockchain futurist conference, but I personally didn't catch it
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382671943135252/1012143539251064912
+
+[2022-11-08T19:20:58] Gramma'J:
+
+  [ATTACHMENT: dgov3-white-paper.pdf]
+
+[2022-11-08T19:22:44] Gramma'J:
+  In 2017, we figured out that DAOs need to grow outside of their blockchain and machine-powered smart contracts. DAOs need subjective agreements. DAOs and their users need an equivalent of the legal system, but fully native to them.
+  
+  Aragon Court works by drafting human jurors to review disputes and motivating them with financial rewards and penalties to adjudicate well.
+  
+  The demand-side of the market comes from DAOs and users who rely on Aragon Court as a dispute resolution provider if members of their organization come to a disagreement. The supply-side of the market comes from users who stake Aragon Court’s token (ANJ) to serve as jurors, adjudicate disputes, and earn rewards.
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382671943135252/1020023775661670473
+
+[2022-11-08T19:23:09] Gramma'J:
+  Hasn't been up-kept in a while, and so not usable at the moment. But check out this concept for Aragon Court. Can read more about it the description above, essentially a decentralized EVM based deliberation platform.
+
+[2022-11-08T19:24:19] Gramma'J:
+  This just in from Eric Kryski from Badali, Bermuda is waaaay ahead of Canada when it comes to crypto regulatory adoption, we should be very familiar with this to have a gold standard to compare against.   https://www.bma.bm/digital-asset-business    They have a good report card : https://www.fatf-gafi.org/countries/a-c/bermuda/documents/mutualevaluationofbermuda.html 
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382671943135252/1023369587514933359
+
+  [EMBED: Digital Asset Business - BMA] Welcome to the BMA's Digital Asset Business (DAB) webpage. With the passing of the Digital Asset Business Act 2018, Bermuda created one of the world’s first DAB regimes. We pride ourselves o
+  [URL: https://www.bma.bm/digital-asset-business]
+
+[2022-11-08T19:25:29] Gramma'J:
+  DAOs are programmable organizations of people : https://medium.com/coinmonks/daos-are-the-next-best-thing-4efaff6662f6
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382671943135252/1025747216708685915
+
+  [EMBED: DAOs Are The Next Best Thing] Why DAO is the next three-letter crypto acronym to know
+  [URL: https://medium.com/coinmonks/daos-are-the-next-best-thing-4efaff6662f6]
+
+[2022-11-08T19:36:40] Gramma'J:
+  A fairly technical post on Aragon liquid democracy algorithms.  I'll go through this and post back findings here.  https://forum.kleros.io/t/liquid-voting-complexity/71
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1000613151089381396
+
+  [EMBED: Liquid Voting Complexity] Following this post on Aragon. My thought on how to implement liquid voting.  Definitions  First let’s define the variable we will use to compute complexity of a voting round.  n: The amount of accounts.  d: The amount of delegation/undelegation in this round.  r: The amount of accounts required for the proposal to win. For example imagine there...
+  [URL: https://forum.kleros.io/t/liquid-voting-complexity/71]
+
+[2022-11-08T20:37:09] Gramma'J:
+  Hey!  I'm getting VPS service over at BlueHost in order to install a private version of LiquidFeedback : https://www.public-software-group.org/liquid_feedback     Perhaps this effort should be relegated to a test channel or thread.  What do you think?
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/980226428660502569/1028907193187176578
+
+[2022-11-17T14:41:02] Gramma'J:
+  "Cyber Acid is a political simulator based on the liquid democracy concept. It is designed as an integration module that works with Cyber Stasis - the moneyless economy simulator."
+  https://github.com/stateless-minds/cyber-acid
+
+  [EMBED: GitHub - stateless-minds/cyber-acid: Liquid democracy political sim...] Liquid democracy political simulator based on the automated data feed from the moneyless economy simulator Cyber Stasis. - GitHub - stateless-minds/cyber-acid: Liquid democracy political simulator ...
+  [URL: https://github.com/stateless-minds/cyber-acid]
+
+[2023-01-02T00:32:59] LukaBloomRox [replying to msg 1022320410248876132]:
+  I took another listen to this wonderful video, and since I've learned much since my first go-around, I can rewatch it with a new perspective.  One example : liquid democracy at the local level can be very very impactful due to our personal relationship with the government and service providers, making it (arguably) easier to ensure accountability.  https://youtu.be/AiZPbVcsdTY?t=4708   Also, Liquid Democracy has the potential to avoid the screaming matches of each side of the aisle, each in their own echo chambers.  The challenge is to introduce enough of a bubble that people who deliberate on a particular issue aren't so divided as to be ineffective (those who are particularly divided are always free to create a new proposal and bring like-minded participants with them), but not so much of a bubble as to make deliberation impossible.  Democracy thrives when healthy and respectful disagreements are brought to solve difficult and complex issues.  Personally, I always go back to https://therulesofcivilconversation.org which we should mandate all our politicians sign up and agree to !
+
+  [EMBED: Liquid Democracy—A Transatlantic Affair] On both sides of the Atlantic, liquid democracy continues to strike a chord in the field of democratic self-organization. By embracing individual freedom of choice, it seeks to reconcile the idealistic appeal of pure democracy with the practicality of representation. Liquid democracy is of particular interest for democratic governance in civil s...
+  [URL: https://www.youtube.com/watch?v=AiZPbVcsdTY&start=4708]
+  [EMBED: The Rules of Civil Conversation] Let's reframe our conversation so we're working toward a shared understanding.
+  [URL: https://therulesofcivilconversation.org/]
+
+[2023-01-02T10:02:18] LukaBloomRox [replying to msg 1022323193605783572]:
+  I've read the book and its follow-on journal articles, and I've reported back on lessons learned.  Any other feedback is most welcome !

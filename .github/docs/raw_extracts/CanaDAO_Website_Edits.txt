@@ -1,0 +1,13 @@
+Channel: CanaDAO Website Edits
+Category: 🗣︱social-media-pr
+Message count: 2
+Date range: 2022-09-16 to 2022-09-16
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/CanaDAO Website Edits/1020497268807307264.json
+================================================================================
+
+[2022-09-16T20:54:26] Cdogg:
+  Wanted to curate a list of website edit ideas for CanaDAO.org, drop your ideas below!
+
+[2022-09-16T20:56:11] Cdogg:
+  - More black theme (simulate a dark mode that is easier on eyes)
+  - Update with Mission, Vision, Values

@@ -1,0 +1,167 @@
+Channel: 📅︱calendar
+Category: Community
+Message count: 35
+Date range: 2022-07-15 to 2023-03-17
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/📅︱calendar/980227047811072082.json
+================================================================================
+
+[2022-07-15T10:00:03] sesh:
+
+  [EMBED: **CanaDAO Working Group Session #8** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/996901184042442903)**
+
+[2022-07-22T10:00:01] sesh:
+
+  [EMBED: **CanaDAO Working Session #9** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/999791240780464138)**
+
+[2022-07-29T10:00:05] sesh:
+
+  [EMBED: **CanaDAO Working Session #10** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1002320971077787708)**
+
+[2022-08-04T22:08:07] sesh:
+
+  [EMBED: :calendar_spiral:  **CanaDAO Working Session #11**] For tomorrow imo would be nice to 
+- go over DID comparisons chart 
+- continue building out documentation
+-- problem statement
+- continue hashing out a roadmap
+- discuss what we should externally communicate (getting back on twitter now that the MVV is clear)
+- discuss areas for others to get involved and take leadership on
+
+[2022-08-05T10:00:08] sesh:
+
+  [EMBED: **CanaDAO Working Session #11** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1004933794547105822)**
+
+[2022-08-06T10:00:10] sesh:
+
+  [EMBED: **CanaDAO Working Session #11** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1004933157415555183)**
+
+[2022-08-12T10:00:06] sesh:
+
+  [EMBED: **CanaDAO Working Sesssion #12** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1007412690479743080)**
+
+[2022-08-19T10:00:03] sesh:
+
+  [EMBED: **CanaDAO Working Session #13** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1009241745407610890)**
+
+[2022-08-26T10:00:01] sesh:
+
+  [EMBED: **CanaDAO Working Session 14** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1012515160742707222)**
+
+[2022-09-02T10:00:09] sesh:
+
+  [EMBED: **CanaDAO Working Session 15** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1014990266840649768)**
+
+[2022-09-16T10:00:08] sesh:
+
+  [EMBED: **CanaDAO Working Session 17** is starting now!] It will end at 11:00 AM (9/16/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1020130667528462380)**
+
+[2022-09-30T10:00:06] sesh:
+
+  [EMBED: **CanaDAO Working Session 19** is starting now!] It will end at 11:00 AM (9/30/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1025047656285868052)**
+
+[2022-10-07T10:00:09] sesh:
+
+  [EMBED: **CanaDAO Working Session 20** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1027665530880012288)**
+
+[2022-10-14T10:00:00] sesh:
+
+  [EMBED: **CanaDAO Working Session 21** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1030196044807544892)**
+
+[2022-10-21T10:00:03] sesh:
+
+  [EMBED: **CanaDAO Working Session 22** is starting now!] It will end at 11:00 AM (10/21/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1032682848743858237)**
+
+[2022-10-28T10:00:01] sesh:
+
+  [EMBED: **CanaDAO Working Session 23** is starting now!] It will end at 11:00 AM (10/28/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1035260931032227901)**
+
+[2022-11-04T10:00:09] sesh:
+
+  [EMBED: **CanaDAO Working Session 24** is starting now!] It will end at 11:00 AM (11/4/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1037784063693570058)**
+
+[2022-11-11T10:00:03] sesh:
+
+  [EMBED: **CanaDAO Working Session 25** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1040380253786357801)**
+
+[2022-11-18T10:00:02] sesh:
+
+  [EMBED: **CanaDAO Working Session 26** is starting now!] It will end at 11:00 AM (11/18/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1042864696992223243)**
+
+[2022-11-25T10:00:08] sesh:
+
+  [EMBED: **CanaDAO Working Session 27** is starting now!] It will end at 11:00 AM (11/25/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1045366685852500049)**
+
+[2022-12-02T10:00:06] sesh:
+
+  [EMBED: **CanaDAO Working Session 28** is starting now!] It will end at 11:00 AM (12/2/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1047920413667250236)**
+
+[2022-12-09T10:00:08] sesh:
+
+  [EMBED: **CanaDAO Working Session 29** is starting now!] It will end at 11:00 AM (12/9/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1050480352487026749)**
+
+[2022-12-16T10:00:01] sesh:
+
+  [EMBED: **CanaDAO Working Session 30** is starting now!] It will end at 11:00 AM (12/16/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1053018799072358564)**
+
+[2022-12-23T10:00:07] sesh:
+
+  [EMBED: **CanaDAO Working Session 31** is starting now!] It will end at 11:00 AM (12/23/2022 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1055608317034115173)**
+
+[2023-01-06T10:00:10] sesh:
+
+  [EMBED: **CanaDAO Working Session 32** is starting now!] It will end at 11:00 AM (1/6/2023 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1060710444345602108)**
+
+[2023-01-13T10:00:09] sesh:
+
+  [EMBED: **CanaDAO Working Session 33** is starting now!] It will end at 11:00 AM (1/13/2023 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1063454704010539109)**
+
+[2023-01-20T10:00:02] sesh:
+
+  [EMBED: **CanaDAO Working Session 34** is starting now!] It will end at 11:00 AM (1/20/2023 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1065647344307150890)**
+
+[2023-01-27T10:00:00] sesh:
+
+  [EMBED: **CanaDAO Working Session 35** is starting now!] It will end at 11:00 AM (1/27/2023 11:00 AM)
+**[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1068299412322914314)**
+
+[2023-02-03T10:00:08] sesh:
+
+  [EMBED: **CanaDAO Working Session 36** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1071073629112111204)**
+
+[2023-02-10T10:00:02] sesh:
+
+  [EMBED: **CanaDAO Working Session 37** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1073252023144828928)**
+
+[2023-02-18T10:00:09] sesh:
+
+  [EMBED: **CanaDAO Working Session 38** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1075983349413335120)**
+
+[2023-02-24T10:00:07] sesh:
+
+  [EMBED: **CanaDAO Working Session 39** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1078354463426891797)**
+
+[2023-03-03T10:00:03] sesh:
+
+  [EMBED: **CanaDAO Working Session 40** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1081202708394025001)**
+
+[2023-03-10T10:00:05] sesh:
+
+  [EMBED: **CanaDAO Working Session 41** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1083494154564292718)**
+
+[2023-03-17T11:00:05] sesh:
+
+  [EMBED: **CanaDAO Working Session 42** is starting now!] **[Event Details](https://discord.com/channels/950816037853626438/980227047811072082/1086081312298909703)**

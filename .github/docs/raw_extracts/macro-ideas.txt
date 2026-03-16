@@ -1,0 +1,1147 @@
+Channel: ⬜︱macro-ideas
+Category: CanaDAO Brainstorm
+Message count: 112
+Date range: 2022-03-10 to 2026-03-10
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/⬜︱macro-ideas/951330484930093076.json
+================================================================================
+
+[2022-03-10T00:06:02] Deleted User 📌:
+  “You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete.” -Buckminster Fuller
+
+[2022-03-11T13:14:36] Cdogg:
+  In the long term, if this is something that will be scalable and sustainable, I wonder about what blockchain this should be built on. That then begs the question of if CANADAO should potentially fund and attract talent for building its own L1 blockchain? As once DAO tooling becomes more advanced, there will be 1000s of DAOs all trying to tackle different objectives. They will all need a trustable infrastructure layer to build on. If someone with more tech experience wants to suggest another solution, I am all ears. There will be the Canada CBDC system that is being built as we speak, maybe giving Canadians an opportunity to opt out of that onto another national infrastructure/payment network. The value of CANADAO tokens could then be backed by sound money principles, possibly a treasury basket of BTC, ETH, etc.
+
+[2022-03-21T18:58:48] Yes:
+  Power to the people ❤
+
+[2022-03-21T20:02:43] landphil [replying to msg 951906003933351936]:
+  It's good to ask these questions early, but I think we'll see the answers emerge over time as the space continues to evolve. A lot of L0, L1 and L2 projects are jockeying for position currently, if we get another dark bear season we'll see the waters clear and the good projects consolidate their efforts and systems. 
+  
+  I would advise against considering building our own at this point in time, there are plenty of temporary options available to build projects and models, all of which will be able to be migrated down the road if it gets to that point
+
+[2022-03-21T20:10:03] Cdogg [replying to msg 955617488534654986]:
+  That is a fair assessment, thanks for the feedback on the idea. I do think it would be wise to see how the current races play out.
+
+[2022-03-21T20:12:25] landphil:
+  Would love to see snapshot vote for a Vision statement (or statements) to have that clearly stated. Even better would be the DAO develop a set of governance rules, manifesto or constitution
+
+[2022-03-21T20:13:23] landphil [replying to msg 955619333004992532]:
+  Ultimately it's not a deal breaker to commit to an existing layer in the short to midterm, I've seen multiple projects move chain from ETH mainnet
+
+[2022-03-21T20:15:10] Cdogg [replying to msg 955620170477469747]:
+  Ethereum isn't a bad place to start
+
+[2022-03-21T20:17:00] Cdogg [replying to msg 955619929997054013]:
+  I think that is a great place to start. What we need most is participation, engagement and people to take initiative. Not a lot of precedent for this idea, so we just have to start testing stuff ourselves.
+
+[2022-03-21T20:17:13] Cdogg:
+  CanaDAO Manifesto
+
+[2022-03-21T20:19:55] Cdogg:
+  Voting on a mission statement would be an awesome goal for the immediate short term. Personally at least I have been struggling to communicate the idea in a single sentence, and that will be really important going forward
+
+[2022-03-21T20:23:14] Cdogg:
+  Let's list a few easy items to vote on just to get reps in on liquid democracy in the immediate term, and getting continuous feedback from the community to pivot as we grow
+
+[2022-03-21T20:23:36] Cdogg:
+  Let's move this to the #💬︱general-chat chat
+
+[2022-03-30T06:27:53] LukaBloomRox [replying to msg 955619333004992532]:
+  I recommend to see how the ETH merge plays out, with L2 scaling solutions such as Polygon / Arbitrum / Optimism already being worked on, and if the merge does indeed result in a decrease of gas fees and less energy intensive operations, why would we want to reinvent the wheel?  Shouldn't we focus on building on top of well researched / time tested infrastructures?   Is there anything about those infrastructures that plays contrary to our interests ?   My engineer's brain tells me "Before starting on a solution, clearly define the problem".  My two cents.
+
+[2022-03-30T10:56:15] Cdogg [replying to msg 958673920003801100]:
+  Yes I agree, we’re on the forefront of DAOs and even still blockchain tech. I’m just trying to piece together the grand vision and think of what the system could require in the future.
+
+[2022-05-09T16:29:58] LukaBloomRox:
+  Here's an article on how Buenos Aires, Argentina is accepting crypto for tax payments : https://newsletter.thedefiant.io/p/-buenos-aires-city-innovation-chief?r=11rs6i&s=r   There are great things coming out of this part of the world !
+
+  [EMBED: 🎙 Buenos Aires City Innovation Chief Talks Crypto Tax Payments and ...] This week we speak to Diego Fernandez, the secretary of innovation and digital transformation for the city of Buenos Aires. Recently, news broke that Buenos Aires will be taking tax payments via crypto, an initiative that Diego helped shape. We talk about what this means for residents of the city and how it works in practice. Diego also addresse...
+  [URL: https://newsletter.thedefiant.io/p/-buenos-aires-city-innovation-chief?r=11rs6i&s=r]
+
+[2022-07-23T11:41:39] LukaBloomRox:
+  Many speak ill of  anarchism, which I can personally understand when taken in its most extreme form. However, like most areas of thought, a mature and well-rounded person in my view must consider all reasonable philosophies in order to develop one’s own worldview. Take a listen to Noam Chomsky on Russell Brand’s channel and let us know what YOU think : https://youtu.be/xTn5tqSJC30
+
+  [EMBED: We Are F*cked] Is censorship in the US now worse than it is in Russia? I spoke to legendary philosopher Noam Chomsky about censorship under the present government, and how the pandemic and the war in Ukraine has highlighted its creep. #media #cnn #chomsky 
+---------------------------------------------------------------------------------------------------------...
+  [URL: https://www.youtube.com/watch?v=xTn5tqSJC30]
+
+[2022-09-21T10:37:23] AaronG33K:
+  I have been developing a theory around transparent government for the last 10 years, I think my theory takes a step beyond just government and reaches out into another level of imbalance of power and opportunity in our society, which is education and professional certification gate kept by prestigious educational institutions. 
+  
+  Effectively, education grants authority, authority grants governance and participation. 
+  
+  I would love to share this more in detailed with the group.
+
+  [ATTACHMENT: Screen_Shot_2022-09-21_at_9.07.17_AM.png]
+
+[2022-09-21T20:45:10] LukaBloomRox [replying to msg 1022154585512607854]:
+  Thanks for the thoughts, @AaronG33K.  This intersects some of the ideas we've been talking about in the group, such as, in order to vote on a particular issue you could be made to pass a basic test ensuring you have enough knowledge of the subject matter and implications of the vote (done in a nonpartisan way), effectively earning yourself a "badge" to qualify to vote on a particular issue.  The person or group who introduces the topic being voted on would also be responsible for defining the qualifications of those allowed to vote on the issue, and would write the quiz with input from others (non subject matter experts) to ensure proper process/spirit of the law is followed.  There may even be "uber badges" that you could earn if, for example, you find yourself demonstrably an expert in a particular subject matter area (quantum computing, for example) that would qualify you for any vote relating to the subject matter.  Many online coding qualification platforms have a library of these kinds of tests, meaning that a corpus of tests can be built up over time (selecting a shorter number of questions from a longer list to combat gaming the system), ensuring that those penning an item to vote on can pull from a library of tests instead of crafting their own.  Also, if a given person already has the appropriate prerequisites they shouldn't be made to retake the tests, unless there is a refresher policy (as is the case for some professionals such as doctors and nurses) in place.
+
+[2022-09-21T20:58:05] LukaBloomRox [replying to msg 1022307538735202304]:
+  Also, @AaronG33K, we're also looking at attaching metadata such as topic-specific experience points that can be proven objectively (which would be metadata on a digital ID), popularity points, both general and specific to a topic, which is based on recent public opinion of you, and the separation of private and public sides to a digital identity that is self-custodial, censorship resistant and inextricably linked while keeping private details private.
+
+[2022-10-29T01:08:58] LukaBloomRox:
+  Censorship resistance proposal on ETH   https://notes.ethereum.org/@fradamt/H1ZqdtrBF  and  https://ethresear.ch/t/committee-driven-mev-smoothing/10408?utm_source=substack&utm_medium=email to keep builders and proposers (validators) in check.   Here's an article on proposer / builder separation (cross-posted to #🧐︱research ) : https://notes.ethereum.org/@vbuterin/pbs_censorship_resistance
+
+  [EMBED: Current crList proposal - HackMD] # Current crList proposal   ## Resources: - [Vitalik's State of research post](https://notes.ethereu
+  [URL: https://notes.ethereum.org/@fradamt/H1ZqdtrBF]
+  [EMBED: Committee-driven MEV smoothing] Committee-driven MEV smoothing  Many thanks to Justin Drake, Barnabè Monnot, Caspar and others from the EF research team for helpful comments and discussions. Caspar also directly contributed to parts of the main write-up  Smoothing MEV means reducing the variance in the MEV that is captured by each validator, with the ultimate goal of getting t...
+  [URL: https://ethresear.ch/t/committee-driven-mev-smoothing/10408?utm_source=substack&utm_medium=email]
+  [EMBED: State of research: increasing censorship resistance of transactions...] # State of research: increasing censorship resistance of transactions under proposer/builder separat
+  [URL: https://notes.ethereum.org/@vbuterin/pbs_censorship_resistance]
+
+[2022-12-31T12:43:42] LukaBloomRox:
+  I'm reading the following article, which is mind blowing : Use of LiquidFeedback for other kinds of activities requiring group agreement, such as revision control systems, for example in proposing the changing of wording of a piece of legislation multiple blocks of changed/added/deleted text must be properly organized into an atomic (unbreakable) proposal : either all the revisions pass or none of them do, or the proposal is altered based on user feedback/comments and then resubmitted for voting.  Some examples could be : github file changeset acceptance management and Wikipedia content change management.   https://lnkd.in/eW3qUFs2  lf4rcs (Liquid Feedback for Revision Control Systems) is now integrated into LiquidFeedback's front end.  @Oasis Cover Band .  Although this (arguably?) falls outside our mandate at CanaDAO  it is still a very interesting extension of LiquidFeedback nonetheless, and perhaps an interesting tool we could also plan to have in our toolbox.
+
+[2022-12-31T20:18:53] LukaBloomRox:
+  Hmmm, here's an interesting idea : attach geographical boundaries such as wards, counties, ridings, municipalities, etc to every initiative, then allow a voter to ask the CanaDAO tool which are the initiatives with geographical boundaries that are closest to them personally.  More details in https://liquid-democracy-journal.org/issue/5/The_Liquid_Democracy_Journal-Issue005-03-A_Fair_Distance_Function.html .   FYI : I know for certain that the Wolfram Language has some geospatial capabilities, but mostly from you to points of interest :  https://www.wolframalpha.com/input?i=tell+me+the+closest+ten+volcanoes+to+my+current+geographical+location  and https://www.wolframalpha.com/input?i=what+are+the+closest+historical+monuments  but it doesn't appear to be able to do a query of point-to-area such as "show me the three closest Canadian federal  ridings to my geographical location" or "show me the five closest canadian municipalities to my geographical location".    Update : I found the following Wolfram functions that can show the distance from a point to the closest part of a boundary (including negative if the point is inside the boundary) : https://reference.wolfram.com/language/ref/GeoBoundary.html https://reference.wolfram.com/language/ref/GeoDistance.html
+
+  [EMBED: tell me the closest ten volcanoes to my current geographical locati...] Wolfram|Alpha brings expert-level knowledge and capabilities to the broadest possible range of people—spanning all professions and education levels.
+  [URL: https://www.wolframalpha.com/input?i=tell+me+the+closest+ten+volcanoes+to+my+current+geographical+location]
+  [EMBED: what are the closest historical monuments - Wolfram|Alpha] Wolfram|Alpha brings expert-level knowledge and capabilities to the broadest possible range of people—spanning all professions and education levels.
+  [URL: https://www.wolframalpha.com/input?i=what+are+the+closest+historical+monuments]
+  [EMBED: GeoBoundary—Wolfram Language Documentation] GeoBoundary[g] returns the boundary line of the geo region g.
+  [URL: https://reference.wolfram.com/language/ref/GeoBoundary.html]
+  [EMBED: GeoDistance—Wolfram Language Documentation] GeoDistance[{lat1, lon1}, {lat2, lon2}] gives the geodesic distance between latitude-longitude positions on the Earth. GeoDistance[loc1, loc2] gives the distance between locations specified by position objects or geographical entities. GeoDistance[{loc1, ..., locn}] gives the total distance from loc1 to locn through all the intermediate loci.
+  [URL: https://reference.wolfram.com/language/ref/GeoDistance.html]
+
+[2022-12-31T20:29:52] LukaBloomRox:
+  I like this LiquidFeedback paper!  First, it updated LiquidFeedback logic by requiring voters to have logged in within a given time boundary (ie. within the last year) in order to be considered active.  Next, regarding the quorum of voters required to move an issue from the admission to the discussion phase, LiquidFeedback allows the original static quorum (ie. 10%) to be configured, or alternatively now a new dynamic adaptive quorum that attempts to make it harder and harder for huge numbers of users to flood the system with issues, by changing the quorum depending on the number of issues currently open in discussion, verification or voting phase, but at the cost of removing the guarantee of proportional representation just for this phase transition alone, a necessary tradeoff to allow the system to scale according to the LiquidFeedback architects.   https://liquid-democracy-journal.org/issue/4/The_Liquid_Democracy_Journal-Issue004-02-A_Finite_Discourse_Space_for_an_Infinite_Number_of_Participants.html    https://liquid-democracy-journal.org/issue/5/The_Liquid_Democracy_Journal-Issue005-04-LiquidFeedbacks_Issue_Limiter.html
+
+[2022-12-31T23:32:11] LukaBloomRox:
+  A very interesting paper that discusses some of the non-technical requirements for a Liquid deliberation / voting system to succeed, including attitudinal softening, ability to see the opponent's point of view, and other strategies to achieve true consensus.  The inspiration of pre-existing native American indigenous systems of governance and effect on the American constitution is noted.    https://liquid-democracy-journal.org/issue/7/The_Liquid_Democracy_Journal-Issue007-01-Crossing_the_Pond_Interactive_Democracy_and_Social_Cohesion_in_a_Polarized_Society.html
+
+[2023-01-01T00:19:41] LukaBloomRox:
+  The following paper brings up the interesting topic that, even for voters who are anonymous, if a voter is blackmailed into voting a particular way in a ranked-choice ballot, presence or absence of the publicly verifiable unique vote would be considered "leaked information", so having true privacy in a publicly verifiable anonymous on-chain voting system remains elusive.    It also outlines many different ways of setting up votes and soliciting feedback from voters on their ballots, and discussed some of the ways each of these can be negatively and inappropriately manipulated.  Legal aspects of decision making systems are touched upon (especially those that do not disallow "negative voting weight", which describes a system in which the addition of a single vote could have the opposite and unintended effect on the outcome).  Randomness in deciding the outcome of a vote is also discussed as being appropriate in some cases (random dictatorship for example, which sometimes allows the minority to win to ensure fairness).    https://liquid-democracy-journal.org/issue/7/The_Liquid_Democracy_Journal-Issue007-03-Implementation_Issues_of_Collective_Decision_Systems_in_Practice.html
+
+[2023-01-02T18:43:38] LukaBloomRox:
+  Do you think there should be any dovetailing / tie-ins between online petition platforms and liquid democracy platforms?  Discussion welcome / encouraged.  https://www.openpetition.eu/
+
+  [EMBED: openPetition – Citizens' initiatives, online petitions, campaigns] Free platform for signature campaigns, initiatives, decisions, petitions: Start, collect, debate, change
+  [URL: https://www.openpetition.eu/]
+
+[2023-01-02T20:59:30] LukaBloomRox:
+  Liquid Democracy and gamification / storytelling.  Competition / prestige / reputation is part of being human!  https://www.youtube.com/watch?v=lBU-tdXNXdA
+
+  [EMBED: Communicating Across Political Fault Lines – Reaching the 'Unreacha...] 2022 Thomas Mann Fellow Andreas Nitsche and Martin Kaplan, USC Annenberg Professor of Entertainment, Media, and Society, meet at the Thomas Mann House to discuss what can be done to re-enable dialogue between segregated parts of society.
+
+In recent years, on both sides of the Atlantic, we have observed the rise of populism along with growing lev...
+  [URL: https://www.youtube.com/watch?v=lBU-tdXNXdA]
+
+[2023-01-02T23:12:58] LukaBloomRox:
+  Wow, a great talk by Andreas Nitsche, one of the inventors of LiquidFeedback, speaking about the hopes for bridging diverse groups and tangible results and fruitful debate can be achieved with a tool that embeds proper procedure designed to encourage debate rather than mudslinging.    https://www.youtube.com/watch?v=yGpUqJKeJHY
+
+  [EMBED: Andreas Nitsche on LiquidFeedback | Restoring Public Trust] Can online deliberation help us resolve disagreements with mutual respect? In this video statement, Thomas Mann Fellow Andreas Nitsche talks about #LiquidFeedback, a framework for deliberation and collective decision-making implemented as an open source software under the same name. Designed with scalability of constructive debates and fair repr...
+  [URL: https://www.youtube.com/watch?v=yGpUqJKeJHY]
+
+[2023-01-07T14:56:35] LukaBloomRox:
+  Some GUI observations ( @Oasis Cover Band  )  : Why don't we link social media to our tool?  When somebody votes about a subject that they are passionate about, they could be given the chance to announce it on Twitter/FB/<insert your social media app here> kind of like how donation platforms such as GoFundMe do.  I like the fact that Google Votes has a button that lets individual voters know that they could easily seek more followers and do a kind of lightweight campaign to persuade others to delegate their vote to them so they could gain in voting power.   I also like that the LiquidFeedback GUI has context sensitive help that seeks to entice users to gain mastery by learning more at their own pace.  These kind of gamification concepts can really help to convince the public that although preparing for voting is hard work, other rewards can be gained as well.
+
+[2023-01-07T19:14:26] Oasis Cover Band [replying to msg 1058802648037462128]:
+  this is pretty amazing
+  
+  versioning like this is WHOLLY useful though semi-complex i think it would be a worthwhile addition
+  
+  i think this could also be done on-chain 
+  
+  example would be whole texts could be broken into paragraphs and stored in an array, with revisons being stored in a mapping to know "which version" of the "paragraph" is the "current/updated/newest" version of the paragraph
+
+[2023-01-07T19:14:45] Oasis Cover Band [replying to msg 1061372801962999918]:
+  yes this would not be difficult to do
+
+[2023-01-07T19:46:10] LukaBloomRox [replying to msg 1061437691406860328]:
+  Please see my posts on Sphere10 networks and doing "SQL on DLT / blockchain"
+
+[2023-01-08T19:49:08] LukaBloomRox:
+  Use AI to help groups create the right questions to deliberate, as a semi-automated assist (Kim Polese : https://en.wikipedia.org/wiki/Kim_Polese ) : https://www.crowdsmart.ai/politics/
+
+  [EMBED: Kim Polese] Kim Karin Polese (born November 13, 1961) is a Silicon Valley entrepreneur and technology executive. She serves as Chairwoman of CrowdSmart Inc., a software products company.
+Polese serves on the board of the Long-term Stock Exchange and is an adjunct faculty member at the University of California. Until 2015, Polese was a Chairwoman of ClearStr...
+  [URL: https://en.wikipedia.org/wiki/Kim_Polese]
+  [EMBED: Politics - CrowdSmart] Politics Co-creation in politics can solve several problems 1. Lack of representation: CrowdSmart allows for greater participation and input from a diverse group of individuals, ensuring that all voices are heard and considered. This can help to address issues of under-representation or marginalization within the political process. 2. Limited pe...
+  [URL: https://www.crowdsmart.ai/politics/]
+
+[2023-01-08T20:53:32] Gramma'J [replying to msg 1061808814422241330]:
+  Reading their terms of service and privacy, they sound much like centralized controllers where they have all the rights and you have none, including morals. 
+  Just a few snapshots to show their colours.
+
+  [ATTACHMENT: Screenshot_20230108-174642.png]
+  [ATTACHMENT: Screenshot_20230108-174629.png]
+
+[2023-01-09T00:32:03] LukaBloomRox [replying to msg 1061825020789268490]:
+  Isn't it sad that Silicon Valley can take such a potentially good thing and turn it ugly ?
+
+[2023-01-09T22:56:27] LukaBloomRox [replying to msg 1058917197755453481]:
+  Here's an interesting concrete example of what we want our tool to be able to do: to understand the closest distance from a geographical point to a geographical area.  The Nat King Cole Park  is in the Chatham neighborhood of Chicago, which neighbors the Burnside neighborhood of Chicago.  Take a look at what the Wolfram language can do (Notice that a negative distance indicates you're inside the boundary)   :  Now just think instead of other administrative boundaries such as federal/provincial ridings and municipal wards and hopefully you'll catch my drift.  
+  
+  `In[45]:= GeoDistance[Entity["Neighborhood", "Chatham::Chicago::Illinois::UnitedStates"],GeoPosition[{41.739187,-87.615313}], DistanceFunction->"SignedBoundary"]
+  
+  Out[45]= TemplateBox[{RowBox[{"-", "0.7153609850391428"}], "\"mi\"", "miles", "\"Miles\""}, "Quantity", SyntaxForm -> Mod]
+  
+  In[46]:= GeoDistance[Entity["Neighborhood", "Burnside::Chicago::Illinois::UnitedStates"],GeoPosition[{41.739187,-87.615313}], DistanceFunction->"SignedBoundary"]
+  
+  Out[46]= TemplateBox[{"0.7974507090008939", "\"mi\"", "miles", "\"Miles\""}, "Quantity", SyntaxForm -> Mod]`
+  
+  https://www.google.com/maps/place/Nat+King+Cole+Park/@41.7399461,-87.6161671,17.43z/data=!4m13!1m7!3m6!1s0x880e28aa97ca1ffb:0xfb913081503bac0e!2sChatham,+Chicago,+IL,+USA!3b1!8m2!3d41.7401204!4d-87.614636!3m4!1s0x880e28abba56f53f:0xed6a8f3473a73803!8m2!3d41.7391871!4d-87.6153444
+
+  [EMBED: Google Maps] Find local businesses, view maps and get driving directions in Google Maps.
+  [URL: https://www.google.com/maps/place/Nat+King+Cole+Park/@41.7399461,-87.6161671,17.43z/data=!4m13!1m7!3m6!1s0x880e28aa97ca1ffb:0xfb913081503bac0e!2sChatham,+Chicago,+IL,+USA!3b1!8m2!3d41.7401204!4d-87.614636!3m4!1s0x880e28abba56f53f:0xed6a8f3473a73803!8m2!3d41.7391871!4d-87.6153444]
+
+[2023-01-11T15:58:08] LukaBloomRox [replying to msg 1062218338702479421]:
+  Finally, here is the library that LiquidFeedback uses to implement these kind of geographical relationships : https://www.public-software-group.org/mercurial/pgLatLon/file/v0.15/README.mkd
+
+[2023-01-19T13:32:00] Oasis Cover Band [replying to msg 1061445679605612554]:
+  Which channel mdear?
+
+[2023-01-19T22:21:12] LukaBloomRox [replying to msg 1065700168986538005]:
+  https://discord.com/channels/950816037853626438/1039647962004983888
+
+[2023-03-07T23:41:08] LukaBloomRox:
+  Some interesting papers on a decentralized censorship-resistant form of geospatial location that is NOT based on GPS (which can be spoofed / hacked) : https://foam.space/publicAssets/FOAM_Whitepaper.pdf    FOAM operators receive crypto token incentives for providing location based services, and any operator trying to game the system and falsify data gets slashed.   Verifiers mine triangulations and receive FOAM tokens as a reward.   The Proof of Location protocol is hardware agnostic (ie. many different kinds of radio technology could be used under the protocol).   Users who try but fail to obtain location services in underserved areas trigger economic incentives (Signals) for operators to extend the FOAM network.    The protocol can provide a provable link between an ETH smart contract address and a physical geographical location.     One of GPS' weaknesses is that it doesn't work indoors, while this protocol would work as long as four separate FOAM nodes were in range (think of them like cell towers in this regard, except they are tiny little radio transmitters sitting on rooftops or other high places).    
+  More details may be found in the technical whitepaper https://github.com/f-o-a-m/public-research/raw/master/FOAM%20Techincal%20Whitepaper%20Draft.pdf  :  @Monkins , check out section 9.2 which discusses Plasma child-chains.  https://academy.binance.com/en/articles/what-is-ethereum-plasma  on Tendermint core.  They also specify a "Presence Claim" where a verifiable claim could be made that a particular user is in a particular place at a particular time.  
+  
+  
+  https://github.com/f-o-a-m/public-research/raw/master/FOAM%20Trust%20Zone.pdf
+  
+  UPDATE (Mar 26/23) : Here is the live FOAM map that you can connect your MetaMask to and purchase FOAM tokens and create Points of Interest or invest in Signals that create incentive for new operators to extend FOAM coverage to the geographical area you specify.  
+  
+  http://map.foam.space
+
+  [EMBED: What Is Ethereum Plasma? | Binance Academy] Scalability is one of the major points of concern of the Ethereum blockchain. Ethereum Plasma is one proposed scaling solution. Learn on Binance Academy
+  [URL: https://academy.binance.com/en/articles/what-is-ethereum-plasma]
+
+[2023-03-08T04:24:02] Monkins:
+  Yes Plasma side chains, seem to offer a connected chain, (but don't say many details in what way, i.e. does it have a Defi mechanism, a proof mechanism, a route of trust mechanism a decentralized way of running it with the miners, a decentralized launch mechanism) As soon as i hear the words slashing, I turn off as its a backwards way of keeping the chain cheat proof. I expect to see these side chains making an appearance for people to test in 4 years or so.
+
+[2023-03-08T14:43:57] LukaBloomRox [replying to msg 1082956888100065340]:
+  Ok, I'll bite, what are more evolved methods of keeping network miners/validators honest other than slashing, keeping in mind that FOAM is building on a Proof of Stake system ?
+
+[2023-03-08T22:31:29] Uno:
+  https://medium.com/veruscoin/how-verus-solved-nothing-at-stake-and-weak-subjectivity-proof-of-stake-problems-b4dd6a85086e
+
+  [EMBED: How Verus Solved Nothing at Stake and Weak Subjectivity Proof of St...] From ‘Nothing at Stake’ to ‘No Incentive to Cheat’ — Innovating Proof of Stake on the Verus PoS+PoW Hybrid  Blockchain
+  [URL: https://medium.com/veruscoin/how-verus-solved-nothing-at-stake-and-weak-subjectivity-proof-of-stake-problems-b4dd6a85086e]
+
+[2023-03-09T03:20:05] Monkins:
+  ```Until now most attempts at solving this very critical theoretical problem are based in “after the fact” defense and “punishment” mechanisms to try to punish cheating which may occur.```
+
+[2023-03-09T03:20:25] Monkins:
+  ```Such solution attempts are not approaching the problem in the way which models Proof of Work…wherein the cheating doesn’t occur in the first place due to the design of the blockchain. Instead many are tacking on voting and approval systems which add complex layers and then have to “detangle” the complexity of who’s cheating, who’s playing fair, and how to punish the cheaters.```
+
+[2023-03-09T03:20:43] Monkins:
+  ```From proposals of complex, computationally heavy, time-costly and punishment-based approaches…to centralized systems designed to analyze and choose the legitimate blocks and react to cheating…every attempt at solving this problem to date, comes at either great cost of performance, principle, or complexity and convolution of code.
+  
+  In short, most attempts are a reactionary approach which is not inherent within the PoS or blockchain code. What has always given PoW the upper hand is it’s simplicity and implicity.```
+
+[2023-03-09T03:22:56] Monkins:
+  **Something at Stake, Simply and Implicitly**
+  Verus has solved the problem of Nothing at Stake while removing Weak Subjectivity. This innovative improvement coming to the Verus blockchain is removing any incentive to attempt cheating, making it a losing proposition. This, combined with a new “Chain Power” rule which will replace “Chain Work”, presents the PoW+PoS blockchain as a far superior consensus model over PoW.
+  
+  **To Catch a Cheater**
+  Before digging into the crazy complicated blockchain lingo, let’s walk through the process of someone attempting to cheat on the new Verus upgraded blockchain, and see how it works in plain English.
+  
+  For starters the cheater needs to develop a specialized wallet which will attempt the cheats. Let’s call our nefarious clever cheater Jamie.
+  
+  Jamie loads up her self-coded/modified cheat wallet with some Verus and begins staking on the Verus blockchain. Let’s say to cheat she is simply trying to “double spend” by casting her votes on both the main chain and any forked or orphaned block at the time of staking.
+  
+  When Jamie does this and “wins” a block reward, that reward is immature for 100 blocks before it can be spent. At this time she sees the reward in her wallet. On the forked/orphaned chain she has a duplicate stake voted, with a matching UTXO to the main chain’s stake. At maturity, she plans on pulling a fast one and double spending.
+  
+  Meanwhile, Stacy is scanning the blockchain hunting for cheat rewards. Her scan catches Jamie’s cheat attempt. What does this mean?
+  
+  100 blocks passes and when the reward matures it gets spent, meaning it is “shielded” which is how Coinbase Rewards are spent after maturing. But, cheater Jamie didn’t even get a chance to shield it…it now shows as spent and in place of the funds on the blockchain is proof that she was cheating in the form of her double stake on the fork.
+  
+  Stacy has taken the reward and it’s now in her private address, ready to unshield and add to her wallet. A nice little bonus of “free money” for finding the cheated transaction.
+  
+  Had Jamie simply staked as normal, without cheating, she would never risk losing her reward.
+  
+  And here’s the coolest part. All of this occurs on the blockchain level. There is no need for any special layers, filtering or convolution, or centralization to be added.
+  
+  It’s also a completely decentralized solution, motivating the entire network to participate in finding and catching cheaters. After all, for 100 blocks any such cheated rewards will be visible and locked up in “immaturity”, giving motivated “cheat hunters” the opportunity scan and find such transactions.
+  
+  This decentralized anti-cheat process will be built into Verus mining software, meaning the most likely person to spend the cheater’s block reward will be the miner who mines the block at which the cheater reward matures.
+  
+  And in the meantime, that other staked block, the one that gave away the cheater, is unable to be double spent. Because the rule is in place that only allows the UTXO to be spent once by either the owner/originator or the cheat hunter.
+  
+  **Unpacking the Technical Stuff**
+  By “rewiring” the way in which Verus performs staking, the blockchain is approaching staking fundamentally similar to how mining works. Within Verus you have the same probabilistic selection based on Staking Power as with Proof of Work. This means you don’t have to pre-invest stake, in order to stake.
+  
+  The Verus blockchain inherently makes staking equivocal with mining in probability, fairness, and security while obliterating the nothing at stake problem and weak subjectivity (which I’ll discuss in a moment)…resulting in a blockchain that is arguably more robust, secure, and capable than a simple PoW chain.
+
+[2023-04-29T11:52:09] LukaBloomRox [replying to msg 1082885696093704262]:
+  This just in from the lead developer over at the FOAM project, Ryan King <ryan@foam.space> with respect to on-chain geofencing and GPS replacement with decentralized location-based services (when available by stakers purchasing and mounting radio equipment in key locations, can be incentivized by investing FOAM tokens in particular geolocations where having FOAM nodes would be beneficial).  I still think it would make sense for CanaDAO to interoperate with them for location based services should they exist in locations of clients using our tool, much harder to spoof than vanilla GPS.  
+  
+  Check out our Crypto Spatial Coordinate that can be augmented for that purpose.
+  https://f-o-a-m.github.io/foam.developer/tutorials/intro_to_csc.html
+  
+  Also the project Astral has done some work on putting polygon shapes on chain for geofencing.
+  https://github.com/AstralProtocol/spatial-sol
+  
+  Cross-posting in #⌨︱software-dev
+
+  [EMBED: FOAM Developer portal | Intro to CSC] 
+  [URL: https://f-o-a-m.github.io/foam.developer/tutorials/intro_to_csc.html]
+  [EMBED: GitHub - AstralProtocol/spatial-sol: A library of geometric and top...] A library of geometric and topological functions in Solidity, to enable geospatial analytics in EVM-compatible smart contracts - GitHub - AstralProtocol/spatial-sol: A library of geometric and topo...
+  [URL: https://github.com/AstralProtocol/spatial-sol]
+
+[2023-05-25T17:17:54] LukaBloomRox:
+  I truly want CanaDAO to be not just a vehicle to achieve a technocracy, but rather, as Mattias Desmet (a Belgian psychologist and author of *The Psychology of Totalitarianism*) says, the more reasonable goal should be to build interconnections among experts and non-experts alike to work together towards achieving the public good.   
+  
+  https://mattiasdesmet.substack.com/p/the-desire-for-technocracy-or-technecracy
+  
+  https://en.wikipedia.org/wiki/Grok
+
+  [EMBED: The desire for technocracy – or technécracy?] An online survey requested by VRT (the national broadcaster here in Belgium) and the newspaper De Standaard shows that 60% of Flemish people are in favor of replacing democracy with a technocracy – a form of government in which experts make decisions instead of democratically elected politicians. In fact, 35% also want a strong leader "who doesn...
+  [URL: https://mattiasdesmet.substack.com/p/the-desire-for-technocracy-or-technecracy]
+  [EMBED: Grok] Grok  is a neologism coined by American writer Robert A. Heinlein for his 1961 science fiction novel Stranger in a Strange Land. While the Oxford English Dictionary summarizes the meaning of grok as "to understand intuitively or by empathy, to establish rapport with" and "to empathize or communicate sympathetically (with); also, to experience en...
+  [URL: https://en.wikipedia.org/wiki/Grok]
+
+[2023-06-17T06:46:37] LukaBloomRox:
+  Courseware as democratized code : https://discord.com/channels/950816037853626438/980226428660502569/1119576412110721064
+
+[2023-07-17T21:05:45] LukaBloomRox:
+  I spoke with Samuel Brahem over at https://lumen5.com/, an organization who can produce AI videos from textual input.  My vision, have thousands of small political science courses with modules and sub-modules, each sub-module driven by a set of text / image collateral.  I envision a CI/CD pipeline such that whenever collateral is checked in or merged into a github, the AI video is regenerated for those parts/pieces that changed and the new videos are deployed to a production platform where the videos may be accessed by CanaDAO users.  I'm reposting in #🌐︱other-orgs.  I'll be speaking to a half dozen different AI video companies in order to determine who is best positioned to assist us in courseware video rendering.   One con however, at present Lumen5 does not have API access, but it's on their roadmap.   API access is critically needed to ensure scalability of this above vision.  It is looking into integrating AI voices + closed captioning as well, but doesn't have this feature yet.
+  
+  https://www.youtube.com/watch?v=ULzWTLl-p4I
+
+  [EMBED: Lumen5 Explainer Video] 
+  [URL: https://www.youtube.com/watch?v=ULzWTLl-p4I]
+
+[2023-07-21T11:19:13] LukaBloomRox:
+  Expanding on the idea of having a corpus of thousands of mini political science courses available to qualify voters and help them "level up", existing in a textual form with some graphical and video elements serving as input to a tool such as https://lumen5.com and stored in a github with CI/CD (continuous integration and deployment) technology allowing a teacher to adjust a script, re-render a new video, preview and approve or correcrt it, and then publish it with the push of a button.   
+  
+  Another idea that came up in today's discussion is that of accessibility, to ensure that all citizens are able to consume the content.  This means proper descriptive audio tracks for the AI-generated videos, perhaps integration of sign language avatars similar to https://signapse.ai and automatic rendering of script text to a cognitively simpler version.  A doctor could write a badge on a citizen's digital identity that certifies them as having an intellectual disability and the system could automatically adapt the content to fit the needs and preferences of the citizen.
+
+  [EMBED: Social video marketing made easy. A video maker that turns text int...] Lumen5 is a video creation platform designed for brands and businesses
+    to produce social video content for driving audience engagements online. The platform is powered by artificial
+    intelligence and enables anyone without training or experience to easily create engaging video content within minutes.
+  [URL: https://lumen5.com/]
+  [EMBED: Signapse AI | Breaking Barriers with our AI Sign Language Translator] Using artificial intelligence to build automatic sign language translation with a photo-realistic synthetic signer. Built on world-leading research and solving challenging technical problems that have a genuine social good.
+  [URL: https://signapse.ai/]
+
+[2023-07-28T09:51:12] LukaBloomRox [replying to msg 1131968632793079929]:
+  I attended a demo webinar from https://www.synthesia.io/ yesterday and, unlike Lumen5, they have (unsupported) API access via Zapier.  The salesperson was unwilling to answer the snapshot/restore to/from API call question (ie. design a video on their GUI and then snapshot it into a textual form which is a series of API calls required to automatically create the video).  I brought up the idea of a CI/CD integration and got the internet equivalent of blank stares, the salesperson also said he could not connect me with their design team so since sales couldn't really respond, we would be on our own.  The service is pricy, but offers both stock avatars and custom avatars and voices (the customizations come with an additional yearly premium).  Just 2D talking head avatars for now but they have their own bespoke TTS (text to speech) engine and you can embed hints in the written script for emotional expressions you want from the talking avatar.    Many features are still to come but it appears this solution may (if Zapier integration works the way I hope) may be sufficient for our purpose.  I'll dig it a little more and report back, but I think this solution may be the one to allow us to manage thousands of mini courses from a single Git repository that could receive pull requests from teachers creating or updating their content to produce a corpus of political science and governance videos.   The only restriction : if we use a stock avatar, the real people they are based on do not want any specific political figure or political idology to be espoused by the avatars that share their image, nothing contentious.   The salesperson agreed that general information about political matters, which present multiple sides of an issue, would be an acceptable use of the non-customized avatars.  The salesperson also said that it typically takes 7-10 minutes to render one minute of an educational video.  This is not a free service so financing would have to be figured out first.
+
+  [EMBED: Synthesia | #1 AI Video Generator] Create professional videos without mics, cameras, or actors with AI Video Generator with the help of AI avatars and voiceovers — in over 120 languages.
+  [URL: https://www.synthesia.io/]
+
+[2023-07-28T09:53:02] LukaBloomRox [replying to msg 1134483199557382264]:
+  Now we just need to figure out the CD / CD pipeline required to actuate this courseware development, and to combine the assessment portion (https://discord.com/channels/950816037853626438/971158798339297320/1061236757783380018 ) with automatic badge assignment onto a learner's digital identity and we will have our educational content delivery platform (think scouts or guides with their sashes of badges showing skills they have completed).
+  
+  Cross posting in #🌐︱other-orgs
+
+[2023-07-28T11:03:28] LukaBloomRox:
+  Note for Myles to follow up on Cdogg's reference : Unique Satoshis
+
+[2023-07-28T11:03:55] LukaBloomRox:
+  Note for Myles to follow up on Cdogg's reference : Nostr
+  
+  https://github.com/damus-io/damus
+  
+  https://snort.social/global
+  
+  https://iris.to/
+
+  [EMBED: GitHub - damus-io/damus: iOS nostr client] iOS nostr client. Contribute to damus-io/damus development by creating an account on GitHub.
+  [URL: https://github.com/damus-io/damus]
+  [EMBED: Snort - Nostr] Feature packed nostr client
+  [URL: https://snort.social/global]
+  [EMBED: Iris – The nostr client for better social networks] Iris nostr client is the social networking app that is accessible and secure, giving you complete control over your data and profile.
+  [URL: https://iris.to/]
+
+[2023-07-28T11:05:40] LukaBloomRox:
+  Note for Myles to follow up on Cdogg's reference : 
+  
+  https://worldcoin.org/
+
+  [EMBED: Introducing Worldcoin] Building the world's largest identity and financial public utility, giving ownership to everyone.
+  [URL: https://worldcoin.org/]
+
+[2023-07-28T11:05:55] LukaBloomRox:
+  Note for Myles to follow up on Cdogg's reference : 
+  
+  Liquid Network
+  
+  https://blockstream.com/liquid/
+
+  [EMBED: Bitcoin’s leading sidechain, enabling fast, confidential transactio...] The Liquid Network | Bitcoin layer-2 solution for digital asset issuance.
+  [URL: https://blockstream.com/liquid/]
+
+[2023-07-29T05:43:20] LukaBloomRox [replying to msg 1134483199557382264]:
+  As a follow up I’ve been checking out some  of the fireside chat videos from Synthesia. Here’s an interesting concept : assessment videos , 1-2 minutes per question, learner must decide if the avatar is answering the question correctly or not. Helps to reduce “exam lockup” since some people (ie those with dyslexia) do not perform well with written assessments. This style makes the assessment more human and conversational.     They also emphasize blending video clips from subject matter experts with the AI-produced video can make the entire process more interesting and believable.  https://youtu.be/NsACugacnTk
+
+  [EMBED: How to Use AI Avatars in Instructional Design: A Fireside Chat with...] Using AI Avatars in Learning Content is an easy way to bring characters and life into your training content.
+
+In this webinar, Cara North takes us through an actual training intervention from request to delivery that uses Synthesia avatars.  Attendees got to ask their questions and pick her brain as she takes us through her instructional design ...
+  [URL: https://www.youtube.com/watch?v=NsACugacnTk]
+
+[2023-09-22T07:20:04] LukaBloomRox:
+  Some fascinating ideas about community building.  https://www.radicalxchange.org/media/blog/secret-societies-network-states-burning-man-zuzalu-and-more/?utm_source=substack&utm_medium=email
+
+  [EMBED: Secret Societies, Network States, Burning Man, Zuzalu, and More] We are a community of activists, artists, entrepreneurs, and scholars committed to using mechanism design to inspire radical social change.
+  [URL: https://www.radicalxchange.org/media/blog/secret-societies-network-states-burning-man-zuzalu-and-more/?utm_source=substack&utm_medium=email]
+
+[2023-10-10T00:18:19] LukaBloomRox:
+  Self-sovreign digital IDs on the Ethereum blockchain power citizens of Zug, Switzerland.
+  
+  https://decentralized-id.com/government/europe/switzerland/zug/
+
+  [EMBED: Zug ID] Zug leveraged uPort, a decentralized identity platform to create the world’s first live implementation of a self-sovereign government-issued identity project on the Ethereum blockchain, along with the city of Zug, the Institute for Financial Services Zug (IFZ) of the Lucerne University, along with integrator TI&M for the platform and Luxoft to i...
+  [URL: https://decentralized-id.com/government/europe/switzerland/zug/]
+
+[2023-11-01T08:29:02] LukaBloomRox:
+  If we aim for true accountability, anybody who deliberates and votes must be subject to the feedback of not only the citizens in their municipality and provincial/federal riding who they indirectly represent, but by extension all Canadians.   This is a placeholder and a reminder to develop a commenting feature that only accepts comments from registered citizens of Canada and tracks which municipalities and provinces they come from  as well.   This sock puppets and spambots are eliminated.   These comments may be organized, filtered and accessed later to gauge voter sentiment and must form threads so responses can be tracked as well.  In other posts I also brought forward the idea of publicly visible scores based on reputation (based on other’s opinion of you) and experience (based on your accomplishments)   Naturally based on a sliding window to accommodate for growth / candidates changing their minds about issues so that the resulting sentiment changes may be allowed to track.
+
+[2023-11-01T08:44:54] LukaBloomRox:
+  What do YOU think?  Dr R. W. Malone posits that having better and more advanced voting is useless if the populace has no critical thinking skills.  He says the battlefields of  5th generation information warfare are in the the minds of the populace.  https://open.substack.com/pub/rwmalonemd/p/pyswar-and-sovereignty-video?r=11rs6i&utm_medium=ios&utm_campaign=post.   https://www.schoolofthought.org/
+
+  [EMBED: "Psywar and Sovereignty" Video -] from last week's east coast tour
+  [URL: https://open.substack.com/pub/rwmalonemd/p/pyswar-and-sovereignty-video?r=11rs6i&utm_medium=ios&utm_campaign=post.]
+  [EMBED: School of Thought] The purpose of the School of Thought is to help us question all schools of thought. We are a non profit dedicated to promoting critical thinking, reason and understanding by providing free Creative Commons educational materials using world’s best practice design and code.
+  [URL: https://www.schoolofthought.org/]
+
+[2023-11-22T20:31:10] LukaBloomRox:
+  Stripe is now using AI for KYC (Know Your Customer) processes, massively decreasing the amount of time needed to prove one's identity combining selfies with government-issued ID : https://www.fintechfutures.com/2021/06/stripe-launches-ai-based-identity-verification-tool/
+
+  [EMBED: Stripe launches AI-based identity verification tool - FinTech Futur...] Financial services giant Stripe has launched a new identity verification tool to help online businesses prevent fraud when accepting payments.
+  [URL: https://www.fintechfutures.com/2021/06/stripe-launches-ai-based-identity-verification-tool/]
+
+[2023-12-07T14:59:58] LukaBloomRox:
+  Some interesting ideas about technology, optimism and abundance from a16z, I personally don't believe 100% of this manifesto, but I think it's worth a read nonetheless.  All discussion welcome, naturally.
+  
+  https://a16z.com/the-techno-optimist-manifesto/
+
+  [EMBED: The Techno-Optimist Manifesto | Andreessen Horowitz] We are told that technology is on the brink of ruining everything. But we are being lied to, and the truth is so much better. Marc Andreessen presents his techno-optimist vision for the future.
+  [URL: https://a16z.com/the-techno-optimist-manifesto/]
+
+[2024-02-01T09:53:47] LukaBloomRox [replying to msg 1131968632793079929]:
+  It just occurred to me that, in the effort to bake in some critical thinking training alongside the particular topic of a given political training video, it seems reasonable to give concrete examples of the reasonable centrist application of the concept and of excessively left and right applications of the same concept and the possible repercussions.  Let's codify some of the things that we've learned about what works and what doesn't work, while still maintaining nonpartisanship.   Let's also give a brief history lesson of the provenance of the material shown in the video (ie. the historical events that led to this concept being further developed).  I'd like to see this as a common format in all our videos : present the concept at hand, present cultural notes, present real world examples of how the application content both helped and harmed.  Let's learn from our history.   In addition to prerequisite courses, each course can also point to other optional courses that can help the viewer gain in knowledge on particular arcs / threads of political knowledge.  Opinions ?
+
+[2024-05-05T06:35:12] LukaBloomRox:
+  Privacy is power!  PS: I still love analog (ref:  LiquidFeedback papers say the best way to vote is with pencil and paper, also I'm a tree hugger).  I think we've gotten really really close to this with our proposed architecture, despite being in the digital space.  https://kite.link/UniversityofOxford
+
+  [EMBED: Cherishing the World of Analog, and Advocating For Your Right to Pr...] Carissa Véliz, Associate Professor at the Institute for AI at the University of Oxford, discusses how our personal data is the currency of power for tech giants, and ways the balance can be tipped back in favor of individual rights. We also address the privacy implications of large language models, and consider whether OpenAI and tools like Chat...
+  [URL: https://kite.link/UniversityofOxford]
+
+[2024-12-12T10:59:13] LukaBloomRox:
+  I just came across this and had to post it here : 
+  
+  In some countries, being able to distinguish one user from another (even if we do not know their name) is enough to qualify as PII (Personally Identifiable Information). 
+  
+  So, the question for group discussion here is whether the opacity provided by Verus to obfuscate a user’s identity via zero knowledge techniques would be enough to keep users safe if there was any personal fallout of a particular vote. 
+  
+  Don’t get me wrong, if you vote  with other people’s delegation then you’re a politician and develop your reputation online for the good or for the ill. It’s just that via zero knowledge you get to limit how much people know about you, such as where you live, what your credit card number is or where your kids go to school.
+  
+  So, I think we need to reveal enough about ourselves to give those who delegate their vote to us a “neck to choke”  but only that much and no more.
+  
+  Your thoughts?
+
+[2024-12-12T11:15:06] Blain Cellars:
+  What's a scenario where you think someone would want a "neck to choke" so to speak?  It seems to me, that there has to be certainty that someone is a person, and that whatever credentials that proclaim is verified or noted as not verified.  Retraction of a delegation is probably all the recourse that's needed.
+
+[2025-02-01T08:57:15] LukaBloomRox:
+  What I’m trying to say is that those who vote with many delegated votes will develop an online “persona” or avatar if you will, with bother experience and rating/sentiment points.  I take your point that withdrawal of delegation is a powerful way to take away sentiment. 
+  
+  Just like people talk about well known political figures and try to figure out if they support their strategies and worldviews  (Leslyn Lewis and Derek Sloane come to mind of this side of the border)  citizens will talk about liquid democracy delegates who are players at the table.   The advantage we bring are that those delegates can limit what the public is allowed to know about them. 
+  
+  All the world’s a stage and, like it or not, those voting with many delegates votes are actors in that stage. Imagine how the House of Commons would change when well known citizen delegates are given time to address Parliament!  It will be quite colorful, I wager.
+
+[2025-02-01T13:41:41] LukaBloomRox:
+  Here’s a topic that came up in a conversation today for last-mile digitally verifiable voting for people who are unable to physically come out to vote or for those who own no technology. 
+  
+  Here’s the conversation with my AI:
+  
+  I want to vote with a verifiable digital credential. Can I do this without any technology at point of voting?  I’m thinking of how voting with zero knowledge proofs and verifiable credentials could be brought to all people regardless of their location in a country or whether or not they own any technology. If bitcoin addresses can be kept on chunks of metal then surely there must be a way to register a vote digitally and securely through low tech in the last mile.
+  
+  Note that we are specifically disallowing mail-in ballots because we’ve seen all the ways these can be gamed. Ref : https://liquidfeedback.com/en/journal.html
+
+  [EMBED: LiquidFeedback - The Democracy Software] The official home page of the LiquidFeedback project.
+  [URL: https://liquidfeedback.com/en/journal.html]
+
+[2025-02-01T13:42:37] LukaBloomRox [replying to msg 1335319179581980732]:
+  Yes, it’s theoretically possible to enable voting with verifiable digital credentials (VCs) and zero-knowledge proofs (ZKPs) without requiring technology at the point of voting. The key challenge is designing a system where voters can securely prove their identity and cast their vote digitally while ensuring privacy, verifiability, and accessibility, even in low-tech environments.
+  
+  Here’s how it could work:
+  
+  1. Pre-Registration & Credential Issuance
+      •    Voters are issued verifiable digital credentials (VCs) by an official authority, tied to their identity but not their specific vote.
+      •    These credentials can be stored offline in a secure, portable format such as:
+      •    A QR code printed on a voter card.
+      •    An encrypted NFC card or smart card.
+      •    A cryptographic key written on paper or metal.
+  
+  2. Vote Casting Without Technology
+  
+  Voters should be able to cast a ballot without owning technology themselves.
+
+[2025-02-01T13:43:00] LukaBloomRox [replying to msg 1335319416635654280]:
+  Possible methods include:
+  
+  A. Paper-Based ZKP Voting
+      •    The voter brings their offline credential (QR code, smart card, or cryptographic key) to a trusted voting location.
+      •    A voting official or kiosk scans the credential.
+      •    The voter selects their choice on a paper ballot, which has a cryptographic commitment to their vote.
+      •    The paper ballot is digitally signed by the voting system (or by the voter using a pre-issued ZKP).
+      •    The ballot is deposited in a ballot box or scanned for digital verification.
+
+[2025-02-01T13:43:16] LukaBloomRox [replying to msg 1335319509896265850]:
+  B. Encrypted Paper Ballots with QR Codes
+      •    The voter receives a pre-generated ballot with a QR code that represents a ZKP commitment of their identity and voting intention.
+      •    They physically drop the ballot into a secure collection box.
+      •    The votes are later scanned and verified via blockchain or a decentralized system.
+
+[2025-02-01T13:43:40] LukaBloomRox [replying to msg 1335319580318502985]:
+  C. Assisted Voting at Kiosks
+      •    Voters visit a secure, offline-capable voting kiosk with a one-time-use passcode or biometric verification.
+      •    The kiosk cryptographically verifies their VC without revealing their identity.
+      •    The voter selects their choice.
+      •    The kiosk prints an encrypted paper receipt with a ZKP commitment proving the vote was registered.
+  
+  3. Verifiability Without Compromising Privacy
+      •    Votes can be publicly auditable via Merkle tree commitments or ZKP-based tallying without exposing individual voter identities.
+      •    Each voter gets a verifiable receipt that allows them to check that their vote was counted while ensuring it remains secret.
+  
+  4. Preventing Fraud & Double Voting
+      •    ZKP-based credential authentication ensures that:
+      •    Voters can prove they are eligible without revealing personal information.
+      •    Each vote is unique, and double-voting is cryptographically impossible.
+      •    The system could be tamper-proof using decentralized blockchain storage for vote aggregation.
+
+[2025-02-01T13:43:48] LukaBloomRox [replying to msg 1335319677856907398]:
+  5. Accessibility & Last-Mile Delivery
+  
+  This system is resilient to low-tech environments because:
+      •    Voters do not need personal technology—they only need a physical credential.
+      •    Voting locations (kiosks, postal voting with QR ballots) can be set up in rural areas.
+      •    The vote itself is digitally verified but cast physically, ensuring redundancy.
+  
+  Conclusion
+  
+  Yes, voting with verifiable digital credentials and zero-knowledge proofs without requiring technology at the point of voting is feasible. The key is to separate the authentication and verification processes from the act of casting a vote. The voter only needs a secure, portable credential, and voting locations provide the last-mile technology to register the vote. This approach balances security, privacy, and accessibility, making it practical even for voters without personal technology.
+
+[2025-02-01T13:44:09] LukaBloomRox [replying to msg 1335319711935762572]:
+  Could the last mile be traversed by a voting authority for shut in or disabled voters who cannot travel to a point of presence and how could their security be maintained
+
+[2025-02-01T13:44:53] LukaBloomRox [replying to msg 1335319800624189553]:
+  Yes, the last mile of voting can be traversed by a voting authority for shut-in or disabled voters who cannot travel to a polling place, while still maintaining security, privacy, and verifiability. The challenge is ensuring that the voting process remains tamper-proof and anonymous, even when votes are collected by a third party.
+  
+  1. Possible Approaches for Assisted Last-Mile Voting
+  
+  A few ways to securely transport a vote to the voting infrastructure include:
+  
+  A. Mobile Election Officers with Verifiable Voting Kits
+      •    Election officers travel to the voter’s location (home, hospital, care facility).
+      •    The officer carries a secure offline voting kit, which includes:
+      •    A tablet or offline voting machine (air-gapped and tamper-proof).
+      •    A paper-based or NFC-based verifiable credential scanner.
+      •    A printer for producing a cryptographically sealed paper ballot.
+      •    Process:
+      •    The voter authenticates themselves using their pre-issued verifiable credential (QR code, NFC card, or cryptographic key).
+      •    The voting machine locally verifies their credential without connecting to the internet.
+      •    The voter casts their vote, which is then:
+      •    Printed and placed in a sealed envelope for physical transport, OR
+      •    Cryptographically committed and stored digitally for later submission.
+
+[2025-02-01T13:45:13] LukaBloomRox [replying to msg 1335319984133636291]:
+  B. Verifiable Paper Ballots with Assisted Collection
+      •    The voter receives a cryptographic paper ballot via mail or in-person delivery.
+      •    They fill out the ballot and place it into a sealed, tamper-evident envelope.
+      •    An election officer collects the sealed envelope and delivers it to the voting center.
+      •    At the voting center, the ballot is:
+      •    Scanned and verified using the embedded cryptographic commitment.
+      •    Matched against a zero-knowledge proof to prevent duplicate voting.
+  
+  C. Blockchain-Backed Mobile Voting Stations
+      •    A mobile kiosk with an offline-capable blockchain node is brought to the voter.
+      •    The kiosk uses verifiable credentials and ZKPs to authenticate the voter without revealing their identity.
+      •    The voter casts their ballot, and it is:
+      •    Locally encrypted and stored.
+      •    Batch-processed later for secure submission when the kiosk reconnects to the network.
+
+[2025-02-01T13:45:21] LukaBloomRox [replying to msg 1335320070758469703]:
+  2. Maintaining Security & Privacy in Assisted Voting
+  
+  To ensure votes are secure and verifiable while being transported, the system must:
+      1.    Prevent Election Officers from Seeing or Altering the Vote
+      •    Voter credentials should be verifiable without exposing identity.
+      •    Ballots should be cryptographically sealed immediately upon voting.
+      •    Officers should handle only sealed ballots without access to contents.
+      2.    Ensure the Vote Reaches the Election System Unaltered
+      •    Use tamper-evident physical seals and QR code tracking on ballots.
+      •    Require ballots to be verified and committed to a blockchain before transport.
+      •    Voters can check their vote’s receipt on a public, anonymized ledger.
+      3.    Prevent Coercion or Fraud
+      •    Voters should have the ability to invalidate their vote if they suspect coercion.
+      •    Election officers should follow strict chain-of-custody procedures.
+      •    A “vote verification period” could allow voters to confirm their vote’s integrity before final tallying.
+  
+  3. Enabling Voter Independence in Last-Mile Voting
+  
+  To maximize autonomy:
+      •    Paper-based methods with cryptographic validation should be available for voters who are uncomfortable with digital tools.
+      •    Voters should have a way to verify their vote independently, even if they cannot physically travel.
+      •    Election officials should be bipartisan or monitored, ensuring integrity and trust.
+  
+  Conclusion
+  
+  Yes, a voting authority can securely bridge the last mile for shut-in or disabled voters. The best approach would combine verifiable credentials, zero-knowledge proofs, and tamper-proof ballot transportation while ensuring that the process remains transparent, verifiable, and fraud-resistant.
+
+[2025-02-01T14:29:41] LukaBloomRox [replying to msg 1335320103461453985]:
+  A voter who cannot travel or does not own technology should still be able to verify that their vote was officially cast without relying on a personal device. The key is to provide physical, auditable proof while maintaining secrecy, integrity, and accessibility. Here are some ways this could be achieved:
+  
+  1. Physical, Tamper-Proof Voter Receipts
+      •    Method: After voting, the voter receives a paper receipt containing:
+      •    A unique, anonymous tracking number linked to their vote.
+      •    A cryptographic commitment (hash) proving their vote is recorded.
+      •    A secure QR code (optional) that can be scanned by election officials or third-party verifiers.
+      •    Verification:
+      •    The voter (or a trusted person) can compare their tracking number with a publicly posted list of recorded votes.
+      •    This list could be printed in public locations (e.g., post offices, community centers).
+  
+  2. Community Verification Kiosks
+      •    Method: Election authorities set up public kiosks in libraries, community centers, or government buildings where voters can:
+      •    Enter their tracking number or scan their QR code.
+      •    Receive a printed verification slip confirming their vote was recorded.
+      •    Verification:
+      •    Kiosks display a simple “Yes, your vote was counted” message.
+      •    No personal data is stored—only the cryptographic commitment of the vote.
+  
+  3. Paper-Based Mail Notification
+      •    Method: A voter can request a mail verification letter from the election authority.
+      •    The letter contains:
+      •    The anonymous tracking number of their vote.
+      •    Instructions on where to check (e.g., a public bulletin board or hotline).
+      •    Verification:
+      •    Voters can match their tracking number to a published list in newspapers or election offices.
+
+[2025-02-01T14:29:59] LukaBloomRox [replying to msg 1335331258636570685]:
+  4. Publicly Posted Anonymous Vote Ledger
+      •    Method: Election results are published as an anonymous, tamper-proof ledger in:
+      •    Government buildings
+      •    Community centers
+      •    Libraries
+      •    Each vote is listed by anonymous tracking number, allowing the voter (or a trusted assistant) to check if it was counted.
+  
+  5. Trusted Third-Party Verification
+      •    Method: Voters can designate a trusted individual (e.g., a family member, election worker, or community advocate) to:
+      •    Check their vote status using a publicly available verification tool.
+      •    Print or read back their vote status to them.
+      •    Verification:
+      •    Election authorities provide hotlines where a voter can call in with their tracking number.
+  
+  6. Secure Hotline for Voice-Based Verification
+      •    Method: A voter can call an election verification hotline, provide their anonymous tracking number, and receive a voice confirmation that their vote was counted.
+      •    Security:
+      •    No personal details are shared.
+      •    Only a pre-issued tracking number is used.
+  
+  7. Witness-Based Confirmation
+      •    Method: Election officials or trusted monitors visit shut-in voters after the election.
+      •    They bring a printed, tamper-proof list of all counted votes and allow the voter to check their tracking number.
+      •    This method is useful for nursing homes, assisted living facilities, and remote communities.
+  
+  8. Braille or Accessible Verification Cards
+  
+  For voters with disabilities, printed verification receipts can include:
+      •    Braille embossing for blind voters.
+      •    Large print verification letters for low-vision voters.
+      •    Audio verification options through a dedicated phone line.
+
+[2025-02-01T14:30:06] LukaBloomRox [replying to msg 1335331336923119678]:
+  Security & Privacy Considerations
+      1.    Anonymity: No personal details are linked to the verification method—only anonymous tracking numbers.
+      2.    Tamper Resistance: Election records should use cryptographic commitments that cannot be altered.
+      3.    Multiple Verification Channels: Allowing paper, in-person, and voice-based verification ensures all voters can check their vote.
+  
+  Conclusion
+  
+  Even if a voter cannot travel or does not own technology, they can still receive verifiable proof that their vote was cast using physical receipts, community verification stations, publicly posted ledgers, or trusted third-party verification. The key is to provide accessible, anonymous tracking while ensuring that no one can manipulate the results.
+
+[2025-02-05T19:09:06] Blain Cellars:
+  Hi Myles.  I'm going to have to read all that at least once more to understand it.  Quick question, in the Conclusion it says that a voter "can still receive verifiable proof that their vote was cast".  Can they also get verifiable proof of their vote being counted properly?  In other words, can they maintain anonymity and confirm that their vote was recorded and counted properly, or can they simply confirm that their vote was cast, and are left to hope that it was counted properly?
+
+[2025-02-09T21:38:02] LukaBloomRox [replying to msg 1336851129501225090]:
+  Fantastic question, @Blain Cellars .  Here's what my AI came up with, we may want to consider it a starting point.  As I better understand Verus voting I will most certainly keep these things in mind.
+  
+  For a voter who lacks technology or mobility, receiving verifiable proof that their vote was cast properly and counted correctly requires a tamper-proof, auditable, and publicly verifiable system that does not rely on personal devices. This means we need a solution that ensures:
+  
+  Their vote was cast as intended (No alteration before submission).
+  Their vote was included in the final tally (Not lost or changed).
+  Their vote was counted correctly (Included in the correct category).
+  1. Establishing Trust in the Vote Casting Process
+  To ensure the vote is cast properly and counted, the system should generate independent, verifiable proof at multiple stages:
+  
+  A. Physical Ballot with a Cryptographic Commitment
+  After voting, the voter receives a paper receipt that includes:
+  
+  A unique tracking number (anonymous, non-traceable to the voter).
+  A cryptographic hash of their vote (a ZKP proof that their selection was recorded correctly).
+  An election authority seal or signature verifying that the ballot was officially recorded.
+  How They Verify It:
+  
+  They (or a trusted assistant) can later compare this receipt with publicly posted records (bulletin boards, newspapers, etc.).
+  A verification hotline can read back their recorded vote based on the tracking number.
+  
+  B. Ballot Verification at a Community Center or by Election Officials
+  If a voter is unable to travel, election officials or independent monitors can visit them with:
+  
+  A printed ledger of anonymized vote commitments.
+  A Braille, large-print, or audio-based verification option for disabled voters.
+  The voter can match their tracking number with the official record.
+  Key Security Feature: The verification is one-way—it confirms that their vote was recorded without revealing their identity.
+
+[2025-02-09T21:38:34] LukaBloomRox [replying to msg 1338338161993973760]:
+  2. Proof That the Vote Was Counted Properly
+  A. Publicly Auditable "Bulletin Board"
+  All vote hashes (cryptographic commitments) are published in publicly accessible locations:
+  
+  Government buildings, libraries, newspapers, radio broadcasts.
+  Election officials or volunteers bring printed records to shut-in voters.
+  How the Voter Checks It:
+  
+  They (or a trusted proxy) compare their receipt hash with the official published list.
+  If their vote’s hash is missing, they can raise a challenge.
+  B. Secure Hotline with Printed Vote Confirmation
+  The voter can call an official election hotline and provide their tracking number.
+  The hotline confirms:
+  That the vote was recorded properly.
+  That the vote was included in the final tally.
+  That the vote was counted in the correct category.
+  For accessibility:
+  Large-print verification letters can be mailed.
+  Braille or audio-based verification for blind voters.
+  A home visit verification program for shut-ins.
+  C. Third-Party Election Observers
+  Election authorities allow trusted third parties (NGOs, independent auditors, bipartisan monitors) to:
+  
+  Verify the entire list of cast votes.
+  Conduct manual checks to ensure ballots were counted correctly.
+  Provide door-to-door verification assistance for shut-in voters.
+  How This Works:
+  
+  Voters can designate a trusted observer to check their tracking number in public records.
+  Observers can print or relay the confirmation.
+  D. Blockchain-Based Public Vote Ledger
+  If votes are recorded on an immutable blockchain, a voter’s tracking number and cryptographic commitment can be checked publicly.
+  How a Voter Without Technology Verifies:
+  Election officials print and distribute copies of the vote ledger in public locations.
+  Voters can use a hotline to check their tracking number in the ledger.
+
+[2025-02-09T21:39:07] LukaBloomRox [replying to msg 1338338296157311078]:
+  3. Ensuring the Vote Was Counted Correctly
+  A. Zero-Knowledge Proof (ZKP) Verification
+  Each vote is recorded using a zero-knowledge proof, ensuring:
+  
+  The system can prove the vote was counted without revealing personal information.
+  Election monitors can check aggregate vote counts without accessing individual votes.
+  Voter Verification:
+  
+  The election publishes a public audit report confirming the total number of counted votes matches the committed votes.
+  This report is printed and delivered to shut-in voters via mail or in-person verification.
+  B. Post-Election Mailed Confirmation
+  After the election, a mailed verification letter can be sent to voters with:
+  Their tracking number.
+  A summary of how their vote was counted.
+  A contact method for raising concerns.
+  
+  
+  4. Fraud Prevention & Election Security
+  To prevent fraud or voter suppression:
+  
+  No personally identifiable information should be linked to the vote.
+  Ballot tracking numbers must be randomly assigned to prevent linking a person to a vote.
+  Election monitors should oversee vote recording and tallying to ensure transparency.
+  Paper records should be kept for auditability, ensuring that any disputes can be resolved.
+
+[2025-02-09T21:39:14] LukaBloomRox [replying to msg 1338338431763353663]:
+  Final Summary
+  A voter without technology or mobility can receive verifiable proof that their vote was cast and counted correctly by: ✅ Receiving a physical receipt with a cryptographic commitment.
+  ✅ Checking a public list of votes via newspapers, libraries, or election officials.
+  ✅ Calling a verification hotline to confirm their vote was counted.
+  ✅ Using independent third-party monitors to verify their vote was included.
+  ✅ Receiving a mailed post-election verification letter with vote confirmation.
+  ✅ Having election officials or community volunteers visit them with a printed vote ledger.
+  
+  By combining paper receipts, community verifications, public audit ledgers, and zero-knowledge proofs, this system ensures that every voter, regardless of their mobility or access to technology, can verify their vote securely.
+
+[2025-02-09T21:52:50] LukaBloomRox [replying to msg 1338338463405183057]:
+  I should also include some discussion on avoiding hacking and gaming of the voting system.
+  
+  A secure verifiable voting system must withstand various attack vectors to prevent manipulation. Below are some ways such a system could be hacked, gamed, or exploited, along with possible mitigations.
+  
+  1. Voter Coercion & Vote Selling
+  Attack Vector
+  If a voter receives a printed receipt with a cryptographic hash or tracking number, they could be coerced into voting a certain way or sell their vote by proving their selection to a third party.
+  A malicious actor could pay people to vote a specific way and demand to see their receipt as proof.
+  Mitigation
+  Receipt-Free Cryptographic Commitments: The system should issue unlinkable confirmations that prove a vote was cast but do not reveal what the vote was.
+  Secret Ballot Enforcement: The tracking number should only confirm inclusion in the tally, not the vote selection.
+  Delayed Verification: The verification system should only confirm a vote was counted, not allow real-time tracking.
+  
+  2. Fake or Sock Puppet Votes (Dead or Nonexistent Voters)
+  Attack Vector
+  Identity fraud: Fraudulent verifiable credentials could be issued to fake, duplicate, or deceased voters.
+  Bot registrations: A malicious actor could generate synthetic voters using stolen or AI-generated data.
+  Compromised voter roll: Insiders could insert fake voter records and generate verifiable credentials for them.
+  Mitigation
+  Strong Identity Proofing at Registration: Use government-issued IDs, biometrics, or in-person verification to prevent fake voter registration.
+  Zero-Knowledge Proof of Liveness: Require a voter to generate a one-time ZKP proof of presence during registration.
+  Regular Voter Roll Audits: Cross-check voter lists against national databases to remove deceased or duplicate records.
+
+[2025-02-09T21:53:33] LukaBloomRox [replying to msg 1338341884229058580]:
+  3. Election Official Tampering
+  Attack Vector
+  Officials with access to voter credential issuance could create extra credentials for fake voters.
+  An election worker could swap or discard votes during collection.
+  Officials could alter the final vote tally after votes are cast.
+  Mitigation
+  Decentralized Multi-Party Oversight: Require multiple independent election monitors to validate the process.
+  Public Ledger for Verification: Every vote commitment should be publicly auditable, preventing hidden tampering.
+  Cryptographic End-to-End Verification: Voters can check that their vote was included and not altered.
+  
+  4. Voter Credential Theft
+  Attack Vector
+  If verifiable credentials (QR codes, NFC cards, paper-based codes) are stolen or copied, an attacker could impersonate a voter.
+  Voters may lose their credentials, allowing another person to vote in their place.
+  Mitigation
+  Multi-Factor Authentication: Require a secondary factor like biometric verification or a secret PIN.
+  One-Time-Use Credentials: A credential should expire after being used once.
+  Tamper-Resistant Physical Credentials: Securely issued smart cards could prevent duplication.
+  
+  5. Tampered Vote Collection in Assisted Voting
+  Attack Vector
+  A mobile election official assisting shut-in voters could alter votes before submission.
+  A fraudulent official could submit fake ballots on behalf of real voters.
+  A corrupt election worker could swap real ballots with pre-filled fake ones.
+  Mitigation
+  Ballot Encryption with Voter-Generated ZKP Commitments: Votes should be cryptographically sealed before leaving the voter’s hands.
+  Tamper-Proof Chain of Custody: Require two-party verification for any assisted vote collection.
+  Independent Monitoring & Post-Election Audits: Observers should verify that votes match what voters intended.
+
+[2025-02-09T21:54:08] LukaBloomRox [replying to msg 1338342065939025930]:
+  6. Network Attacks & Blockchain Manipulation
+  Attack Vector
+  If votes are stored on a blockchain, an attacker could attempt a 51% attack to alter vote records.
+  Distributed Denial-of-Service (DDoS) attacks could disrupt access to verification systems.
+  Mitigation
+  Decentralized Validation: Use multiple independent nodes (e.g., government agencies, non-profits, and international election monitors).
+  Redundant Public Verification Methods: Publish vote receipts in physical locations so voters can check without internet access.
+  Strong Cryptographic Signatures: Ensure votes cannot be rewritten even if part of the system is compromised.
+  
+  
+  7. Malicious Printing of Fake Ballots
+  Attack Vector
+  An attacker could mass-produce fake ballots with forged tracking numbers to flood the system.
+  A corrupt official could invalidate real ballots by claiming they were fraudulent.
+  Mitigation
+  Ballot Verification at Submission: Only officially issued ballots with a cryptographic commitment should be counted.
+  Vote Tallies Must Match Registered Voters: The total number of votes should never exceed the number of issued credentials.
+  8. Exploiting Verification Methods for De-Anonymization
+  Attack Vector
+  A well-funded attacker could cross-reference tracking numbers with public vote records to de-anonymize votes.
+  Malicious actors could pressure voters to reveal their tracking numbers.
+  Mitigation
+  Decoy Votes & Mix Networks: Introduce fake tracking numbers that do not correspond to real votes.
+  Public Tally Without Vote Linking: The system should confirm the number of votes counted, but not expose individual votes.
+
+[2025-02-09T21:54:15] LukaBloomRox [replying to msg 1338342211884023862]:
+  Conclusion: Security vs. Accessibility Trade-Offs
+  A verifiable, fraud-resistant digital voting system must balance: ✅ Privacy (no voter should be identifiable)
+  ✅ Verifiability (each voter must confirm their vote was counted)
+  ✅ Tamper Resistance (votes must be immutable)
+  ✅ Accessibility (no technology required at point of voting)
+  
+  To achieve this, multiple verification layers, cryptographic guarantees, and decentralized auditing mechanisms must be combined to prevent coercion, fraud, and tampering.
+
+[2025-02-12T15:08:32] Blain Cellars:
+  Hi Myles.  A lot of good information.  I'm not clear on how it would work with manually cast ballots that I personally drop into a cardboard box with a slot in the top.  (I can see how it would work if a paper ballot was scanned into a tabulator.)
+
+[2025-02-17T10:27:53] LukaBloomRox [replying to msg 1339327303112724601]:
+  You're right, @Blain Cellars , like in the research documents of LiquidFeedback are crystal clear on, the only sure-fire way to run an election is with paper and Real Humans tabulating and other humans transparently certifying and checking the work of the first group.
+  
+  However, in order for our method of voting to be scalable and workable, we won't have that luxury, so at some point a vote will have to be scanned and certified into a blockchain, with a receipt generated that could be electronic and could be printed, and as previously mentioned could be used by the voter to check that their vote was included in the final tally.   All we can do is to try our hardest to reduce the attack surface (make it impractical for voters or bad actors to game the system and cheat).
+
+[2025-02-17T10:43:21] LukaBloomRox:
+  Let's tackle our next Big Idea : Canadian's objections to Digital Credentials.
+  
+  I want to compare and contrast centralized (state-controlled) credentials, which allow implementation of social credit scores and programmable money that may be turned off if you do something the ruling party doesn't like.
+  
+  The crucial issue is the sovereignty of our own personal information and how it is or is not assured based on the credential system being used. 
+  
+  I'll first start off with centralized digital credentials and then move into decentralized (LiquidVote / Verus) style and compare/contrast them from the point of view or ordinary (not necessarily tech expert) Canadians
+
+[2025-02-17T10:44:12] LukaBloomRox [replying to msg 1341072505883988040]:
+  - Begin AI generated content (with Myles guiding) -
+  
+  Canadians have raised several objections to verifiable digital credentials (VDCs) stored securely on their mobile devices, touching on privacy, security, accessibility, government overreach, and trust in technology. Here are the key concerns: 
+  
+  1. Privacy & Government Overreach
+  Tracking & Surveillance: Many Canadians fear that digital IDs could enable governments or corporations to track their activities, movements, and transactions in real-time.
+  Overreach & Centralization: There is concern that a centralized digital ID system could be misused for government control, especially if it becomes mandatory for accessing services.
+  Scope Creep: Some worry that digital credentials will start with limited use cases (e.g., driver's licenses, health cards) but expand to include financial transactions and even social credit-like systems.
+  
+  2. Security & Cybersecurity Risks
+  Data Breaches: A major fear is that if personal credentials are stored digitally, they could be hacked, leaked, or stolen by cybercriminals.
+  Identity Theft: Unlike physical IDs, digital credentials could be duplicated or tampered with, potentially leading to widespread identity fraud.
+  Mobile Device Vulnerabilities: Phones can be lost, stolen, or compromised, which raises concerns about unauthorized access to sensitive personal data.
+  
+  3. Digital Divide & Accessibility Issues
+  Exclusion of Non-Tech-Savvy Canadians: Elderly individuals, those with disabilities, and people without smartphones may be disadvantaged by a system that relies on mobile digital credentials.
+  Rural & Indigenous Communities: Some regions in Canada have unreliable internet access, making it difficult for individuals to use or verify digital credentials in real-time.
+  Financial Barriers: Not everyone can afford a smartphone or data plan, which could lead to unequal access to services.
+
+[2025-02-17T10:47:05] LukaBloomRox [replying to msg 1341072721282465885]:
+  4. Trust in Government & Corporations
+  Public Distrust: Many Canadians distrust the government and tech companies when it comes to handling personal data securely and transparently.
+  Corporate Influence: Some fear that private companies (e.g., banks, Big Tech firms) might gain excessive control over identity verification systems, leading to profit-driven policies rather than public interest.
+  Previous Failures: Past failures in digital government initiatives (e.g., ArriveCAN controversies, healthcare data leaks) make people skeptical about the government's ability to manage digital credentials securely.
+  
+  5. Potential for Mandatory or Coerced Adoption
+  Loss of Choice: Some Canadians worry that digital credentials will eventually replace physical IDs, making it impossible to function in society without them.
+  Tied to Financial & Social Services: If digital IDs become a requirement for banking, healthcare, and employment, those who refuse to adopt them could be effectively locked out of essential services.
+  Employer or Institutional Pressure: People fear they may be forced to use digital credentials by their workplace, educational institutions, or service providers.
+  
+  6. Interoperability & Control
+  Cross-Border Issues: There are concerns about how Canadian digital credentials would interact with international systems and whether foreign governments or companies could gain access to personal data.
+  User Control Over Data: Many Canadians want clear guarantees that they will have full control over when, how, and with whom their digital credentials are shared.
+  Conclusion
+  While digital credentials could offer convenience, security, and fraud prevention benefits, the main objections stem from concerns about privacy, security, accessibility, trust, and potential mandatory adoption. Addressing these concerns transparently will be crucial for gaining public trust and ensuring that digital credentials remain optional and user-controlled.
+
+[2025-02-17T10:49:32] LukaBloomRox [replying to msg 1341073445768921219]:
+  Canadian Objections to Decentralized Verifiable Digital Credentials (VDCs) & How They Can Be Addressed
+  
+  If we assume that decentralized verifiable digital credentials (rather than government or corporate-controlled digital IDs) are being proposed, many of the previous objections shift significantly. Key features like zero-knowledge proofs (ZKPs) ensure that users control their personal data, revealing only the necessary information during transactions. However, concerns around accessibility, trust, and implementation remain.
+  
+  1. How Decentralization & ZKPs Address Privacy Concerns
+  One of the largest concerns about digital credentials is government surveillance and tracking. A decentralized VDC system, secured with zero-knowledge proofs, directly addresses these concerns by ensuring that:
+  
+  Users, not governments or corporations, control their credentials and can selectively disclose information.
+  No central database exists that could be hacked or used for mass surveillance.
+  Transactions remain private, with individuals only revealing what is strictly necessary (e.g., proving they are over 18 without revealing their full birthdate).
+  This means many previous objections—such as tracking, government overreach, and corporate exploitation—are significantly reduced. However, there are still remaining concerns, particularly around adoption, accessibility, and security.
+
+[2025-02-17T10:50:49] LukaBloomRox [replying to msg 1341074063166275688]:
+  2. How Citizens Without Electronic Devices Can Use Verifiable Digital Credentials
+  One major challenge is how people without smartphones or computers can participate in a digital credentials system. The answer lies in physical, durable forms of digital credentials that don’t require continuous internet access.
+  
+  Solution: Tangible Verifiable Credentials
+  For those who can’t or don’t want to use electronic devices, verifiable credentials can be rendered in permanent, scannable formats, such as:
+  
+  Metal Engraved Plates (Like Crypto Cold Wallets)
+  
+  A stainless steel card or plate could contain an etched QR code or alphanumeric key encoding their credential.
+  This is highly durable, resistant to fire, water, and physical damage.
+  Could be carried in a wallet or stored securely in a home safe.
+  Printed QR Codes & NFC Cards
+  
+  Credentials can be printed on a plastic card with a QR code.
+  Near-Field Communication (NFC) chips could store credentials, allowing tap-to-verify authentication.  ([Myles says - keep in RFC/Faraday pouch to prevent unauthorized use])
+  These provide a physical format that can be scanned when needed.
+  Paper-Based Verifiable Credentials ([Myles says - or laminated])
+  
+  A simple printed QR code that encodes the verifiable credential could be issued and carried in a wallet.
+  Though less durable than metal or plastic, this is a low-cost solution for those who need it.
+  How Would These Work in Real Transactions?
+  Instead of needing a smartphone, a user could:
+  
+  Present a metal plate, NFC card, or printed QR code to a scanner.
+  The system would check only the required proof (e.g., age, citizenship) without revealing extra details.
+  The individual never needs a smartphone or app—just their physical credential.
+
+[2025-02-17T10:57:42] LukaBloomRox [replying to msg 1341074386786062406]:
+  3. Accessibility Benefits for People with Disabilities
+  Digital verifiable credentials could greatly benefit individuals with disabilities, especially those with mobility limitations, visual impairments, or cognitive disabilities.
+  
+  Scenarios Where VDCs Help:
+  1. People Who Have Difficulty Traveling for In-Person Verification
+  Problem: Many government services require in-person visits to show identity (e.g., renewing a health card, proving residency).
+  Solution: VDCs allow people to remotely verify their credentials from home, reducing the need to travel.
+  Example: A disabled individual can remotely sign a document using their VDC rather than physically visiting an office.
+  
+  2. People with Visual Impairments or Cognitive Disabilities
+  Problem: Traditional IDs rely on text-based information, which can be difficult for blind or low-vision users to read.
+  Solution: A VDC stored as an NFC card or QR code can be used with screen readers or voice assistants.
+  Example: A person who is blind could scan their NFC card, and a voice assistant would confirm the required credential.
+  
+  3. People with Fine Motor Impairments or Mobility Issues
+  Problem: Physical IDs often require manual handling, signatures, or in-person interactions that may be difficult for people with Parkinson’s, arthritis, or quadriplegia.
+  Solution: A verifiable digital credential stored in a wearable device (bracelet, ring, or badge) could enable tap-to-verify authentication without needing to manually retrieve an ID.
+  
+  4. People with Neurodivergent Needs
+  Problem: Some neurodivergent individuals (e.g., autistic people) struggle with in-person bureaucratic processes or remembering multiple PINs and passwords.
+  Solution: A tangible, scannable VDC (e.g., a laminated NFC card or metal plate) reduces stress by providing a single, easy-to-use proof of identity.
+
+[2025-02-17T10:59:08] LukaBloomRox [replying to msg 1341076119289598004]:
+  5. Addressing New Concerns Unique to Decentralized VDCs
+  While decentralization and user-controlled privacy eliminate some concerns, new challenges arise:
+  
+  1. How Do We Prevent Loss or Theft?
+  Concern: If someone loses their physical VDC (metal plate, QR card), they might lose access to services.
+  Solutions:
+  A backup mechanism (e.g., biometric verification or a recovery phrase stored securely).
+  Multi-factor authentication (e.g., requiring an additional PIN).
+  Credential expiration so that lost credentials cannot be misused indefinitely.
+  
+  2. How Do We Verify the Authenticity of a Tangible Credential?
+  Concern: Unlike smartphones, physical QR codes or NFC cards might be easier to fake or copy.
+  Solutions:
+  Dynamic QR codes that refresh regularly.
+  A secure chip (like a credit card’s EMV chip) that prevents cloning.
+  Decentralized blockchain verification so that forgery is impossible.
+
+[2025-02-17T10:59:22] LukaBloomRox [replying to msg 1341076477327835166]:
+  3. How Do We Ensure VDCs Are Widely Accepted?
+  Concern: If decentralized VDCs are not recognized by governments, businesses, and financial institutions, they won’t be useful.
+  Solutions:
+  Standardized formats adopted internationally (e.g., W3C Verifiable Credentials).
+  Integration with banking systems, government services, and private businesses.
+  Legal recognition of VDCs as equivalent to traditional IDs.
+  Final Thoughts: The Case for Universal, Tangible Verifiable Credentials
+  A decentralized, zero-knowledge proof-enabled digital credential system would enhance privacy, reduce government overreach, and improve accessibility for all Canadians—including those who lack smartphones. By offering tangible, secure physical formats (metal plates, NFC cards, printed QR codes), people can participate in the digital economy without being forced to use a phone.
+  
+  The success of such a system depends on:
+  
+  Wide acceptance by governments, banks, and businesses.
+  Strong recovery mechanisms for lost credentials.
+  Secure and fraud-resistant physical implementations.
+  A well-designed decentralized VDC system would empower users, protect privacy, and provide inclusivity, rather than forcing people into centralized control structures.
+
+[2025-02-17T11:00:27] LukaBloomRox [replying to msg 1341076535456567306]:
+  Now, let's bring in Verus credentials to the discussion, which our project is hoping to leverage:
+  
+  Integrating Verus Verifiable Digital Credentials (VDCs) into a Decentralized and Inclusive Ecosystem
+  Verus is a decentralized, open-source blockchain platform that supports self-sovereign identity (SSI) and verifiable digital credentials (VDCs). Unlike government-controlled digital IDs, Verus enables users to fully own, manage, and share their identity credentials without reliance on centralized authorities. This aligns with the privacy-first, decentralized approach previously discussed, while also offering practical solutions for Canadians, including those without electronic devices or with disabilities.
+  
+  1. How Verus Verifiable Digital Credentials (VDCs) Address Key Canadian Concerns
+  Verus’ blockchain-based identity system could directly mitigate many objections Canadians have toward digital credentials, especially those related to privacy, control, and government overreach.
+  
+  ✅ Full User Control & Privacy (No Surveillance)
+  Decentralized & Self-Sovereign:
+  
+  Users own their credentials and decide when and how to share them.
+  No central database or registry that the government or corporations can exploit.
+  Zero-knowledge proofs (ZKPs) allow users to prove credentials (e.g., citizenship, age) without revealing unnecessary details.
+  Example: Instead of handing over a physical driver's license (which reveals full name, address, and date of birth), a Verus VDC allows a person to cryptographically prove they are over 18 without disclosing any other details.
+  ven.
+  Canadians could opt-in to using Verus VDCs without relying on government or Big Tech oversight.
+
+[2025-02-17T11:01:46] LukaBloomRox [replying to msg 1341076810976202863]:
+  ✅ Strong Security & Fraud Prevention
+  Tamper-Proof Verification: Credentials are issued on Verus’ blockchain, making them immutable and impossible to forge.
+  No Centralized Data Breaches: Since users store credentials in their own secure wallets (or on physical backup devices), there is no single point of failure.
+  Resistant to Identity Theft: Even if someone intercepts a QR code or VDC key, they cannot alter or misuse it without cryptographic authentication.
+  ✅ Completely Optional (No Mandatory Government Adoption)
+  Unlike centralized digital IDs (which could be forced on citizens), Verus VDCs are voluntary and user-driven.
+  Canadians could opt-in to using Verus VDCs without relying on government or Big Tech oversight.
+  
+  
+  
+  2. Making Verus Verifiable Digital Credentials Accessible Without Electronic Devices
+  Since Verus VDCs are stored on a blockchain and typically accessed via digital wallets, a key question is how people without smartphones or computers can still participate.
+  
+  Tangible, Durable Implementations of Verus VDCs
+  Verus credentials can be encoded into physical objects so that users who lack access to digital devices can still prove their identity securely.
+
+[2025-02-17T11:02:00] LukaBloomRox [replying to msg 1341077142578004050]:
+  Metal Plates with QR Codes
+  
+  Users can etch their Verus VDC into a stainless steel plate (like a crypto cold wallet).
+  The QR code or numeric seed phrase would allow access to their VDC even if they lack a phone.
+  Fireproof, waterproof, and durable for decades.
+  Verus NFC Cards (Physical VDC Storage)
+  
+  An NFC-enabled card could store a Verus credential, allowing users to tap their card on a compatible reader (e.g., at a bank, government office) to prove their identity.
+  Works without a smartphone—just a tap-based verification system.  ([Myles - with an RFID/Faraday pouch for security])
+  Printed Paper Credentials (With Secure Backup Codes)
+  
+  For accessibility, Verus credentials could be printed with a QR code and encoded passphrase on paper.
+  This allows people to store their credentials securely in a home safe or wallet.
+  Biometric-Enabled Wearables (For People with Disabilities)
+  
+  A Verus-backed smart bracelet or wearable keychain could store credentials and use fingerprint or voice authentication for easy verification.
+  Ideal for quadriplegic, visually impaired, or cognitively impaired individuals who may struggle with traditional ID verification.
+  
+  Benefits for Accessibility & Remote Verification
+  People with mobility issues would not need to visit offices for ID verification—they could verify themselves remotely using their Verus VDC.
+  Those with vision impairments could use voice-activated or tap-based authentication instead of reading physical IDs.
+  People who struggle with memory issues (e.g., dementia, cognitive disabilities) could have a durable, permanent credential stored in a physical format (like a wearable or metal plate).
+
+[2025-02-17T11:05:48] LukaBloomRox [replying to msg 1341077200535031942]:
+  3. Real-World Use Cases for Canadians Using Verus VDCs
+  
+  🔹 Age Verification Without Privacy Risk
+  A bar or casino requires proof of being over 19.
+  Instead of showing a driver’s license (which exposes full name, address, and birthdate), the individual scans their Verus VDC QR code or taps their NFC card.
+  The system confirms "Over 19 = ✅", without revealing additional details.
+  
+  🔹 Secure & Private Healthcare Identification
+  A person visits a doctor or pharmacist and needs to verify their health card.
+  Instead of carrying a government-issued card (which could be stolen or lost), they use their Verus VDC stored in a secure NFC card.
+  The system confirms eligibility for healthcare, without exposing full personal details.
+  
+  🔹 Border Crossing & Digital Passports
+  A traveler needs to prove citizenship when crossing into Canada.
+  They scan their Verus digital passport QR code, proving their identity cryptographically without exposing unnecessary details.
+  This reduces document fraud and streamlines border processes.
+  
+  🔹 Financial Inclusion & Banking Without Traditional IDs
+  Many Indigenous and remote communities struggle with banking due to lack of traditional IDs.
+  A Verus VDC could be issued as an NFC card that allows individuals to open a bank account or access financial services securely.
+  
+  4. Challenges & Considerations for Verus VDCs in Canada
+  
+  While Verus solves many privacy and accessibility concerns, there are barriers to mainstream adoption:
+  
+  1. Institutional Acceptance
+  Banks, government services, and businesses must recognize Verus VDCs as valid for them to be useful.
+  This requires partnerships and regulatory recognition from Canadian authorities.
+  
+  2. Usability for Non-Technical Users
+  While Verus provides strong cryptographic security, most Canadians do not understand blockchain or self-sovereign identity.
+  A user-friendly interface (such as NFC cards and automated backup recovery) is needed for mass adoption.
+
+[2025-02-17T11:06:33] LukaBloomRox [replying to msg 1341078157322621102]:
+  3. Lost Credentials & Recovery Mechanisms
+  What happens if someone loses their metal plate, NFC card, or backup key?
+  Solution: Verus could integrate social recovery, where trusted contacts can help restore a lost credential. ([Myles - Verus does this already via use of revocation and recovery authorities - you pick a trusted friend who can vouch for you should you lose your credentials : https://medium.com/veruscoin/how-verus-tames-the-wild-private-key-3cc3b05c266])
+  
+  4. The Future of Verus VDCs in Canada’s Digital Identity Landscape
+  Verus’ decentralized verifiable credentials offer a privacy-respecting, censorship-resistant alternative to government-controlled digital IDs. By combining Verus’ blockchain-based credentials with physical storage solutions (QR codes, NFC cards, metal plates, and wearables), Canadians can benefit from self-sovereign identity without being forced into centralized systems.
+  
+  🔹 Key Takeaways
+  ✅ Verus VDCs eliminate privacy concerns by using zero-knowledge proofs & decentralization.
+  ✅ Users fully control their credentials, deciding when and how to share them.
+  ✅ Verus VDCs can be used without smartphones, ensuring accessibility for all Canadians.
+  ✅ Physical formats like metal plates, NFC cards, and paper QR codes enable offline identity verification.
+  ✅ Increases accessibility for people with disabilities, rural populations, and the elderly.
+  
+  If Verus can gain regulatory acceptance and build user-friendly tools, it could become a mainstream alternative to centralized digital IDs, ensuring freedom, privacy, and accessibility for all Canadians. 🚀
+  
+  - End of AI-generated content -
+  
+  Hopefully these articles can help us wrap our minds around the huge responsibility this group has to "get it right", to ensure that the solution we propose is secure, self-sovereign and accessible to all.  
+  
+  I welcome and encourage all questions and discussion on this topic.
+
+  [URL: https://medium.com/veruscoin/how-verus-tames-the-wild-private-key-3cc3b05c266])]
+
+[2025-11-08T18:05:07] LukaBloomRox:
+  Wow!  Please check out https://sage.ii.inc/ and see how Emad Mostaque's take on AI-assisted governance.  Imagine both digital and human agents being part of our solution, with some humans deciding to delegate their votes to AI (for selected issues).  
+  
+  I think this opens up entire new topics for debate about the benefit of our proposed solution.
+
+  [EMBED: SAGE] 
+  [URL: https://sage.ii.inc/]
+
+[2025-12-30T14:46:48] LukaBloomRox:
+  I found this excellent site full of Canadian builders, didn't want to lose track of it : https://www.buildcanada.com/projects
+
+  [EMBED: Projects] Tools and posts from the Build Canada team
+  [URL: https://www.buildcanada.com/projects]
+
+[2026-03-01T13:05:42] LukaBloomRox:
+  Hello, I just wanted to let everybody know that I haven’t gone anywhere, I’ve been busy doing AI engineering and just this very moment I thought of a way to bring the fruits of that work back into this passion project. Here’s the idea: build a graph based structured agentic memory system based on custom ontology and RDF triple extraction (I’m not a data scientist, I only play one on TV 😛 ). The idea is once an all our Discord conversations are captured, an agent can introspect over it and then do implementation and create other follow on products such as architecture, designs, and implementation, specifications, front, and back end code the main areas of of effort will be as follows: a back end loosely coupled to Verus that deals with various native primitives, such as some of the voting and DeFi primitives, front end adaptation of liquid feedback's existing front end into a more modern form factor while keeping some of the detailed front end project requirements, intact, and then finally building out the distributed post PostgreSQL layer that will run on a series of Verus fractal block chains.
+
+[2026-03-10T15:30:22] LukaBloomRox [replying to msg 1477728556976050357]:
+  To clarify, I was planning on using MY personal posts to the server to serve as the foundation for the coding model.  I'm reviewing the Discord Terms of Service and I'll figure out how to approach others on the channel and ask for their approval to include their posts in this data set.  I only have the right to utilize content which I myself have authored, or content for which I have permission to use by the original poster.
+  
+  The way I was thinking of going is exporting all content to date but not using it for a grace period, giving any channel members the opportunity to opt out if they don't want their messages used as input to the coding AI (I would firewall all this data and make sure it's kept in a commercially reasonable secure storage space such as Dropbox, which meet Discord's Developer Terms as long as I don't share any public links to said content, which I promise not to do).

@@ -1,0 +1,79 @@
+Channel: Working Session 22
+Category: 📝︱working-session-notes
+Message count: 17
+Date range: 2022-10-20 to 2022-10-22
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 22/1032683457341562943.json
+================================================================================
+
+[2022-10-20T11:57:17] Cdogg:
+  Agenda: 
+  - Continue testing, finish with the Aragon Client Testnet DAO to decide on the next solution between: 
+  --PoH Sismo ZK Badges with Snapshot
+  --Liquid democracy
+  --Aragon Voice/Vocdoni
+
+[2022-10-20T11:57:54] Cdogg:
+  Plan B: If we have further issues with Aragon Client then we will have to come to consensus the old fashioned way
+
+[2022-10-21T09:16:35] Cdogg:
+  If you guys would like a hand getting setup on Mumbai testnet w Aragon I can jump on early with you! @LukaBloomRox @Gramma'J
+
+[2022-10-21T09:45:02] Gramma'J [replying to msg 1033005885653524490]:
+  I'm good 👍 I'm in and ready. I appreciate the offer though.
+
+[2022-10-21T10:02:50] Ryan Makes D!scord Deprecated:
+  NEXT SESSION: Jitsi instead of gmeet
+
+[2022-10-21T10:03:31] LukaBloomRox:
+  Do you have a link for me to join ?
+
+[2022-10-21T10:07:30] LukaBloomRox:
+  Are we meeting at this time ?
+
+[2022-10-21T10:10:25] LukaBloomRox:
+  I'm having difficulty importing my CANADAO tokens into my Metamask, I've sent a pm to Cdogg for assist.
+
+[2022-10-21T10:11:12] LukaBloomRox:
+  I get an error "Symbol must be 11 characters or fewer." when trying to import token at contract address 0xA80218ACd6cCE868b3Da7347bbf3d9Ebb959F5F7
+
+[2022-10-21T10:56:10] Ryan Makes D!scord Deprecated:
+  https://chainlist.org/chain/5
+
+  [EMBED: Görli RPC and Chain settings | Chainlist] Find the best Görli RPC to connect to your wallets and Web3 middleware providers.
+  [URL: https://chainlist.org/chain/5]
+
+[2022-10-21T10:56:24] Ryan Makes D!scord Deprecated:
+  We'll demo SNAPSHOT.ORG for polling
+
+[2022-10-21T11:05:30] Gramma'J:
+  Great meeting. I love this stuff 😻. Wanted to mention, listening to a Web3Talks, for best practices, if it takes 3 clicks to get where your going, they are already sleeping 😴
+
+[2022-10-21T11:27:25] Cdogg:
+  Having some issues with exporting todays notes, will drop them in when resolved!
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-21T12:12:27] Cdogg:
+
+  [ATTACHMENT: Working_Session_22.pdf]
+
+[2022-10-21T15:18:23] Ryan Makes D!scord Deprecated:
+  I set this up https://demo.snapshot.org/#/canadavote.eth
+
+[2022-10-21T15:18:49] Ryan Makes D!scord Deprecated:
+  I'm not a master of it yet, but that's at least the first step
+
+[2022-10-22T15:17:47] Gramma'J [replying to msg 1033017523651739788]:
+  I am so glad you suggested Jitsi. From what I've read it's perfect: open source, private, quality, which is what we are about and should be utilizing when available.
+  https://jitsi.github.io/handbook/docs/intro
+  https://apps.apple.com/us/app/jitsi-meet/id1165103905
+  https://play.google.com/store/apps/details?id=org.jitsi.meet&hl=en_CA&gl=US
+
+  [EMBED: Introduction | Jitsi Meet] What is Jitsi?
+  [URL: https://jitsi.github.io/handbook/docs/intro]
+  [EMBED: ‎Jitsi Meet] ‎Jitsi Meet lets you stay in touch with all your teams, be they family, friends, or colleagues. Instant video conferences, efficiently adapting to your scale.
+
+* Unlimited users: There are no artificial restrictions on the number of users or conference participants. Server power and bandwidth are the…
+  [URL: https://apps.apple.com/us/app/jitsi-meet/id1165103905]
+  [EMBED: Jitsi Meet – Apps on Google Play] Instant video conferences with your teams of family, friends, and colleagues.
+  [URL: https://play.google.com/store/apps/details?id=org.jitsi.meet&hl=en_CA&gl=US]

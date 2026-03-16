@@ -1,0 +1,79 @@
+Channel: 💰︱fundraising
+Category: working groups
+Message count: 17
+Date range: 2022-06-16 to 2024-02-26
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/💰︱fundraising/956382645678383164.json
+================================================================================
+
+[2022-06-16T13:33:40] Cdogg:
+  So long as we are not bound to using their product stack, sounds like we could be solid candidates
+
+[2022-06-16T13:33:45] Cdogg:
+  https://coinmarketcap.com/headlines/news/earthfund-launches-allowing-anyone-to-set-up-a-dao-to-fund-world-changing-causes/
+
+  [EMBED: EarthFund Launches Allowing ‘Anyone’ To Set Up A DAO To Fund World-...] The decentralized fundraising platform will allow anyone to set up their own decentralized autonomous organization (DAO) to fund humanitarian and …
+  [URL: https://coinmarketcap.com/headlines/news/earthfund-launches-allowing-anyone-to-set-up-a-dao-to-fund-world-changing-causes/]
+
+[2022-07-24T16:37:22] LukaBloomRox:
+  I thought this would be a good place to mention that, if we have any spare gwei or sats, we could burn some UBI (democracy.earth Proof Of Humanity Universal Basic Income) tokens and do the world a solid : https://ubiburner.com/  .  Keep in mind that buying and burning tokens increases the buying power of everybody else who holds those same kind of tokens.  Considering UBI is minted / dripped continually into the wallets of Proof of Humanity citizens, burning is necessary to ensure the buying power is maintained.    Vitalik just burned some last year, the UBI architect Santiago Siri was incredibly grateful.  https://finance.yahoo.com/news/ethereums-vitalik-buterin-sells-4-144132656.html
+
+  [EMBED: UBI Burner] Send ETH, Burn UBIs, help humanity
+  [URL: https://ubiburner.com/]
+  [EMBED: Ethereum's Vitalik Buterin Sells $4.3M In Dogecoin Knock-Offs, Baby...] Vitalik Buterin, the co-founder of the Ethereum (CRYPTO: ETH) blockchain, sold several million dollars in “dog tokens” on Tuesday. What Happened: Buterin sold $4.3 million in Dogecoin (CRYPTO: DOGE) imitation tokens sent to his Ethereum wallet over the last few months. According to the most recent transactions from his wallet address, the Ethere...
+  [URL: https://finance.yahoo.com/news/ethereums-vitalik-buterin-sells-4-144132656.html]
+
+[2022-08-01T11:08:31] Ryan Makes D!scord Deprecated [replying to msg 1000864293291573309]:
+  Funny to see this here! I'm involved with PoH governance (which mostly happens on Telegram) and the key to moving forward is - you guessed it - getting a clear statement of priorities, actions, and responsibilities for actors to carry them out.
+  If you want to see some of the challenges of democratic reasoning and governance at scale, and you want to get your hands dirty with actual mechanisms, I strongly recommend signing up for PoH.
+
+[2022-08-01T11:10:13] LukaBloomRox [replying to msg 1003680639112978514]:
+  Done!  I'm a citizen, voting with my gwei.
+
+[2022-08-01T14:35:12] Ryan Makes D!scord Deprecated:
+  Come to think of it, PoH would be a GREAT place to apply some 'user research' for liquid democracy systems
+
+[2022-08-01T14:35:22] Ryan Makes D!scord Deprecated:
+  PoH could really use it!
+
+[2022-08-01T14:52:15] Ryan Makes D!scord Deprecated:
+  Delegation is already in place, but a proposal for the delegation of 'technical' decisions and 'political' decisions (different categories would need to be synthesized/discovered) would likely succeed and be quite welcome
+
+[2022-09-04T23:25:38] LukaBloomRox:
+  I was listening to Lyn Alden on the "What Bitcoin Did" podcast and Lyn gave a reference to the following grant fund - perhaps this is a place we could apply for grants to?  https://hrf.org/devfund
+
+  [EMBED: The Bitcoin Development Fund] HRF’s Bitcoin Development Fund focuses on improving the privacy, usability, and resilience of the Bitcoin Network.
+  [URL: https://hrf.org/devfund]
+
+[2022-09-05T09:24:38] Gramma'J:
+  @LukaBloomRox it appears to align with our guidelines. I'll read some more to find out where the money comes from.
+
+[2023-03-24T14:25:33] LukaBloomRox:
+  From #🌐︱other-orgs https://discord.com/channels/950816037853626438/971158798339297320/1088879062732263545  Grant Farming
+
+[2023-04-29T11:57:31] LukaBloomRox:
+  Cross-posting from #🌐︱other-orgs  : https://discord.com/channels/950816037853626438/971158798339297320/1088709537126682694  Grant farms
+
+[2023-05-07T07:16:50] LukaBloomRox:
+  This just in from DeveloperDAO, possibility for fundraising for CanaDAO : https://forum.developerdao.com/t/press-start-cap-x-developer-dao-fellowship/2739
+
+  [EMBED: Press Start Cap x Developer DAO Fellowship] Authors: @drop_knowledge (Ryan Gill, D_D), Steven Chien (Press Start Capital)   Summary This proposal suggests initiating Developer DAO’s first Fellowship Program in partnership with Press Start Capital. The partnership aims to provide first checks, mentorship, and camaraderie to aspiring Web3 builders and entrepreneurs to bridge them to top acc...
+  [URL: https://forum.developerdao.com/t/press-start-cap-x-developer-dao-fellowship/2739]
+
+[2024-02-25T22:25:48] Gramma'J:
+  Gitcoin monthly digest describing gitcoin changes and their focus on different grants to be made available.
+  https://gov.gitcoin.co/t/dao-digest-26-2024/17915
+
+  [EMBED: DAO Digest #26 2024] Shoutout to @gaoa97 @rohit @quaylawn for coordinating this Digest!  🔥 Hot Topics    🆕 Gitcoin is Entering the End Game, shifting its focus to grants, forming a dedicated business unit, shutting down unrelated projects, and aiming to distribute $1 billion through its grant platform in 2024.  📮 Take the short Gitcoin Passport survey to improve its...
+  [URL: https://gov.gitcoin.co/t/dao-digest-26-2024/17915]
+
+[2024-02-25T22:30:02] Gramma'J [replying to msg 1211514428722389063]:
+  Should we be looking into what is or what may become available? If so, it would be ideal if there were a group of us as I don't understand all the terminology. 
+  Meeting on Friday's and open for discussion.
+
+[2024-02-26T12:00:45] LukaBloomRox [replying to msg 1211515493727604757]:
+  Thanks for looking into this, @Gramma'J !  What terminology is unclear to you?  I might be able to clarify.
+
+[2024-02-26T21:06:09] Gramma'J [replying to msg 1211719516518744084]:
+  I was meaning that statements like:
+  "Citizens Innovate uses GCPs – ideas from community members on actionable steps towards Gitcoin’s objectives, while Citizens Forward uses RFPs coming from internal teams with budgets for DAO-wide goals. Proposals are evaluated for alignment with Gitcoin’s intents, impact, feasibility, and sustainability." 
+  Will need discerning just to see if we would qualify for any grants. A deep dive would be needed (for me anyway) just to understand what they're talking about.

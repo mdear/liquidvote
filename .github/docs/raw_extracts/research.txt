@@ -1,0 +1,874 @@
+Channel: 🧐︱research
+Category: Community
+Message count: 111
+Date range: 2022-08-21 to 2024-06-07
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/🧐︱research/1011114967463886910.json
+================================================================================
+
+[2022-08-21T23:32:59] Cdogg:
+  @LukaBloomRox
+
+[2022-08-21T23:33:45] LukaBloomRox:
+  Myles Dear met with Huang Lin, former CTO of Suterusu, and expert on identity based encryption solutions (he did his PhD on the subject).
+  He is starting his own project related to identity based encryption (as an alternative to the public key infrastructure).
+  I asked him if he might respond to consultation requests going forward.
+  Huang doesn't think mixing based technologies such as Suterusu is the best approach for identity anonymization.
+  public key infrastructure
+  identity based encryption
+  hierarchical identity based encryption
+  anonymous HIBE (hierarchical identity based encryption)
+  anonymous hierarchical identity based encryption
+  
+  bryan ford    https://bford.info/  bryan.ford@epfl.ch - he was in an adjacent lab to Huang Lin.
+  Sent Brian a LinkedIn message on Aug 21/22 11:24PM.
+  
+  One of Bryan's papers that looks relevant:
+  Identity and Personhood in Digital Democracy: Evaluating Inclusion, Equality, Security, and Privacy in Pseudonym Parties and Other Proofs of Personhood
+  https://bford.info/pub/soc/personhood/
+  
+  https://en.wikipedia.org/wiki/Microwork
+  On the topic of training AIs (such as autonomous driving solutions)
+  https://en.wikipedia.org/wiki/Mechanical_Turk
+
+  [EMBED: Microwork] Microwork is a series of many small tasks which together comprise a large unified project, and it is completed by many people over the Internet. Microwork is considered the smallest unit of work in a virtual assembly line. It is most often used to describe tasks for which no efficient algorithm has been devised, and require human intelligence to...
+  [URL: https://en.wikipedia.org/wiki/Microwork]
+  [EMBED: Mechanical Turk] The Turk, also known as the Mechanical Turk or Automaton Chess Player (German: Schachtürke, lit. 'chess Turk'; Hungarian: A Török), was a fraudulent chess-playing machine constructed in the late 18th century. From 1770 until its destruction by fire in 1854 it was exhibited by various owners as an automaton, though it was eventually revealed to b...
+  [URL: https://en.wikipedia.org/wiki/Mechanical_Turk]
+
+[2022-08-21T23:33:57] LukaBloomRox [replying to msg 1011115940542419035]:
+  A survey of research on the topic of anonymous HIBE:
+  2006
+  https://link.springer.com/chapter/10.1007/11818175_17
+  cited by
+  http://dx.doi.org/10.1155/2013/217480
+  http://dx.doi.org/10.1049/iet-ifs.2010.0252
+  http://dx.doi.org/10.1109/3PGCIC.2014.38
+  http://dx.doi.org/10.1155/2014/865367
+  http://dx.doi.org/10.1145/3339252.3339271
+  http://dx.doi.org/10.1007/s00500-015-1960-6
+  http://dx.doi.org/10.1109/CSNT54456.2022.9787654
+  http://dx.doi.org/10.1109/DASC.2014.24
+  http://dx.doi.org/10.1145/2897845.2897849
+  http://dx.doi.org/10.1145/2897845.2897879
+  http://dx.doi.org/10.4018/ijdcf.2014040103
+  http://dx.doi.org/10.1371/journal.pone.0121226
+  http://dx.doi.org/10.1093/comjnl/bxw030
+  http://dx.doi.org/10.1007/s10623-021-00926-z
+  http://dx.doi.org/10.1109/CANDAR.2019.00032
+  http://dx.doi.org/10.1007/s10623-017-0453-2
+  http://dx.doi.org/10.1007/s12083-019-00776-6
+  http://dx.doi.org/10.1155/2022/5498058
+  http://dx.doi.org/10.4018/IJCRE.2019010106
+  http://dx.doi.org/10.1016/j.inffus.2011.03.003
+  http://dx.doi.org/10.1093/comjnl/bxv050
+  http://dx.doi.org/10.1093/comjnl/bxv059
+  http://dx.doi.org/10.1109/ICISCE.2016.116
+
+  [EMBED: Anonymous Hierarchical Identity-Based Encryption (Without Random Oracl] We present an identity-based cryptosystem that features fully anonymous ciphertexts and hierarchical key delegation. We give a proof of security in the standard model, based on the mild Decision Linear complexity assumption in bilinear groups. The system is efficient...
+  [URL: https://link.springer.com/chapter/10.1007/11818175_17]
+  [EMBED: On the Anonymity of Identity-Based Encryption] Anonymity of identity-based encryption (IBE) means that given a ciphertext, one cannot distinguish the target identity from a random identity. In this paper, we thoroughly discuss the anonymity of IBE systems. We found that the current definition of anonymity is obscure to describe some IBE systems, such as Gentry IBE system. Furthermore, curren...
+  [URL: http://dx.doi.org/10.1155/2013/217480]
+  [EMBED: IET Digital Library: Cryptanalysis and improvements of an anonymous...] In 2010, Fan et al. presented an anonymous multi-receiver identity-based encryption scheme where they adopt Lagrange interpolating polynomial mechanism. They showed that their scheme makes it impossible for an attacker or any other message receiver to derive the identity of a message receiver such that the privacy of every receiver can be guaran...
+  [URL: http://dx.doi.org/10.1049/iet-ifs.2010.0252]
+  [EMBED: An Efficient Cloud-Based Personal Health Records System Using Attri...] As an emerging patient-centric model of health information exchange, cloud-based personal health record (PHR) system holds great promise for empowering patients and ensuring more effective delivery of health care. In this paper, we propose a novel patient-centric cloud-based secure PHR system, which allows patients to securely store their PHR da...
+  [URL: http://dx.doi.org/10.1109/3PGCIC.2014.38]
+  [EMBED: Interdomain Identity-Based Key Agreement Schemes] In order to simplify key management, two-party and three-party key agreement schemes based on user identities have been proposed recently. Multiparty (including more than three parties) key agreement protocols, which also are called conference key schemes, can be applied to distributed systems and wireless environments, such as ad hoc networks, ...
+  [URL: http://dx.doi.org/10.1155/2014/865367]
+
+[2022-08-22T00:14:36] LukaBloomRox [replying to msg 1011115990370758656]:
+  Other research
+  Anonymous Hierarchical Identity-Based Encryption with Constant Size Ciphertexts
+  https://www.researchgate.net/publication/221010662_Anonymous_Hierarchical_Identity-Based_Encryption_with_Constant_Size_Ciphertexts
+  https://www.researchgate.net/profile/Koutarou-Suzuki/publication/221010662_Anonymous_Hierarchical_Identity-Based_Encryption_with_Constant_Size_Ciphertexts/links/5436791b0cf2bf1f1f2ba06e/Anonymous-Hierarchical-Identity-Based-Encryption-with-Constant-Size-Ciphertexts.pdf
+  
+  Anonymous Hierarchical Identity-Based Encryption in Prime Order Groups
+  https://www.researchgate.net/profile/Yanli-Ren-2/publication/302212018_Anonymous_Hierarchical_Identity-Based_Encryption_in_Prime_Order_Groups/links/5858d30408aeabd9a58a02d6/Anonymous-Hierarchical-Identity-Based-Encryption-in-Prime-Order-Groups.pdf
+  
+  
+  
+  Blind and Anonymous Identity-Based Encryption and Authorised Private Searches on Public Key Encrypted Data
+  https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/main-59.pdf
+  
+  Compact Anonymous Hierarchical Identity-Based Encryption with Constant Size Private Keys 
+  https://academic.oup.com/comjnl/article-abstract/59/4/452/2568595?redirectedFrom=fulltext&login=false
+  
+  Leakage-Resilient Hierarchical Identity-Based Encryption with Recipient Anonymity
+  https://www.worldscientific.com/doi/abs/10.1142/S0129054119400197
+  
+  Anonymous Hierarchical Identity-Based Encryption with Constant Size Ciphertexts
+  https://asset-pdf.scinapse.io/prod/1483177297/1483177297.pdf
+  
+  New Hierarchical Identity Based Encryption with maximum hierarchy
+  https://www.semanticscholar.org/paper/New-Hierarchical-Identity-Based-Encryption-with-Kalyani-Sridevi/5bc6ee7357a236cb762b613a76a7571dfc8c07a7
+
+  [EMBED: (PDF) Anonymous Hierarchical Identity-Based Encryption with Constan...] PDF | We propose an anonymous Hierarchical Identity-Based Encryption (anonymous HIBE) scheme that has constant size ciphertexts. This means the size of... | Find, read and cite all the research you need on ResearchGate
+  [URL: https://www.researchgate.net/publication/221010662_Anonymous_Hierarchical_Identity-Based_Encryption_with_Constant_Size_Ciphertexts]
+  [EMBED: Compact Anonymous Hierarchical Identity-Based Encryption with Const...] Abstract. We present a new construction of anonymous hierarchical identity-based encryption (HIBE) over prime order groups. The distinct feature of our proposed
+  [URL: https://academic.oup.com/comjnl/article-abstract/59/4/452/2568595?redirectedFrom=fulltext&login=false]
+
+[2022-08-22T00:15:00] LukaBloomRox [replying to msg 1011126219217043476]:
+  Research list part 3    Anonymous Multireceiver Identity-Based Encryption against Chosen-Ciphertext Attacks with Tight Reduction in the Standard Model
+  https://www.hindawi.com/journals/scn/2021/5519721/
+  
+  Efficient and Provable Secure Anonymous Hierarchical Identity-based Broadcast Encryption (HIBBE) Scheme without Random Oracle
+  https://www.academia.edu/80091481/Efficient_and_Provable_Secure_Anonymous_Hierarchical_Identity_based_Broadcast_Encryption_HIBBE_Scheme_without_Random_Oracle
+  
+  Compact Anonymous Hierarchical Identity-Based Encryption with Constant Size Private Keys
+  https://ieeexplore.ieee.org/document/8213097
+  
+  Anonymous Hierarchical Identity-Based Encryption (Without Random Oracles).
+  https://dblp.org/rec/journals/iacr/BoyenW06.html
+  
+  Efficient Hierarchical Identity Based Encryption Scheme in the Standard Model
+  https://www.informatica.si/index.php/informatica/article/viewFile/192/188
+  
+  Anonymous hierarchical identity-based encryption without key delegation in decryption
+  Song Luo
+  https://www.inderscienceonline.com/doi/abs/10.1504/IJES.2015.072373
+  
+  Anonymous hierarchical identity-based encryption with bounded leakage resilience and its application
+  https://www.inderscience.com/info/inarticle.php?artid=84251
+  
+  Compact Anonymous Hierarchical Identity-Based Encryption with Constant Size Private Keys
+  https://en.x-mol.com/paper/article/1414721597216067584
+  
+  Anonymous Hierarchical Identity-Based Encryption with Short Ciphertexts
+  https://search.ieice.org/bin/summary.php?id=e94-a_1_45
+  
+  Efficient and Provable Secure Anonymous Hierarchical Identity-based Broadcast Encryption (HIBBE) Scheme without Random Oracle
+  https://askcryp.to/t/main-topic-2016-780-efficient-and-provable-secure-anonymous-hierarchical-identity-based-broadcast-encryption-hibbe-scheme-without-random-oracle/9531
+  
+  Anonymous Hierarchical Identity-Based Encryption (Without Random Oracles)
+  https://link.springer.com/chapter/10.1007/11818175_17
+
+  [EMBED: Anonymous Multireceiver Identity-Based Encryption against Chosen-Ci...] Multireceiver identity-based encryption is a cryptographic primitive, which allows a sender to encrypt a message for multiple receivers efficiently and securely. In some applications, the receivers may not want their identities to be revealed. Motivated by this issue, in 2010, Fan et al. first proposed the concept of anonymous multireceiver iden...
+  [URL: https://www.hindawi.com/journals/scn/2021/5519721/]
+  [EMBED: Efficient and Provable Secure Anonymous Hierarchical Identity-based...] Hierarchical identity-based broadcast encryption (HIBBE) organizes the users in a tree-like structure in which they can delegate the decryption ability to their subordinates. In addition, the trusted third party (TTP) can reduce its burden because
+  [URL: https://www.academia.edu/80091481/Efficient_and_Provable_Secure_Anonymous_Hierarchical_Identity_based_Broadcast_Encryption_HIBBE_Scheme_without_Random_Oracle]
+  [EMBED: Compact Anonymous Hierarchical Identity-Based Encryption with Const...] We present a new construction of anonymous hierarchical identity-based encryption (HIBE) over prime order groups. The distinct feature of our proposed scheme is that both private key and ciphertext have a constant size, which has never been achieved in all other existing anonymous HIBE schemes. Moreover, we utilized a double exponent technique t...
+  [URL: https://ieeexplore.ieee.org/document/8213097]
+  [EMBED: dblp: Anonymous Hierarchical Identity-Based Encryption (Without Ran...] Bibliographic details on Anonymous Hierarchical Identity-Based Encryption (Without Random Oracles).
+  [URL: https://dblp.org/rec/journals/iacr/BoyenW06.html]
+
+[2022-08-22T00:19:12] LukaBloomRox:
+  Check out the Decentralized Identity Foundation : https://identity.foundation/
+
+[2022-08-22T14:41:49] Cdogg:
+  https://www.notebooklabs.xyz/ Check out this interesting project I came across at work today. Trying to solve the problems with current DID systems like PoH and Polygon ID. Here's some super brief notes on my conversation with the co-founder: 
+  
+  PoH - Problem: Ensures you only have 1 identity and civil resistance. But they don’t mask your identity. 
+  Solution - Notebook masks ID
+  
+  Polygon ID - Problem: Can create as many as you want.
+  Solution - KYC process, create a hash for it. Can only have 1 ID
+  
+  Super rough notes but certainly interesting
+
+[2022-08-22T14:42:26] Cdogg [replying to msg 1011127378866610256]:
+  That's cool!!
+
+[2022-08-22T19:00:21] LukaBloomRox [replying to msg 1011344462615678986]:
+  Awesome!  Is it possible to attach badges to the public profile, such as membership in groups or certifications / skills obtained ?
+
+[2022-08-23T08:07:31] Cdogg [replying to msg 1011409521790431366]:
+  I'm not sure honestly, seems like a relatively early stages project in comparison to others. They have a 5 min demo on their website, but even for me the software talk was over my head
+
+[2022-08-26T03:49:41] LukaBloomRox [replying to msg 1011607621859553300]:
+  I've reached out to notebooklabs for a request for a session.  Much of this talk was over my head as well.
+
+[2022-08-26T12:57:43] LukaBloomRox:
+  Note to self : AVOID AT ALL COSTS any research that discusses "tracing keys", this is another word for "back door" and provides a way for a government to break crypto encryption for suspected law-breakers.  Back doors are bad for everybody.  Case in point : https://www.infoworld.com/article/2608141/snowden--the-nsa-planted-backdoors-in-cisco-products.html
+
+  [EMBED: Snowden: The NSA planted backdoors in Cisco products] 'No Place to Hide,' the new book by Glenn Greenwald, says the NSA eavesdrops on 20 billion communications a day -- and planted bugs in Cisco equipment headed overseas
+  [URL: https://www.infoworld.com/article/2608141/snowden--the-nsa-planted-backdoors-in-cisco-products.html]
+
+[2022-08-26T13:08:57] Cdogg [replying to msg 1012767815054409788]:
+  thanks, will do!
+
+[2022-08-30T12:07:29] LukaBloomRox [replying to msg 1012629897446952970]:
+  Please see my note in the #⌨︱software-dev channel describing my meeting with Nathaniel, one of the lead developers at notebooklabs.  They're up for further collaboration and will send us some of their code (Solidity on Arbitrum at present, they're looking into doing their own rollup for scalability but are open to other technologies such as Radix DLT as well, especially since EVM is now available on Radix through the Notoros project).   I also pointed to the LiquidFeedback project so they can get some background on deliberation and voting.
+
+[2022-09-28T19:37:07] Gramma'J:
+  https://www.biometricupdate.com/202209/gates-foundation-commits-200m-to-digital-id-and-other-public-infrastructure
+
+  [EMBED: Gates Foundation commits $200M to digital ID and other public infra...] The latest funding commitment includes $200 million for digital public infrastructure, which includes digital ID and civil registry databases.
+  [URL: https://www.biometricupdate.com/202209/gates-foundation-commits-200m-to-digital-id-and-other-public-infrastructure]
+
+[2022-10-03T11:47:52] LukaBloomRox [replying to msg 1024827126135914508]:
+  Be afraid ... be very afraid
+
+[2022-10-22T23:38:17] LukaBloomRox [replying to msg 1011126318311686164]:
+  Ok, I've done a cursory review of available literature, in preparation for our meeting with https://notebooklabs.xyz next week and here's a few fun learning links, followed by a report of what I've distilled from the research:
+  
+  What is the Random Oracle model and why should you care?
+  https://blog.cryptographyengineering.com/2011/09/29/what-is-random-oracle-model-and-why-3/
+  
+  One important way hackers try to break crypto:
+  https://en.wikipedia.org/wiki/Chosen-ciphertext_attack
+
+  [EMBED: What is the Random Oracle Model and why should you care? (Part 1)] This is the first in a series of posts on the Random Oracle Model.  This might get a little wonky for some people’s tastes, so if you’re not interested in provable security, no problem.…
+  [URL: https://blog.cryptographyengineering.com/2011/09/29/what-is-random-oracle-model-and-why-3/]
+  [EMBED: Chosen-ciphertext attack] A chosen-ciphertext attack (CCA) is an attack model for cryptanalysis where the cryptanalyst can gather information by obtaining the decryptions of chosen ciphertexts. From these pieces of information the adversary can attempt to recover the hidden secret key used for decryption.
+For formal definitions of security against chosen-ciphertext attac...
+  [URL: https://en.wikipedia.org/wiki/Chosen-ciphertext_attack]
+
+[2022-10-22T23:50:31] LukaBloomRox [replying to msg 1033585128783482950]:
+  Requirements wish list for CanaDAO’s identity based solution (with the understanding that some features would be built out over time around a relatively static core, trying of course to avoid forklift upgrades):
+  
+  -    On-chain using distributed ledger technology
+  
+  -    Deployable on a decentralized distributed ledger network (dapps)
+  
+  -    Use arbitrary identifying strings (ie. User’s name, email address, serial number, MAC id) as public keys   (UPDATE Oct 9/23 : After further reading, it's better to have users present zero-knowledge proofs with the minimum required correlatable details, as per https://w3c.github.io/vc-imp-guide/ so user's identities don't have to be publicly identifiable).
+  
+  -    Anonymous (cannot determine the signer’s identity when examining the encrypted data).
+  
+  -    No back doors or skeleton (master secret or master private) keys if possible, ideally everybody goes in the front door and no single entity has the ability to decrypt everybody’s data.   No central authority that hands out keys.
+  
+  -    No recovery of private keys if they are lost since doing so would create an attack vector.
+  
+  -    Highly tested and audited
+  
+  -    Proven collusion / hack / Chosen Ciphertext Attack resistant 
+  
+  -    Proven to be secure
+  
+  -    Proven to be Censorship Resistant
+  
+  -    Private / public identities that are inextricably linked, easy to find public given private but not the other way around.
+  
+  -    Capable of allowing search trapdoors to be defined that keep the search and the result private but rely on a trusted node to actually do the decryption and search.
+  
+  -    Able to receive badges/metadata (such as experience / reputation scores tagged with specific area such as economics or environmental or foreign policy) at either private or public levels, and all private data must be appropriately secured and vaulted.
+  
+  -    Quantum resistant (as much as possible given the evolving nature of this area) ie. Lattice-based crypto algorithms?
+
+  [ATTACHMENT: message.txt]
+
+[2022-10-22T23:50:59] LukaBloomRox [replying to msg 1033588207595552779]:
+  -    Computationally / Communication efficient (pretty much synonymous from the perspective of a dapp running on-chain) – reduce the amount of message passing.  Use the least amount of gas when running on-chain as a dapp to encrypt/decrypt.
+  
+  -    Ability to robustly and efficiently revoke/reissue identity if corrupted / compromised / leaked / exposed (key-exposure resilience possibly through key insulation / trapdoor (one-way) functions).
+  
+  -    Guarantee forward and backward security of non-exposed decryption keys even if other decryption keys created by the same dapp are exposed.
+  
+  
+  -    Useful for identifying oneself to online services for the purposes of membership/payment/voting/etc and for apps not thought of yet.
+  
+  -    Musings – alive/dead RIP badge (so dead identities couldn’t be allowed to vote, only somebody with an approved doctor/coroner badge could authorize), but would want to prevent hackers from killing off the identities of their opponents so multisig requirement for this one?
+  
+  o    some metadata may be specified in protocol and accepted across all identities.    One common way of showing liveness.  Is there value to standardize on other common shared attributes as well?  Are there existing standards that could be leveraged (ie. Standard way to represent height, weight, hair color, etc etc etc)?  Travel/airline/passport industries, I’m looking at you.
+  
+  -    Deployable with the understanding that :
+  o    users are expected to have only very limited capacity mobile devices (iphone, Android), reliance on decentralized computing on more powerful machines is essential.
+  o    Some users who don’t own mobile devices would need to rely on local support (such as a faith-based group, senior’s support organization, veteran’s club, or local library) to be able to use the technology, which must lend itself to such use cases.
+
+[2022-10-22T23:51:09] LukaBloomRox [replying to msg 1033588325623283732]:
+  -    ?? selective-ID secure versus adaptive-ID secure?  I don’t quite know what the difference is yet. Fill in placeholder when I learn more.
+  
+  -    ?? key leakage ??  I don’t know what this is yet but it sounds really bad.
+  
+  -    ?? Is multireceiver IBE a good model to use for membership-limited sets of users sharing data for their eyes only ?  I have seen use cases such as broadcast TV demonstrated for this technology.  
+  
+  -    ?? Would HIBE (hierarchical IBE) be useful to look into?  This strategy delegates key production to a tree-like structure of supervisors and subordinates, based on a centralized master key.  It has characteristics that are what we need, but also breaks some of our no-centralization requirements.
+  
+  -    Escrow free and distributed private key generation strategy if possible
+  
+  -    (optional) Have more than one public identity spawned from a private identity (one person wears different public hats, 9-5 work, charity board work, organizer of local hockey team work, etc.)
+  
+  And … a few details regarding the encryption of other data in our system (such as the proposals themselves, which may not be for public consumption and may only be for the eyes of a particular group, keeping in mind that many groups would potentially use the same dapp, so proper sequestering of data must be built in from the ground up)
+  
+  -    We are looking at deploying either centralized but blockchain-secured SQL database technology or a fully distributed database SQL layer built on top of a blockchain
+  
+  -    Nonpublic data must be appropriately secured so that only particular authorized personnel (the list of which may grow or shrink over time as membership changes) are allowed to access.
+
+[2022-10-24T19:04:09] LukaBloomRox:
+  Here's some information about declining vs spoiling ballots in a municipal election in Ottawa (in contrast, at the provincial and federal levels, ballots that are defaced or damaged are considered spoiled and are NOT counted, whereas ballots that are declined (voter comes out but declines to cast a vote in protest as they are not happy with any candidate) are specifically counted.     
+  
+  Things get trickier in municipal elections as a single ballot has multiple races on it (mayor, counsellor, school board, for example) :
+  
+  https://ottawa.ca/en/city-hall/elections/2022-municipal-elections/information-voters#section-1b177fab-ba56-4883-82c6-f21ec72b17e8
+
+[2022-10-24T19:04:28] LukaBloomRox [replying to msg 1034240916963196928]:
+  When you go to your voting place(link is external), an election worker will issue you a ballot with a list of candidates running in your ward. You will then be direct to a voting privacy screen to mark your ballot to vote for your chosen candidate(s).
+  
+  To mark your ballot, use the black marker provided and for each office, completely fill in the voting oval to the right of the name of the candidate you wish to vote for. Once you have completed filing out your ballot, you will place it in a privacy sleeve and bring it to an election worker to process through a vote tabulator.
+  
+  **If you make a mistake**
+  If you make a mistake and mark your ballot incorrectly, you may return it to the election worker who issued you your ballot. The election worker will mark “cancelled” on the back of the ballot and place it in an envelope for cancelled ballots. The election worker will then issue you a new ballot.
+  
+  **Declining your ballot**
+  You have the right to decline your ballot. To decline your ballot, tell the election worker that you are declining your right to vote when they issue your ballot.
+  
+  The election worker will mark “declined” on the back of your ballot and place in an envelope for declined ballots.
+  
+  Declined ballots will be counted as part of the official results.
+
+[2022-10-24T19:04:33] LukaBloomRox [replying to msg 1034240993257586759]:
+  **Spoiling your ballot**
+  You also have the right to “spoil” your ballot. If you wish to spoil your ballot, you may:
+  
+  Leave all of the ovals in every race blank (“under-vote”); or
+  Fill in more than one oval for candidates running in the same race (“over-vote”).
+  Please note that if you under or over-vote in all races, the entire ballot will be spoiled. If you under or over-vote in only one race, the other races will be counted.
+  
+  In each scenario, the vote tabulator will notify the election worker that the tabulator has detected an over or under vote. The election worker will confirm this with the elector and ask if this is how they intended to vote before casting the ballot.
+  
+  If a mistake was made, you may return it to the election worker who issued you your ballot. The election worker will mark “cancelled” on the back of the ballot and place it in an envelope for cancelled ballots. The election worker will then issue you a new ballot.
+  
+  Spoiled ballots will be counted as part of the official results.
+
+[2022-10-24T20:28:55] Gramma'J:
+  I did an online voting today, taking screenshots which I will make available and share the link. At the entry status there is a statement to accept or decline. Mainly that you have not voted previously, only one vote. Once you accept, you are presented the ballot which consisted of four pages: Mayor voting  ballot (1), Deputy Mayor (1), Councillors (7), and  School Board Trustee (1). Then a button to submit. 
+  I was then presented with a page that said "could not save cast ballot.". 
+  Not sure what that means and I didn't try to submit the vote again because if you're found to have voted more than once, you could be subjected to 'Not more than six months in jail. ".
+
+[2022-10-26T21:56:23] LukaBloomRox:
+  That’s the definition of bad design. Any error message must clearly explain what went wrong and tell the user what to do to resolve / work around.
+
+[2022-10-26T21:57:19] Gramma'J:
+  For sure! I've yet to call the town office
+
+[2022-10-28T23:58:14] Gramma'J:
+  https://github.com/Pavelas/bellingcat-hackathon
+
+  [EMBED: GitHub - Pavelas/bellingcat-hackathon: Bellingcat Hackathon - Digit...] Bellingcat Hackathon - Digital Investigation Tool 2022 - GitHub - Pavelas/bellingcat-hackathon: Bellingcat Hackathon - Digital Investigation Tool 2022
+  [URL: https://github.com/Pavelas/bellingcat-hackathon]
+
+[2022-10-29T01:19:22] LukaBloomRox:
+  Cross-posting from #⬜︱macro-ideas , proposer builder separation for censorship resistance on ETH : https://notes.ethereum.org/@vbuterin/pbs_censorship_resistance
+
+  [EMBED: State of research: increasing censorship resistance of transactions...] # State of research: increasing censorship resistance of transactions under proposer/builder separat
+  [URL: https://notes.ethereum.org/@vbuterin/pbs_censorship_resistance]
+
+[2022-10-29T20:25:03] LukaBloomRox [replying to msg 1033588367524376666]:
+  Note to self : badges, like typical certificates, must have an optional revocation date/time (or be open ended and never expire).  Case in point : an annual membership that must be renewed, if not done so, then voting is no longer allowed.
+
+[2022-10-30T15:43:44] LukaBloomRox:
+  As mentioned in the #🧠︱learn channel, I'm commencing reading papers from https://liquid-democracy-journal.org/  , many of which are authored by the LiquidFeedback design team, to get up to date.  I'll post observations to this thread .  Wish me luck !
+
+[2022-10-30T16:11:11] LukaBloomRox [replying to msg 1036073215723835422]:
+  Commencing reading the notebooklabs.xyz white paper.  It is apparently based on Solidity and https://docs.circom.io/  (a language helping to create zero-knowledge proofs).
+
+[2022-10-30T17:46:35] LukaBloomRox [replying to msg 1036371713941848125]:
+  The notebooklabs.xyz white paper describes a third-party KYC organization who accepts a user's private details (identification, video to ensure Sybil resistance and proof of humanity - ie. preventing the same person from applying twice).  The KYC provider creates a public/private ECDSA (elliptic curve) and hands the public key back to the user.   The user then creates their own private key for their identity, and sends a hash of it to the KYC provider, which signs it with their private ECDSA key and hands this signature back to the user, who can then verify it by rehashing their private key and comparing it against the signature decrypted with the KYC public key.  
+  
+  Credentials (ie. badges) may be applied to one of many anonymous (fragmented) identities (all linked together with the user's secret key so practically impossible to correlate without having the key).  
+  
+  A notebook contains all sub-identities the user creates.  One identity could be treated as a "private" identity and the rest as "public" identities.   
+  
+  Third-parties may request to write metadata (ie. credit score) to all identities linked to a user without these parties having to know the actual identities in question (ie. penalize all a user's identities if a bad debt occurs). 
+  
+  Key recovery and identity theft are all possible, but it is practically impossible for bad actors to recover keys.  Tainted (ie. hacked) notebooks are put to sleep and the user will not have access to a notebook until six months later, when finally they are allowed to create a new notebook.
+
+[2022-10-30T17:49:57] LukaBloomRox [replying to msg 1036395722456715375]:
+  The following metadata (at minimum) is kept for each identity : 
+  - fraud flag (true/false, was this identity reported as being part of a fraud, such as a pump/dump scheme), 
+  - DAO score (activities/contributions of user in decentralized governance), 
+  - social reputation (engagement in communities/forums, with high score meaning more participation, and a low score meaning the identity harmed communities they belonged to), 
+  - credit score (identity's engagement in DeFi, for example, how much fees/interest have you paid to online lenders, any $ defaulted would be directly subtracted from the credit score).   
+  Other credentials may be petitioned to be added as well.    Credentials persist among different identities, but are never explicitly linked or exposed to others when aggregating credentials.  I would imagine that as a condition of a user being able to borrow from a particular lender, for example, that user would give the lender's contract the right to request an aggregated score across all the user's identities, but if the user grants this permission the lender still would never know the exact identities, as they only get back an aggregated score.
+  
+  A user may add credentials given to them by a third-party (for example, signed proof of completion of a university degree) to one or more of their identities.  At any time, a user may nullify a credential on an identity.
+
+[2022-11-17T14:46:05] Gramma'J:
+  "Cyber Stasis is an economic simulator in the form of a free fictional game. The interface is a futuristic dashboard which coordinates global real-time demand and supply. The model is based on gift economy and tests the hypothesis of having a market system without any type of exchange be it barters or money."
+  https://github.com/stateless-minds/cyber-stasis
+
+  [EMBED: GitHub - stateless-minds/cyber-stasis: Post-money economy simulator...] Post-money economy simulator in the form of a free fictional game based on gift economy that tests the hypothesis of having a market system without any exchange be it barters or money. - GitHub - s...
+  [URL: https://github.com/stateless-minds/cyber-stasis]
+
+[2022-11-17T14:50:08] Gramma'J:
+  "P2P self-governance society prototype researching the intersection of moneyless economy, liquid democracy and p2p media." https://github.com/stateless-minds/cyber-autonomy
+
+  [EMBED: GitHub - stateless-minds/cyber-autonomy: P2P self-governance societ...] P2P self-governance society prototype researching the intersection of moneyless economy, liquid democracy and p2p media. - GitHub - stateless-minds/cyber-autonomy: P2P self-governance society proto...
+  [URL: https://github.com/stateless-minds/cyber-autonomy]
+
+[2022-11-20T00:45:51] LukaBloomRox:
+  Plug for Radix DLT, comparison with competing technologies : https://twitter.com/AletheiaCrypto/status/1352196459202895873/photo/1
+
+  [EMBED: ] $eXRD, the ANNOINTED ONE is here! The Radix token will be available to trade @bitfinex TODAY at 12:00 pm UTC. 
+@radixdlt @RadixEcosystem 
+
+Liquidity pool rewards up to 6X @UniswapProtocol 
+Get your RADIX and stay safe guys 🤙🤙🤙
+ #radixiscoming #flexathon
+
+#BTC #ETH $DOT $LINK
+  [URL: https://twitter.com/AletheiaCrypto/status/1352196459202895873/photo/1]
+
+[2022-11-27T13:59:07] Gramma'J:
+  For a shared database, add notes, and tags and links possibly, Zotero has a free version to store your found resources. If you'd like everyone's kept in one file, I have a small paid version which I can clean out for us to utilize. Check it out and let me know what you think please. https://www.zotero.org/blog/google-docs-integration/  Also works with libreoffice
+
+  [EMBED: Zotero Blog  » Blog Archive   » Zotero Comes to Google Docs] Zotero is a free, easy-to-use tool to help you collect, organize, cite, and share research.
+  [URL: https://www.zotero.org/blog/google-docs-integration/]
+
+[2022-12-20T23:17:44] Gramma'J:
+  https://reclaimthenet.org/eu-test-biometric-payments-from-digital-wallets/
+
+  [EMBED: EU funds test of biometric payments from digital wallets] The proposed future.
+  [URL: https://reclaimthenet.org/eu-test-biometric-payments-from-digital-wallets/]
+
+[2022-12-23T20:48:49] LukaBloomRox [replying to msg 1046500438742159420]:
+  Citation management, very interesting and useful. Not the Google Docs part which is highly censorship vulnerable but helpful nonetheless.
+
+[2022-12-26T23:01:21] LukaBloomRox:
+  Here's an article on LiquidFriesland, an attempt to use Liquid Democracy in a German county : https://en.wikipedia.org/wiki/LiquidFriesland
+
+  [EMBED: LiquidFriesland] LiquidFriesland was an online platform of the Landkreis Friesland, through which a new form of Citizen participation was to be realized. What was new about LiquidFriesland was in particular the linking of forms of online democracy with the Kommunalverfassung prescribed by Landesrecht. The citizen participation platform launched on November 9, 20...
+  [URL: https://en.wikipedia.org/wiki/LiquidFriesland]
+
+[2022-12-26T23:21:02] LukaBloomRox:
+  Here's a sister project to LiquidFeedback called Adhocracy, both German inventions.   I've reached out to the team to learn more : https://liqd.net/en/about/  .  It apparently follows the concept of a "permanent poll" and has different rules.  Both tools follow the principle of topic-based transitive delegations.
+
+  [EMBED: Our vision is a democratic culture in which active participation is...] Liquid Democracy is an innovative concept for liquefying rigid structures that limit our democracy. And Liquid Democracy is us: a non-profit association from Berlin dedicated to the further development and application of this idea. We work to make democratic processes better on a large and small scale. And for us, better means above all: more pa...
+  [URL: https://liqd.net/en/about/]
+
+[2022-12-28T13:45:25] LukaBloomRox:
+  Hey, @Oasis Cover Band , check out this awesome front-end-specific article about how rotating pie graphs in very specific ways can make it easier for users to see voting results both for simple yes/no questions and more complex kinds of majorities : https://liquid-democracy-journal.org/issue/2/The_Liquid_Democracy_Journal-Issue002-03-Dividing_the_Pie.html
+
+[2022-12-28T13:53:47] LukaBloomRox:
+  Another paper to add to the list of research sources (in this case, recommended by Jay Behrens, LiquidFeedback) authored by none other than Markus Schulze, the creator of the beat-path algorithm which LiquidFeedback's ranked choice ballot counting mechanism is based on : http://www.9mail.de/m-schulze/schulze1.pdf, see also https://liquid-democracy-journal.org/issue/2/The_Liquid_Democracy_Journal-Issue002-04-How_Chaos_Protected_the_Status_Quo.html  and https://liquid-democracy-journal.org/issue/2/The_Liquid_Democracy_Journal-Issue002-05-Search_for_a_Tie-breaker.html for details on how complex it is to interpret ranked-choice ballot results and the pitfalls of the various methods (some of which are configurable on LiquidFeedback so the user can customize based on the situation / allowed rules of counting based on the particular jurisdiction where voting is being carried out).
+
+[2022-12-28T13:59:37] LukaBloomRox:
+  Aha!  I finally found why LiquidFeedback claims it can never operate at a countrywide level outside the internal decisionmaking within political parties : the lack of secret ballots.  However, with our decentralized identity solution we are considering (https://notebooklabs.xyz) somebody could present an authorized identity in a way that they still remain completely anonymous, so this assumption is no longer true.  https://liquid-democracy-journal.org/issue/2/The_Liquid_Democracy_Journal-Issue002-06-Liquid_Democracy_Provides_No_Alternative_to_the_Republic.html
+
+  [EMBED: Notebook Labs] Notebook helps you secure your identity and your data, so you can authenticate yourself in a trustless world.
+  [URL: https://notebooklabs.xyz/]
+
+[2022-12-28T15:03:53] Oasis Cover Band [replying to msg 1057731013096243230]:
+  hey mdear - will check this out and the articles posted below shortly, thanks for the tag
+
+[2022-12-28T15:09:38] Oasis Cover Band:
+  http://www.9mail.de/m-schulze/schulze1.pdf - is so huge! it will take me a while to read that one - moving onto the other sources for now
+
+[2022-12-28T17:13:59] LukaBloomRox [replying to msg 1057750762043756594]:
+  No problem leaving the Schulze paper for later, the LiquidDemocracy papers summarize it very well, since this is the heart of the system I thought it best to also post the detailed paper.
+
+[2022-12-28T18:23:22] LukaBloomRox [replying to msg 1057733118771068959]:
+  The Shulze paper points to some interesting places, including https://www.condorcet.vote/Condorcet_Methods  which compares/contrasts various ways of counting ranked-choice single-winner ballots, https://civs1.civs.us/ which is run by Andrew C. Meyers at Cornell (I've reached out to him and asked him to connect with us here).
+
+[2023-01-02T17:50:03] LukaBloomRox:
+  We should probably think of whether or not we want to put Mixed Member Proportional Representation (MMP) on our requirements list : each voter gets two ballots : a district ballot and a party ballot.  http://www.9mail.de/m-schulze/schulze4.pdf  http://www.9mail.de/m-schulze/schulze5.pdf   I've also posted information to this Discord on this topic, including https://www.fairvote.ca/mixed-member-proportional/ .
+
+  [EMBED: Mixed Member Proportional (MMP) - Fair Vote Canada] Mixed member proportional (MMP) is a proportional system used in Germany, New Zealand and Scotland. Learn more about how it would work in Canada.
+  [URL: https://www.fairvote.ca/mixed-member-proportional/]
+
+[2023-01-02T17:52:37] LukaBloomRox [replying to msg 1057151097380286504]:
+  The Adhocracy software libraries consist of the following modules : Brainstorming/Consultation, Survey, Map-based process (geolocation of ideas, similar to Liquid Feedback distance functions),  text review, Agenda Setting, Participatory Budgeting :  https://liqd.net/en/software/
+
+  [EMBED: We Create Open Source Software that Reflects the Diversity of E-par...] Liquid Democracy develops open source software that allows many participants to collaboratively make decisions at any given time,  even if there are not at the same place. Our projects often face very different requirements, so that Adhocracy was conceived as a software library. The different blocks in that library are combined for each project...
+  [URL: https://liqd.net/en/software/]
+
+[2023-01-02T18:23:46] LukaBloomRox:
+  Here's a translated version of the e-book entitled "Liquid Democracy in Deutschland (2018)".
+
+[2023-01-03T23:58:20] Gramma'J:
+  Informative video on the Canada Web3 Council
+  https://discord.com/channels/941811531203616819/967811322194571284/1057423337946619954
+
+[2023-01-05T11:36:02] LukaBloomRox [replying to msg 1059613003470880818]:
+  This pH. D thesis has some interesting points, including:
+   
+  - Things don't really start getting good until page 71, it 's a slow read for a non-sociologist like me
+  
+  - The act of coding a deliberation / voting app is itself a participatory act of political will and is an expression of opinion and action.  Code itself is a social object and process.  Writing code falls under the right to free speech, since code is an expression of language.  Coding is a deliberate action across cultural and technological fields.   Code is law.   (mdear : Lawrence Lessig says "code must make better law").
+  
+   - Explores the question of how  democratic software changes when used in practice.
+  
+  - A new form of participatory democracy is called "social advice", not to be confused with "expert advice" solicited by the government to experts in particular fields.  In the former case, society is no longer only an addressee but also a sender of advice.
+  
+  - Democratic software on its own isn't enough to enact change, there must be political will to integrate it into the existing system, this is a social/political hurdle rather than only a technical one.
+  
+  - Technology is a social battlefield, or rather a "parliament of things" in which civilizational alternatives contend.  It realizes certain distributions of power in social structures.  They may serve to enhance democracy only to the extent that democratic social forces employ them to achieve greater access, participation, community and democratic will formation.  
+  
+  - (this bullet contains my opinion) :  In other words, technology is a tool, it can be used for good or ill.  Having great technology is essential but still not enough for CanaDAO to succeed, it must have great people wielding it.  Who will pick up that sword and what will they do with it ?
+  
+  - Here's a great nugget : The three
+  conceptual levels of theory (norm), software (code) and practice are the
+  expression of a detailed analysis of the potential of a technology
+
+[2023-01-07T14:45:40] LukaBloomRox [replying to msg 1060597555005771896]:
+  - The paper goes on to say (on page 77) : democracy ideas must therefore have at least a consultative connection to political decisionmaking.  (my opinion follows) : This aligns with our discussions so far, it's not enough to have a great idea, it's not enough to have a great tool, there must be people willing to wield the tool because they see benefit to themselves, but in so doing would expect the fruits of their labor using the tool to be the ultimate enactment of perceivable change in the areas being voted on.  Thus it is an intersection of people, governance processes and technology.  The paper also emphasizes the difference between deliberation (whose goal is just to advise those who have the power) and collaboration (where the goals are effective decision making and outputs).
+  
+  - Why do we do what we do?  The concept of the motivation behind the ethical production of digital public goods is referenced in this thesis and may be found here in the paper entitled *Commons-Based Peer Production and Virtue* by Benkler/Nissenbaum (2006)  : https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2567434
+
+  [EMBED: Commons-Based Peer Production and Virtue] 
+  [URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2567434]
+
+[2023-01-07T21:42:49] LukaBloomRox:
+  Here's a translated version of the e-book entitled "Liquid Democracy in Deutschland (2018)" with the tables on pages 112/113 properly rotated and translated.
+
+[2023-01-07T21:46:55] LukaBloomRox:
+
+  [ATTACHMENT: LiquidDemocracyInDeutschland_EnglishTranslation.pdf]
+
+[2023-01-08T18:10:25] joi [replying to msg 1061370057105612860]:
+  Yochai Benkler is negative on blockchain, but I'm hoping to draw him in. If you'd like to be connected to him, let me know. I think his experience and mind could be helpful in your discussions.
+
+[2023-01-08T19:57:50] LukaBloomRox [replying to msg 1061783970829832272]:
+  Yes, please make the introduction, @joi , thanks very much.  I saw Yochai Benkler referenced in Anya Adler's thesis, particularly his work with Hellen Nissenbaum, who I have also reached out to.  At this stage of the project, we need to figure out whose shoulders to stand on to best achieve our stated goals, and we also have ideas of our own that we will be incorporating.  Healthy debate and insight from other experts would be very useful in helping us sharpen our message and thinking.
+
+[2023-01-08T20:53:37] joi [replying to msg 1061811003291082872]:
+  Will do.
+
+[2023-01-09T00:16:56] LukaBloomRox:
+  One of the researchers I reached out to has responded!  I sent our thanks via email.
+  
+  -----------------------
+  
+  On 2 Jan 2023, at 14:32, Myles Dear wrote:
+  
+  Hello, Markus. 
+  
+  Thanks so very much for your reply on LinkedIn.  
+  As you requested, I have restated my questions in email form to make collaboration a little easier.
+  
+  I'm Myles Dear, software lead at https://canadao.org. I'm studying various implementations of liquid democracy and I saw you in the "Liquid Democracy - A Transatlantic Affair" video last year. I can't help but wonder whether the one vote that a citizen has could be treated as a real rather than an integer number, such that for a particular topic, that citizen could delegate specific percentages of their vote to multiple delegates as long as the percentages add up exactly to 100% (avoiding delegation percentages that are hard to represent exactly in traditional floating point form due to repeating decimals such as 1/3, 1/6, 1/7 and 1/9).   
+  
+  
+  In your opinion, and given the differences between this strategy and the strategy outlined in https://liquid-democracy-journal.org/issue/4/The_Liquid_Democracy_Journal-Issue004-03-Addendum_to_our_Theorem_Regarding_Preferential_Delegation_and_Negative_Voting_Weight.html , do you think this strategy would be workable? Could you point to any other papers that may help illuminate this topic and, more importantly, point out any potential fallacies or pitfalls ? Many thanks.
+  
+  <Myles Dear>
+  https://www.linkedin.com/in/myles-dear-a891702a/
+
+  [EMBED: CANADAO | The Time For Liquid Democracy Is Now] The Canadian Decentralized Autonomous Organization. A DAO governance model that can return power and representation to the people of Canada using liquid democracy.
+  [URL: https://canadao.org./]
+
+[2023-01-09T00:19:03] LukaBloomRox [replying to msg 1061876206275919933]:
+  From: Markus Brill <Markus.Brill@warwick.ac.uk>
+  Sent: January 8, 2023 2:53 PM
+  To: Myles Dear <smdear@hotmail.com>
+  Cc: Schmidt-Kraepelin, Ulrike <u.schmidt-kraepelin@tu-berlin.de>; Markus Utke <markus.utke@campus.tu-berlin.de>
+  Subject: Re: Please point to your ideas on multiple delegations in a liquid democracy system
+   
+  
+  Dear Myles,
+  
+  Thanks for your question. I have consulted with my students Ulrike Schmidt-Kraepelin and Markus Utke (both cc’ed in this email) and the following is a summary of their comments, together with my own.
+  
+  The model you propose (i.e., letting voters specify fractions for delegating to multiple other voters) is discussed in the following paper by Bersetche https://arxiv.org/pdf/2209.14128.pdf, who considers an even more general version, where each voter can choose fractions to delegate, but also has the option to fractionally cast a vote themself (i.e., the delegated fractions do not have to add up to 100%). Furthermore, Degrave https://arxiv.org/pdf/1412.4039.pdf considers a more restricted setting of fractional delegations, where the delegation is always equally split between all trusted voters. However, the presented solutions can easily be adapted for arbitrary splits. (Note that both papers are on arXiv only, and have to the best of my knowledge not been published or peer-reviewed.)
+  
+  
+  The model you propose gives rise to the question how the final voting weights can be computed. This is discussed in both papers linked above, and here is a rough outline on how one could do that (written by Markus Utke, who wrote his Master thesis on a similar problem):
+
+[2023-01-09T00:19:15] LukaBloomRox [replying to msg 1061876741079048252]:
+  A delegation graph without isolated voters can be directly translated into an absorbing Markov chain, where the casting voters are the absorbing states and the delegation fractions are the transition probabilities. The voting power of each casting voter can then be computed, by adding up the absorbing probabilities of its corresponding absorbing state for each starting state in the graph (https://en.wikipedia.org/wiki/Absorbing_Markov_chain#Absorbing_probabilities) and adding one for their own vote.
+  
+  
+  For the problem of isolated voters, there are multiple solutions, all leading to the same result. The problem with delegation graphs with isolated voters is that the Markov chain is not absorbing and the fundamental matrix can not be computed. My simple approach to solve this would be to introduce a dummy casting voter and giving every isolated voter a transition probability of one to it. This approach should be equivalent to the approaches in the papers above.
+  
+  There is a voting platform that uses the model you propose: https://electric.vote/. One of the developers is called Nils Wandel (wandeln@cs.uni-bonn.de; we had been in touch with him a while ago). They have a video in German where they explain the platform: https://www.youtube.com/watch?v=H7bwidfS3MY  and  an (old) version of their code is online: https://github.com/aschethor/electric.vote.
+
+  [EMBED: Electric Vote] online voting - easy, fast, secure.
+  [URL: https://electric.vote/]
+  [EMBED: Thomas Rosen (Volt Bonn) erklärt electric.vote in 1 min] Dieses Video ist im Rahmen der letzten City-Lead Wahl von Volt Bonn entstanden und gibt eine kurze Einführung in electric.vote.
+
+Lerne Volt Bonn näher kennen:
+https://www.voltdeutschland.org/bonn/
+
+Möchtest Du ebenfalls electric.vote verwenden?
+Dann erstelle gleich einen kostenlosen Account: https://electric.vote/signup
+Oder kontaktiere uns unte...
+  [URL: https://www.youtube.com/watch?v=H7bwidfS3MY]
+  [EMBED: Absorbing Markov chain] In the mathematical theory of probability, an absorbing Markov chain is a Markov chain in which every state can reach an absorbing state. An absorbing state is a state that, once entered, cannot be left.
+Like general Markov chains, there can be continuous-time absorbing Markov chains with an infinite state space. However, this article concentrat...
+  [URL: https://en.wikipedia.org/wiki/Absorbing_Markov_chain]
+
+[2023-01-09T00:19:20] LukaBloomRox [replying to msg 1061876788940259380]:
+  Regarding the question on how this compares to the “preferential delegation” setting considered by Behrens (where voters can rank-order possible delegates): this is hard to say and I’m not aware of studies comparing the approaches. I don’t see obvious pitfalls for either approach, except maybe the consideration that keeping track of many different delegates, which happens in your proposed model if you split your delegation, may be hard for a delegating voter. (For preferential delegations, you can impose the restriction that your delegated vote is never split.)
+  
+  Let me finally note that Ulrike and I (together with some coauthors) have recently studied the preferential delegation setting in detail, see https://arxiv.org/abs/2112.07509 (we call the setting “ranked delegations”). In short, we do not consider the impossibility result by Behrens as discouraging. Rather, we show that there are many interesting delegation rules (i.e., rules deciding where delegated votes go) in this setting. In the paper, we refer to the no-splitting restriction discussed above as “confluence”.
+  
+  Hope this helps, please don’t hesitate to come back to us with more questions and comments.
+  
+  Best,
+  Markus
+
+  [EMBED: Liquid Democracy with Ranked Delegations] Liquid democracy is a novel paradigm for collective decision-making that
+gives agents the choice between casting a direct vote or delegating their vote
+to another agent. We consider a...
+  [URL: https://arxiv.org/abs/2112.07509]
+
+[2023-01-10T20:42:31] LukaBloomRox:
+  Here is a writeup of how the four LiquidFeedback authors, after they left the German Pirate Party, tried to start their own party in 2012 using their own tool for deliberation/voting.
+
+  [ATTACHMENT: LiquidLabsPoliticalParty.pdf]
+
+[2023-01-10T21:11:16] LukaBloomRox:
+  Interesting paper on Liquid Separation - presents several models of Liquid Democracy including Adhocracy and Liquid Feedback.  It talks about the various dimensions of a digital deliberation/voting tool : expressivity, integrity, influence :  It cautions that if not enough citizens use the power given to them by a liquid democracy tool it can be used by politicians to cement the status quo instead of being emancipatory.  We need to discuss how we will avoid our tool suffering this same fate.  We need a way to onramp citizens in an easy to understand and easy to access way.    It also cautions that, unless our tool gives users a regular source of meaningful issues to weigh in on, they will not be incentivized to use the tool.  Kyle Kemper had an interesting idea in our last conversation a few months back about automatically federating / uploading current governmental bills into LiquidFeedback and having some kind of "shadow parliament" where citizens could debate the various pieces of legislation among themselves.  In order for this to work effectively, the shadow vote would have to take place before the real-life vote, with results hopefully informing the parliamentary process.     Similar exercises could be undertaken at provincial / municipal levels as well, or arguably even better, starting from these levels and moving up the chain.  As discussed in past meetings, if the votes taken are advisory and non-binding, users may not be incentivized to go through this process, it is much more likely to achieve this starting from the municipal level.  https://nicolasmendo.files.wordpress.com/2015/04/liquid-separation-austria-dlite.pdf
+
+[2023-01-10T21:14:39] Gramma'J [replying to msg 1062554258324598824]:
+  I have so many documents downloaded, it'll take a week of Sundays to read through them all. How do you do it!?!
+
+[2023-01-10T21:15:52] LukaBloomRox:
+  lol, I have to prioritize.  After today's meeting with VerusCoin, I think those papers are now very near to the top of my list.
+
+[2023-01-19T06:43:01] Monkins:
+  @LukaBloomRox @Gramma'J https://e1f2-185-116-113-132.eu.ngrok.io/projects/canadao
+  
+  created a project server on redmine opensource project planning.  And setup some sample data.
+  
+  I can share my screen and go through it all if we want to review it. let me know, ive setup users
+
+[2023-01-19T06:53:48] Monkins:
+
+  [ATTACHMENT: image.png]
+  [ATTACHMENT: image.png]
+
+[2023-01-19T13:16:58] Gramma'J [replying to msg 1065597244943892491]:
+  Looks good to me.  Also an invite to @Cdogg to take a look and maybe set up to view Monkin's presentation?
+
+[2023-01-19T13:17:59] Monkins [replying to msg 1065696387523694592]:
+  yes i have set up users monkins, mdear, judi & cdogg
+
+[2023-01-20T03:55:55] LukaBloomRox:
+  An interesting paper from the authors of ChainifyDB : these guys really appear to know their stuff.
+
+  [ATTACHMENT: BlurringTheLinesBetweenBlockchainSAndDatabaseSystemsTheCaseOfHyperledgerFabric.pdf]
+
+[2023-01-20T04:55:51] Monkins:
+  https://av.tib.eu/media/42858
+
+[2023-01-20T06:11:17] LukaBloomRox [replying to msg 1065932667155140618]:
+  Thanks for the video recap of the "Blurring the Lines" paper.
+
+[2023-01-20T06:17:16] LukaBloomRox:
+  Some very interesting work  by the authors of ChainifyDB : https://www.cidrdb.org/cidr2021/papers/cidr2021_paper04.pdf , the term "WhateverVoting" is just describing the ChainifyDB consensus algorithm already explained.  https://www.youtube.com/watch?v=NkBAsX4ETms
+
+  [EMBED: chainifyDB: How to get rid of your Blockchain and use your DBMS ins...] Authors: Felix M Schuhknecht (Johannes Gutenberg-University Mainz); Ankur Sharma (Saarland University); Jens Dittrich (Saarland University); Divya Agrawal (University of Saarland)
+Paper: http://cidrdb.org/cidr2021/papers/cidr2021_paper04.pdf
+  [URL: https://www.youtube.com/watch?v=NkBAsX4ETms]
+
+[2023-01-20T06:32:48] LukaBloomRox:
+  A good summary of potential SQL-on-blockchain solutions I've looked at already : https://handwiki.org/wiki/Engineering:Blockchain-based_database
+
+  [EMBED: Engineering:Blockchain-based database] The blockchain-based database is a combination of traditional database and distributed database where data is transacted and recorded via Database Interface (also known as Compute Interface) supported by multiple-layers of blockchains. The database itself is shared in the form of an encrypted/immutable ledger which makes the information open for...
+  [URL: https://handwiki.org/wiki/Engineering:Blockchain-based_database]
+
+[2023-01-25T17:30:59] Monkins:
+  @LukaBloomRox  you seen todays Russel, https://youtu.be/ml5lwBBPAqk there might be an agenda at play they wanting you a centralised digital id lol
+
+  [EMBED: So, THIS Was Their Plan All Along] To invest in your gut, mental and immunity health this year head to https://www.yourheights.com/brand/ and get 15% off your first month of the subscription with "brand15" 
+
+WEF, Schwab, Blair – nothing to worry about. As Tony Blair uses last week’s Davos forum to push governments to introduce a “digital infrastructure” – could Blair’s most devas...
+  [URL: https://www.youtube.com/watch?v=ml5lwBBPAqk]
+
+[2023-01-26T00:56:11] LukaBloomRox [replying to msg 1067934641388015718]:
+  I love Russell Brand!  Amen to pushing against centralization, this is at the heart of what CanaDAO stands for.  By the way, have you checked out https://schoolofthought.org ?
+
+  [EMBED: School of Thought] The purpose of the School of Thought is to help us question all schools of thought. We are a non profit dedicated to promoting critical thinking, reason and understanding by providing free Creative Commons educational materials using world’s best practice design and code.
+  [URL: https://schoolofthought.org/]
+
+[2023-02-19T22:49:30] LukaBloomRox:
+  Here's an interesting paper from 2019 describing work that inspired the ChainifyDB project, namely a custom database over blockchain implementation (SQL support being a future extension).  By implementing a DBMS rather than reusing a currently available one such as MySQL or PostGreSQL they appear to be reinventing the wheel, but I'm placing it here to help provide background.
+
+  [ATTACHMENT: BlockchainDB_p1597-el-hindi.pdf]
+
+[2023-02-20T04:18:34] Monkins [replying to msg 1077074494906191942]:
+  From that paper their argument is that `"A major performance bottleneck of blockchains today is that all
+  peers hold a full copy of the state and still only provide (limited) sharding capabilities."` We know however this is under the false premise that every blockchain is a single chain like bitcoin and Ethereum,  with Verus's PBaaS (Public blockchains as a Service) this solves the performance issue like a network does, each chain exists for a different purpose all interconnected holding different data.
+
+[2023-02-20T04:48:00] Monkins:
+  So I do sometimes look at these papers and ask "Are these a strawman argument?"
+
+[2023-03-25T23:31:14] Gramma'J:
+  "The vision of Reticulum is to allow anyone to be their own network operator, and to make it cheap and easy to cover vast areas with a myriad of independent, inter-connectable and autonomous networks. Reticulum is not one network. It is a tool for building thousands of networks."    https://github.com/markqvist/Reticulum/discussions/107
+
+  [EMBED: Reticulum was amazing! · markqvist Reticulum · Discussion #107] First real world use of Reticulum for me. I have 5 raspberry pi's with LoRa that you connect to like a wifi router. Hurricane Ian made landfall a few miles from where I live, and knocked out in...
+  [URL: https://github.com/markqvist/Reticulum/discussions/107]
+
+[2023-03-26T17:34:23] LukaBloomRox [replying to msg 1089391086667055226]:
+  Could you explain a little further?  What exactly is Recticulum ?
+
+[2023-03-27T13:55:02] Gramma'J [replying to msg 1089663670218407968]:
+  I would love to but I couldn't describe it any better or with such detail as the people that built it and wrote the book for you to download explaining the full list of features of on-wire and/or over-air setups. Access from their GitHub page :
+  https://github.com/markqvist/Reticulum#examples-of-reticulum-applications
+  The example I'm interested in is setting up a Raspberry Pi connected to both a LoRa radio, a packet radio TNC and a WiFi network. Once the interfaces are configured, Reticulum will take care of the rest, and any device on the WiFi network can communicate with nodes on the LoRa and packet radio sides of the network, and vice versa. 
+  What I'm looking forward to is hearing what you guys think the possibilities are for our venture.
+
+  [EMBED: GitHub - markqvist/Reticulum: The cryptography-based networking sta...] The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between. - GitHub - markqvist/Reticulum: The cryptography-based networking ...
+  [URL: https://github.com/markqvist/Reticulum]
+
+[2023-03-30T15:19:53] deeehm:
+  Might be something to consider farther down the road, that is, a consideration for the nodes to communicate without internet access
+
+[2023-08-04T01:35:46] Gramma'J:
+  https://github.com/lexDAO/awesome-cryptolaw
+
+  [EMBED: GitHub - lexDAO/awesome-cryptolaw: Cryptolaw resources] Cryptolaw resources . Contribute to lexDAO/awesome-cryptolaw development by creating an account on GitHub.
+  [URL: https://github.com/lexDAO/awesome-cryptolaw]
+
+[2023-09-18T13:15:19] Gramma'J:
+  https://arxiv.org/list/cs.CR/recent Is anyone familiar with the above mentioned site? It lists PDF articles on cyber security, cryptography, machine learning, speech and signal processing, plus a wide range of other subjects that may be worthwhile looking at.
+
+[2023-10-09T09:05:59] LukaBloomRox:
+  I'm reading all about self-sovereign identities (SSI),  decentraliaed identifiers (DIDs), personally identifiable information (PII) and particularly  how well Verus identities dovetail with emerging SSI specifications.   I've posted on the Verus Discord #verus-identity channel and asked their principal engineer #miketout to comment.
+  
+  A "verifiable credential" is the digital equivalent of a physical credential such as a driver's license, a university degree, or a proof of national, provincial or municipal citizenship that can sit in a censorship resistant self-custodial digital wallet.   Multiple VCs may be packaged up into a "verifiable presentation" which is a kind of container that bundles multiple credentials together (serving a similar purpose as a zipfile, except that the container itself has a digital proof).  
+  
+  First, some human readable possible use cases : https://www.w3.org/TR/vc-use-cases/
+  
+  Then, additional technical details:
+  https://w3c.github.io/vc-data-model/
+  
+  This book pulls it all together:
+  https://www.manning.com/books/self-sovereign-identity
+  
+  Interesting links from the Government of Canada : 
+  https://ised-isde.canada.ca/site/digital-credentials/en/digital-trust-series-part-1-digital-identity
+
+  [EMBED: Verifiable Credentials Use Cases] A verifiable claim is a qualification, achievement, quality, or piece of information about an entity's background such as a name, government ID, payment provider, home address, or university degree. Such a claim describes a quality or qualities, property or properties of an entity which establish its existence and uniqueness. The use cases outli...
+  [URL: https://www.w3.org/TR/vc-use-cases/]
+  [EMBED: Self-Sovereign Identity] A comprehensive guide that explains how SSI empowers us to receive digitally-signed credentials, store them in private wallets, and securely prove our online identities.
+  [URL: https://www.manning.com/books/self-sovereign-identity]
+  [EMBED: Digital Trust Series: Part 1 | Digital Identity] Digital Trust Series: Part 1  Digital Identity
+  [URL: https://ised-isde.canada.ca/site/digital-credentials/en/digital-trust-series-part-1-digital-identity]
+
+[2023-10-10T19:48:33] LukaBloomRox:
+  An in-depth explanation of the ZK-SNARK protocol used by Zcash, a relative of Verus : 
+  
+  https://electriccoin.co/blog/snark-explain/
+  
+  And a security audit done on that protocol (CanaDAO will rely on this to prove predicates such as "Verify that Myles is at least 20 years of age" without revealing his birthday when Myles has a digital verifiable government ID that encodes only his birthday.
+  
+  https://electriccoin.co/blog/2018-zcash-security-audit-details/
+
+  [EMBED: Explaining SNARKs Part I: Homomorphic Hidings - Electric Coin Company] Constructions of zk-SNARKs involve a careful combination of several ingredients; fully understanding how these ingredients all work together can take […]
+  [URL: https://electriccoin.co/blog/snark-explain/]
+  [EMBED: 2018 Zcash Security Audit Details - Electric Coin Company] We at Zcash are committed to the security and safety of our user community as we seek to empower everyone […]
+  [URL: https://electriccoin.co/blog/2018-zcash-security-audit-details/]
+
+[2023-10-10T20:46:05] LukaBloomRox [replying to msg 1153378736700395631]:
+  The Pan-Canadian Trust Framework PCTF is similar in many ways to the W3C spec, but also contains some interesting details that aren't found in the W3C spec, such as individuals versus more complex entities such as a married couple which assumes a relationship between two entities but also can be presented as a single more complex entity (the two people become one person).  
+  
+  As expected, the PCTF is very heavy on full disclosure of personal details, there is no suggestion of zero knowledge proof anywhere in the document (as can be expected from its governmental source).  
+  
+  In Figure 7 it also breaks down the many granular steps needed to confirm an identity, wrapping all the sub-processes into a single compound process.
+  
+  It distinguishes between foundational (ie. government assigned birth certificate, citizenship, legal name registration and change) identities versus contextual (tied to something in your life you have to do, such as drivers licence or social media).
+  
+  Section 2.7 discusses various actions that an identity system would need to execute - TODO : we'll need to compare these against what Verus Identities are able to do.  Things like making/breaking/updating the personal or business relationship between two people, creating/updating/verification of identities, and creating/updating/verification of credentials.  
+  
+  Section 2.8 talks about qualifiers that are used to map conformance criteria to jurisdictional policy or regulatory requirements (how certain does a verifier have to be that the claim being made by a person is accurate).   These are called level of assurance (LoA) qualifiers.  The same idea applies to relationships and credentials.  
+  
+  Section 6.2 describes some unique kinds of relationships that could be modelled between entities such as people and organizations.
+
+[2023-10-10T20:46:18] LukaBloomRox [replying to msg 1161464710378573914]:
+  PCTF was designed to interoperate with other established and global digital identity frameworks.  PCTF has a workbook to assist in the PCTF assessment process.  https://github.com/canada-ca/PCTF-CCP/blob/master/Version1_4/PSP-PCTF-V1.4-Assessment-Workbook-EN-2021-12-16.xlsx
+  
+  https://github.com/canada-ca/PCTF-CCP/blob/master/Version1_4/PSP-PCTF-V-1.4-Consolidated-Overview-EN-2021-12-16.pdf
+  
+  
+  
+  
+  Government of Canada standards on Identity and Credential Assurance :
+  https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=30678&section=HTML
+
+  [EMBED: PCTF-CCP/Version1_4/PSP-PCTF-V1.4-Assessment-Workbook-EN-2021-12-16...] Pan-Canadian Trust Framework | Cadre de Confiance Pancanadien - canada-ca/PCTF-CCP
+  [URL: https://github.com/canada-ca/PCTF-CCP/blob/master/Version1_4/PSP-PCTF-V1.4-Assessment-Workbook-EN-2021-12-16.xlsx]
+  [EMBED: PCTF-CCP/Version1_4/PSP-PCTF-V-1.4-Consolidated-Overview-EN-2021-12...] Pan-Canadian Trust Framework | Cadre de Confiance Pancanadien - canada-ca/PCTF-CCP
+  [URL: https://github.com/canada-ca/PCTF-CCP/blob/master/Version1_4/PSP-PCTF-V-1.4-Consolidated-Overview-EN-2021-12-16.pdf]
+
+[2023-10-12T06:36:57] LukaBloomRox:
+  Zero knowledge proof explainer.  https://youtu.be/V5uVKZn3F_4?si=HiUCv3d8ynZM6SD7
+
+  [EMBED: Zero Knowledge Proofs] Watch over 2,400 documentaries for free for 30 days AND get a free Nebula account by signing up at https://curiositystream.com/upandatom and using the code "upandatom". Once you sign up you'll get an email about Nebula. If you don't get one, contact the curiosity stream support team and they will set you up with a free Nebula account right away....
+  [URL: https://www.youtube.com/watch?v=V5uVKZn3F_4]
+
+[2023-10-12T10:23:47] LukaBloomRox:
+  Fascinating "Where's Waldo" explanation of zk-SNARKS (the privacy technology used by Verus since they forked from Komodo, who forked from zcash, who used this technology) :
+  
+  https://youtu.be/GvwYJDzzI-g
+
+  [EMBED: What are Zero Knowledge Proofs? | Mina Protocol] zk-SNARKs keep Mina's blockchain light and your personal data private – but there's even more going on behind the tech. In this video, Brandon simply breaks down what zk-SNARKs are by comparing them to the game of "Where's Waldo?" By the end of this video, you'll know what they are, how they work, and their importance to Mina and the greater cry...
+  [URL: https://www.youtube.com/watch?v=GvwYJDzzI-g]
+
+[2023-10-27T13:51:23] LukaBloomRox:
+  Here's a great article explaining more about how Verus identities expose verifiable digital credentials
+  
+  https://medium.com/veruscoin/verus-internet-protocol-vip-provable-decentralized-cross-chain-communication-8d9414a429c5
+
+  [EMBED: Verus Internet Protocol (VIP) — Provable, Decentralized Cross-chain...] How the Verus Protocol handles cross-chain communication in a provable and decentralized way. Written by Mike Toutonghi, lead developer.
+  [URL: https://medium.com/veruscoin/verus-internet-protocol-vip-provable-decentralized-cross-chain-communication-8d9414a429c5]
+
+[2023-11-02T08:06:28] LukaBloomRox [replying to msg 1062554258324598824]:
+  Another thought occurred to me on this topic : YouTubers say that the title of a video is critical - tweaking the title can be the difference between flop and viral. Some have experimenting by cycling through various possible titles for a video and the uptake rate varies considerably!  We may consider doing the same for federated issues, taking a manual or AI-assisted “marketing pass” through newly automatically added initiatives and tweaking the wording of the headline for maximum uptake potential.   This is also a placeholder for the development of analytics to quantify how well a particular initiative does over time.
+
+[2023-11-03T01:21:43] Gramma'J [replying to msg 1169608467707859045]:
+  First thought I had was this would be ideal to get more people involved and informed of the issues at hand being voted on.
+
+[2023-11-09T09:35:58] LukaBloomRox [replying to msg 1169868995239878677]:
+  Agreed, that's definitely the right place to start.  I'm just thinking ten steps ahead like I always seem to do !?!?
+
+[2023-11-14T15:09:35] Gramma'J:
+  Blockchain onboarding covering everything you need to equip yourself when exploring new chains from bridges, DApps, tools, wallets, and charting platforms. https://docs.google.com/spreadsheets/d/13f7RYobHL5PFVKVtOJw_QugpXyJqkVpjhxRNg6XGt0k/htmlview#
+
+[2023-11-20T15:44:01] LukaBloomRox [replying to msg 1174078698299867176]:
+  I'd add taproot/segwit to the Bitcoin section, thanks for posting this, @Gramma'J  !
+
+[2024-02-26T15:34:44] LukaBloomRox [replying to msg 1160926135392141413]:
+  I just found a EU digitally verifiable credentials framework, I'm approaching all three levels of government (Ottawa / Ontario / Canada) with the simple question: Why not now?
+  
+  https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/EBSI+Verifiable+Credentials
+  
+  I've also enclosed a whitepaper on credential revocation, as mentioned in other posts, by design we would never be able to revoke any identity we create, as we would not carry any of the keys to do it.  However, the originator of a credential would always have the right to revoke a credential if, say, a person moved to a different municipality and province.  Those changes would need to be immediately reflected in a credential holder's digital wallet.
+
+  [ATTACHMENT: EBSI.Revocation_Whitepaper.V1.0_DigitalVerifiableCredentials.pdf]
+
+[2024-03-18T07:12:35] LukaBloomRox:
+  LiquidAvatar is also offering digitally verifiable credential services, FYI : https://liquidavatartechnologies.com/verifiable-credentials/
+
+  [EMBED: Verifiable Credentials] 
+  [URL: https://liquidavatartechnologies.com/verifiable-credentials/]
+
+[2024-03-19T00:47:27] Gramma'J [replying to msg 1219242044367573023]:
+  It looked interesting. The website seems to be just one page. The menu doesn't take you anywhere, just further down the page for the contact section. Their date on the © is 2022. And their mobile website didn't fit properly on my phone. Have you been following them for a while or a recent discovery?
+
+[2024-03-20T13:50:36] LukaBloomRox [replying to msg 1219507507186241557]:
+  This is a recent discovery.  I tend to post when something interesting crosses my desk, mostly because if I don't I know I'd forget to do so later.
+
+[2024-03-22T13:07:56] Gramma'J:
+  Here are the 10 organizations that spent the most in 2023 lobbying in Washington DC to influence government policy:
+  https://mailchi.mp/0eedca0774d3/microsofts-3-way?e=d834776203
+
+  [EMBED: Microsoft’s 3-way] 
+  [URL: https://mailchi.mp/0eedca0774d3/microsofts-3-way?e=d834776203]
+
+[2024-04-24T16:07:47] Gramma'J:
+  open source and free software list including suggestions for document writing and sharing, voting and communal decision making. https://libreplanet.org/wiki/Remote_Communication
+
+  [EMBED: Remote Communication] 
+  [URL: https://libreplanet.org/wiki/Remote_Communication]
+
+[2024-04-25T02:20:05] Gramma'J:
+  "digital sovereignty is not just a matter of interest for some specialists, it is already affecting everybody. And this is why it is essential to design it as well as possible, together"  https://link.springer.com/article/10.1007/s13347-020-00423-6
+
+  [EMBED: The Fight for Digital Sovereignty: What It Is, and Why It Matters, ...] Philosophy & Technology -
+  [URL: https://link.springer.com/article/10.1007/s13347-020-00423-6]
+
+[2024-05-08T01:40:54] Gramma'J:
+  "AI risk can be broadly classified into three categories: harm to people, harm to an organization, and harm to an ecosystem. Each of these categories has three defined bullets from NIST."  https://hyperproof.io/navigating-the-nist-ai-risk-management-framework/?utm_campaign=2024%20Unsupervised%20Learning&utm_source=UnsupervisedLearningPrimary&utm_medium=NewsletterMay2024
+
+  [EMBED: Navigating the NIST AI Risk Management Framework] Learn about overview and challenges with AI risk and how NIST AI RMF plays in importance of safeguarding AI systems.
+  [URL: https://hyperproof.io/navigating-the-nist-ai-risk-management-framework/?utm_campaign=2024%20Unsupervised%20Learning&utm_source=UnsupervisedLearningPrimary&utm_medium=NewsletterMay2024]
+
+[2024-05-10T00:27:41] Gramma'J:
+  Link to LexDAO
+  Providing a summary research document on delegates being compensated, the requirements such as voter participation and results. 
+  https://discord.com/channels/682960432272506907/682960432704651265/1235546372120514561
+
+[2024-05-30T00:11:16] Gramma'J:
+  https://www.theglobeandmail.com/opinion/article-ottawa-wants-the-power-to-create-secret-backdoors-in-our-networks-to/
+
+  [EMBED: Opinion: Ottawa wants the power to create secret backdoors in our n...] Uncompromised encryption is the backbone of cybersecurity. And yet Bill C-26 would allow the federal government to secretly order telcos to undermine that encryption – which would make us more vulnerable to malicious threats
+  [URL: https://www.theglobeandmail.com/opinion/article-ottawa-wants-the-power-to-create-secret-backdoors-in-our-networks-to/]
+
+[2024-05-30T00:54:17] Gramma'J:
+  An ETF tax advantage over a mutual fund.  https://www.armstrongeconomics.com/armstrongeconomics101/trading/trading-etfs-v-mutual-funds/
+
+  [EMBED: Trading ETFs V Mutual Funds | Armstrong Economics] The primary difference between mutual funds and ETFs (exchange-traded funds) is that while an open-end mutual fund is priced once based upon the market
+  [URL: https://www.armstrongeconomics.com/armstrongeconomics101/trading/trading-etfs-v-mutual-funds/]
+
+[2024-06-07T19:28:54] LukaBloomRox [replying to msg 1245590330582106123]:
+  I see backdoors all through crypto research papers on topics that intersect our project (as previously noted when I did that deep dive last year).  It`s horrible, really.  NO BACK DOORS FOR CANADAO.  Period.

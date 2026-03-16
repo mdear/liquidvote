@@ -1,0 +1,16 @@
+Channel: Discussion with Peter Kim, Radix Liquid Democracy Developer, on Radix Personas and Rage Quitting
+Category: 🙋︱introduce-yourself
+Message count: 2
+Date range: 2023-01-07 to 2023-01-07
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Discussion with Peter Kim, Radix Liquid Democracy Developer, on Radix Personas and Rage Quitting/1061149249083023421.json
+================================================================================
+
+[2023-01-07T05:23:45] LukaBloomRox:
+  My thoughts on decentralized identities and Radix Personas (I'm still learning on this topic) : The "badges" or metadata attached to an identity is separate from the identity itself.  The identity is akin to a "digital twin" or a proxy or representation of you in a form that is easy for online services you want to interact with to consume.   The choice as to whether or not you present this metadata must always be entirely your choice (kind of like linking an app to Google SEO and agreeing explicitly to share your email address and possibly other data with the app).  You don't always have control over the content of the badges, for example, a badge could represent completion of a university degree or whether or not you are currently the member of a professional society (and, if you don't pay your dues, your membership could be revoked).  The important concept is that a badge is signed by the issuer so is very very hard to fake.  
+  
+  I also like the idea of Proof of Humanity, in that once a year you have to "re-qualify" and prove once again that you are still a human.
+
+[2023-01-07T07:07:08] Peter Kim [replying to msg 1061228644401430559]:
+  You can think Persona is a personal data that you own, and you want the dapp (or service provider) on web 3 to know, like your shipping address, your name (real or created, like Peter Kim is a created name). A persona you can created and owned it right on your device, and you can choose to link it to an Identity Badge on-chain.
+  
+  About the "badges" which represent the verification process of other entity over you (for example: University degree, Identity card, Work contract, Driver license, Insurance, Medical record,...). I think it also possible for each of these entity (university, government, businesses, insurance company,...) to control and issue badges suitable for their needs, link it to an Identity badge per the user's request and also retract it when they need through Scrypto's asset control feature.

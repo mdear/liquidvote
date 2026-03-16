@@ -1,0 +1,33 @@
+Channel: Working Group Session 10
+Category: 📝︱working-session-notes
+Message count: 8
+Date range: 2022-07-22 to 2022-07-29
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Group Session 10/1000059049968140309.json
+================================================================================
+
+[2022-07-22T11:18:20] Cdogg:
+  Drop any agenda suggestions for this discussion here!
+
+[2022-07-28T17:04:59] Cdogg:
+  A couple things that would be nice to discuss tomorrow: 
+  - How liquid democracy can be used in not only the voting process, but also the deliberation process
+  - Begin a CanaDAO roadmap?
+
+[2022-07-29T10:59:34] Gramma'J:
+  @Cdogg  Sorry about my presence with no voice as I couldn't hear a thing. Couldn't work it out within the time and didn't want to disturb you any longer. Looks like a great meeting, I was watching the stream. I'll work it out by next week even if I have to ditch this machine and get another.
+
+[2022-07-29T11:59:43] Cdogg [replying to msg 1002591220419280896]:
+  Was going to ask where you went lol no problem. Will post notes now!
+
+[2022-07-29T12:02:01] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_10.pdf]
+
+[2022-07-29T12:52:29] Gramma'J:
+  @Cdogg Thank you  All fixed now, I think  as long as I didn't change setting specific to Discord 🤨
+
+[2022-07-29T13:08:03] Cdogg [replying to msg 1002619637080535130]:
+  Sometimes I have a similar issue where I mute the tab on my browser (Discord notifications can be noisy), then it won't allow me to hear anything when I hop on a call until I unmute the tab...not sure if that's the problem. Glad its fixed regardless 🙂
+
+[2022-07-29T13:11:51] Gramma'J:
+  @Cdogg I'm on a Chromebook which makes it querky, also I have Linux enabled to be able to add my preferred Apps, Chromebook updates can mess with my settings, etc. Soon I'll be eliminating the OS and make Linux the only OS. Till then I'm under their control. 😫

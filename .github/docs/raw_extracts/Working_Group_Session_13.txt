@@ -1,0 +1,152 @@
+Channel: Working Group Session 13
+Category: 📝︱working-session-notes
+Message count: 37
+Date range: 2022-08-16 to 2022-08-19
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Group Session 13/1009291756073922590.json
+================================================================================
+
+[2022-08-16T22:45:35] Cdogg:
+  Drop agenda suggestions here!
+
+[2022-08-16T22:46:56] Cdogg:
+  - Start CanaDAO Whitepaper based on MVV
+  - Social media assistance
+  - Listing potential guests for Twitter Spaces
+
+[2022-08-16T22:48:08] Cdogg:
+  - Focus weekly going forward on executing the mission
+
+[2022-08-16T22:49:38] Cdogg:
+  - Software building - 1st step deliberation tool? 
+  - Agile vs Waterfall development styles
+
+[2022-08-16T23:12:18] Cdogg:
+  Mission is a bit of mouthfull👇
+  
+  Mission ammenment? replace (next-generation decentralized) with simply (open-source). 
+  
+  As well as removing web3, some think it's a hot buzzword and are attracted to it, and for ex. BTC maxies instantly think centralized hellscape lol  
+  Without it, it would flow better imo reading "**open-source democratic operating system** for Canada...."
+  
+  open to suggestions!
+
+  [ATTACHMENT: unknown.png]
+
+[2022-08-17T10:40:57] freedo_minant🏴:
+  Bump!
+
+[2022-08-17T10:51:57] Cdogg [replying to msg 1009471904312217690]:
+  I should also mention that current contributions are volunteer based. The reward is being of service to Canada and the adoption of liquid democracy
+
+[2022-08-17T12:36:08] freedo_minant🏴 [replying to msg 1009474673806938213]:
+  Does this includes the handling the socials?
+
+[2022-08-17T12:44:43] Cdogg [replying to msg 1009500892191531120]:
+  Yes
+
+[2022-08-19T11:19:51] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_13.pdf]
+
+[2022-08-19T12:43:28] LukaBloomRox:
+  I'm cool with the Mission statement amendment,
+
+[2022-08-19T12:53:01] Cdogg [replying to msg 1010227512225308714]:
+  Excellent, Judy and thought it would be cool. Just removing the least needed words. I think it’s great, updated on Twitter too
+
+[2022-08-19T13:01:06] LukaBloomRox:
+  I'm still wading my way through the LiquidFeedback white paper, pure gold that.
+
+[2022-08-19T13:01:15] LukaBloomRox:
+  I also have their code
+
+[2022-08-19T13:08:01] Cdogg [replying to msg 1010231953515094137]:
+  Liquid feedback x deliberation? PPView style constructive discussion. Raise money to fund open source research to find the answer to the issues discussed during the deliberation?
+
+[2022-08-19T13:09:21] Cdogg:
+  Quickest way I see to start making a mega impact. If Canadians don’t have the right info they cannot think critically. We need to get unbiased answers to big questions. And we need it now
+
+[2022-08-19T13:13:34] LukaBloomRox:
+  Careful, we must balance the urgency with the temptation to go off half-cocked before we're properly ready, keep in mind we're in this for the long haul.
+
+[2022-08-19T13:14:23] LukaBloomRox:
+  I'm all for prototyping quick things, but to make something that endures, we need to think at an architectural level (while still doing concrete things that can be put into others hands and measured).
+
+[2022-08-19T13:14:51] LukaBloomRox:
+  Definitely agile preferred methodology over waterfall, having worked both systems extensively.   When design is not entirely clear, agile beats waterfall every time.
+
+[2022-08-19T13:15:59] LukaBloomRox:
+  We define a "Minimally Viable Product", have a product owner who creates epics, and then spilits then into stories, and then splits them into tasks.   Keep adding small customer-usable slices until a minimally usable production ready feature is produced.  Add enough features and you have yourself a product.
+
+[2022-08-19T13:16:53] LukaBloomRox:
+  I'm still interviewing for gainful employment (part way through process with Wind River, the cloud computing company not the clothing company), so I'm trying to get through as much of this as possible before time becomes tighter.
+
+[2022-08-19T13:18:00] LukaBloomRox:
+  If built with Solidity / EVM we can have more immediate impact, and would possibly port to another language such as Scrypto when we need more security/scalability.
+
+[2022-08-19T13:18:11] LukaBloomRox:
+  As EVM can run in multiple chains/environments.
+
+[2022-08-19T13:18:33] LukaBloomRox:
+  and Scrypto is not mainstream and fully scalable until 2023
+
+[2022-08-19T13:18:45] LukaBloomRox:
+  or early 2024
+
+[2022-08-19T13:20:23] Cdogg:
+  Yea I want to build something sustainable and robust as well. But I also feel a level of urgency around the fact that this specific system could be a huge missing link to a functioning democracy. 
+  
+  I'm not even the tech guy so don't think I am advocating for the tech to be rushed. But I rallying a community around the idea is a bad thing
+
+[2022-08-19T13:23:11] LukaBloomRox:
+  By the way, Gregory's reference was to https://munkdebates.com/ which didn't appear to have much of a tech stack but does organize live / possibly streamed video debates.
+
+  [EMBED: Home | Munk Debates] The semi-annual Debates were established in 2008 as a charitable initiative of the Aurea Foundation co-founders Peter and Melanie Munk. The Debates take place in Toronto in the evening in front of an audience of 3,000 people at Roy Thomson Hall.
+  [URL: https://munkdebates.com/]
+
+[2022-08-19T13:25:13] LukaBloomRox:
+  Build it right and it will last.
+
+[2022-08-19T13:44:07] Cdogg:
+  "Build it right and it will last", I'm aligned with you on that chief. Also agree on an agile process which we have been unintentionally already actually in a few different aspects. 
+  
+  Also Munk looks very cool platform. Is it Canadian? Seems like it. Seems like it is missing this decentralized ownership and community layer that a DAO can provide
+
+[2022-08-19T13:45:24] Cdogg:
+  Surprised Munk isn't more popular, certainly sharing a similar ethos to why I think deliberation is so important in today's climate
+
+[2022-08-19T17:57:09] Gramma'J:
+  https://tnc.news/2022/08/08/trial-docs-vaccine-mandate/
+
+  [EMBED: Federal Court publishes vaccine mandate trial documents after media...] The Federal Court is proactively making documents submitted during a trial on the vaccine mandate for air travel publicly available after journalist Rupa Subramanya’s exclusive report on how the government body in charge of crafting mandates had no members with a medical background.
+  [URL: https://tnc.news/2022/08/08/trial-docs-vaccine-mandate/]
+
+[2022-08-19T17:59:34] Gramma'J [replying to msg 1010306454185574580]:
+  👆  this will be deleted in short order. Reference for previous discussion
+
+[2022-08-19T18:13:27] Gramma'J:
+  https://tnc.news/2022/07/29/privacy-commissioner-arrivecan/
+
+  [EMBED: Privacy commissioner investigating Trudeau’s ArriveCAN app] Canada’s privacy commissioner has launched an investigation into the controversial ArriveCAN app amid complaints that the app is collecting travellers’ personal information.
+  [URL: https://tnc.news/2022/07/29/privacy-commissioner-arrivecan/]
+
+[2022-08-19T18:18:17] Gramma'J:
+  https://thevigilantfox.substack.com/p/bureaucrats-desperate-to-bring-back?sd=pf
+
+  [EMBED: Bureaucrats Desperate to Bring Back Masks, But Yet Another Study Co...] Watch now (2 min) | Do not comply, not for a second. We must put our foot down and end the next wave of COVID tyranny before it begins.
+  [URL: https://thevigilantfox.substack.com/p/bureaucrats-desperate-to-bring-back?sd=pf]
+
+[2022-08-19T18:27:10] Gramma'J:
+  https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4125239
+
+  [EMBED: Serious Adverse Events of Special Interest Following mRNA Vaccinati...] 
+  [URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4125239]
+
+[2022-08-19T18:33:15] Gramma'J:
+  https://philharper.substack.com/p/the-pfizer-documents-produce-their
+
+  [EMBED: The Pfizer documents produce their first major results] But first...why haven't you even heard of them?
+  [URL: https://philharper.substack.com/p/the-pfizer-documents-produce-their]
+
+[2022-08-19T18:48:57] Gramma'J:
+  https://www.icandecide.org/pfizer/

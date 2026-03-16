@@ -1,0 +1,196 @@
+Channel: Deliberation
+Category: 📩︱whitepaper
+Message count: 25
+Date range: 2022-09-09 to 2022-10-02
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Deliberation/1017809965932626011.json
+================================================================================
+
+[2022-09-09T10:53:57] Cdogg:
+  Deliberation Thread:
+
+[2022-09-09T13:02:08] Gramma'J:
+  https://youtu.be/AqjIWmiAidw I would also highly recommend watching this Aragon DAO video. Aragon has been around since 2016 and their outlook for DAOs is very much aligned with the values the CanaDAO community has come together behind. Video gives you shivers. DAOs have the potential to be wildly disruptive, in a positive way.
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/956418993378443294
+
+  [EMBED: Aragon - The fight for freedom] We are building Aragon because we believe decentralized organizations can solve the world’s worst problems
+
+Come chat with us at the Aragon Chat, https://aragon.chat
+Explore the Aragon Wiki, https://wiki.aragon.one
+Follow Aragon on Twitter, https://twitter.com/AragonProject
+Subscribe to the Aragon subreddit, https://www.reddit.com/r/AragonProjec...
+  [URL: https://www.youtube.com/watch?v=AqjIWmiAidw]
+
+[2022-09-09T15:29:20] Cdogg [replying to msg 1017842357896487042]:
+  Oh ya! Such a good video
+
+[2022-09-16T11:49:38] Gramma'J [replying to msg 1017879402169778227]:
+  Referring to the above post, it's edited to include the link to the original post in Discord.
+  Looks good 😊 Thanks for the guidance team!
+
+[2022-09-16T12:02:22] Cdogg [replying to msg 1020360827380973629]:
+  Nice move @Gramma'J !
+
+[2022-09-16T12:09:23] Gramma'J:
+  Aragon learning : https://www.youtube.com/watch?v=t7MpgpiAyAs
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/958690049266958367
+
+  [EMBED: Aragon Network by Luke Duncan & Bingen Eguzkitza - AraCon 2019] Join the movement: https://aragon.org
+
+Attend the next AraCon: https://aracon.one
+
+Watch more AraCon2019 videos in the playlist: https://www.youtube.com/playlist?list=PLdbM67oXoBoaAhNLWHj_lJNkoXH_Jqkk2
+  [URL: https://www.youtube.com/watch?v=t7MpgpiAyAs]
+
+[2022-09-16T12:11:30] Gramma'J:
+  Decentralized justice learning : https://www.frontiersin.org/articles/10.3389/fbloc.2021.564551/full
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/958690961804914739
+
+  [EMBED: Frontiers | Decentralized Justice: A Comparative Analysis of Blockc...] In recent years, the digital economy has experienced a growing number of transactions. Traditional dispute resolution methods such as court and international arbitration are ineffective for handling a large volume of small value claims across national borders. Decentralized justice is a new approach to online dispute resolution that combines blo...
+  [URL: https://www.frontiersin.org/articles/10.3389/fbloc.2021.564551/full]
+
+[2022-09-16T12:14:00] Gramma'J:
+  More on decentralized judicial platforms : https://coinyuppie.com/decentralized-arbitration-kleros-aragon-jur/
+  Copied from:
+  https://discord.com/channels/950816037853626438/956418432801325078/958710134304014366
+
+  [EMBED: Decentralized Arbitration: Kleros, Aragon, Jur] In 1958, the New York Convention was signed to provide a key governance infrastructure to resolve large-scale trade and investment disputes involving government...
+  [URL: https://coinyuppie.com/decentralized-arbitration-kleros-aragon-jur/]
+
+[2022-09-21T21:23:33] Gramma'J:
+  An excellent retrospective on the history of DAOs and what is to come after the so-called "DAO Winter" of 2017 : https://future.com/building-and-running-a-dao-why-governance-matters/
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/985548752918036520
+
+  [EMBED: Building and Running a DAO: Why Governance Matters] Governing the decentralized protocols associated with DeFI and NFT communities requires significant coordination costs which can be reduced by decentralized autonomous organizations.
+  [URL: https://future.com/building-and-running-a-dao-why-governance-matters/]
+
+[2022-09-21T21:25:40] Gramma'J:
+  A good primer on tokens vs ledgers : https://dergigi.com/2021/01/14/bitcoin-is-time/
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/987892741235171378
+
+  [EMBED: Bitcoin Is Time | dergigi.com] Keeping track of things in the informational realm requires keeping track of time.
+  [URL: https://dergigi.com/2021/01/14/bitcoin-is-time/]
+
+[2022-09-21T21:29:52] Gramma'J:
+  Awesome article about building defi systems around a pessimistic view of human trustworthiness and the danger of having one foot in centralized finance and the other foot in decentralized finance : https://substack.com/redirect/886b9c26-fb0f-40d5-bdec-adf58aac76fe?u=63442026
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/997438884969459765
+
+  [EMBED: DeFi Will Never Die] Centralized crypto banks are dying. DeFi is thriving.
+  [URL: https://substack.com/redirect/886b9c26-fb0f-40d5-bdec-adf58aac76fe?u=63442026]
+
+[2022-09-21T21:34:12] Gramma'J:
+  I'm just starting to read this paper entitled "Buying Votes in the 21st Century - The Potential Use of Bitcoins and Blockchain Technology in Electronic Voting Reform" : will extend this entry if anything interesting in there : https://journals.library.ualberta.ca/asperreview/index.php/asperreview/article/view/67    .  It raises a very important security-related concern, to wit : ```“behaviour-based clustering techniques can unveil, to a
+  large extent, the profiles of 40% of Bitcoin users, even if these users try to
+  enhance their privacy by manually creating new addresses.```.  I brought up a similar point in my other post on this server when I discussed possible use of protocols such as Tornado to produce an anonymized version of a netizen (which was made by somebody on the Kleros server and copied back by me).  Tornado rules of use specifically mention that users should "mix it up" and not be too predictable so that they don't create bread crumb trails that can be followed back to their (supposedly) private identity.   They outline some key characteristics a blockchain-based voting system must have, namely : ```"facilitated accessibility and reasonable accommodation, voter anonymity…, accurate
+  and prompt results, comprehensible and transparent processes, system security and risk assessment, detection of problems and remedial contingencies…, effective and
+  independent oversight, and cost justification and efficiency"```.  It brings up an interesting point of whether or not multiple votes would be allowed and, if so, how the system would handle this (ie. to prevent coercion, a user might vote one way when with a coercing party and another way when alone, many systems allow only the most recent vote.  Also, combinations of electronic and paper voting in a hybrid/mixed system would likely still be required).
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/998763539890192496
+
+[2022-09-21T21:42:53] Gramma'J:
+  A voting period of one week is recommended to ensure that any transactions "stuck" due to insufficient transaction fees would have a chance to go through, and multiple votes (if allowed) would also have a chance to be counted (this could be compared to the current system that provides early polling options).  They also state that legislative acceptance and expert oversight is necessary for mass adoption : ```Appointing an [oversight] 
+  board supported by various political parties, members of the judiciary, and
+  experts on the use of blockchain technology would also greatly assist in
+  building Canadians’ trust of the internet voting system ... the system as a whole is scrutinized for inconsistencies, errors,
+  and compliance with current election practices and legislation ... it may be an idea to have board terms overlap.```.  And, finally, there is the question of costs to the taxpayer with any kind of electronic system, including costs to establish internet hot spots at polling stations where connectivity does not otherwise exist : ```It is unclear whether the costs of implementing an e-voting
+  system would be outweighed by its utility.```.     And, on the most likely issues that could be taken with such as system : ```the main implementation obstacles are likely to be public
+  confidence (in the system and the oversight board), technical issues pertaining
+  to the use and development of the voting technology itself, and the purchase,
+  maintenance and storage of equipment.```
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/999081223441883226
+
+[2022-09-21T21:52:27] Gramma'J:
+  Interesting article - in order to not go the way of China's social credit system, people should have the right to burn or hide their soul-bound tokens (ie. badges) : https://fortune.com/2022/05/26/what-are-soulbound-tokens-web3-buterin/
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/1003114369363750982
+
+  [EMBED: What are SBTs?] Ethereum founder thinks soulbound tokens are the future of Web3
+  [URL: https://fortune.com/2022/05/26/what-are-soulbound-tokens-web3-buterin/]
+
+[2022-09-21T21:55:04] Gramma'J:
+  Awesome videos on ranked choice voting!  https://youtu.be/2crVSDqHGYY    https://youtu.be/oHRPMJmzBBw    https://www.youtube.com/watch?v=8Z2fRPRkWvY    https://www.youtube.com/watch?v=HoAnYQZrNrQ
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/1010918370184548392
+
+  [EMBED: Ranked-choice voting: How it works in the NYC mayor race and beyond] As New York voters cast their ballots in the city’s primary elections this year, they’ll have the option of ranking five candidates instead of choosing just one. It’s called ranked-choice voting, and its advocates say it promises to improve democracy as we know it.
+
+In a traditional voting system, voters select just one candidate. With ranked-ch...
+  [URL: https://www.youtube.com/watch?v=2crVSDqHGYY]
+  [EMBED: How does ranked-choice voting work?] This year's election represents a major test for ranked-choice voting in Minneapolis. Thirty-five candidates are competing in the most hotly contested mayor's race the city has seen in 20 years. Under the city's ranked choice voting system, also called instant runoff voting, voters choose up to three candidates and rank them -- first choice, sec...
+  [URL: https://www.youtube.com/watch?v=oHRPMJmzBBw]
+  [EMBED: What is Ranked Choice Voting?] In most parts of the United States, voters select a single candidate for each position on their ballot, and the candidate with the most votes wins. This is known as single-choice, winner-take-all, which can sometimes result in the election of a candidate who earned only a small percentage of the vote. But that’s not the only way of electing our ...
+  [URL: https://www.youtube.com/watch?v=8Z2fRPRkWvY]
+  [EMBED: Voting Systems and the Condorcet Paradox | Infinite Series] Viewers like you help make PBS (Thank you 😃) . Support your local PBS Member Station here: https://to.pbs.org/donateinfi
+
+What is the best voting system? Voting seems relatively straightforward, yet four of the most widely used voting systems can produce four completely different winners. Get 10% off a custom domain and email address by going to...
+  [URL: https://www.youtube.com/watch?v=HoAnYQZrNrQ]
+
+[2022-09-21T22:11:22] Gramma'J:
+  https://www.youtube.com/playlist?list=PLej2SlXPEd37YwwEY7mm0WyZ8cfB1TxXa
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/1011031499576983733
+
+  [EMBED: CGP Grey Voting Series] 
+  [URL: https://www.youtube.com/playlist?list=PLej2SlXPEd37YwwEY7mm0WyZ8cfB1TxXa]
+
+[2022-09-21T22:45:04] Gramma'J:
+  https://youtu.be/KHm0uUPqmVE
+
+  [EMBED: What is a DAO in Crypto? (Decentralized Autonomous Organization)] A DAO, or a Decentralized Autonomous Organization, is a company set up to run by code on the blockchain. The people who own tokens associated with the DAO are responsible for voting on changes and proposing new ideas to keep the DAO up and running and improving. 
+
+Join WhiteboardCrypto Club to claim your $20 ETH bonus, unique NFT, and have immed...
+  [URL: https://www.youtube.com/watch?v=KHm0uUPqmVE]
+
+[2022-09-21T22:47:53] Gramma'J:
+  https://superbenefit.mirror.xyz/SKKglrTiDUh5nuZX0cPOmI0a2fXr7uEw03Y1qNUAQ90
+
+  [EMBED: Minimum Viable  Permissionless-ness] Rowan is a contributor to SuperBenefitDAO and works on scalable models of coordination and fractal DAO governance. Gratitude to Michael Lewkowitz for contributing to this article and for his deep insight and belief in the possibility of Web3. This article is the fourth in our series exploring the concept of DAOs as networks and their evolutionar...
+  [URL: https://superbenefit.mirror.xyz/SKKglrTiDUh5nuZX0cPOmI0a2fXr7uEw03Y1qNUAQ90]
+
+[2022-09-21T22:48:35] Gramma'J:
+  👆 "case for a very simple “primitive” from which we can build permissionless access into DAOs out of which effective collective intelligence can emerge"
+
+[2022-09-28T20:42:38] Cdogg:
+  Awesome job on curating info in these threads @Gramma'J. Will be a great help for whitepaper referencing 🙂
+
+[2022-09-28T20:44:03] Gramma'J [replying to msg 1024843617023561901]:
+  Thank you. More to be done but I'll work at it 😊
+
+[2022-10-02T13:04:15] Gramma'J:
+  DAOs are programmable organizations of people : https://medium.com/coinmonks/daos-are-the-next-best-thing-4efaff6662f6
+  Copied from:
+  https://discord.com/channels/950816037853626438/956382671943135252/1025747216708685915
+
+  [EMBED: DAOs Are The Next Best Thing] Why DAO is the next three-letter crypto acronym to know
+  [URL: https://medium.com/coinmonks/daos-are-the-next-best-thing-4efaff6662f6]
+
+[2022-10-02T13:15:09] Gramma'J:
+  https://a16z.com/2018/02/10/crypto-readings-resources/
+
+  [EMBED: Crypto Canon | Andreessen Horowitz] Here’s a list of crypto readings and resources (2018-2019). It’s organized from building blocks and basics; foundations (& history); and key concepts — followed by specific topics such as governance; privacy and security; scaling; consensus and governance; cryptoeconomics, cryptoassets, and …
+  [URL: https://a16z.com/2018/02/10/crypto-readings-resources/]
+
+[2022-10-02T13:53:30] Gramma'J:
+  This must be investigated further : https://medium.com/suterusu/how-to-build-privacy-preserving-defi-based-on-suterusu-protocol-ebbd6bd140fe
+  Copied from:
+  https://discord.com/channels/950816037853626438/956382894702596106/1008018438129729596
+
+  [EMBED: How to build privacy-preserving DeFi based on Suterusu protocol] Suterusu provides a privacy-preserving payment functionality for the smart contract platform. Since most DeFi functionalities are built on…
+  [URL: https://medium.com/suterusu/how-to-build-privacy-preserving-defi-based-on-suterusu-protocol-ebbd6bd140fe]
+
+[2022-10-02T13:58:24] Gramma'J:
+  Conservative Party, what the h*** are you doing?  You are advertising a ranked-choice ballot but appear to be redeploying my vote from an eliminated candidate to another candidate I didn't choose !?!?!?   If this is true,  I humbly suggest that we NEVER allow this kind of algorithm in our system.  For a  description of ranked choice ballot interpretation (including redeploying those votes to your next most preferred candidate or otherwise dumping them,  instead of redeploying them to a candidate you didn't vote for), please see articles such as : https://ballotpedia.org/Ranked-choice_voting_(RCV) or https://www.fairvote.org/prcv#how_prcv_works .   As always I'm open to dissenting opinions backed with reasonable and persuasive thinking and appropriate references.  Let the debate commence !     To be fair, I might have understood the algorithm based on hearing prospective leadership candidates talka bout it, as when I dig deeper it appears more above-board : https://www.conservative.ca/vote/info/  .  Continuing to dig to ensure I properly understand ... 
+  I sent a message to Leslyn Lewis since I think she’s the only candidate who might care to answer.   I also emailed the Conservative party themselves. I’ll post back with replies.
+  Copied from:
+  https://discord.com/channels/950816037853626438/956382894702596106/1009064972644524053
+
+  [EMBED: Ranked-choice voting (RCV)] 
+  [URL: https://ballotpedia.org/Ranked-choice_voting_(RCV)]
+  [EMBED: Leadership Voting Information - Conservative Party of Canada] 
+  [URL: https://www.conservative.ca/vote/info/]

@@ -1,0 +1,80 @@
+Channel: Working Session 29
+Category: 📝︱working-session-notes
+Message count: 21
+Date range: 2022-12-08 to 2022-12-09
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 29/1050480083053314098.json
+================================================================================
+
+[2022-12-08T13:33:28] Cdogg:
+  - represent.me testing
+  - whitepaper discussion
+
+[2022-12-09T09:46:41] Cdogg:
+  Going to be a few minutes late today @Gramma'J @LukaBloomRox. Having a technician arrive at meeting start time, was supposed to arrive an hour ago.. but go ahead and start without me!
+
+[2022-12-09T10:09:09] Cdogg:
+  Going to take longer than I thought to meet with this person sorry all @goodtech @Gramma'J @LukaBloomRox, will be on as soon as possible
+
+[2022-12-09T10:19:24] LukaBloomRox:
+  Joining now tyranny of the urgent in home hospital
+
+[2022-12-09T10:54:26] goodtech:
+  hi all sorry i'm not able to join - too many calls queued up
+
+[2022-12-09T10:55:59] Cdogg:
+  Hey @goodtech, no worries at all. Apologies for the timing issues today. 
+  A few questions I had about your journey with represent.me: 
+  - roughly what were the development costs to build your tool, 
+  - how long time wise did it take to build once development started?
+
+[2022-12-09T10:57:25] goodtech:
+  good q.. maybe about 80k GBP
+
+[2022-12-09T11:00:42] Cdogg [replying to msg 1050803366697127936]:
+  Nice, how long did it take to get the program to the state it is at now? and how many developers were required?
+
+[2022-12-09T11:05:06] goodtech:
+  I'm not sure these are the right questions 🙂
+
+[2022-12-09T11:06:49] goodtech:
+  What would I build now? Why? In what sequence? How would I go about it etc..
+
+[2022-12-09T11:09:19] Cdogg [replying to msg 1050805298081824808]:
+  Ok, thanks. Fair enough, our tools will be different, but just trying to get an idea
+
+[2022-12-09T11:15:21] Gramma'J:
+  mdear's link provided in the meeting:
+  https://www.vyper.rocks/evm/
+
+[2022-12-09T11:19:27] Gramma'J:
+  goodtech' s link provided in the meeting:
+  https://demo.represent.me 
+  I was able to sign-up and entered onto the dashboard
+  I double checked the above link directly and it does work
+
+  [EMBED: {{viewTitle}}] {{viewDescription}}
+  [URL: https://demo.represent.me/]
+
+[2022-12-09T11:20:33] Cdogg:
+  If anyone is wants to add any post meeting notes here please do, I wasn’t able to attend enough to provide a good summary
+
+[2022-12-09T11:25:12] Gramma'J:
+  Goodtech (Ed), Darcy and I were on initially and we just chatted a bit. Then Ed had to do some things so he signed off. Mdear sent a note saying he was just signing on, so I hung around till then. Not long after, you and Darcy again came online.
+
+[2022-12-09T11:27:16] Gramma'J:
+  I find the voice very glitzy, no matter who is speaking. Also mdear's video kept cutting in and out, so I'm assuming it's the program itself. Did everyone find the same?
+
+[2022-12-09T11:28:49] goodtech [replying to msg 1050806362889797702]:
+  I dont mean to be .. snarky 🙂 Just that for this stuff I'd consider tech to be the easy part.
+
+[2022-12-09T11:29:10] Cdogg [replying to msg 1050811266916159539]:
+  Makes sense!
+
+[2022-12-09T11:32:58] Gramma'J [replying to msg 1050811266916159539]:
+  Would love to hear your answers to your own questions.
+
+[2022-12-09T11:33:27] goodtech:
+  Me too 🙂
+
+[2022-12-09T11:33:45] Gramma'J:
+  Lol oh bummer 🤣

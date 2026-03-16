@@ -1,0 +1,26 @@
+Channel: Testing Forum
+Category: testing
+Message count: 6
+Date range: 2022-10-10 to 2022-10-14
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Testing Forum/1029153568588050432.json
+================================================================================
+
+[2022-10-10T18:08:51] Cdogg:
+  Find all info here on our recent and upcoming product tests
+
+  [ATTACHMENT: Profile_pic.jpg]
+
+[2022-10-10T18:44:26] Cdogg:
+  @LukaBloomRox @Gramma'J @RyanCoordinator
+
+[2022-10-14T08:38:38] RyanCoordinator:
+  Proof of Humanity plus Sismo zk badges with Snapshot / Tally
+
+[2022-10-14T11:03:43] Gramma'J:
+  Not often I get the last word 😸
+
+[2022-10-14T11:03:45] Cdogg:
+  Thank you for everyone sticking through our first demo day, learned a lot process-wise. @LukaBloomRox @RyanCoordinator  @Gramma'J. We weren't however able to decide what will be next, we will have to come to consensus the old fashioned-way, unless we would like to finish with Aragon Client next week, and make our decision on there? Let me know your thoughts
+
+[2022-10-14T11:07:50] Gramma'J [replying to msg 1030496140300406946]:
+  Would be good to talk about how things unfolded today the old fashion way but still finish with Aragon Client. My vote 😊

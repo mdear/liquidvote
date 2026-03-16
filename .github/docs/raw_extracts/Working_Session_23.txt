@@ -1,0 +1,49 @@
+Channel: Working Session 23
+Category: 📝︱working-session-notes
+Message count: 11
+Date range: 2022-10-27 to 2022-10-28
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 23/1035250431779160095.json
+================================================================================
+
+[2022-10-27T14:25:32] Cdogg:
+  - snapshot demo
+  - pol.is
+  - selecting next demo
+
+[2022-10-27T14:29:10] Cdogg:
+  - what can we do best? = DID & polling solution 
+  - mirror Parlaiment's proposed bills
+
+[2022-10-28T10:00:42] Ryan Makes D!scord Deprecated:
+  The link is to gmeets still?
+
+[2022-10-28T10:03:07] Ryan Makes D!scord Deprecated:
+  Meeting link for next week https://meet.jit.si/canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+
+[2022-10-28T10:03:23] Ryan Makes D!scord Deprecated:
+  Please try it out, and add it to the cal event for next week 🙂
+
+[2022-10-28T10:04:29] Ryan Makes D!scord Deprecated:
+  punkwallet.io
+
+[2022-10-28T10:06:24] LukaBloomRox:
+  Where is the meeting link, please ?
+
+[2022-10-28T10:07:21] Cdogg:
+  https://meet.google.com/uao-vcdw-swd
+
+  [EMBED: Meet] Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.
+  [URL: https://meet.google.com/uao-vcdw-swd]
+
+[2022-10-28T10:07:42] Cdogg:
+  Always in #📅︱calendar and #📣︱announcements
+
+[2022-10-28T11:09:12] Cdogg:
+
+  [ATTACHMENT: Working_Session_23.pdf]
+
+[2022-10-28T11:59:28] Gramma'J:
+  Great meeting today and a warm welcome to Blain in our meeting today! I have to say, I admire every one of you: Pioneers in search of solutions, turning experienced hardship into something positive 🥰

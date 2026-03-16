@@ -1,0 +1,24 @@
+Channel: Working Session 26
+Category: 📝︱working-session-notes
+Message count: 4
+Date range: 2022-11-17 to 2022-11-18
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 26/1042863740812525628.json
+================================================================================
+
+[2022-11-17T13:10:56] Cdogg:
+  - Test Vocdoni
+  - Evaluate if this can be tested in 2023 further for any small/medium voting in Canada 
+  - Look into Taskade cc@Gramma'J
+
+[2022-11-17T13:17:55] Cdogg:
+  Link 👉 : https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2022-11-17T21:13:37] Ryan Makes D!scord Deprecated:
+  @Cdogg DM plz
+
+[2022-11-18T11:50:56] Cdogg:
+
+  [ATTACHMENT: Working_Session_26.pdf]

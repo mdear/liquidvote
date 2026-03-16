@@ -1,0 +1,143 @@
+Channel: 💼︱legal-and-tax
+Category: working groups
+Message count: 33
+Date range: 2022-03-31 to 2024-01-14
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/💼︱legal-and-tax/956382715375132763.json
+================================================================================
+
+[2022-03-31T22:24:26] Cdogg:
+  https://www.coincenter.org/
+
+  [EMBED: Coin Center - The leading non-profit focused on the policy issues f...] We engage in research, educate policymakers, and advocate for sensible regulatory approaches to this technology.
+  [URL: https://www.coincenter.org/]
+
+[2022-03-31T22:24:45] Cdogg:
+  These guys focus on studying policy issues around crypto^ some interesting articles
+
+[2022-04-27T23:28:24] Cdogg:
+  It may be worth exploring assembling a working group focused on actively heavily advocating for privacy-centric legislation, and being the watchdog for the rollout of the centralized version of the provincial digital IDs being rolled out soon. Similar to what Andrew Yang is doing with Lobby3DAO but for government digital ID. Building our own alongside this would be ideal as the government certainly won't have freedom of the individual as their top priority, no matter how much advocacy/public discontent. Constructively criticizing the digital ID, making the public aware of the specific issues and advocating for those specific improvements will on some level be a part of the journey
+
+[2022-05-30T06:41:17] Project In-Kind:
+  See Tim Bouma
+
+[2022-05-30T13:15:06] Cdogg [replying to msg 980782948905275424]:
+  For legal support?
+
+[2022-06-21T10:35:28] Cdogg:
+  https://www.canlii.org/en/
+
+[2022-06-21T10:35:46] Cdogg:
+  Super interesting. A Canadian legal database
+
+[2022-07-21T13:03:25] Gramma'J:
+  This is my favourite section ☺️
+
+[2022-07-23T22:49:10] LukaBloomRox:
+  Is it wrong to influence others to vote for you?  Legacy politicians already "buy" or otherwise try to influence people's votes, it's called campaigning.  The Google Votes project also saw some voters with particular expertise seek to gain heightened voting power by persuading others to delegate their votes to them.   My take : there should be some kinds of rules of engagement, possibly similar to rules that govern how lobbyists operate (I'm no expert here, please fill in blanks if you know more).    For another perspective, here's a quote I saw on the Reddit Google channel : ```roleparadise
+  ·
+  6 yr. ago
+  I personally don't like this system. Liquid democracy would lead to a black market for votes; the ability to transfer your votes also means the ability for people to buy your votes. I don't like the idea that the rich would have an even more fluid path to getting as much power as they want to pay for.```
+
+[2022-07-24T12:00:05] Gramma'J:
+  @LukaBloomRox  That was my thoughts too, agreeing with the 6 yr. ago comment but I've been rethinking it because of what you stated in our last meeting in regards to liquid democracy and ability to transfer your one vote to someone more knowledgable on the subject being voted on, and that was: the ability to see how that person voted and within a specific timeframe have the ability to cancel your vote and place your preference instead. As long as the system can't be highjacked  then your idea may help resolve this issue of black market votes.
+
+[2022-07-24T20:45:31] LukaBloomRox [replying to msg 1000794513578676354]:
+  I agree, the power to override the vote of delegate would be an important thing to have, and a smack in the face of the delegate who just lost some of their voting power due to them acting against your expectations.  We should make sure delegates get reports on any voting power lost due to override, perhaps this could even factor into reputation scores as well, if override happens enough then the people doing the override might just remove the delegate entirely as the delegate wouldn't be doing their job from that person's perspective.
+
+[2022-08-25T20:35:58] LukaBloomRox:
+  We should consider registering CanaDAO as a trademark, like LiquidFeedback has done, to prevent spammers from taking over the name.
+
+[2022-08-25T23:34:05] Cdogg [replying to msg 1012520750709743677]:
+  Ya lets do that asap
+
+[2022-08-26T02:35:28] LukaBloomRox [replying to msg 1012565576012537946]:
+  It's an expensive and time-consuming process, that's why I'm mentioning it.  Do we have any kind of budget to draw from?  $3,500 for a trademark, $750 for a logo.  www.andrewsrobichaud.com
+
+[2022-08-26T09:07:46] Cdogg:
+  Not yet but it’s specific items and costs like this that we will need for whitepaper and to attract funding pre whitepaper
+
+[2023-05-18T08:28:59] LukaBloomRox:
+  Charter challenge for fair voting - court date is set for September 2023.  https://www.charterchallenge.ca/
+
+  [EMBED: Charter Challenge for Fair Voting] Since the 1980s Canadian courts have been ruling in favour of fair and equal representation in Canadian and provincial elections. Now, it's time to challenge the discriminatory first-past-the-post voting system itself.
+  [URL: https://www.charterchallenge.ca/]
+
+[2023-06-18T06:39:26] LukaBloomRox:
+  DAOs are people?
+  
+  Last year, the US Commodity Futures Trading Commission (CFTC) filed an enforcement against Ooki DAO. The founders were found guilty of operating an illegal trading platform in September, but the court has now made a decision that the DAO itself can be treated as a legal entity just like a person or business, despite being decentralized. While this could protect users from malicious behaviour, it also challenges the idea of decentralization and who should be held responsible if something malicious does indeed occur.
+  
+  Learn more here : https://decrypt.co/144075/court-finds-a-dao-is-a-person-owes-643542-in-shutdown-order
+
+  [EMBED: Court Finds a 'DAO Is a Person,' Owes $643,542 in Shutdown Order - ...] The CFTC touts the "wake-up call to anyone who believes they can circumvent the law by adopting a DAO structure."
+  [URL: https://decrypt.co/144075/court-finds-a-dao-is-a-person-owes-643542-in-shutdown-order]
+
+[2023-06-26T18:59:47] LukaBloomRox:
+  I just had a wonderful chat with @StinkyPinky  https://www.linkedin.com/in/andres-dovale/  and discussed some of the legal services CanaDAO may need.  He mentioned that https://www.lexdao.coop/ provides a pro-bono legal chat service that allows web3 organizations to ask simple questions, such as "what kind of disclaimer do I need on my website?".   His take on CanaDAO : The biggest legal hurdles will be securities / regulatory based, which comes as no surprise.
+
+  [EMBED: LexDAO - Home] 
+  [URL: https://www.lexdao.coop/]
+
+[2023-06-26T19:04:09] StinkyPinky [replying to msg 1123024841969254440]:
+  Thanks for the chat! Toronto, ON lawyer here. 
+  
+  Really cool mission you guys are on here, would love to help where and when I can. Note that LexDAOs real site is down for maintenance and renovation and that is just a (functional) place holder to keep us up and running in the meantime so excuse that jank.
+  
+  In any case, happy to pop in periodically and answering questions/concerns y'all may have.
+
+[2023-06-28T01:53:40] Gramma'J [replying to msg 1123025940495208508]:
+  Welcome Andres, very glad you're here and look forward to your insights.
+
+[2023-06-28T01:55:26] Gramma'J [replying to msg 1123024841969254440]:
+  Maybe consider a section where we can post any legal questions?
+
+[2023-06-28T15:22:40] LukaBloomRox [replying to msg 1123491832228216922]:
+  I thought that's what the #💼︱legal-and-tax channel was for, but I'm open to other ideas.
+
+[2023-06-28T15:23:39] LukaBloomRox [replying to msg 1123025940495208508]:
+  Thanks, @StinkyPinky , we'll tag you if we have any questions.  I'll also check into LexDAO periodically as I'm on your Discord as well.
+
+[2023-06-28T15:27:20] Gramma'J [replying to msg 1123694981593448538]:
+  LoL,of course 🤣
+
+[2023-07-06T15:11:31] Gramma'J:
+  Message copied over from LexDAO Discord group, https://discord.com/channels/682960432272506907/864954609902551080/1103704320165290094 :
+  I'm a new member (don't even have the NFT yet!) so apologies if I'm sharing this in the wrong place, but here's a piece I wrote about how Firm might bring about innovation in legal practice in a way that traditional "LegalTech" hasn't yet. The TL;DR is that Firm offers something different than the LegalTech projects - namely real-time organizational control rather than just negotiating efficiency - and that different offering could be enough to keep people on the platform
+  
+  https://mirror.xyz/h0xp0x.eth/5TSin_PM7lOet2NrmWMGM2DL9_3nkzfd7c3uB25JTpQ
+  
+  I know Firm worked with the LexDAO clinic so I thought some might find this interesting
+
+  [EMBED: A New Layer 2 for Legal Contracts] Firm can streamline the negotiation of contracts by offering users a new incentive to use automated legal tools
+  [URL: https://mirror.xyz/h0xp0x.eth/5TSin_PM7lOet2NrmWMGM2DL9_3nkzfd7c3uB25JTpQ]
+
+[2023-07-06T15:54:06] Gramma'J:
+  I've only spent a couple hours reading the above document link and researching the asset, FIRM. My sense is that FIRM gives you the benefit of writing a legal contract on chain in a language  understood and agreed upon with boundaries and restrictions  secured by multi-signature actions.
+
+[2023-07-06T16:22:36] Gramma'J:
+  Further, Internet-native companies create and run their companies whose basic rules and rights are controlled and enforced by code. 
+  FIRM protocol is open source and licenced under GPL-30
+  firm-org/firm-protocol
+
+[2023-07-06T16:31:49] Gramma'J:
+  The intriguing statement which warrants a deeper dive by knowledgeable members is:
+  "Firm companies can also opt into having an off-protocol legal entity (bringing the same level of protections of a fiat company) and the nature of how companies are typically formed, we find ourselves in an environment which isn't as adversarial as a DAO (eg. a DAO that controls a large Defi protocol needs to be designed in a highly adversarial way)".
+  Resulting in respecting delegation of power from shareholders but enabling effective operating models.
+
+[2023-07-11T12:13:03] StinkyPinky [replying to msg 1126611487092383764]:
+  I was actually the individual who drafted Firm's internal bylaws. Essentially they are a fully code-deferred version of a delaware c-corp whose bylaws make reference to smart contracts and on-chain governance mechanisms. The result is that whatever happens on-chain is subsequently recognized by the bylaws as a valid corporate action, i.e. if there is a conflict between the bylaws and the blockchain  procedure, the code governs, i.e. 'code deference'
+
+[2023-07-11T12:13:39] StinkyPinky:
+  you can read more about this concept here: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3889630
+
+  [EMBED: The Limits of Code Deference] 
+  [URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3889630]
+
+[2023-07-17T04:58:58] LukaBloomRox [replying to msg 1128358305375465582]:
+  Do you use a more secure EVM compatible language such as Vyper that has a much more solid security profile to better protect the integrity or the legal code ?  Solidity is known to have many security holes. Or, do you use Solidity but try to avoid the pitfalls?  Who has reviewed and approved your code?
+
+[2023-07-17T06:38:10] StinkyPinky [replying to msg 1130423389341896734]:
+  Great question! I think Firm uses Solidity. I did not code anything, since I just created code-deferred language in the bylaws specifying that whatever they did on-chain (as long as it met certain criteria) was a valid corporate action
+
+[2024-01-14T17:59:21] LukaBloomRox:
+  Cross-posting regarding a tax lawyer with crypto experience  https://discord.com/channels/950816037853626438/950816037853626441/1195980149175373845

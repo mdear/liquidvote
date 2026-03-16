@@ -1,0 +1,76 @@
+Channel: StressTesting
+Category: testing
+Message count: 10
+Date range: 2023-01-17 to 2023-03-24
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/StressTesting/1064934948697538681.json
+================================================================================
+
+[2023-01-17T10:51:17] LukaBloomRox:
+  DDOS attack tools, important for trying to thrash our frontend.  @Oasis Cover Band 
+  
+   https://www.guru99.com/ddos-attack-tools.html   
+  
+  https://netflixtechblog.com/the-netflix-simian-army-16e57fbab116 
+  
+  https://www.softwaretestinghelp.com/ddos-attack-tools/
+
+  [EMBED: 10 Best FREE DDoS Attack Tool Online (2023)] Best FREE DDoS Attack Tools: ✔️ DDoS Attack ✔️ PRTG ✔️ LOIC✔️ HOIC ✔️ HULK ✔️ DDoSIM ✔️ PyLoris ✔️ OWASP HTTP POST and more.
+  [URL: https://www.guru99.com/ddos-attack-tools.html]
+  [EMBED: The Netflix Simian Army] Keeping our cloud safe, secure, and highly available
+  [URL: https://netflixtechblog.com/the-netflix-simian-army-16e57fbab116]
+  [EMBED: 8 Best DDoS Attack Tools (Free DDoS Tool of the Year 2023)] Learn how DDoS attacks are performed with DDoS Tool. Here is a list of the most popular DDoS attack tools with their complete details.
+  [URL: https://www.softwaretestinghelp.com/ddos-attack-tools/]
+
+[2023-01-17T10:52:08] LukaBloomRox:
+  Also, some transaction processing benchmarks suitable for distributed relational databases :  https://hstore.cs.brown.edu/documentation/deployment/benchmarks/smallbank/
+  
+  https://www.tpc.org/tpcc/
+
+  [EMBED: TPC-C Homepage] 
+  [URL: https://www.tpc.org/tpcc/]
+
+[2023-01-19T13:27:30] Oasis Cover Band [replying to msg 1064934948697538681]:
+  Very cool!!!!
+  
+  Thanks for sharing
+
+[2023-01-19T13:29:53] Oasis Cover Band [replying to msg 1064934948697538681]:
+  I'm about to link you the github and a github pages link for what I've done so far
+  
+  Have done no work in the last 2 weeks - don't feel the best (as I mentioned before, but I haven't really been getting better)
+  
+  Hope it's to your guys' liking - it's fully responsive (other than I suppose the Shankey graph - which I was planning on making responsive but didn't get around to it) and I've made an effort to try and include the entire flow.
+  
+  Things missing/To be finished:
+  Shankey Diagram should reflow from top to bottom upon screen size reaching less than 600px - to ensure full readibility.
+  Finish the flow for asking question
+  Change the aside menu (right hand side) to be dynamic
+  - Buttons on Questions page should be of course ask question
+  - Buttons on User Profile visit should be Add Friend, Mute, Block
+  
+  Re-insert Aside Menu buttons ABOVE page content when aside menu collapses/disappears on resize (880px) - and make these "fixed" as a user scrolls
+
+[2023-01-19T15:49:59] Oasis Cover Band [replying to msg 1065699639728275457]:
+  https://oasis-cover-band.github.io/canadao
+  https://github.com/oasis-cover-band/canadao
+
+  [EMBED: GitHub - oasis-cover-band/canadao: canadao front-end] canadao front-end. Contribute to oasis-cover-band/canadao development by creating an account on GitHub.
+  [URL: https://github.com/oasis-cover-band/canadao]
+
+[2023-02-21T03:20:07] LukaBloomRox [replying to msg 1065734895604879453]:
+  I haven't forgotten about this, and intend on reviewing your proposal this week.  Thanks for your patience as I juggle.
+
+[2023-02-21T03:24:52] LukaBloomRox [replying to msg 1065734895604879453]:
+  Sweet content for your "groups" and "users" tabs !  🤣
+
+[2023-02-22T05:14:08] Oasis Cover Band [replying to msg 1077506180009697332]:
+  😄
+
+[2023-02-22T05:14:33] Oasis Cover Band:
+  Still feeling pretty not-great, sorry for inactivity. Not sure when I'll be back but I'll try and finish the front-end by end of next month.
+
+[2023-03-24T11:18:23] LukaBloomRox:
+  Hey, @Oasis Cover Band ! @deeehm  wanted to link up with you, he is doing some backend work on the https://verus.io/ chain for CanaDAO and was hoping for some front-end support.  What say you ?
+
+  [EMBED: Verus - Truth and Privacy for All] Use Verus scalable public infrastructure and blockchain technology to create products, services and systems. Or start earning in the global network economy.
+  [URL: https://verus.io/]

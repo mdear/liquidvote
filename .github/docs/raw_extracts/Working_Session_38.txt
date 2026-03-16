@@ -1,0 +1,35 @@
+Channel: Working Session 38
+Category: 📝︱working-session-notes
+Message count: 6
+Date range: 2023-02-17 to 2023-02-17
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 38/1075982130405965895.json
+================================================================================
+
+[2023-02-17T03:35:59] Gramma'J:
+  I'm confused. The announcement says one thing on day and time but the calendar says another. 
+  Sad to say I doubt if I can make it as I'm sick again.
+
+[2023-02-17T11:10:14] LukaBloomRox:
+  @Blain Cellars and I joined the call today and I emphasized the need for people close to the current political system to help us understand *what* we need to build before we can determine the *how* .  We don't want to build a skyscraper just to figure out that, after it has been built, that it needed to be earthquake resistant.   I have posted in this forum several attempts I have made to reach out to governance advocacy organizations attempting to connect web3 with our current governmental structures, we need more of these voices here in CanaDAO.
+  
+  @Blain Cellars also mentioned that he is chairing a political association in Calgary with 1,200 members, hoping to expand to 2,400 members, and they are working hard to get Danielle Smith elected (since she was brought in an acting role after Jason Kenny got turfed in the fall of 2022).   I told him that we really need to imagine exactly how this tool would be used practically, to ensure that votes through our tool will have teeth and won't just be advisory.
+
+[2023-02-17T11:10:15] LukaBloomRox:
+  I have posted many times in this forum : we need to answer the questions "so what?" "I don't have any power, how would this tool give me some of my power back?".
+  
+  In Ontario, the provincial government legislated away the city of London's "right" to have ranked-choice ballots stating that the increased cost did not justify the perceived benefits.  How can a tool such as this be taken seriously enough to show rock-solid benefits?  
+  
+  These are the questions I intend on answering by involving world-class deeply experienced technologists and connecting them together to build our foundation.
+  
+  Lack of the appropriate foundation stones is, in my opinion, the reason why Liquid Democracy at the municipal level did not become adopted, despite some municipalities willingness to take on less-than-perfect voting technology on a trial basis, the spectre of sock puppet voters could not be ignored.  Our addition of Verus Identities appears to be a very solid way forward for us and purports to effectively eliminate sock puppets.
+  
+  https://d3n8a8pro7vhmx.cloudfront.net/unlockdemocracycanada/pages/65/attachments/original/1603476964/LondonLeads.pdf?1603476964
+
+[2023-02-17T11:11:29] LukaBloomRox:
+  A strictly technical solution is not enough for us to become successful.  We need to be *perceived* as being a solid solution.  This is where optics/marketing become so very important.
+
+[2023-02-17T11:56:53] deeehm:
+  I completely agree about the need to have political process knowledge (which I don't have), we need to understand this process better to offer solutions. We also need to balance the 'this is how its currently done' and 'this is how it can be done' viewpoints in a way to improve the process while meeting the requirements of political process (new and old).
+
+[2023-02-17T11:58:28] deeehm:
+  I was able to get some VRSCTEST tokens and @Monkins was kind enough to send some notes on setting up a sub ID and mint-able tokens

@@ -1,0 +1,109 @@
+Channel: Aragon
+Category: testing
+Message count: 26
+Date range: 2022-10-10 to 2022-10-21
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Aragon/1029154425467576379.json
+================================================================================
+
+[2022-10-10T18:12:15] Cdogg:
+  Using the Aragon Client application with Aragon Voice. On Mumbai Polygon Testnet
+
+[2022-10-10T18:13:51] Cdogg:
+  Network info for adding Mumbai Testnet to Metamask: https://quickswap-layer2.medium.com/how-to-experiment-with-quickswap-on-the-mumbai-testnet-f90f0c2bfca7
+
+  [EMBED: How to Experiment with QuickSwap on the Mumbai Testnet] Dragons are popular! As Polygon and QuickSwap’s user base continues to rapidly expand, more and more of our users are requesting the…
+  [URL: https://quickswap-layer2.medium.com/how-to-experiment-with-quickswap-on-the-mumbai-testnet-f90f0c2bfca7]
+
+[2022-10-10T18:14:29] Cdogg:
+  Polygon Faucet to receive Mumbai Testnet MATIC: https://faucet.polygon.technology/
+
+[2022-10-10T18:16:26] Cdogg:
+  -
+
+[2022-10-10T18:16:27] Cdogg:
+  I'll show some snippets from spinning up the DAO:
+
+[2022-10-10T18:16:36] Cdogg:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-10T18:17:15] Cdogg:
+  Going with the membership option. 
+  Non-transferrable tokens, one-member one-vote governance
+
+[2022-10-10T18:18:24] Cdogg:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-10T18:21:18] Cdogg:
+  Going to set "support" and "minimum approval" to 50% for the purposes of this test, with the voting duration set at 1 day. Will need to complete setup rather than wait for the group's consensus. Any objections let me know, and I can adjust accordingly afterwards
+
+[2022-10-10T18:21:20] Cdogg:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-10T18:25:15] Cdogg:
+  CANADAO tokens will be sent post creation.
+  Please send me your wallet addresses @LukaBloomRox @Gramma'J @RyanCoordinator
+
+[2022-10-10T18:25:25] Cdogg:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-10T18:26:25] Cdogg:
+  Launching now🇨🇦🚀
+
+[2022-10-10T18:26:27] Cdogg:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-10T18:30:57] Cdogg:
+  🙂
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-10T18:37:58] Cdogg:
+  Taking a while to load, however we should be ok.
+  Drop any suggestions for what the first vote should be. 
+  
+  We should have 3 applications available to test in the Aragon ecosystem from here: on-chain voting using this Client app, Aragon Voice off-chain voting (derivative of Vocdoni built on the Vocdoni product stack), and Vocdoni itself. We can test each at the next 3 of our weekly meetings. 
+  
+  Drop any comments in this new forum section for Aragon testing, only requirements from the team should be your ETH/MATIC addresses for your membership token! Exciting stuff ahead 😃  🇨🇦
+
+[2022-10-10T18:40:48] Cdogg:
+  https://mumbai.polygonscan.com/tx/0x3eb95c34b7a046e5f06cee882338c4f76730743023336416d80b4485fdaf4773
+
+  [EMBED: Polygon Transaction Hash (Txhash) Details | PolygonScan] Polygon (MATIC) detailed transaction info for txhash 0x3eb95c34b7a046e5f06cee882338c4f76730743023336416d80b4485fdaf4773. The transaction status, block confirmation, gas fee, MATIC, and token transfer are shown.
+  [URL: https://mumbai.polygonscan.com/tx/0x3eb95c34b7a046e5f06cee882338c4f76730743023336416d80b4485fdaf4773]
+
+[2022-10-10T18:42:36] Cdogg:
+  Mumbai Testnet CANADAO Token Address: 0x2273ED606E648430Ad141f2A17bF116579dca4bA
+
+[2022-10-10T18:43:35] Cdogg:
+  Hoping this resolves itself, but still looking at a loading screen. Will drop an update tomorrow!
+
+[2022-10-10T18:43:48] Cdogg:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-11T17:58:34] Cdogg:
+  Checked the dashboard today and things are loaded! All good 🙂
+
+[2022-10-11T19:09:54] Gramma'J:
+  Great!
+
+[2022-10-14T10:13:07] Cdogg [replying to msg 1029154825323167824]:
+  @LukaBloomRox
+
+[2022-10-14T10:14:36] Cdogg:
+  chainlist.org
+
+[2022-10-14T10:52:51] Ryan Makes D!scord Deprecated:
+  canadaomumbai2 deployed to https://mumbai.polygonscan.com/address/0xa80218acd6cce868b3da7347bbf3d9ebb959f5f7#code has unverified contract code
+  Big red X
+
+  [EMBED: Contract Address 0xa80218acd6cce868b3da7347bbf3d9ebb959f5f7 | Polyg...] The Contract Address 0xa80218acd6cce868b3da7347bbf3d9ebb959f5f7 page allows users to view the source code, transactions, balances, and analytics for the contract address. Users can also interact and make transactions to the contract directly on PolygonScan.
+  [URL: https://mumbai.polygonscan.com/address/0xa80218acd6cce868b3da7347bbf3d9ebb959f5f7]
+
+[2022-10-21T10:06:50] LukaBloomRox:
+  I'm getting a Metamask error "Symbol must be 11 characters or fewer." when trying to import at contract address 0xA80218ACd6cCE868b3Da7347bbf3d9Ebb959F5F7

@@ -1,0 +1,46 @@
+Channel: 👉︱start-here
+Category: Start Here
+Message count: 5
+Date range: 2022-03-09 to 2022-03-23
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/👉︱start-here/950964070784311346.json
+================================================================================
+
+[2022-03-09T23:30:04] Deleted User:
+  Welcome to the official discord for CANADAO🇨🇦                                                                                                   
+  Mission: Provide a next-generation democratic operating system for Canada
+
+[2022-03-23T20:23:26] Deleted User:
+  Please fill out this short questionnaire to fully engage in the discord:
+
+[2022-03-23T21:14:07] Deleted User:
+  1. What Province/Territory are you from?                                                                                                                           
+  Select the corresponding emoji below.👇  Select the 🌎  if you are an International Supporter
+
+[2022-03-23T23:26:33] Deleted User:
+  2. Select the emoji(s) representing the areas you can best contribute to within CanaDAO:
+  🖼️ Art/Design
+  
+  ⚙️ DAO Tooling & Config
+  
+  🎊 Events
+  
+  💰 Fundraising 
+  
+  ⚖️ Governance
+  
+  💼 Legal 
+  
+  🎟️ NFTs/Merch
+  
+  🤝 Partnerships 
+  
+  👷 Project Management
+  
+  🗣️ Social Media/PR
+  
+  ⌨️ Software Dev
+  
+  🏦 Treasury
+
+[2022-03-23T23:33:36] Deleted User:
+  3. Click the 🇨🇦 reaction to get verified, and gain access into the server!

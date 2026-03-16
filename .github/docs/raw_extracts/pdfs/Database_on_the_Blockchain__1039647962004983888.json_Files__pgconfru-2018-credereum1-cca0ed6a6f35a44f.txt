@@ -1,0 +1,141 @@
+Source PDF: /mnt/c/DiscordExport/CanaDAO🇨🇦/Database on the Blockchain/1039647962004983888.json_Files/pgconfru-2018-credereum1-cca0ed6a6f35a44f.pdf
+Pages: 26
+================================================================================
+
+--- Page 1 ---
+Alexander  Korotkov Credereum  -  Blockchain  enabled  Postgres1/26Credereum  -  Blockchain  enabled  Postgres
+PostgreSQL
+2018Alexander  KorotkovMachine Translated by Google
+--- Page 2 ---
+ÿ  A  big  hype  has  formed  around  the  blockchain,  there  is  both
+ÿ  Is  it  possible  to  extract  something  useful  from  this  technology  for
+2/26 Alexander  Korotkov Credereum  -  Blockchain  enabled  PostgresWhat  for?
+DBMS?supporters  and  opponents.Machine Translated by Google
+--- Page 3 ---
+Alexander  Korotkov Credereum  -  Blockchain  enabled  Postgres3/26What  is  Credereum?
+remains;performs;
+ÿ  At  the  same  time,  the  system  remains  centralized,  the  owner  of  the  databaseÿ  The  user  signs  each  transaction  that  he
+only  your  part  of  the  data.request;The  Credereum  project  is  to  bring  blockchain  elements  into  a  relational  DBMS  (specifically  
+in  PostgreSQL),  namely:
+ÿ  Data  privacy  also  remains,  each  user  seesÿ  DBMS  proves  to  the  user  the  correctness  of  the  resultsMachine Translated by Google
+--- Page 4 ---
+DBMS  with  digital  signature
+Credereum  -  Blockchain  enabled  Postgres Alexander  Korotkov 4/26Machine Translated by Google
+--- Page 5 ---
+1
+but  the  main  benefits  are  lost  if  a  trusted  third  party  is  sll  required  to  
+prevent  double-spending.  We  propose  a  soluon  to  the  double-spending  
+problem  using  a  peer-to-peer  network.A  purely  peer-to-peer  version  of  electronic  cash  would  allow  online  
+payments  to  be  sent  directly  from  one  party  to  another  without  going  
+through  a  financial  instuon.
+Digital  signatures  provide  part  of  the  soluon,
+Credereum  -  Blockchain  enabled  Postgres1
+5/26 Alexander  KorotkovDoes  the  problem  still  persist?
+https://bitcoin.org/ bitcoin.pdfFrom  the  original  bitcoin  article.
+Everything  is  clear  here!
+Hmm...OKMachine Translated by Google
+--- Page 6 ---
+Credereum  -  Blockchain  enabled  Postgres6/26 Alexander  KorotkovThe  “double  spending”  problem
+The  owner  of  the  database  can  maintain  several  versions  of  the  same  database,  showing
+different  versions  for  different  users.Machine Translated by Google
+--- Page 7 ---
+Solving  the  “double  spending”  problem  with  
+trusted  storage
+Alexander  Korotkov 7/26 Credereum  -  Blockchain  enabled  PostgresMachine Translated by Google
+--- Page 8 ---
+Need  more  details?
+Alexander  Korotkov 8/26 Credereum  -  Blockchain  enabled  PostgresMachine Translated by Google
+--- Page 9 ---
+Merklix  =  Merkle  tree  +  Radix  tree
+Alexander  Korotkov 9/26 Credereum  -  Blockchain  enabled  PostgresMachine Translated by Google
+--- Page 10 ---
+Alexander  Korotkov Credereum  -  Blockchain  enabled  Postgres10/26Merkle  proof  in  merklix  tree
+Merkle  proof  for  “toasng”.Machine Translated by Google
+--- Page 11 ---
+What  does  the  user  sign?
+Alexander  Korotkov Credereum  -  Blockchain  enabled  Postgres11/26Machine Translated by Google
+--- Page 12 ---
+How  does  a  user  verify  a  transaction?
+Credereum  -  Blockchain  enabled  Postgres Alexander  Korotkov 12/26Machine Translated by Google
+--- Page 13 ---
+Blockchain  structure
+Alexander  Korotkov 13/26 Credereum  -  Blockchain  enabled  PostgresMachine Translated by Google
+--- Page 14 ---
+Hashes  are  fixed  in  trusted  storage
+Credereum  -  Blockchain  enabled  Postgres14/26 Alexander  KorotkovMachine Translated by Google
+--- Page 15 ---
+proof  of  history
+Alexander  Korotkov 15/26 Credereum  -  Blockchain  enabled  PostgresMachine Translated by Google
+--- Page 16 ---
+Prototype
+Alexander  Korotkov 16/26 Credereum  -  Blockchain  enabled  PostgresMachine Translated by Google
+--- Page 17 ---
+Prototype:  key  representation
+key  =  relaon_name  +  row_id(64-bit)
+Alexander  Korotkov Credereum  -  Blockchain  enabled  Postgres17/26Machine Translated by Google
+--- Page 18 ---
+Alexander  Korotkov Credereum  -  Blockchain  enabled  Postgres18/26CREATE  TABLE  credereum_merklix(
+CHECK  (leaf  OR  value  IS  NULL)  --  Non-leafs  doesn't  have  valuesPRIMARY  KEY  (key,  generation,  transaction_id),leaves
+valuehashkey  varbit  NOT  NULL,  generation  bigint  
+NOT  NULL,  transaction_id  bigint,  children  varbit[],  
+bool  NOT  NULL,  bytea,  json,
+);Prototype:  wood  storageMachine Translated by Google
+--- Page 19 ---
+Credereum  -  Blockchain  enabled  Postgres Alexander  Korotkov 19/26Prototype:  installation  
+(available  soon)
+CREATE  TRIGGER  t_after$  git  clone  git@github.com:postgrespro/ pg_credereum.git  $  cd  pg_credreum  
+$  make  USE_PGXS=1  $  sudo  make  USE_PGXS=1  install  $  make  
+USE_PGXS=1  installcheck  $  psql  dbname
+FOR  EACH  ROW  EXECUTE  PROCEDURE  credereum_acc_trigger();CREATE  EXTENSION  pg_credereum;
+AFTER  INSERT  OR  UPDATE  OR  DELETE  ON  tMachine Translated by Google
+--- Page 20 ---
+20 /  26 Alexander  Korotkov Credereum  -  Blockchain  enabled  PostgresPrototype:  use
+BEGIN;  
+INSERT  INTO  t(value)  VALUES  ('abcdef');  
+SELECT  *  FROM  credereum_get_changeset();  --  
+Check  received  merkle  proofs  and  sign  them  SELECT  
+credereum_sign_transaction(...pubkey..., ...signature...);  COMMIT;Machine Translated by Google
+--- Page 21 ---
+Alexander  Korotkov Credereum  -  Blockchain  enabled  Postgres21/26Prototype:  python  example
+cursor.close()  
+dbconn.commit()cursor  =  dbconn.cursor()  
+cursor.execute(”INSERT  INTO  t  (value)  VALUES  (%s)”,  (value,))  changeset  
+=  get_changeset(dbconn,  True)  #  Test  changeset  assert  (not  
+changeset['updates'] ),  'We  didn\'t  perform  updates'  assert  (not  
+changeset['deletes']),  'We  didn\'t  perform  deletes'  assert  (len(changeset['inserts'])  
+==  1),  'Should  be  exactly  one  inserter  assert  (changeset['inserts'] [0]
+['value'].keys()  ==  [u'id',  u'value'])  assert  (changeset['inserts'] [0]['  value']['value']  ==  
+value),  'Values  #  Sign  the  transaction  sign  =  crypto.sign(pkey,  changeset['hash'],  
+”sha256”)  cursor.execute(”SELECT  credereum_sign_transaction(%s,  %s );",  (pubkey,  
+psycopg2.Binary(sign)))Machine Translated by Google
+--- Page 22 ---
+22/26 Alexander  Korotkov Credereum  -  Blockchain  enabled  Postgresÿ  Side  branches  of  merkle  proofs  open  a  coverty  channel  for  data  
+that  this  user  should  not  see.
+ÿ  The  complexity  of  the  proof  of  history  is  directly  proportional  to  the  
+total  number  of  transactions  that  took  place  during  the  required  periodÿ  The  digital  signature  must  be  done  by  the  end  user.  Thus,  the  end  
+user  directly  deals  with  the  structure  of  the  database.
+time.Limitations  of  the  proposed  approachMachine Translated by Google
+--- Page 23 ---
+Credereum  -  Blockchain  enabled  Postgres23/26 Alexander  Korotkovÿ  The  owner  of  the  database  publishes  a  bloom  filter  of  changed  rows  for
+ÿ  User  supports  partial  data  replica  andblocks  (hint).  The  user  requests  a  proof  for  all  blocks  where  the  
+original  string  is  included  in  the  bloom  filter  and  for  random  others  
+(custom  check).
+incrementally  updates  it.Problem  Solving  Approaches
+the  difficulty  of  proving  a  storyMachine Translated by Google
+--- Page 24 ---
+Possible  future  of  Credereum
+Credereum  -  Blockchain  enabled  Postgres24 /  26 Alexander  KorotkovMachine Translated by Google
+--- Page 25 ---
+Alexander  Korotkov Credereum  -  Blockchain  enabled  Postgres25 /  26ÿ  Proof-building  performance  is  low,  but  there  are
+ÿ  The  prototype  will  be  published  on  github.com  in  the  next  2-3ÿ  Credereum  allows  the  database  owner  to  prove  the  correctness  of  
+the  returned  data,  and  the  database  user  to  check
+ÿ  In  order  to  make  sure  that  the  database  exists  in  a  single  
+version,  you  need  trusted  storage.  ÿ  The  performance  of  
+write  operations  will  be  several  times  lower  than  in  a  regular  database  
+(merklix  maintenance  overhead),  but  orders  of  magnitude  higher  than  
+in  public  blockchains.
+weeks  (meetup  will  also  be  organized).the  correctness  of  the  returned  data.
+approaches  to  improve  it.ConclusionMachine Translated by Google
+--- Page 26 ---
+Questions?
+Alexander  Korotkov 26 /  26 Credereum  -  Blockchain  enabled  PostgresMachine Translated by Google

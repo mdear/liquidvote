@@ -1,0 +1,50 @@
+Channel: Working Session 28
+Category: 📝︱working-session-notes
+Message count: 11
+Date range: 2022-12-01 to 2022-12-02
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 28/1047919624362143764.json
+================================================================================
+
+[2022-12-01T12:00:10] Cdogg:
+  Agenda: 
+  - Fundraising discussion
+  - What can CanaDAO learn from Represent.me. Demo? 
+  - Whitepaper revisit
+
+[2022-12-01T13:18:24] Blain Cellars:
+  Presentation of Represent.ME by Ed Dowding, creator.
+
+[2022-12-02T10:05:32] goodtech:
+  I'm lost - where / how do I join the call?
+
+[2022-12-02T10:05:56] Cdogg:
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2022-12-02T10:06:03] Cdogg:
+  @goodtech
+
+[2022-12-02T11:23:46] Cdogg:
+  Thanks again for you time today Ed @goodtech! Honestly very impressive tool you demoed for us today. 
+  When you get a chance, let us know how long it took to build this, and roughly much did it cost all-in?
+
+[2022-12-02T12:02:12] Blain Cellars:
+  https://demo.represent.me/access/signin/  You can create an account, log in and actually use it.
+
+  [EMBED: {{viewTitle}}] {{viewDescription}}
+  [URL: https://demo.represent.me/access/signin/]
+
+[2022-12-02T12:02:32] goodtech [replying to msg 1048282953928687728]:
+  Yep - that!
+
+[2022-12-02T12:02:43] goodtech:
+  NB I am going to turn that off really soon because $$$$
+
+[2022-12-02T12:05:12] Blain Cellars:
+  I think Tariq and I can find some $$$.  You've already put in a lot of time and treasure.  We should be able to get others to chip in a little of their treasure.
+
+[2022-12-02T12:37:46] Cdogg:
+
+  [ATTACHMENT: Working_Session_28.pdf]

@@ -1,0 +1,23 @@
+Channel: Working Group Session 15
+Category: 📝︱working-session-notes
+Message count: 5
+Date range: 2022-09-01 to 2022-09-21
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Group Session 15/1014990398973812756.json
+================================================================================
+
+[2022-09-01T16:09:46] Cdogg:
+  Whitepaper
+
+[2022-09-01T16:10:00] Cdogg:
+  - Purpose for each part of the product stack: deliberation, polling and voting apps
+  - Decentralized digital ID values & specifications
+
+[2022-09-09T15:27:51] Cdogg:
+  Notes together in #Working Group Session 16
+
+[2022-09-21T19:48:25] Gramma'J:
+  Working wallet comparison spreadsheet in PDF for review
+
+[2022-09-21T20:01:24] Gramma'J:
+
+  [ATTACHMENT: Copy_of_Wallet_Security_Comparison.pdf]

@@ -1,0 +1,40 @@
+Channel: Working Session 20
+Category: 📝︱working-session-notes
+Message count: 8
+Date range: 2022-10-06 to 2022-10-07
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 20/1027664536511201280.json
+================================================================================
+
+[2022-10-06T15:33:06] Cdogg:
+  Whitepaper
+  Set goal for Whitepaper rough draft completion?
+
+[2022-10-06T15:36:34] Cdogg:
+  Week-week goals?
+
+[2022-10-07T09:53:59] Cdogg:
+  +highlights of research updates from the week
+
+[2022-10-07T12:07:23] Cdogg:
+  This update was sent just over from our Community Lead at Aragon an hour before our meeting today, lol very timely. 
+  Will deploy our first test org on Mumbai instead of Rinkeby
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-07T12:31:02] Cdogg:
+  Notes from today:
+
+  [ATTACHMENT: Working_Session_20.pdf]
+
+[2022-10-07T12:31:49] Cdogg:
+  Add in this thread anything I missed!
+
+[2022-10-07T12:46:59] Gramma'J [replying to msg 1027981392602210304]:
+  Looks good as it is!
+
+[2022-10-07T13:53:08] Cdogg:
+  For next week's test, check out Aragon Voice https://blog.aragon.org/introducing-aragon-voice/ 
+  (Built on the Vocdoni Openstack) this is specifically what we will use to test gasless voting & polling
+
+  [EMBED: Introducing Aragon Voice] We are thrilled to announce that the first instance of the Aragon OpenStack - Aragon Voice - is now live on the Ethereum mainnet.
+  [URL: https://blog.aragon.org/introducing-aragon-voice/]

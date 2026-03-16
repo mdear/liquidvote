@@ -1,0 +1,624 @@
+Channel: 🧠︱learn
+Category: Community
+Message count: 114
+Date range: 2022-03-24 to 2024-05-10
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/🧠︱learn/956418432801325078.json
+================================================================================
+
+[2022-03-24T01:07:14] Cdogg:
+  https://www.youtube.com/watch?v=fg0_Vhldz-8
+
+  [EMBED: Liquid Democracy In Simple Terms] A video file to download for editing purposes can be found at http://lab.jochmann.me
+This video is free to use for educational purposes. Translate it from English into your language, add subtitles, edit it, whatever, just please give reference to me if you do derivative work: jochmann.me
+___
+Script:
+Did you know the word politics comes from anci...
+  [URL: https://www.youtube.com/watch?v=fg0_Vhldz-8]
+
+[2022-03-24T01:07:37] Cdogg:
+  https://youtu.be/AqjIWmiAidw I would also highly recommend watching this Aragon DAO video. Aragon has been around since 2016 and their outlook for DAOs is very much aligned with the values the CanaDAO community has come together behind. Video gives you shivers. DAOs have the potential to be wildly disruptive, in a positive way
+
+  [EMBED: Aragon - The fight for freedom] We are building Aragon because we believe decentralized organizations can solve the world’s worst problems
+
+Come chat with us at the Aragon Chat, https://aragon.chat
+Explore the Aragon Wiki, https://wiki.aragon.one
+Follow Aragon on Twitter, https://twitter.com/AragonProject
+Subscribe to the Aragon subreddit, https://www.reddit.com/r/AragonProjec...
+  [URL: https://www.youtube.com/watch?v=AqjIWmiAidw]
+
+[2022-03-27T15:36:37] LukaBloomRox:
+  Awesome podcast I n regenerative crypto economics and proof of humanity. How can we positively improve society through crypto economics?  Santi Siri speaks out : https://greenpill.substack.com/p/3-proof-of-humanity-with-santi-siri?s=r
+
+  [EMBED: 3 - Proof of Humanity with Santi Siri] Solving Sybil Resistance and Instantiating UBI
+  [URL: https://greenpill.substack.com/p/3-proof-of-humanity-with-santi-siri?s=r]
+
+[2022-03-30T07:31:59] LukaBloomRox:
+  Aragon learning : https://www.youtube.com/watch?v=t7MpgpiAyAs
+
+  [EMBED: Aragon Network by Luke Duncan & Bingen Eguzkitza - AraCon 2019] Join the movement: https://aragon.org
+
+Attend the next AraCon: https://aracon.one
+
+Watch more AraCon2019 videos in the playlist: https://www.youtube.com/playlist?list=PLdbM67oXoBoaAhNLWHj_lJNkoXH_Jqkk2
+  [URL: https://www.youtube.com/watch?v=t7MpgpiAyAs]
+
+[2022-03-30T07:35:36] LukaBloomRox:
+  Decentralized justice learning : https://www.frontiersin.org/articles/10.3389/fbloc.2021.564551/full
+
+  [EMBED: Frontiers | Decentralized Justice: A Comparative Analysis of Blockc...] In recent years, the digital economy has experienced a growing number of transactions. Traditional dispute resolution methods such as court and international arbitration are ineffective for handling a large volume of small value claims across national borders. Decentralized justice is a new approach to online dispute resolution that combines blo...
+  [URL: https://www.frontiersin.org/articles/10.3389/fbloc.2021.564551/full]
+
+[2022-03-30T08:51:47] LukaBloomRox:
+  More on decentralized judicial platforms : https://coinyuppie.com/decentralized-arbitration-kleros-aragon-jur/
+
+  [EMBED: Decentralized Arbitration: Kleros, Aragon, Jur] In 1958, the New York Convention was signed to provide a key governance infrastructure to resolve large-scale trade and investment disputes involving governments and multinational corporations.
+  [URL: https://coinyuppie.com/decentralized-arbitration-kleros-aragon-jur/]
+
+[2022-04-30T01:38:34] LukaBloomRox:
+  Recommended channel for all you DAO programmers out there : https://www.youtube.com/channel/UCn-3f8tw_E1jZvhuHatROwA
+
+  [EMBED: Patrick Collins] Linktree: https://linktr.ee/PatrickAlphaC
+
+Smart Contracts, Blockchain, Defi, Fintech, Solidity, Python, Golang, Javascript...
+
+We do a lot of stuff here!
+
+I’m a developer advocate on the Chainlink project, founder and CEO of my own blockchain infrastructure company, and lover of web3!
+  [URL: https://www.youtube.com/channel/UCn-3f8tw_E1jZvhuHatROwA]
+
+[2022-05-02T11:53:46] Cdogg:
+  https://discord.gg/RyubTxjs
+
+[2022-05-02T11:58:00] Cdogg:
+  For anyone looking to learn about crypto from a beginner level, @Colin K is running another Canadian focused project with a mission: to educate 1M Canadians in web3 investing by 2026 while democratizing access for all Canadians to invest in web3 technologies. Great place to learn and ask questions from fellow 🇨🇦 s
+
+[2022-05-10T12:28:44] LukaBloomRox [replying to msg 970714730194939934]:
+  Invalid invite 😦 please reissue.
+
+[2022-05-10T12:29:57] Cdogg [replying to msg 973622630550761482]:
+  https://discord.gg/yD97XMFKYz
+
+[2022-05-10T12:30:07] Cdogg:
+  Let me know if this works^
+
+[2022-05-15T22:03:47] Gramma'J:
+  @Cdogg works. Thx
+
+[2022-05-18T00:06:40] LukaBloomRox [replying to msg 973622980401831946]:
+  I'm in, thanks !
+
+[2022-06-04T20:55:12] Cdogg:
+  https://twitter.com/CanadianPolling interesting "one man project" tracking Canadian polling
+
+  [EMBED: Polling Canada (@CanadianPolling)] Latest polling data from across Canada // Follow @USA_Polling + @PollingAusNZ + @UK_Polling // Consider Supporting: https://t.co/93gDMtcjn9
+  [URL: https://twitter.com/CanadianPolling]
+
+[2022-06-04T20:57:00] Cdogg:
+  From: https://338canada.com/
+
+  [URL: https://338canada.com/]
+
+[2022-06-12T10:18:53] LukaBloomRox:
+  An excellent retrospective on the history of DAOs and what is to come after the so-called "DAO Winter" of 2017 : https://future.com/building-and-running-a-dao-why-governance-matters/
+
+  [EMBED: Building and Running a DAO: Why Governance Matters] Governing the decentralized protocols associated with DeFI and NFT communities requires significant coordination costs which can be reduced by decentralized autonomous organizations.
+  [URL: https://future.com/building-and-running-a-dao-why-governance-matters/]
+
+[2022-06-12T14:05:29] Gramma'J [replying to msg 985548752918036520]:
+  This article blew my mind, I never realized that DAO had such a long history. The article is very well written and initially I was able to understand but as it went on it became a riddle I couldn't decipher. Questions: how much does what we want to build relate to what's already been done? What suggestions or cautions that are listed in the article should we consider? Will the DAO need a corporation to keep it maintained?
+
+[2022-06-18T21:33:03] LukaBloomRox:
+  A good primer on tokens vs ledgers : https://dergigi.com/2021/01/14/bitcoin-is-time/
+
+  [EMBED: Bitcoin Is Time | dergigi.com] Keeping track of things in the informational realm requires keeping track of time.
+  [URL: https://dergigi.com/2021/01/14/bitcoin-is-time/]
+
+[2022-07-15T05:46:01] LukaBloomRox:
+  Awesome article about building defi systems around a pessimistic view of human trustworthiness and the danger of having one foot in centralized finance and the other foot in decentralized finance : https://substack.com/redirect/886b9c26-fb0f-40d5-bdec-adf58aac76fe?u=63442026
+
+  [EMBED: DeFi Will Never Die] Centralized crypto banks are dying. DeFi is thriving.
+  [URL: https://substack.com/redirect/886b9c26-fb0f-40d5-bdec-adf58aac76fe?u=63442026]
+
+[2022-07-18T21:29:44] LukaBloomRox:
+  I'm just starting to read this paper entitled "Buying Votes in the 21st Century - The Potential Use of Bitcoins and Blockchain Technology in Electronic Voting Reform" : will extend this entry if anything interesting in there : https://journals.library.ualberta.ca/asperreview/index.php/asperreview/article/view/67    .  It raises a very important security-related concern, to wit : ```“behaviour-based clustering techniques can unveil, to a
+  large extent, the profiles of 40% of Bitcoin users, even if these users try to
+  enhance their privacy by manually creating new addresses.```.  I brought up a similar point in my other post on this server when I discussed possible use of protocols such as Tornado to produce an anonymized version of a netizen (which was made by somebody on the Kleros server and copied back by me).  Tornado rules of use specifically mention that users should "mix it up" and not be too predictable so that they don't create bread crumb trails that can be followed back to their (supposedly) private identity.   They outline some key characteristics a blockchain-based voting system must have, namely : ```"facilitated accessibility and reasonable accommodation, voter anonymity…, accurate
+  and prompt results, comprehensible and transparent processes, system security and risk assessment, detection of problems and remedial contingencies…, effective and
+  independent oversight, and cost justification and efficiency"```.  It brings up an interesting point of whether or not multiple votes would be allowed and, if so, how the system would handle this (ie. to prevent coercion, a user might vote one way when with a coercing party and another way when alone, many systems allow only the most recent vote.  Also, combinations of electronic and paper voting in a hybrid/mixed system would likely still be required).
+
+[2022-07-18T21:44:43] Cdogg:
+  Not too much precedent for liquid democracy nor many experts, but here is an awesome video where 12 people who have been studying this vigorously having a great discussion on this. Getting some people like this to come speak in our group and lend advice would be massive!
+
+[2022-07-18T21:44:47] Cdogg:
+  https://youtu.be/AiZPbVcsdTY
+
+  [EMBED: Liquid Democracy—A Transatlantic Affair] On both sides of the Atlantic, liquid democracy continues to strike a chord in the field of democratic self-organization. By embracing individual freedom of choice, it seeks to reconcile the idealistic appeal of pure democracy with the practicality of representation. Liquid democracy is of particular interest for democratic governance in civil s...
+  [URL: https://www.youtube.com/watch?v=AiZPbVcsdTY]
+
+[2022-07-18T21:45:38] LukaBloomRox [replying to msg 998767313065103370]:
+  Make it happen, man !
+
+[2022-07-18T21:45:49] Cdogg:
+  For anyone still curious on what we are trying to build or what liquid democracy is, this video should answer most questions^
+
+[2022-07-18T21:46:30] Cdogg [replying to msg 998767544561320056]:
+  That is the next move on my end to start sending out some cold emails/msgs and maybe get our Twitter spaces up and running again
+
+[2022-07-19T18:32:05] LukaBloomRox [replying to msg 998763539890192496]:
+  A voting period of one week is recommended to ensure that any transactions "stuck" due to insufficient transaction fees would have a chance to go through, and multiple votes (if allowed) would also have a chance to be counted (this could be compared to the current system that provides early polling options).  They also state that legislative acceptance and expert oversight is necessary for mass adoption : ```Appointing an [oversight] 
+  board supported by various political parties, members of the judiciary, and
+  experts on the use of blockchain technology would also greatly assist in
+  building Canadians’ trust of the internet voting system ... the system as a whole is scrutinized for inconsistencies, errors,
+  and compliance with current election practices and legislation ... it may be an idea to have board terms overlap.```.  And, finally, there is the question of costs to the taxpayer with any kind of electronic system, including costs to establish internet hot spots at polling stations where connectivity does not otherwise exist : ```It is unclear whether the costs of implementing an e-voting
+  system would be outweighed by its utility.```.     And, on the most likely issues that could be taken with such as system : ```the main implementation obstacles are likely to be public
+  confidence (in the system and the oversight board), technical issues pertaining
+  to the use and development of the voting technology itself, and the purchase,
+  maintenance and storage of equipment.```
+
+[2022-07-19T20:11:50] LukaBloomRox:
+  This book looks awesome!  I'm going to read it and will report back.  https://liquidfeedback.com/en/book-the-principles-of-liquidfeedback.html   It discusses the software https://liquidfeedback.com/en/
+
+  [EMBED: LiquidFeedback - The Democracy Software] The official home page of the LiquidFeedback project.
+  [URL: https://liquidfeedback.com/en/book-the-principles-of-liquidfeedback.html]
+  [EMBED: LiquidFeedback - The Democracy Software] The official home page of the LiquidFeedback project.
+  [URL: https://liquidfeedback.com/en/]
+
+[2022-07-21T15:50:27] Gramma'J:
+  Step 1, a conversation needed to have? 
+  https://www.thelastamericanvagabond.com/digitalhell/
+
+  [EMBED: NYU School of Law Warns Digital ID "Paving a Digital Road to Hell"] New York University's Center for Human Rights and Global Justice issued a warning about the risks to human rights posed by digital identity.
+  [URL: https://www.thelastamericanvagabond.com/digitalhell/]
+
+[2022-07-21T22:34:24] LukaBloomRox [replying to msg 999765320560562276]:
+  My take?  Give people decentralized digital identities, allow them to opt-in or opt-out of any potential use of their digital identity for any purpose whatsoever.  Everything transparent, with appropriate privacy maintained.  Nothing coerced.  Nothing implicit.  Everything explicit.  Remove permissions at any time.
+
+[2022-07-21T22:36:16] Gramma'J:
+  That was my take also but I haven't found one that I'm comfortable with being truly decentralized. Have you?
+
+[2022-07-23T22:59:34] LukaBloomRox:
+  Here's a reference to additional kinds of proportional voting techniques that can use to better ensure the makeup of a legislature can better reflect the will of the people : https://www.fairvote.ca/introprsystems/
+
+  [EMBED: Intro to PR systems - Fair Vote Canada] What is proportional representation? Proportional representation is a principle that 30% of the vote should mean about 30% of the seats. Read an intro to system basics.
+  [URL: https://www.fairvote.ca/introprsystems/]
+
+[2022-07-23T23:29:30] LukaBloomRox [replying to msg 999867448234885170]:
+  I'm putting my money on democracy.earth's Proof Of Humanity project, but I haven't had enough time to do a deep dive and kick the tires to understand its pros/cons.  This is spearheaded by Santi Siri, with collaboration with Kleros and Gitcoin :  https://kleros.gitbook.io/docs/products/proof-of-humanity/poh-faq    https://www.youtube.com/watch?v=3HEGAeTtnko    https://www.linkedin.com/in/santisiri/
+
+  [EMBED: Proof of Humanity FAQ] Frequently Asked Questions about Proof of Humanity
+  [URL: https://kleros.gitbook.io/docs/products/proof-of-humanity/poh-faq]
+  [EMBED: Crypto UBI with Santi Siri of Proof of Humanity | GreenPill #3] ✨ Subscribe to the Green Pill Podcast ✨
+https://availableon.com/greenpill 
+
+🟢 Get the GreenPilled Book 🟢
+https://greenpill.party/ 
+
+Apple Show Link: 
+https://podcasts.apple.com/us/podcast/greenpill/id1609313639 
+
+Spotify Show Link:
+https://open.spotify.com/show/0l6aXWC94dd0RA3tkKfxjd?si=5fdadfbcd8d34bd4 
+
+-----
+Santi Siri - GreenPill #2
+
+Santiag...
+  [URL: https://www.youtube.com/watch?v=3HEGAeTtnko]
+
+[2022-07-24T09:27:35] Gramma'J [replying to msg 1000598087972163605]:
+  I've long been a fan of proportional representation which I can see working effectively within the liquid democracy scope. I personally would like to do away with blanket pigeon holes and deal with issues at hand as per the discussed examples in the last weekly meeting.
+
+[2022-07-24T20:40:21] LukaBloomRox [replying to msg 1000756132916236308]:
+  Just so I understand, could you expand on what you mean by "blanket pigeon holes" and describe what "issues at hand" you mean ?
+
+[2022-07-25T16:13:14] Gramma'J [replying to msg 1000925442217357442]:
+  Blanket pigeon holes meaning voting liberal, conservative, etc. Issues being voted on having the preference of what is best for the community, not voting as a 'liberal' but as a 'resident' of the community. Does that clarify okay? 😊
+
+[2022-07-26T22:39:17] LukaBloomRox:
+  Here's a copy of the bibliography from the Google Votes white paper, for those intrepid members who have enough time to dive into them.  For my part, I'm reviewing the LiquidFeedback paper and will post back learnings here.
+
+[2022-07-26T23:27:46] LukaBloomRox:
+
+  [ATTACHMENT: GoogleVotesBibliography.txt]
+
+[2022-07-26T23:31:54] LukaBloomRox:
+  And ... the copy of the bibliography from the LiquidFeedback white paper.
+
+  [ATTACHMENT: LiquidFeedbackBibliography.txt]
+
+[2022-07-30T21:38:22] LukaBloomRox:
+  Interesting article - in order to not go the way of China's social credit system, people should have the right to burn or hide their soul-bound tokens (ie. badges) : https://fortune.com/2022/05/26/what-are-soulbound-tokens-web3-buterin/
+
+  [EMBED: What are SBTs?] Ethereum founder thinks soulbound tokens are the future of Web3
+  [URL: https://fortune.com/2022/05/26/what-are-soulbound-tokens-web3-buterin/]
+
+[2022-08-21T10:28:41] LukaBloomRox:
+  Awesome videos on ranked choice voting!  https://youtu.be/2crVSDqHGYY    https://youtu.be/oHRPMJmzBBw    https://www.youtube.com/watch?v=8Z2fRPRkWvY    https://www.youtube.com/watch?v=HoAnYQZrNrQ
+
+  [EMBED: Ranked-choice voting: How it works in the NYC mayor race and beyond] As New York voters cast their ballots in the city’s primary elections this year, they’ll have the option of ranking five candidates instead of choosing just one. It’s called ranked-choice voting, and its advocates say it promises to improve democracy as we know it.
+
+In a traditional voting system, voters select just one candidate. With ranked-ch...
+  [URL: https://www.youtube.com/watch?v=2crVSDqHGYY]
+  [EMBED: How does ranked-choice voting work?] This year's election represents a major test for ranked-choice voting in Minneapolis. Thirty-five candidates are competing in the most hotly contested mayor's race the city has seen in 20 years. Under the city's ranked choice voting system, also called instant runoff voting, voters choose up to three candidates and rank them -- first choice, sec...
+  [URL: https://www.youtube.com/watch?v=oHRPMJmzBBw]
+  [EMBED: What is Ranked Choice Voting?] In most parts of the United States, voters select a single candidate for each position on their ballot, and the candidate with the most votes wins. This is known as single-choice, winner-take-all, which can sometimes result in the election of a candidate who earned only a small percentage of the vote. But that’s not the only way of electing our ...
+  [URL: https://www.youtube.com/watch?v=8Z2fRPRkWvY]
+  [EMBED: Voting Systems and the Condorcet Paradox | Infinite Series] Viewers like you help make PBS (Thank you 😃) . Support your local PBS Member Station here: https://to.pbs.org/donateinfi
+
+What is the best voting system? Voting seems relatively straightforward, yet four of the most widely used voting systems can produce four completely different winners. Get 10% off a custom domain and email address by going to...
+  [URL: https://www.youtube.com/watch?v=HoAnYQZrNrQ]
+
+[2022-08-21T17:58:13] LukaBloomRox:
+  https://www.youtube.com/playlist?list=PLej2SlXPEd37YwwEY7mm0WyZ8cfB1TxXa
+
+  [EMBED: CGP Grey Voting Series] 
+  [URL: https://www.youtube.com/playlist?list=PLej2SlXPEd37YwwEY7mm0WyZ8cfB1TxXa]
+
+[2022-08-21T18:13:00] LukaBloomRox [replying to msg 1001680147331682335]:
+  That's Blockchain or Shardspace!!!  Page 48, Chapter 3 "Open Ballot vs. Secret Ballot"```First of all, it has to be noted that verifying one’s own ballot isn’t as easy as it appears. If you use a computer to cast your vote, and if this computer has been manipulated by an attacker, then it is not suﬃcient to use your own computer to verify that your ballot has been published (and counted) correctly because an attacker could manipulate any information displayed. Instead of using only your own computer for veriﬁcation, various channels should be used to publish the cast ballots. To verify that your own vote is counted correctly you’d need to ensure that the ballot data shown to you is the same as the ballot data shown to other voters, who verify their own votes. Assuming disciplined behavior of all participants, it is thus possible for each voter to verify that his or her vote has been counted correctly and that there were no malicious extra ballots inserted to the count.```
+
+[2022-08-21T18:19:04] LukaBloomRox [replying to msg 1011035218121085030]:
+  Chapter 3 also talks about enabling everybody to validate the correctness of voting results.  I see that this could be done through a smart contract (ie. open source visible by all) that analyzes a given set of voting results and does validity checks against them.  Then, in in a more positive spin of the tradition of "script kiddies" https://en.wikipedia.org/wiki/Script_kiddie  anybody could press the button and have the contract do the validity check.  If any bugs are discovered in the smart contract then pull requests could be submitted as is done with any open source software to ensure better and better trustworthiness in the validation code may be built up over time.
+
+  [EMBED: Script kiddie] A script kiddie, s'kiddie, or skid is a relatively unskilled individual who uses scripts or programs, such as a web shell, developed by others to attack computer systems and networks and deface websites, according to the programming and hacking cultures. It is generally assumed that most script kiddies are juveniles who lack the ability to write...
+  [URL: https://en.wikipedia.org/wiki/Script_kiddie]
+
+[2022-08-21T18:39:11] LukaBloomRox [replying to msg 1011036744713511084]:
+  Figure 3.1 shows the connundrum that CanaDAO is trying to fix : we want a system that guarantees anonymity and verifiability achieved via the use of digital technology.
+
+  [ATTACHMENT: unknown.png]
+
+[2022-08-21T20:40:33] LukaBloomRox [replying to msg 1011041808291213402]:
+  Here's a fascinating study done showing how easily it is to manipulate results obtained from electronic voting machines.  This raises the fascinating topic of which parts of a system have the largest "attack surface" and could become a weak link in the chain.  For example, a preexisting bug in the operating system of a mobile phone could allow an attacker to manipulate votes even when using an otherwise secure mobile voting app.
+
+  [ATTACHMENT: Wahlcomputerproblem_Translated_via_MS_Word_from_the_original_on_Aug_21.pdf]
+
+[2022-08-21T21:02:51] LukaBloomRox:
+  Here's an introduction to BlockCerts, similar I think to Radix Badges.  More specifics in the #software-dev channel.  https://www.blockcerts.org/
+
+  [EMBED: Blockchain Credentials] Build apps that issue and verify blockchain-based credentials for academic credentials, professional certifications, workforce development, and civic records.
+  [URL: https://www.blockcerts.org/]
+
+[2022-08-21T21:11:03] LukaBloomRox [replying to msg 1011072351741423647]:
+  Disclaimer : LiquidFeedback was never designed to be operated within a Parliament, but their white paper in Chapter 6 does discuss its use by political parties (I'll provide notes when I read this chapter).
+
+[2022-08-21T21:13:00] LukaBloomRox [replying to msg 1011080027091251270]:
+  The LiquidFeedback team also warns : ```We would like to advise our readers to be cautious when read-ing about promises made by the vendors of secret electronic vot-ing solutions. We also want to repeat: When judging these sys-tems, it is important to not only consider the presumed math-ematical properties but also the assumptions leading to these properties as well as the voter’s ability to verify their correct application.  ... LiquidFeedback is not implementing secret voting but only aims for those use cases where a recorded vote is intended.     ...    Thus LiquidFeedback solely relies on the “open electronic ballot” as method to decide on issues or to rate proposals.```
+
+[2022-08-30T14:38:54] Gramma'J:
+  What is a DAO
+  https://t.me/JudesResearch/590
+
+  [EMBED: Research and Resources] https://youtu.be/KHm0uUPqmVE
+  [URL: https://t.me/JudesResearch/590]
+
+[2022-08-30T15:59:02] LukaBloomRox [replying to msg 1014242831897989292]:
+  I love this video and channel (Whiteboard Crypto is awesome) !  It's one of the first ones I watched when I was starting on my crypto journey.
+
+[2022-08-31T15:26:12] LukaBloomRox:
+  What do you think about this course?  Useful? Waste of funds?  https://www.blockchain-council.org/certifications/certified-dao-expert/
+
+  [EMBED: Blockchain Council Certified DAO Expert™ | Blockchain Council] One of the most incredible concepts to be successfully implemented through blockchain technology is the DAO, a decentralized autonomous organization. A DAO is intended to enhance the traditional management structure of many companies. While the idea of decentralized organizations isn't new, the use of smart contracts to automate a few of their w...
+  [URL: https://www.blockchain-council.org/certifications/certified-dao-expert/]
+
+[2022-08-31T15:59:25] Gramma'J:
+  @LukaBloomRox  I like it. A perfect step after learning smart contracts. Even taking a free course still costs money for the test and certificate. I think the price is a fair one. What do you think?
+
+[2022-09-01T13:50:56] LukaBloomRox:
+  Another fantastic Bitcoin learning site : https://21-ways.com/
+
+  [EMBED: 21 Ways - 21 Ways To Look At Bitcoin - 21 Ways To Look At Bitcoin ...] An exploration of the prismatic nature of Bitcoin.
+  [URL: https://21-ways.com/]
+
+[2022-09-01T13:51:17] LukaBloomRox [replying to msg 1014625479749275729]:
+  What is the price for this organization all-in ?
+
+[2022-09-01T15:35:06] Gramma'J [replying to msg 1014955622535548938]:
+  $149 US, DAO Expert, 8 hours, lifetime access
+  Although maybe best to wait till after the Ethereum merge before investing in anything
+
+[2022-09-03T16:01:03] Gramma'J:
+  https://superbenefit.mirror.xyz/SKKglrTiDUh5nuZX0cPOmI0a2fXr7uEw03Y1qNUAQ90
+
+  [EMBED: Minimum Viable  Permissionless-ness] Rowan is a contributor to SuperBenefitDAO and works on scalable models of coordination and fractal DAO governance. Gratitude to Michael Lewkowitz for contributing to this article and for his deep insight and belief in the possibility of Web3. This article is the fourth in our series exploring the concept of DAOs as networks and their evolutionar...
+  [URL: https://superbenefit.mirror.xyz/SKKglrTiDUh5nuZX0cPOmI0a2fXr7uEw03Y1qNUAQ90]
+
+[2022-09-03T16:03:00] Gramma'J [replying to msg 1015713054283014174]:
+  👆 "case for a very simple “primitive” from which we can build permissionless access into DAOs out of which effective collective intelligence can emerge"
+
+[2022-09-03T17:14:47] Gramma'J:
+  https://youtu.be/Rn1Nd81QkrM
+
+  [EMBED: Talk | Overview of Proof of Personhood SDK] Join Remco Bloemen of Worldcoin for a talk titled "Overview of Proof of Personhood SDK." 
+
+This talk is part of ETHAmsterdam, the first in-person hackathon for ETHGlobal since ETHLondon in 2019.  Join over 800 likeminded engineers, designers, and creators to build and learn over one full weekend at the Beurs Van Berlage in Amsterdam. ETHAmsterda...
+  [URL: https://www.youtube.com/watch?v=Rn1Nd81QkrM]
+
+[2022-09-03T17:22:44] Gramma'J [replying to msg 1015731612287258656]:
+  👆 I am so excited to share this link to a talk regarding Proof of Personhood SDK. They have considered aspects that we feel important such as: decentralized open source, privacy, and trust. Also, one person, one vote and confirming that's what you wanted to vote on and how you wanted to vote.  The Q & A answers issues we would be concerned with. 🇨🇦
+
+[2022-09-08T12:03:27] Gramma'J:
+  https://youtu.be/EvknN89JoWo  food for thought
+
+  [EMBED: The Man Who Killed Millions and Saved Billions] Fritz Haber is the scientist who arguably most transformed the world. Part of this video is sponsored by Wren. Offset your carbon footprint on Wren: ​https://www.wren.co/start/veritasium1. For the first 100 people who sign up, I will personally pay for the first month of your subscription!
+
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+A h...
+  [URL: https://www.youtube.com/watch?v=EvknN89JoWo]
+
+[2022-09-14T07:26:53] LukaBloomRox [replying to msg 1011077965930578020]:
+  BlockCerts also makes it possible to issue many certificates in a single transaction (better for certifications that don't change, such as "MIT 2016 grads" as opposed to "MIT grads" which would have to be updated once per year).
+
+[2022-09-30T11:12:23] ARK-RAY [replying to msg 1019569928594010152]:
+  If you have some info or provide knowledge on BlockCerts I can integrate it in the white paper
+
+[2022-09-30T11:49:45] LukaBloomRox [replying to msg 1025424882009391104]:
+  This is an area of active research, I haven’t had time yet to dig into the various identity providers yet to do a full comparison.
+
+[2022-10-01T11:00:38] Gramma'J:
+  https://a16z.com/2018/02/10/crypto-readings-resources/
+
+  [EMBED: Crypto Canon | Andreessen Horowitz] Here’s a list of crypto readings and resources (2018-2019). It’s organized from building blocks and basics; foundations (& history); and key concepts — followed by specific topics such as governance; privacy and security; scaling; consensus and governance; cryptoeconomics, cryptoassets, and …
+  [URL: https://a16z.com/2018/02/10/crypto-readings-resources/]
+
+[2022-10-01T11:01:28] Colin K [replying to msg 1025784313037475973]:
+  Awesome resource.
+
+[2022-10-01T11:12:40] Gramma'J [replying to msg 1025784524510089308]:
+  Shared from Discord Web3  https://discord.gg/bUaQ46R4
+
+[2022-10-02T15:49:41] ARK-RAY:
+  Liquid Democracy described in simple words (video) https://www.youtube.com/watch?v=fg0_Vhldz-8
+
+  [EMBED: Liquid Democracy In Simple Terms] A video file to download for editing purposes can be found at http://lab.jochmann.me
+This video is free to use for educational purposes. Translate it from English into your language, add subtitles, edit it, whatever, just please give reference to me if you do derivative work: jochmann.me
+___
+Script:
+Did you know the word politics comes from anci...
+  [URL: https://www.youtube.com/watch?v=fg0_Vhldz-8]
+
+[2022-10-06T17:46:33] Gramma'J:
+  https://wiki.hyperledger.org/plugins/servlet/mobile?contentId=62227952#content/view/62227952
+
+[2022-10-06T17:47:44] Gramma'J [replying to msg 1027698405302079589]:
+  👆Free lesson, register early, limited attendance, join me...👇
+
+[2022-10-06T20:23:16] Gramma'J:
+  Free course to learn what to know when developing, testing, and deploying dapps on public networks   https://wiki.hyperledger.org/plugins/servlet/mobile?contentId=71700485#content/view/71700485
+
+[2022-10-10T13:06:07] Gramma'J:
+  https://vitalik.eth.limo/general/2022/09/20/daos.html
+
+  [EMBED: DAOs are not corporations: where decentralization in autonomous org...] 
+  [URL: https://vitalik.eth.limo/general/2022/09/20/daos.html]
+
+[2022-10-14T11:47:50] Gramma'J:
+  https://blog.aragon.org/how-to-join-a-dao/
+
+  [EMBED: How to Join a DAO] Spoiler alert: it's super easy!
+  [URL: https://blog.aragon.org/how-to-join-a-dao/]
+
+[2022-10-22T20:02:20] LukaBloomRox:
+  This plain-language article is important to understand and relates to understanding the strength of a censorship resistant digital identity solution : https://blog.cryptographyengineering.com/2011/09/29/what-is-random-oracle-model-and-why-3/
+
+  [EMBED: What is the Random Oracle Model and why should you care? (Part 1)] This is the first in a series of posts on the Random Oracle Model.  This might get a little wonky for some people’s tastes, so if you’re not interested in provable security, no problem.…
+  [URL: https://blog.cryptographyengineering.com/2011/09/29/what-is-random-oracle-model-and-why-3/]
+
+[2022-10-23T12:54:07] Gramma'J:
+  https://siliconangle.com/2022/10/14/bitcoin-community-casts-wary-eye-government-regulation-central-banks/
+
+  [EMBED: Bitcoin community casts wary eye at government regulation and centr...] The cryptocurrency community is on a collision course with government regulators and the centralized banking system, and the outcome could have big repercussions for a digital currency model based on
+  [URL: https://siliconangle.com/2022/10/14/bitcoin-community-casts-wary-eye-government-regulation-central-banks/]
+
+[2022-10-23T12:58:18] Gramma'J [replying to msg 1033785407411855370]:
+  Suggestions: "Change the narrative." 👆
+  A great suggestion to consider applying in our outlook and presentation. 👆
+
+[2022-10-23T14:07:14] Gramma'J:
+  Joe Rogan interviews Steve Jobs, an AI-generated podcast:
+   https://podcast.ai/
+
+  [EMBED: podcast.ai] The AI-generated podcast.
+  [URL: https://podcast.ai/]
+
+[2022-10-23T14:08:46] Gramma'J [replying to msg 1033803804119941241]:
+  👆Speaking of outlook and presentation, Jobs is a great example to follow.👆
+
+[2022-10-30T15:40:55] LukaBloomRox [replying to msg 1011080520244928622]:
+  Ok, I've finished reading the LiquidFeedback white paper, it has appendices that show all the algorithms they use to sort issues up for debate, as well as suggestions within these issues, to ensure minorities get a voice but noisy minorities are filtered.   It also has a "polling mode" that actually lets you add additional initiatives if you don't like the polling questions, so badly worded poll questions would be able to be mitigated and voter sentiment more accurately captured.    Now, onto the Liquid Democracy Journal, which has some articles on porting LiquidFeedback to blockchain ...  I'll post those observations on the #🧐︱research channel.
+
+[2022-10-31T20:04:18] Gramma'J:
+  I got the invite to the early acceptance Road to Web3 University course!  Now to start working on earning my PoKs . https://macbudkowski.com/how-to-explain-web3-products/
+
+  [EMBED: How to explain what your web3 product does and convince users to tr...] Learn 5 rules to explain your web3 product. See examples from companies such as Dune Analytics, MetaMask, Ledger, Royal, Arweave & more.
+  [URL: https://macbudkowski.com/how-to-explain-web3-products/]
+
+[2022-11-18T20:51:21] Gramma'J:
+  https://docs.alchemy.com/docs/welcome-to-the-road-to-web3
+
+  [EMBED: Welcome to the Road to Web3] Learn about Alchemy's Road to Web3 series, a 10-week, self-paced web3 developer program to help new blockchain devs go from beginner to advanced.
+  [URL: https://docs.alchemy.com/docs/welcome-to-the-road-to-web3]
+
+[2022-11-18T20:52:56] Gramma'J:
+  https://docs.alchemy.com/docs/how-to-install-a-web3-wallet
+
+  [EMBED: How to Install a Web3 Wallet] Instructions for how to download and create a Web3 wallet for Ethereum and other chains.
+  [URL: https://docs.alchemy.com/docs/how-to-install-a-web3-wallet]
+
+[2022-11-18T20:55:02] Gramma'J [replying to msg 1043343089445654580]:
+  👆 step by step instructions, explanations, and visuals on several different types of wallets.
+
+[2022-11-20T00:40:31] LukaBloomRox [replying to msg 1043343617965686804]:
+  FYI, I currently recommend the Ledger cold noncustodial wallet, Metamask, Muun and Radix hot noncustodial wallets, and custodial wallets with exchanges Coinbase, Bitcoin Well, Blockchain.com, Netcoins and finally the cool app Fountain (streaming sats on the Lightning network to pay podcast creators, sats also flow back for listener appreciation - currently, 1,000 sats equals about one Canadian quarter).
+
+[2022-11-20T15:15:45] Gramma'J [replying to msg 1043762747592155196]:
+  Thank you, I appreciate your insight and experience. The info I linked to was from Alchemy and while I was reading, I was wondering why they aren't referencing a cold wallet like Ledger, or at least the importance of off-site (non-digital) storage and how to set it up for ones-self. Do know of a site where they detail how to do this? I have a Ledger wallet but to be able to make an extra thumb or flash drive instructions would be ideal.
+
+[2022-11-21T12:34:11] LukaBloomRox [replying to msg 1043983007486312659]:
+  Simply put, take your 12-word phrase and write it on paper, etch it on metal, or place it in some other long-lasting form.  Put it in your safe and never show it to anybody because "Not your keys, not your coins".  I'm not sure what you mean about "making an extra thumb or flash drive ", my Ledger Nano X looks like a (very) large thumb drive but it really isn't, it's a mini computer with a sophisticated security chip that holds my secrets deep in hardware, requests arrive on the device for signing/approval, and only signed requests are sent off the device.   Even if I lost the device I could always recreate it with my original 12-word phrase.   NOTE : Muun wallet goes beyond the 12-word phrase and creates a full recovery kit, it's quite the sight to behold, don't take my word for it, read for yourself!  https://blog.muun.com/why-not-just-a-mnemonic/
+
+  [EMBED: Self-Custody in Muun:
+Why Not just a Mnemonic?] TL;DR  Muun uses advanced bitcoin scripts for its security model (with multisig) and to enable instant and cheap transactions (with lightning).  Mnemonics are a great backup mechanism to store private keys but lack other information required for spending multisig and lightning funds independently. Having just a mnemonic would mean
+  [URL: https://blog.muun.com/why-not-just-a-mnemonic/]
+
+[2022-11-23T23:46:06] Gramma'J [replying to msg 1044304736813338745]:
+  I put my password database on a flash drive, set up the Ledger on the desktop and synced to the mobile Ledger Live app.  The password manager that I use is KeePass, been using it for awhile now so learning curve on that was already done. I have a new laptop with Linux OS, still learning the commands in the Terminal. Then the Wallets. I'm methodical and have to understand everything before I'm comfortable moving forward. Being that, slows me down, just can't go willy nilly, but helps me in the future when I help someone else along.
+
+[2022-11-25T11:45:33] LukaBloomRox [replying to msg 1045198604408729610]:
+  Ah, I see, I have my encrypted password database stored on Dropbox with the desktop version of the windows mobile (!?) CodeWallet as my primary encrypted data store, and as NordPass matures I'm slowly migrating content over there, as it allows for password/credit card/secure note content to be covered and encrypted on their cloud server and available on any device.
+
+[2022-11-25T12:01:33] Gramma'J:
+  I'll be looking at Nord services further for sure. I'm interested in companies and products that carry our, CanaDAO ethics and outlook,  I have a ZimaBoard for a personal cloud server. Have you seen the ZimaBoard? https://www.zimaboard.com/
+
+  [EMBED: ZimaBoard - World's First Hackable Single Board Server] UZimaBoard is world's first hackable single board server. It is a hybird of micro server and SBC (single board computer). It's designed for building a low cost NAS, media server, and software router as your home automation and entertainment center.
+  [URL: https://www.zimaboard.com/]
+
+[2022-11-30T00:50:57] LukaBloomRox [replying to msg 1045746075677503498]:
+  As I plan on doing Lightning and Radix DLT validation, I'm using a frame.work https://frame.work/ca/en/products/mainboard?v=FRANFG000C  with 4TB SSD and 64GB RAM as my desktop cloud server, I have a https://github.com/FrameworkComputer/Mainboard/tree/main/Mechanical#printable-case and a https://www.apc.com/us/en/product/BX1500M/apc-back-ups-1500-compact-tower-1500va-120v-avr-lcd-10-nema-outlets-5-surge/ UPS and a https://www.alcatelmobile.com/product/mobile-broadband/mobile-wifi/linkkey-lte-cat4-usb-dongle/ cellular stick to effect a dual-homed network drop and UPS functionality (since if such a server has an uptime of less than 98%, I get fined/slashed).  I'll get an additional fiber to the home and a https://support.bell.ca/internet/products/home-hub-3000-modem to carry my traffic completely separately from my home service.  DeFi only works when it is truly decentralized, the more of these servers, the more choke points, the more difficult it is to take the network down.  I'll be running free https://ubuntu.com/pro with https://auth.livepatch.canonical.com/ and backing up via , https://www.acronis.com/en-us/products/cloud/cyber-protect/ ,  and securing with https://www.fail2ban.org/wiki/index.php/Main_Page.    I'm also securing with https://ubuntu.com/security/certifications/docs/usg/cis/compliance , https://implex.io/posts/ubuntu-20-04-setup/ , and https://linuxconfig.org/how-to-open-allow-incoming-firewall-port-on-ubuntu-20-04-focal-fossa and https://kb.acronis.com/firewallsettings and https://techguides.yt/guides/secure-linux-server/ .
+
+  [EMBED: Mainboard] Available in three configurations of Intel 11th Gen Core i5 and i7 processors, offering fantastic performance, great power efficency, PCIe 4.0, and Intel’s new Xe Graphics, delivering a massive leap over previous generations. The Mainboard is easy to replace and upgrade, and comes with the Heatsink
+  [URL: https://frame.work/ca/en/products/mainboard?v=FRANFG000C]
+  [EMBED: APC Back UPS 1500, Compact Tower, 1500VA, 120V, AVR, LCD, 10 NEMA o...] BX1500M - APC Back UPS 1500, Compact Tower, 1500VA, 120V, AVR, LCD, 10 NEMA outlets (5 surge) | APC USA
+  [URL: https://www.apc.com/us/en/product/BX1500M/apc-back-ups-1500-compact-tower-1500va-120v-avr-lcd-10-nema-outlets-5-surge/]
+  [EMBED: LINKKEY LTE cat4 USB DONGLE - Alcatel] Ultra-portable LTE Cat 4
+Instant plug & play connection
+  [URL: https://www.alcatelmobile.com/product/mobile-broadband/mobile-wifi/linkkey-lte-cat4-usb-dongle/]
+  [EMBED: Home Hub 3000 - support, help and troubleshooting from Bell Internet] Having questions about the Home Hub 3000? You'll find all the hints, tips and help here.
+  [URL: https://support.bell.ca/internet/products/home-hub-3000-modem]
+  [EMBED: Mainboard/Mechanical at main · FrameworkComputer/Mainboard] Documentation for the Mainboard in the Framework Laptop - Mainboard/Mechanical at main · FrameworkComputer/Mainboard
+  [URL: https://github.com/FrameworkComputer/Mainboard/tree/main/Mechanical]
+
+[2022-11-30T13:10:24] Gramma'J [replying to msg 1047389251467227206]:
+  WOW. That is a wealth of shared information and time to write it all out! I'll be looking at each link!   Understanding the research you've accomplished to be able to put such a system together with these features. 
+  Can't wait to dive in. C ya later 😊
+
+[2022-11-30T13:11:18] LukaBloomRox [replying to msg 1047575343118160002]:
+  I’ve been working on this for a while. No painter reveals their painting before it’s the right time !
+
+[2022-11-30T13:12:11] Gramma'J [replying to msg 1047575568838828092]:
+  You kept such good notes!
+
+[2022-12-27T21:49:20] LukaBloomRox [replying to msg 1047575791346655242]:
+  Thanks!  I have a few links to add to the base setup : FPR2100 firewall (which can still pass traffic even if the license expires, unlike Meraki).  Also, Ubuntu Clam antivirus.  Most importantly, I discovered that I must install cPanel as the absolute first step after firing up the base server.  Found the following important link : https://docs.cpanel.net/knowledge-base/security/tips-to-make-your-server-more-secure/
+
+  [EMBED: Tips to Make Your Server More Secure | cPanel & WHM Documentation] This document lists several tips that you can use to make your cPanel & WHM server more secure.
+  [URL: https://docs.cpanel.net/knowledge-base/security/tips-to-make-your-server-more-secure/]
+
+[2023-01-09T18:18:16] LukaBloomRox:
+  A fascinating interview with the four creators of LiquidFeedback : https://www.opendemocracy.net/en/can-europe-make-it/liquid-de/
+
+  [EMBED: Liquid democracy, its challenges and its forebears] Until today, particular decisions within software and product development have to be decided by privileged people. LiquidFeedback can democratize the decision-making process. An interview with the founders.
+  [URL: https://www.opendemocracy.net/en/can-europe-make-it/liquid-de/]
+
+[2023-01-11T16:38:25] LukaBloomRox:
+  I'm seeing evidence that there were efforts to implement liquid democracy on the Ethereum chain : https://www.udemy.com/course/how-to-build-decentralized-democracy-dao-in-ethereum-blockchain/  https://github.com/blockchain-council/build-decentralized-democracy-dao-in-ethereum-solidity    https://ethereum.org/en/dao/
+
+  [EMBED: How to Build Decentralized Auto Democracy DAO in Blockchain] Learn to Code A Decentralized Autonomous Organization (DAO) on Ethereum Blockchain and Run Your Business as a Democracy
+  [URL: https://www.udemy.com/course/how-to-build-decentralized-democracy-dao-in-ethereum-blockchain/]
+  [EMBED: GitHub - blockchain-council/build-decentralized-democracy-dao-in-et...] Code base for &quot;How to Build Decentralized Democracy DAO App in Ethereum Blockchain&quot; course in Tosh Academy &amp; Blockchain Council - GitHub - blockchain-council/build-decentr...
+  [URL: https://github.com/blockchain-council/build-decentralized-democracy-dao-in-ethereum-solidity]
+  [EMBED: Decentralized autonomous organizations (DAOs) | ethereum.org] An overview of DAOs on Ethereum
+  [URL: https://ethereum.org/en/dao/]
+
+[2023-01-11T23:55:37] deeehm [replying to msg 1062847981390413979]:
+  Colony.io was built on ethereum, its geared towards organizations not democracy though so it would be better suited for companies or even this initiative internally to make decisions etc.
+
+[2023-01-11T23:56:24] deeehm:
+  Definitely interesting to see initiatives like this!
+
+[2023-01-16T00:08:49] LukaBloomRox:
+  Important concepts to know : https://101blockchains.com/byzantine-fault-tolerance/
+
+  [EMBED: Byzantine Fault Tolerance - A Complete Guide] The introduction of blockchain technology in 2008 with a whitepaper on peer-to-peer electronic cash systems by Satoshi Nakamoto changed the perception of
+  [URL: https://101blockchains.com/byzantine-fault-tolerance/]
+
+[2023-01-31T01:48:46] Gramma'J:
+  https://www.gov.uk/government/consultations/draft-legislation-to-help-more-people-prove-their-identity-online/consultation-on-draft-legislation-to-support-identity-verification
+
+  [EMBED: Consultation on draft legislation to support identity verification] 
+  [URL: https://www.gov.uk/government/consultations/draft-legislation-to-help-more-people-prove-their-identity-online/consultation-on-draft-legislation-to-support-identity-verification]
+
+[2023-02-24T15:21:27] Gramma'J:
+  Understanding Proof of Knowledge  https://youtu.be/fOGdb1CTu5c
+
+  [EMBED: Computer Scientist Explains One Concept in 5 Levels of Difficulty |...] Computer scientist Amit Sahai, PhD, is asked to explain the concept of zero-knowledge proofs to 5 different people; a child, a teen, a college student, a grad student, and an expert. Using a variety of techniques, Amit breaks down what zero-knowledge proofs are and why it's so exciting in the world of cryptography.
+
+Amit Sahai, PhD, is a profe...
+  [URL: https://www.youtube.com/watch?v=fOGdb1CTu5c]
+
+[2023-02-24T15:54:46] Gramma'J:
+  Objectivist  https://youtu.be/lHl2PqwRcY0
+
+  [EMBED: The Mike Wallace Interview with Ayn Rand] "Novelist Ayn  Rand talks with Wallace about the personal philosophy underpinning her books The Fountainhead and Atlas Shrugged, as well as the economy, welfare, the American political system, and taxes."
+
+Originally broadcast 1959. 
+
+Posted with permission of The Mike Wallace Interview Collection, Harry Ransom Center, University of Texas at Aus...
+  [URL: https://www.youtube.com/watch?v=lHl2PqwRcY0]
+
+[2023-02-27T14:54:57] Gramma'J:
+  https://librivox.org/report-on-securing-and-growing-the-digital-economy-by-the-commission-on-enhancing-national-cybersecurity/
+
+  [EMBED: LibriVox] LibriVox
+  [URL: https://librivox.org/report-on-securing-and-growing-the-digital-economy-by-the-commission-on-enhancing-national-cybersecurity/]
+
+[2023-03-01T11:52:13] Monkins:
+  https://blockster.com/building-a-more-interoperable-future-with-verus-pbaas-and-proof-of-power
+
+  [EMBED: Building a More Interoperable Future with Verus PBaaS & Proof of Power] Verus Coin $VRSC is an unstoppable & people-powered public infrastructure. A base that will empower Web3 individuals & communities. In our latest interview, Lead Developer Mike Toutonghi unveils the latest innovations in blockchain technology.
+  [URL: https://blockster.com/building-a-more-interoperable-future-with-verus-pbaas-and-proof-of-power]
+
+[2023-03-19T02:11:35] Gramma'J:
+  Looking up what an Omnibus Bill was, the search resulted in giving an example from 2011 with Harper pushing a collection of bills that were implemented without thorough discussion or consideration. Now it appears omnibus bills are more of the norm with empty seats in the house.     https://quotulatiousness.ca/blog/2011/08/18/omnibus-bills-canadas-equivalent-to-riders-on-us-legislation/
+
+  [EMBED: Omnibus bills: Canada’s equivalent to “riders” on US legislation] 
+  [URL: https://quotulatiousness.ca/blog/2011/08/18/omnibus-bills-canadas-equivalent-to-riders-on-us-legislation/]
+
+[2023-08-06T00:38:25] Gramma'J:
+  dBooks.org collect books from open source resources - from publishers websites or owners blogs. Also authors add ebooks to dBooks.org    https://www.dbooks.org/about/
+
+  [EMBED: About dBooks.org] dBooks.org is an Online Library of Free eBooks. Enjoy reading books on dBooks.org
+  [URL: https://www.dbooks.org/about/]
+
+[2023-09-18T15:37:09] Gramma'J:
+  https://kessen.tech/warning-signs-of-the-beast    Remember when Canada was seen as the peacekeepers? Not anymore, we're in the thick of it. Time to look at what is changing and where you can test your true character striving to be who you want to be. Take a read to see what side of the future you stand and be willing to take positive steps forward.
+
+  [EMBED: Warning Signs of the Beast | Kessen] After the Holocaust, the warning signs of fascism were clear, and circular
+  [URL: https://kessen.tech/warning-signs-of-the-beast]
+
+[2023-09-22T06:50:21] LukaBloomRox:
+  Web3 glosssry - Nice!  From our friends in the Bankless nation.     https://banklesspublishing.com/the-essential-web3-glossary/?utm_source=substack&utm_medium=email
+
+  [EMBED: The Essential Web3 Glossary - Bankless Publishing] Master the vocabulary of web3 and navigate the cryptoverse with ease with this comprehensive glossary.
+  [URL: https://banklesspublishing.com/the-essential-web3-glossary/?utm_source=substack&utm_medium=email]
+
+[2024-02-04T01:21:23] Gramma'J:
+  Blockchain dot org is offering a course on dao. Join for free but the course costs $229. Imagine that's us funds.  Under the heading of who should take the course: "The Certified DAO Expert™ certification program is specifically designed for individuals who have a strong interest in DAOs and aim to excel in this specialized field. Whether you are a DAO expert, DAO creator, moderator, community builder, blockchain consultant, or hold any other DAO or blockchain-related job role, this certification is tailored to meet your needs." https://www.blockchain-council.org/certifications/certified-dao-expert/
+
+[2024-02-05T16:57:18] Gramma'J:
+  ,allowing anyone to create, manage and participate in voting processes and collective decision-making. https://developer.vocdoni.io/get-started/intro
+
+  [EMBED: Vocdoni SDK | Vocdoni developer portal] The Vocdoni SDK is a convenient way to interact with the Vocdoni Protocol
+  [URL: https://developer.vocdoni.io/get-started/intro]
+
+[2024-04-28T16:00:37] Gramma'J:
+  Interested in mining Verus and varrr? Check this out for your information:
+  https://youtu.be/wPxBjN3ZhGs?feature=shared
+
+  [EMBED: Merge Mining Verus and vARRR - Phone Farm Update 2024] Welcome to the New England Crypto household! My name is Matthew, & we are a Crypto Mining Family! 
+
+In todays video we are Mining REAL CRYPTO on Cell Phones once again! We finished our Cell Phone Mining Server Case build around 8 months ago, and it's been hashing away happily ever since. Now it's time to add some more hardware, AND get Merge Min...
+  [URL: https://www.youtube.com/watch?v=wPxBjN3ZhGs]
+
+[2024-04-28T16:04:04] Gramma'J [replying to msg 1234232827554435246]:
+  From here I went down the rabbit hole of 'renewed' or refurbished phones. I'm always looking for affordable phones as I have intentions of de-googling them
+
+[2024-04-28T22:02:03] LukaBloomRox [replying to msg 1234232827554435246]:
+  Lol, I won't be mining the Pirate Chain anytime soon, but I see a lot of activity in the Verus Discord around vARRR.
+
+[2024-05-10T01:38:41] Gramma'J:
+  "Eric Alston is a Scholar in Residence in the Finance Division at the University of Colorado Boulder. Eric’s research and teaching is centered in the fields of law and economics and institutional and organizational analysis, which he applies to research questions in the development of rights along frontiers, the design and implementation of constitutions, and digital governance challenges with an emphasis on cryptocurrencies and blockchain networks. Eric also consults directly with numerous cryptocurrency networks and DAOs on their specific governance design challenges." 
+  https://youtu.be/ABAO2704W8g?feature=shared
+
+  [EMBED: Classic Governance Dilemmas in the Context of DAOs with Eric Alston] ​Eric Alston is a Scholar in Residence in the Finance Division at the University of Colorado Boulder. Eric’s research and teaching is centered in the fields of law and economics and institutional and organizational analysis, which he applies to research questions in the development of rights along frontiers, the design and implementation of cons...
+  [URL: https://www.youtube.com/watch?v=ABAO2704W8g]

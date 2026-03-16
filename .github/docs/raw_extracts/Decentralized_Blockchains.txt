@@ -1,0 +1,18 @@
+Channel: Decentralized Blockchains
+Category: 💬︱general-chat
+Message count: 4
+Date range: 2022-07-12 to 2022-07-12
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Decentralized Blockchains/996438567452680223.json
+================================================================================
+
+[2022-07-12T11:47:40] Cdogg:
+  I know some claim to have various levels of decentralization. But I think in practicality Bitcoin is the most secure and decentralized
+
+[2022-07-12T11:48:21] Gramma'J:
+  And Ethereum is built off that?
+
+[2022-07-12T17:25:49] Cdogg:
+  No but compared to others it’s also pretty secure, not so so much decentralized. More than some less than other Layer 1s
+
+[2022-07-12T17:26:46] Cdogg:
+  It’s still Proof of Work right now which is more secure than proof of stake. Moving to PoS soon, will see if security changes

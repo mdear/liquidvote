@@ -1,0 +1,20 @@
+Channel: Meeting Notes & Followup
+Category: 📝︱working-session-notes
+Message count: 3
+Date range: 2024-05-31 to 2024-05-31
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Meeting Notes & Followup/1245885261146099815.json
+================================================================================
+
+[2024-05-31T13:22:49] Gramma'J:
+  The following link to a site that Gregory recently introduced to me describes a method of voting taking into account concerns and considerations discussed in the meeting today that you may be interested in taking a look at:
+  https://elas.co/blog-full/digital-ballots-using-elas-tokens
+
+  [EMBED: Elas - Blog] Elas is a cutting-edge blockchain development company that empowers entrepreneurs and businesses of all sizes to harness the transformative power of blockchain technology with innovative solutions.
+  [URL: https://elas.co/blog-full/digital-ballots-using-elas-tokens]
+
+[2024-05-31T13:41:45] Gramma'J [replying to msg 1246151917282001037]:
+  An excerpt from the blog posting link above:
+  "Once handed a valid ballot paper, the user would use a secure web-app to cast their vote. Because the knowledge proof is on the ballot, this is something that can be cast from any device that can capture a physical image of the paper and translate its contents, which could be in the format of a QR code, barcode or NFC device."
+
+[2024-05-31T13:49:35] Gramma'J [replying to msg 1246156684066295818]:
+  Honouring the privacy and security of both the person and the vote. IMO  Does this resonate with you?

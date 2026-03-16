@@ -1,0 +1,380 @@
+Channel: Database on the Blockchain
+Category: 📩︱whitepaper
+Message count: 55
+Date range: 2022-11-08 to 2025-08-18
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Database on the Blockchain/1039647962004983888.json
+================================================================================
+
+[2022-11-08T16:09:50] Gramma'J:
+  Database on the Blockchain
+
+[2022-11-08T16:10:52] Gramma'J:
+  Checking a few key tech links today that may be foundational for us : https://www.provendb.c/solutions/developer/  https://www.mongodb.com/databases/blockchain-database  https://blockgeni.com/creating-a-blockchain-database/  https://blog.logrocket.com/top-7-blockchain-based-databases/  https://blockchainmagazine.net/can-blockchain-replace-sql-database-or-it-is-just-an-aberration/  https://en.wikipedia.org/wiki/Blockchain-based_database   https://stackoverflow.com/questions/48418461/can-blockchain-be-stored-in-sql-or-even-nosql-database 
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1022425017138556928
+
+  [EMBED: Blockchain Database: A Comprehensive Guide] Learn what a blockchain is and how it can be used with MongoDB to create a blockchain database.
+  [URL: https://www.mongodb.com/databases/blockchain-database]
+  [EMBED: Creating a blockchain database] Every day more and more blockchain-based applications appear. And this is not surprising. Due to one of the key features of this technology, decentralization. I
+  [URL: https://blockgeni.com/creating-a-blockchain-database/]
+  [EMBED: Top 7 blockchain-based databases - LogRocket Blog] Let's explore the concept of a blockchain-based database and evaluate the top database solutions available to blockchain developers.
+  [URL: https://blog.logrocket.com/top-7-blockchain-based-databases/]
+  [EMBED: Can Blockchain Replace SQL Database? Or It is Just An Aberration] I was re-listening to a Future Thinkers podcast episode with Vinay Gupta recently and he gave a very different perspective to this bitcoin maximalist rhetoric that I was proverbially sword fencing with the evening prior. It is this difference I want to talk about. SQL Databases When ‘SQL’ was invented in the early 1970’s by IBM, it monopolized t...
+  [URL: https://blockchainmagazine.net/can-blockchain-replace-sql-database-or-it-is-just-an-aberration/]
+
+[2022-11-08T16:12:18] Gramma'J:
+  I'm trying to figure out whether or not Radix DLT offers a distributed SQL API that resolves to their on-chain Cerebrus consensus layer.  The Radix support team points to the following page : https://docs.radixdlt.com/main/node-and-gateway/network-gateway.html
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1025442599068241920
+
+[2022-11-08T16:13:06] Gramma'J:
+  Important posting regarding database design for crypto workloads : from the genius behind Radix DLT’s Cerberus shard space  consensus  :      https://twitter.com/fuserleer/status/1575839325224595457?s=46&t=VllSOIwt1_Zdyq1AtCmQhw
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1028227862463000596
+
+  [EMBED: ] Lets talk databases, specifically from a #crypto perspective!
+
+Unless you're a wizard from another realm, your #crypto / #blockchain protocol is going to need some persistent storage to keep track of things like UTXOs, balances, smart-contract variables and a ton of other stuff.
+  [URL: https://twitter.com/fuserleer/status/1575839325224595457?s=46&t=VllSOIwt1_Zdyq1AtCmQhw]
+
+[2022-11-08T16:14:35] Gramma'J:
+  A new Operating System: BlockchainOS
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1028503524700594196
+
+[2022-11-08T17:03:05] Gramma'J:
+  Key concepts we require on top of a noSQL or SQL database abstraction : ORM (Object Relational Model) and automatic migrations.  Some interestingt links : https://www.geeksforgeeks.org/django-orm-inserting-updating-deleting-data/    https://codeforgeek.com/mongodb-orm-for-python/   I have a meeting with MongoDB to discuss noSQL database mappings in more detail.  Not sure yet if we would require SQL DB as a minimum, I only know for sure that noSQL ORMs are in existence.  Learning more and posting when I do ...
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1028696651591860336
+
+  [EMBED: Django ORM - Inserting, Updating & Deleting Data - GeeksforGeeks] Django lets us interact with its database models, i.e. add, delete, modify and query objects, using a database-abstraction API called ORM.
+  [URL: https://www.geeksforgeeks.org/django-orm-inserting-updating-deleting-data/]
+  [EMBED: MongoDB ORM for Python - A Complete Guide | CodeForGeek] Are you a Python developer looking around for a MongoDB ORM for Python for your amazing application? Then this tutorial is just for you!
+  [URL: https://codeforgeek.com/mongodb-orm-for-python/]
+
+[2022-11-08T17:28:09] Gramma'J:
+  This distributed noSQL database may be interesting to look at : https://www.bigchaindb.com/features/ built on Tendermint core https://tendermint.com/core/
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1028969486667218964
+
+  [EMBED: Features & Use Cases • • BigchainDB] Rather than trying to enhance blockchain technology, BigchainDB starts with a big data distributed database and then adds blockchain characteristics - decentralized control, immutability and the transfer of digital assets.
+  [URL: https://www.bigchaindb.com/features/]
+  [EMBED: Tendermint Core | Tendermint] The leading BFT engine for building blockchains.
+  [URL: https://tendermint.com/core/]
+
+[2022-11-08T17:38:17] Gramma'J:
+  Note to@myself to check these out :     https://blog.logrocket.com/top-7-blockchain-based-databases/     https://covenantsql.io/. https://blockchainsql.io/
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1031865547580788756
+
+  [EMBED: Top 7 blockchain-based databases - LogRocket Blog] Let's explore the concept of a blockchain-based database and evaluate the top database solutions available to blockchain developers.
+  [URL: https://blog.logrocket.com/top-7-blockchain-based-databases/]
+  [EMBED: CovenantSQL - The Blockchain SQL Database] CovenantSQL provides decentralized, immutable, and serverless support to ĐApps and non-blockchain projects. CovenantSQL aims to build a better infrastrcture that allows you to have full control over your data and reduces your migration cost.
+  [URL: https://covenantsql.io/]
+  [EMBED: SQL Query - BlockchainSQL.io] 
+  [URL: https://blockchainsql.io/]
+
+[2022-11-08T17:39:26] Gramma'J:
+  Important component for web3 front-ends : https://thegraph.com/en/
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1035780379099013121
+
+  [EMBED: The Graph] The Graph is an indexing protocol for organizing blockchain data and making it easily accessible with GraphQL.
+  [URL: https://thegraph.com/en/]
+
+[2022-11-19T09:01:39] LukaBloomRox [replying to msg 1039670223046967367]:
+  Created contact request for Covenant SQL https://github.com/CovenantSQL/CovenantSQL/issues/385.  I also met with MongoDB to discuss their blockchain noSQL implementation.  Sent a contact request to blockchainsql.io (Sphere10 networks).
+
+  [EMBED: Issues · CovenantSQL/CovenantSQL] A decentralized, trusted, high performance, SQL database with blockchain features - Issues · CovenantSQL/CovenantSQL
+  [URL: https://github.com/CovenantSQL/CovenantSQL/issues/385.]
+
+[2023-01-13T13:11:54] LukaBloomRox:
+  @Monkins our solution requires us to keep databases, I am trying to determine if it makes sense having this information on-chain in perpetuity.  Any ideas?  I've approached Sphere10 networks (owners of https://blockchainsql.io) and they say that this is a nontrivial exercise.  They recommend keeping multiple copies of the database and keeping DB hashes onchain to ensure consensus is maintained.  I have my doubts on this strategy, as having the voting and deliberation data onchain is very important for traceability.
+
+[2023-01-13T13:51:55] Monkins [replying to msg 1063520785911791660]:
+  I'll post the question in software-discussion, and follow up with people to make sure I understand. What sort of tables in the database are you considering? IF people vote with a zero knowledge token transaction, the blockchain will record what address it came from (if you have the zero knowldege viewing key) So the owner of the poll will know who voted, but everyone else wont know.  Then you would just have to tie up the addresses off chain from voters addresses  to their identities? OR do you need this on chain?
+
+[2023-01-13T17:59:41] LukaBloomRox [replying to msg 1063530853847801948]:
+  Anybody authorized in a particular administrative group (municipality, province, country, trade union, etc) must be able to see and validate all history related to past and current initiatives that are being deliberated or have already been voted on, with appropriate filtering parameters to limit search effort.  On-chain data must be appropriately encrypted so only those who present with the appropriate badge can unlock the content.  No more rewriting history, we must go for the write-once-read-many paradigm (ie. nonmutable data written to chain in perpetuity).  We may even consider archiving older content we don't want in our database any more to Arweave.
+
+[2023-01-14T03:22:00] Monkins [replying to msg 1063593207834873906]:
+  In the back end of every node there is a database which is used for fast lookup. This is a complete record of the blockchain. Some data is left compressed, other is indexed for faster lookup.
+  
+  E.g. if you created a token for a new initiative for people to vote on call it 'newpark' it would have an ID first in order to create the token, with that ID that can be the record of the initiative. There are a few ways you can store the initiative, you could just store the root hash of the initiative document in the ID, you could store a location to the document on arweave. You could even store the whole document as a json object in the ID.
+  
+  So now you have a ID, with an initiative and a load of tokens to issue to people to vote with. 
+  
+  You can send all the tokens from a public address to all the voters private addresses. This would be recorded on the blockchain immutably
+
+[2023-01-14T03:22:59] Monkins:
+  The voters can then send their tokens privately along with the viewing key encrypted to an address that corresponds to a voting option
+
+[2023-01-14T03:24:50] Monkins:
+  Again this is stored on the blockchain. The balance of each outcome address is public (so people know the outcome of the vote), but as you have all the transactions only the private key holder of the voting addresses can see who voted.
+
+[2023-01-14T03:26:50] Monkins:
+  I'm not sure what other information would need to be stored, all the voters and their choices would be private transactions immutablely stored on the chain
+
+[2023-01-14T03:28:49] Monkins:
+  Look at the bottom of page 4 on the vision paper
+
+[2023-01-14T03:29:20] Monkins:
+  https://verus.io/papers/VerusVision.pdf
+
+[2023-01-14T03:29:30] Monkins:
+
+  [ATTACHMENT: Screenshot_20230114_082811.jpg]
+
+[2023-01-14T13:00:05] LukaBloomRox [replying to msg 1043526475900522617]:
+  Here's the Chainify white paper, they appear to no longer be in business, but I still thought this white paper would be useful.  I'll also try to reach out to this group to see if their tech is still in play.  I also sent an email invitation out to Professor Dittrich on the ChainifyDB team (if they are still in operation) : https://bigdata.uni-saarland.de/   
+  
+  ChainifyDB places blockchain on top of existing database management systems (DBMS) such as PostGres and , unlike some other approaches such as the closed-source solution being worked on by IBM, does not require modification of the PostGres core.
+
+  [EMBED: Big Data Analytics - Prof. Jens Dittrich] 
+  [URL: https://bigdata.uni-saarland.de/]
+
+  [ATTACHMENT: ChainifyDbToBlockchain.pdf]
+
+[2023-01-14T19:01:22] Gramma'J [replying to msg 1063880200930201770]:
+  Their site does show signs of inactivity but in the menu under 'Teaching', there is 'Winter term 22/23' showing activity.
+
+  [ATTACHMENT: image0.png]
+
+[2023-01-15T17:22:16] LukaBloomRox [replying to msg 1063735935277211688]:
+  The set of tables LiquidFeedback stores is very complex, take a look at the *.sql files at https://www.public-software-group.org/mercurial/liquid_feedback_core/file if you like.
+
+[2023-01-15T21:00:34] LukaBloomRox:
+  @Monkins could you compare and contrast Verus with Dragonchain and Tendermint ?
+
+[2023-01-15T21:07:25] LukaBloomRox [replying to msg 1043526475900522617]:
+  Update : https://dbdb.io/db/covenantsql says CovenentSQL uses Delegated Proof-of-Stake for its consensus layer, country of origin : China,  we are looking for a PoW or at least a combination PoW / PoS (Proof of Work vs Proof of Stake) consensus to ensure oligarchical resistance.
+
+  [EMBED: Database of Databases — CovenantSQL] CovenantSQL is a decentralized SQL database management system derived from SQLite and built on top of a blockchain.  It supports most of the SQL-92 features. Each party interacting with CovenantSQL is either a client, a block producer, or a miner:
+
+* **Client:** A client supplies queries and wait…
+  [URL: https://dbdb.io/db/covenantsql]
+
+[2023-01-15T21:32:07] LukaBloomRox:
+  @Monkins We're looking for a way to layer a Postgres DB on top of Verus, I'm looking at https://www.provendb.com/  https://provendb.readme.io/docs
+
+  [EMBED: ProvenDB - Your trusted data integrity solution.] ProvenDB uses Blockchain technology to engineer trustworthy data storage solutions. ProvenDB is for regulated industries and wherever impeccable data integrity is required.
+  [URL: https://www.provendb.com/]
+  [EMBED: Introduction to ProvenDB] What is ProvenDB? ProvenDB is a MongoDB compatible database service that combines traditional database capabilities with Blockchain characteristics such as immutability. Using ProvenDB, you can write applications which anchor data to a public Blockchain, providing cryptographic proofs of the integri...
+  [URL: https://provendb.readme.io/docs]
+
+[2023-01-15T21:32:26] LukaBloomRox:
+  Here's an interesting presentation : https://youtu.be/PwZTaDyyPpc
+
+  [EMBED: Blockchain as a Database] Throughout the history, exchange of trusted information among people played an essential role in every aspect of their lives: socially, economically and politically. Blockchain is an innovation in database technology for keeping temper proof (trusted) data in a permanent, immutable, decentralized, global, and trustless ledger. It combines distri...
+  [URL: https://www.youtube.com/watch?v=PwZTaDyyPpc]
+
+[2023-01-15T22:01:50] LukaBloomRox:
+  An interesting paper by IBM, who made a Blockchain relational database on top of Postgre.  This is a consortium-style architecture.    https://blockchain1o1.com/blog/mapping-blockchain-with-database-design-and-implementation-of-blockchain-relational-database-1/
+   
+  The paper (referenced in a later post) "The Easiest Way of Turning your Relational Database into a Blockchain - and the Cost of Doing So" does mention that this project requires a deep modification of PostgreSQL.
+  
+  UPDATE : Technically this project was not written "on top" of PostGres, they had to change 4,000 lines of code in Postgres which is a significant modification.
+
+  [EMBED: Mapping Blockchain with Database: Design and Implementation of Bloc...] A study of the design and implementation of decentralized blockchain relational database view of its usage in enterprise applications.
+  [URL: https://blockchain1o1.com/blog/mapping-blockchain-with-database-design-and-implementation-of-blockchain-relational-database-1/]
+
+  [ATTACHMENT: Blockchain_Meets_Database_Design_and_Implementation_of_a_Blockchain_Relational_Database.pdf]
+
+[2023-01-15T22:26:49] LukaBloomRox:
+  Credereum : Another implementation of Blockchain-enabled Postgres, centralized database contents are not written on-chain, only Merkle proofs are written to chain.   The chain is used as secure storage for proofs, not for user data.   This is a central database style architecture and does not lend itself to rewinding database state by going back in chain history.  https://github.com/postgrespro/pg_credereum
+
+  [EMBED: GitHub - postgrespro/pg_credereum: Prototype of PostgreSQL extensio...] Prototype of PostgreSQL extension bringing some properties of blockchain to the relational DBMS - GitHub - postgrespro/pg_credereum: Prototype of PostgreSQL extension bringing some properties of bl...
+  [URL: https://github.com/postgrespro/pg_credereum]
+
+[2023-01-15T22:35:36] LukaBloomRox:
+  A Credereum presentation
+
+  [ATTACHMENT: pgconfru-2018-credereum1.pdf]
+
+[2023-01-15T23:21:52] LukaBloomRox:
+  Here's a proof-of-work relational database replication subsystem we could possibly adapt : https://medium.com/@gelembjuk/oursql-tool-to-replicate-mysql-databases-using-blockchain-5ae509636435  
+  
+  https://github.com/Gelembjuk/oursql
+
+  [EMBED: OurSQL — tool to replicate MySQL databases using blockchain] Imagine you have a databases created with MySQL (or other SQL server). You need to share this database with some community and allow write…
+  [URL: https://medium.com/@gelembjuk/oursql-tool-to-replicate-mysql-databases-using-blockchain-5ae509636435]
+  [EMBED: GitHub - Gelembjuk/oursql: OurSQL. Replication of MySQL DBs with Bl...] OurSQL. Replication of MySQL DBs with Blockchain. Contribute to Gelembjuk/oursql development by creating an account on GitHub.
+  [URL: https://github.com/Gelembjuk/oursql]
+
+[2023-01-15T23:29:43] LukaBloomRox:
+  Another excellent paper on blockchain relational databases : https://deepai.org/publication/the-easiest-way-of-turning-your-relational-database-into-a-blockchain-and-the-cost-of-doing-so
+  
+  https://gitlab.rlp.net/fschuhkn/relational-blockchain
+
+  [EMBED: The Easiest Way of Turning your Relational Database into a Blockcha...] 10/10/22 - Blockchain systems essentially consist of two levels: The network level has
+the responsibility of distributing an ordered stream o...
+  [URL: https://deepai.org/publication/the-easiest-way-of-turning-your-relational-database-into-a-blockchain-and-the-cost-of-doing-so]
+  [EMBED: Felix Martin Schuhknecht / Relational Blockchain  · GitLab] Welcome to gitlab.rlp.net
+  [URL: https://gitlab.rlp.net/fschuhkn/relational-blockchain]
+
+[2023-01-16T08:58:37] Monkins:
+  Porting Liquid Feedback to a blockchain database cannot be plug and play imho, having said that their UI is exactly what we need for the user, and it can be made compatible. Liquid feedback is a database system that was designed on a centralized server with people interacting with a server and read-writing to that database. Blockchain is not a fast/large capacity database, its an immutable one that ensures that all records are correct. With that said I believe the liquid voting system should be adapted to work with blockchain.
+
+[2023-01-16T08:59:45] Monkins:
+  Things that can be adapted: Voting mechanism, voting issuance, voting record keeping
+
+[2023-01-16T09:02:04] Monkins:
+  its is scaleable to store small data, like votes and initiatives, but every single record about users should be compressed to proofs
+
+[2023-01-16T09:02:10] LukaBloomRox [replying to msg 1064544206636449882]:
+  Please see some of my recent posts in the SQL on blockchain white paper thread. I’m chasing several high powered teams that have solved for this.
+
+[2023-01-16T09:08:17] Monkins [replying to msg 1064545103391240294]:
+  My only caution with this is that, yes it **CAN** be done, like Ethereum has shown us what can be done, but is it A) Financially sound B) having 10,000 copies of the same database on every node is that needed?  Ill take a look at the arguments for it, and the design/code before I trust.
+
+[2023-01-16T09:09:37] Monkins:
+  Verus has a limit of 11KB per transaction, so maybe i'm thinking there is more information in the DB than there actually is and it can be done in a lightweight way for these scales
+
+[2023-01-16T09:13:01] Monkins:
+  One of the easiest/quickest way to prove the concept from my point of view is just try it.. As you know there are no smart contracts on verus, so connecting the SQL database to Verus in the same way others are doing can be done pretty quick.  Then if I span up a test server and started running the automated tests they must have, we could see straight away the block sizes and data flow
+
+[2023-01-16T09:20:05] Monkins:
+  Also As you can be in control of the voting chains, they dont have to be the main chain, and can make sence to hold data..  Im actually talking myself into it now 🤣
+
+[2023-01-16T09:48:37] Monkins:
+  Maybe The SQL blockchain peeps should be educated about PBaaS. IF they aren't considering spinning up their own chains that are fully interconnected, they could be missing a trick
+
+[2023-01-20T03:41:44] LukaBloomRox [replying to msg 1063880200930201770]:
+  ChainifyDB tech relies on the SQL 99 trigger that Postgres supports : https://www.postgresql.org/docs/current/sql-createtrigger.html    Their Whatever-Ledger Consensus (WLC or "We'll see!") mechanism appears to be better than most other alternatives : each node executes a DB transaction and then seeks consensus on the outcome rather than on the transactions themselves (Order followed by execute followed by consensus) unlike most competitors which do order + consensus + execute.  
+  
+  Consensus does not have to be reached on the entire DB state.  If a particular node cannot reach consensus, than the DB state has to be recovered (rolled back) and the proposed transaction refused. It is possible recovery cannot take place, in which case the node withdraws from consensus (ie. it might have been hacked or suffered hardware failure).  Other more expensive recovery operations are envisioned in certain corner cases to allow a node to rejoin the network : full replay , partial replay from a past state, optimized full replay, optimized partial replay from a past state.    By "past state" I mean "past logical database snapshot / checkpoint".    Checkpoints are not stored in the distributed ledger.  
+  
+  Interesting note : DELETE and/or UPDATE operations may be allowed, meaning that the distributed ledger design could actually accommodate mutating data.  If we don't think this is a good thing and we want to have a "write once read many" paradigm where data enters but never leaves (important for preventing rewriting history) then these operations may be excluded from consensus.  In this case clients of the database would have to play nice and ensure they never attempt to delete/update existing data but rather only ever create new data.
+
+  [EMBED: CREATE TRIGGER] CREATE TRIGGER CREATE TRIGGER — define a new trigger Synopsis CREATE [ OR REPLACE ] [ CONSTRAINT ] TRIGGER name …
+  [URL: https://www.postgresql.org/docs/current/sql-createtrigger.html]
+
+[2023-01-20T04:09:11] LukaBloomRox [replying to msg 1065914012803534868]:
+  Optimizations could involve inserting a new optional agreement subphase where all nodes must agree on a proposed transaction before consensus continues (preventing cases such as hacking the system by having a voter vote one way on one node and another way on another node).
+  
+  ChainifyDB gets the best of both serial and parallel worlds by detecting dependent transactions in a proposed block, but also creating mini-batches of transactions that may be executed in parallel.  Each mini-batch is executed in sequence to ensure that each node stays in consensus.  
+  
+  ChainifyDB was found to introduce only very minor overhead as compared with the overhead of the local database management system (DBMS).  
+  
+  ChainifyDB consensus policy allows a set of proposed transactions to proceed without all nodes agreeing.  Throughput decreased by a factor of 5 when all (all 3 nodes in a 3-node system must agree) policy was engaged as opposed to the previous policy requiring only any two nodes to agree.  This reminds me of avionics consensus on the space shuttle : https://space.stackexchange.com/questions/9827/if-the-space-shuttle-computers-all-output-contradictory-commands-how-is-it-chos   It is likely CanaDAO would have to restrict this policy to ensure scalability, meaning that we would likely only be able to ensure a minimum of x nodes agree before passing consensus.  I like ChainifyDB's "Any-2" policy, which means any two of the total set of nodes would have to agree, these could be a different 2 nodes every time, which ensures the attack surface stays small.  Any node not agreeing with those x nodes would be booted off consensus and would be forced to recover their state.
+
+  [EMBED: If the space shuttle computers all output contradictory commands, h...] The space shuttle computers use triple-redundancy, and if one computer contradicted the other two, it would be ignored. I read that if all three gave contradictory output, one computer would be ran...
+  [URL: https://space.stackexchange.com/questions/9827/if-the-space-shuttle-computers-all-output-contradictory-commands-how-is-it-chos]
+
+[2023-01-20T06:36:45] LukaBloomRox [replying to msg 1064385209371480115]:
+  An interesting thesis discussing Credereum (centralized blockchain/DB solution) and other competing database/blockchain technologies including a great overview of ChainifyDB : https://dsl.cds.iisc.ac.in/publications/thesis/hemant.pdf
+
+[2023-02-19T23:21:21] LukaBloomRox [replying to msg 1064401040897749063]:
+  @Monkins Felix's DBMS over blockchain solution is build on Tendermint, which provides callbacks for block begin, transaction delivery, and commit primitives.  Does Verus offer something similar ?
+
+[2023-02-20T00:43:21] Monkins [replying to msg 1077082511307444226]:
+  There's open source code that monitors the blockchain and puts each block and all transactions into a PostGres database for indexing for different types of indexing and lookup.
+  
+  It uses the websocket callbacks that are built into the node, these two fire on new block and new tx.
+
+  [ATTACHMENT: Screenshot_20230220_053816_Chrome.jpg]
+
+[2023-03-23T18:04:29] LukaBloomRox:
+  I just met with Navid Haghighat (https://github.com/nhaghighat) from Mangrove, his startup is focused on developing a decentralized SQL database with integrated blockchain features.  I shared some of our research to date and our requirements list.  He is a resident of the Netherlands.
+
+  [EMBED: nhaghighat - Overview] nhaghighat has 11 repositories available. Follow their code on GitHub.
+  [URL: https://github.com/nhaghighat]
+
+[2023-03-24T02:15:35] Gramma'J [replying to msg 1088584080716734546]:
+  Can't wait to hear about it
+
+[2023-04-16T08:41:02] LukaBloomRox:
+  I just heard back from Navid over at  https://mgdb.io and he told me he has altered PostGres in such a way as e can guarantee Byzantine fault tolerance (defend against bad actors trying to game the system)  and it would be possible to run LiquidFeedback’s backend  on his system. He claims his solution can be built on top of any blockchain, I’ll be testing that assumption. He plans to open source with a strict copy left license that forces any code it touches to also be open sourced.  I’m cautiously optimistic.
+
+  [EMBED: Blockchain sql DB | Mangrovesdb] MangrovesDB is a SQL Layer over any Blockchain Network. Using mangroves' SQL, you can read/write data (on-chain, NFT, Defi, layer 2) from/to blockchain networks, including Ethereum and Hyperledger.
+  [URL: https://mgdb.io/]
+
+[2023-05-18T08:37:19] LukaBloomRox:
+  I just met with Navid over at https://mgdb.io and he says that he is using his own blockchain with PBFT consensus.  I floated the idea of extending this reliance on their own blockchain (necessary for them to be a turnkey solution) to allow other blockchains with different properties (such as Verus, which has Proof of Power 50% PoW 50% PoS consensus and fractal chains instead of sharding, thus lending itself to greater scalability).    He admitted that they had not yet looked into sharding but were planning on doing so.  I reminded him that other organizations already are looking into various designs to achieve massive scalability (ETH Danksharding, Verus fractal chains, Radix Cerberus) and that clients may want to hedge their bets.  I respectfully suggested that they focus on their core competency (DB replication) and make everything else pluggable.  He also said something curious, that their solution doesn't technically rely on ETH connectivity since they are running their own blockchain.  
+  
+  He mentioned that they are looking into how to replicate transactions that are nondeterministic (for example, creating a table row using a timestamp function as a default, meaning that this column would potentially be different on each node of the network if all nodes ran the same function).  He is looking at having only the controlling node run the function and then just distribute the result to the other nodes for them to insert into their tables to ensure consistency across the network.
+  
+  If we want to enable millions of people to deliberate on a contentious issue, we absolutely must have the kind of scalability that platforms such as Verus offer.
+
+  [EMBED: Blockchain sql DB | MangrovesDb] MangrovesDB is a SQL Layer over any Blockchain Network. Using mangroves' SQL, you can read/write data (on-chain, NFT, Defi, layer 2) from/to blockchain networks, including Ethereum and Hyperledger.
+  [URL: https://mgdb.io/]
+
+[2023-05-18T08:43:23] LukaBloomRox [replying to msg 1108735069700497480]:
+  Practical Byzantine Fault Tolerance (PBFT) is a consensus algorithm used in state machine replication to avoid unavailability of online services due to failures.5 It uses cryptographic algorithms such as signature, signature verification, and hash to ensure that everything stays irrevocable, unforgeable, and indisputable during information transmission.3 PBFT guarantees both liveness and safety, but relies on a weak form of synchrony.0 It is an excellent consensus algorithm for enterprise consortiums where members are partially trusted.2 PBFT can tolerate F faulty nodes if N=3F+1, and each decision in a practical byzantine fault tolerant system needs 2F+1 approvals, where Fare the faulty nodes.4 IoTeX proposed an efficient short-lived signature-based PBFT variant to improve its scalability significantly.1
+  
+  
+  0
+  https://ancapalex.medium.com/a-cursory-introduction-to-byzantine-fault-tolerance-and-alternative-consensus-1155a5594f18
+  
+  
+  1
+  https://medium.com/iotex/iotex-published-scalable-practical-byzantine-fault-tolerance-with-short-lived-signature-schemes-9426be05f142
+  
+  
+  2
+  https://medium.com/coinmonks/pbft-understanding-the-algorithm-b7a7869650ae
+  
+  
+  3
+  https://coredevs.medium.com/an-introduction-to-pbft-consensus-algorithm-11cbd90aaec
+  
+  
+  4
+  https://medium.com/coinmonks/implementing-pbft-in-blockchain-12368c6c9548
+  
+  
+  5
+  https://salemal.medium.com/practical-byzantine-fault-tolerance-4e751d244399
+
+  [EMBED: An introduction to byzantine fault tolerance and alternative consensus] What can we expect from distributed systems?
+  [URL: https://ancapalex.medium.com/a-cursory-introduction-to-byzantine-fault-tolerance-and-alternative-consensus-1155a5594f18]
+  [EMBED: IoTeX Published “Scalable Practical Byzantine Fault Tolerance with ...] Hello IoTeX supporters, we are happy to share some exciting news from the IoTeX R&D team with you!
+  [URL: https://medium.com/iotex/iotex-published-scalable-practical-byzantine-fault-tolerance-with-short-lived-signature-schemes-9426be05f142]
+  [EMBED: pBFT— Understanding the Algorithm] Why use pBFT?
+  [URL: https://medium.com/coinmonks/pbft-understanding-the-algorithm-b7a7869650ae]
+  [EMBED: An Introduction to PBFT Consensus Algorithm] Overview
+  [URL: https://coredevs.medium.com/an-introduction-to-pbft-consensus-algorithm-11cbd90aaec]
+  [EMBED: Implementing PBFT in Blockchain] In this article, we will understand the working of practical byzantine fault tolerance in Blockchain systems, the math behind this…
+  [URL: https://medium.com/coinmonks/implementing-pbft-in-blockchain-12368c6c9548]
+
+[2023-07-02T21:14:37] LukaBloomRox [replying to msg 1064556791700127815]:
+  Agreed. I asked Navid over at https://mgdb.io if he could open up his southbound end to other blockchains than the one he is shipping with his turnkey product, since he doesn’t do scaling very well yet and Verus does. I tried to make the point that he should concentrate on his core competently of database decentralization and allow other blockchains to  interoperate with his modified PostGres .
+
+  [EMBED: Blockchain sql DB | MangrovesDb] MangrovesDB is a SQL Layer over any Blockchain Network. Using mangroves' SQL, you can read/write data (on-chain, NFT, Defi, layer 2) from/to blockchain networks, including Ethereum and Hyperledger.
+  [URL: https://mgdb.io/]
+
+[2023-09-04T09:50:47] LukaBloomRox [replying to msg 1108735069700497480]:
+  I just contacted Navid at https://mgdb.io and he said that he couldn't raise enough funding for Mangroves DB and had to take some other consulting contracts, so development is going slower than expected, but has not stopped.  I encouraged him to keep developing since CanaDAO really needs his solution.
+
+  [EMBED: Blockchain sql DB | MangrovesDb] MangrovesDB is a SQL Layer over any Blockchain Network. Using mangroves' SQL, you can read/write data (on-chain, NFT, Defi, layer 2) from/to blockchain networks, including Ethereum and Hyperledger.
+  [URL: https://mgdb.io/]
+
+[2024-02-12T10:06:03] LukaBloomRox [replying to msg 1148253834825699431]:
+  I met again with Navid at https://mgdb.io and more thoroughly explained how I think his invention could help to power the very core of CanaDao deliberation by allowing the LiquidFeedback database layer to be extended into a much more defensible distributed ledger form, thus giving new life to LiquidFeedback by moving it to the web3 space.
+  
+  I asked him for a layered proposal, beginning with a feasibility study, that would allow us to deeply evaluate whether his system could indeed be able to do what we hope it will be able to do.
+  
+  I also assured him that we wanted our collaboration to be mutually beneficial to both our project and his, within the bounds of our project scope.  That is to say that by our collaboration he may develop some core features that, while not directly related to CanaDAO, would still be necessary for them to plug into us, while still serving his other clients as well.  
+  
+  I'll put some skin in the game by getting him started and funding an initial feasibility study, but we will soon need to approach other members of CanaDAO for funding if we want this technology as, like me, Navid is a volunteer software engineer and has had to take on other work to put food on the table.  
+  
+  Either way, I'll keep showing up because I believe the world needs this technology.  It's been two years since the Canadian government did what they did and now a federal court has judged this to have been illegal and unconstitutional (not simply "unreasonable" as the mainstream media claims).  
+  
+  https://www.rebelnews.com/federal_court_rules_use_of_emergencies_act_was_unconstitutional
+
+  [EMBED: Blockchain sql DB | MangrovesDb] MangrovesDB is a SQL Layer over any Blockchain Network. Using mangroves' SQL, you can read/write data (on-chain, NFT, Defi, layer 2) from/to blockchain networks, including Ethereum and Hyperledger.
+  [URL: https://mgdb.io/]
+  [EMBED: BREAKING: Federal Court rules use of Emergencies Act was unconstitu...] 'I have concluded that the decision to issue the Proclamation does not bear the hallmarks of reasonableness – justification, transparency and intelligibility – and was not justified in relation to the relevant factual and legal constraints that were required to be taken into consideration,' wrote Justice Richard Mosley.
+  [URL: https://www.rebelnews.com/federal_court_rules_use_of_emergencies_act_was_unconstitutional]
+
+[2025-08-18T03:17:38] LukaBloomRox:
+  Sadly it appears https://mgdb.io has gone dark so the hunt for a reliable database-on-blockchain partner / accelerator continues. 
+  
+  This paper shows some promise : https://link.springer.com/article/10.1007/s41019-023-00212-z
+  
+  https://github.com/ChainSQL/chainsqld
+
+  [EMBED: A Survey on the Integration of Blockchains and Databases] Data Science and Engineering - The success of blockchain technology in cryptocurrencies reveals its potential in the data management field. Recently, there is a trend in the database community to...
+  [URL: https://link.springer.com/article/10.1007/s41019-023-00212-z]
+  [EMBED: GitHub - ChainSQL/chainsqld: ChainSQL: the collaboration of blockch...] ChainSQL: the collaboration of blockchain and database - ChainSQL/chainsqld
+  [URL: https://github.com/ChainSQL/chainsqld]

@@ -1,0 +1,28 @@
+Source PDF: /mnt/c/DiscordExport/CanaDAO🇨🇦/NotebookLabs DID/1035031684657193031.json_Files/Notebooklabs_Meeting-48745f949b15f7cf.pdf
+Pages: 1
+================================================================================
+
+--- Page 1 ---
+Notebooklabs Meeting
+1📒
+Notebooklabs Meeting
+Month October
+Date
+Property
+Notebooklabs.xyz
+Notebooklabs is a 0 knowledge identity protocol
+Can create with or without backdoors  
+Verify citizenship or residence via KYC referencing gov/centralized databases
+Identity is built on web3, however KYC done via web2
+Data stored A WS Servers  
+Web2 verifier is centralized  
+Currently using for airdrops with cybil resistance
+Protocol is chain agnostic as a rollup, would have to implement themselves on  
+chains outside of EVM
+Continual verification via KYC to ensure you are still alive
+Costs are variable, charging mostly once users are being onboarded
+Legal compliance is a big question mark for them, they require more information on  
+regulatory standards as it relates to voting, specifically in Canada
+Attack vectors: T ime-based attack: on small scales watching the time and linking  
+submissions to identities, only really possible with a small pool of people  
+@October 26, 2022

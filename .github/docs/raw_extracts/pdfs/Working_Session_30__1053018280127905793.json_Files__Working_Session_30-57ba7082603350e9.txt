@@ -1,0 +1,43 @@
+Source PDF: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 30/1053018280127905793.json_Files/Working_Session_30-57ba7082603350e9.pdf
+Pages: 2
+================================================================================
+
+--- Page 1 ---
+Working Session 30
+1Working Session 30
+Month December
+Date
+Property
+Attendees:
+Cdogg  
+Blain  
+Ryancoordinator  
+Oasiscoverband  
+Discussion:
+Find a way to link questions to location
+Feedback:  
+“I agree - whatever is built, must be free and open source from the get go and remain  
+so.
+People need to be able to see how it is their votes are being counted, how issues are  
+presented to them and not have to pay for it.
+Also I think the idea of these "fun/non-political" issues should be silo'd into a dif ferent  
+section or a dif ferent "component".
+I think something where the codebase deploys a "silo/container" which may contain  
+other "silos/containers" would be optimal.
+An example would be - each canadian voting region would have it's own silo, which  
+would be contained within a city's silo, which would be contained in a province's silo,  
+which would be contained within a national silo, which would be contained within a  
+global silo.
+I like the idea that party representatives/of ficial organizational bodies can put forth  
+official queries.” - Oasis  
+@December 16, 2022
+--- Page 2 ---
+Working Session 30
+2“Questions from citizens/anyone and then of ficial questions posed by current sitting  
+governments” - Ryan
+How to proof of concept:  
+“If this were Free and Open I would consider spinning up a server for my local  
+community . Something easy to start, like scheduling and choosing the menu for a BBQ”  
+- Ryan
+Not the best use of our time to focus on DID, focus on the liq democracy platform side
+Action Items:

@@ -1,0 +1,12 @@
+Channel: Relax
+Category: 💬︱general-chat
+Message count: 2
+Date range: 2022-06-03 to 2022-06-03
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Relax/982381853308772352.json
+================================================================================
+
+[2022-06-03T17:45:36] Cdogg:
+  Can you please relax. Its an email verification to keep your account secure. Stay logged in to discord on a device you trust so you are not logging on and off every time you want to use it, and you shouldn’t have that issue.
+
+[2022-06-03T18:06:55] LukaBloomRox:
+  True. I only paid that price once per connecting device. Now updates pop up when I want them to and I can mute noisy servers I don’t want to listen to.

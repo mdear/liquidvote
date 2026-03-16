@@ -1,0 +1,922 @@
+Channel: DID
+Category: 📩︱whitepaper
+Message count: 144
+Date range: 2022-09-16 to 2023-01-16
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/DID/1020342242298302594.json
+================================================================================
+
+[2022-09-16T10:38:28] Cdogg:
+  For all Digital ID related links/resources
+
+[2022-09-16T11:56:25] Gramma'J:
+  Awesome podcast I n regenerative crypto economics and proof of humanity. How can we positively improve society through crypto economics?  Santi Siri speaks out : https://greenpill.substack.com/p/3-proof-of-humanity-with-santi-siri?s=r
+  Linked from: https://discord.com/channels/950816037853626438/956418432801325078/957724847478304840
+
+  [EMBED: 3 - Proof of Humanity with Santi Siri] Solving Sybil Resistance and Instantiating UBI
+  [URL: https://greenpill.substack.com/p/3-proof-of-humanity-with-santi-siri?s=r]
+
+[2022-09-16T18:52:53] Gramma'J:
+  New Justice Centre Report on dangers of digital ID in Canada | Justice Centre for Constitutional Freedoms
+  https://www.jccf.ca/new-justice-centre-report-on-dangers-of-digital-id-in-canada/
+
+  [EMBED: New Justice Centre Report on dangers of digital ID in Canada | Just...] CALGARY: The Justice Centre today released a new Report on the real and growing threat of digital ID technologies in Canada. This report, entitled Canada’s Road to Beijing, outlines the Chinese Communist Party’s use of Digital ID technologies to suppress freedom in China, cautions Canadians about the immediate and increasing threat of government...
+  [URL: https://www.jccf.ca/new-justice-centre-report-on-dangers-of-digital-id-in-canada/]
+
+[2022-09-17T22:35:26] Gramma'J:
+  https://www.okta.com/customers/pitney-bowes/
+
+  [EMBED: Pitney Bowes | Okta] Read this case study to learn how Okta gave Pitney Bowes a secure, pervasive identity across applications, infrastructures, and geographies.
+  [URL: https://www.okta.com/customers/pitney-bowes/]
+
+[2022-09-21T21:07:18] Gramma'J:
+  Here's an introduction to BlockCerts, similar I think to Radix Badges.  More specifics in the #software-dev channel. 
+  BlockCerts also makes it possible to issue many certificates in a single transaction (better for certifications that don't change, such as "MIT 2016 grads" as opposed to "MIT grads" which would have to be updated once per year).
+   https://www.blockcerts.org/
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/1011077965930578020
+
+  [EMBED: Blockchain Credentials] Build apps that issue and verify blockchain-based credentials for academic credentials, professional certifications, workforce development, and civic records.
+  [URL: https://www.blockcerts.org/]
+
+[2022-09-21T22:15:56] Gramma'J:
+  Step 1, a conversation needed to have? 
+  https://www.thelastamericanvagabond.com/digitalhell/
+
+[2022-09-21T22:21:26] Gramma'J:
+  mdear: My take?  Give people decentralized digital identities, allow them to opt-in or opt-out of any potential use of their digital identity for any purpose whatsoever.  Everything transparent, with appropriate privacy maintained.  Nothing coerced.  Nothing implicit.  Everything explicit.  Remove permissions at any time.
+  https://discord.com/channels/950816037853626438/956418432801325078/999866980611924069
+
+[2022-09-21T22:24:13] Gramma'J:
+  I'm putting my money on democracy.earth's Proof Of Humanity project, but I haven't had enough time to do a deep dive and kick the tires to understand its pros/cons.  This is spearheaded by Santi Siri, with collaboration with Kleros and Gitcoin :  https://kleros.gitbook.io/docs/products/proof-of-humanity/poh-faq    https://www.youtube.com/watch?v=3HEGAeTtnko    https://www.linkedin.com/in/santisiri/
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/1000605621403537408
+
+  [EMBED: Proof of Humanity FAQ] Frequently Asked Questions about Proof of Humanity
+  [URL: https://kleros.gitbook.io/docs/products/proof-of-humanity/poh-faq]
+  [EMBED: Crypto UBI with Santi Siri of Proof of Humanity | GreenPill #3] ✨ Subscribe to the Green Pill Podcast ✨
+https://availableon.com/greenpill 
+
+🟢 Get the GreenPilled Book 🟢
+https://greenpill.party/ 
+
+Apple Show Link: 
+https://podcasts.apple.com/us/podcast/greenpill/id1609313639 
+
+Spotify Show Link:
+https://open.spotify.com/show/0l6aXWC94dd0RA3tkKfxjd?si=5fdadfbcd8d34bd4 
+
+-----
+Santi Siri - GreenPill #2
+
+Santiag...
+  [URL: https://www.youtube.com/watch?v=3HEGAeTtnko]
+
+[2022-09-21T22:38:50] Gramma'J:
+  Here's an introduction to BlockCerts, similar I think to Radix Badges.  More specifics in the #software-dev channel.  https://www.blockcerts.org/
+  Linked from mdear:
+  https://discord.com/channels/950816037853626438/956418432801325078/1011077965930578020
+
+  [EMBED: Blockchain Credentials] Build apps that issue and verify blockchain-based credentials for academic credentials, professional certifications, workforce development, and civic records.
+  [URL: https://www.blockcerts.org/]
+
+[2022-09-21T22:49:18] Gramma'J:
+  https://youtu.be/Rn1Nd81QkrM
+
+  [EMBED: Talk | Overview of Proof of Personhood SDK] Join Remco Bloemen of Worldcoin for a talk titled "Overview of Proof of Personhood SDK." 
+
+This talk is part of ETHAmsterdam, the first in-person hackathon for ETHGlobal since ETHLondon in 2019.  Join over 800 likeminded engineers, designers, and creators to build and learn over one full weekend at the Beurs Van Berlage in Amsterdam. ETHAmsterda...
+  [URL: https://www.youtube.com/watch?v=Rn1Nd81QkrM]
+
+[2022-09-21T22:49:44] Gramma'J:
+  👆 I am so excited to share this link to a talk regarding Proof of Personhood SDK. They have considered aspects that we feel important such as: decentralized open source, privacy, and trust. Also, one person, one vote and confirming that's what you wanted to vote on and how you wanted to vote.  The Q & A answers issues we would be concerned with. 🇨🇦
+
+[2022-09-23T23:11:52] Gramma'J:
+  Myles Dear met with Huang Lin, former CTO of Suterusu, and expert on identity based encryption solutions (he did his PhD on the subject).
+  He is starting his own project related to identity based encryption (as an alternative to the public key infrastructure).
+  I asked him if he might respond to consultation requests going forward.
+  Huang doesn't think mixing based technologies such as Suterusu is the best approach for identity anonymization.
+  public key infrastructure
+  identity based encryption
+  hierarchical identity based encryption
+  anonymous HIBE (hierarchical identity based encryption)
+  anonymous hierarchical identity based encryption
+  
+  bryan ford    https://bford.info/  bryan.ford@epfl.ch - he was in an adjacent lab to Huang Lin.
+  Sent Brian a LinkedIn message on Aug 21/22 11:24PM.
+  
+  One of Bryan's papers that looks relevant:
+  Identity and Personhood in Digital Democracy: Evaluating Inclusion, Equality, Security, and Privacy in Pseudonym Parties and Other Proofs of Personhood
+  https://bford.info/pub/soc/personhood/
+  
+  https://en.wikipedia.org/wiki/Microwork
+  On the topic of training AIs (such as autonomous driving solutions)
+  https://en.wikipedia.org/wiki/Mechanical_Turk
+  Copied from:
+  https://discord.com/channels/950816037853626438/1011114967463886910/1011115940542419035
+
+  [EMBED: Microwork] Microwork is a series of many small tasks which together comprise a large unified project, and it is completed by many people over the Internet. Microwork is considered the smallest unit of work in a virtual assembly line. It is most often used to describe tasks for which no efficient algorithm has been devised, and require human intelligence to...
+  [URL: https://en.wikipedia.org/wiki/Microwork]
+  [EMBED: Mechanical Turk] The Turk, also known as the Mechanical Turk or Automaton Chess Player (German: Schachtürke, lit. 'chess Turk'; Hungarian: A Török), was a fraudulent chess-playing machine constructed in the late 18th century. From 1770 until its destruction by fire in 1854 it was exhibited by various owners as an automaton, though it was eventually revealed to b...
+  [URL: https://en.wikipedia.org/wiki/Mechanical_Turk]
+
+[2022-09-23T23:15:13] Gramma'J:
+  A survey of research on the topic of anonymous HIBE:
+  2006
+  https://link.springer.com/chapter/10.1007/11818175_17
+  cited by
+  http://dx.doi.org/10.1155/2013/217480
+  http://dx.doi.org/10.1049/iet-ifs.2010.0252
+  http://dx.doi.org/10.1109/3PGCIC.2014.38
+  http://dx.doi.org/10.1155/2014/865367
+  http://dx.doi.org/10.1145/3339252.3339271
+  http://dx.doi.org/10.1007/s00500-015-1960-6
+  http://dx.doi.org/10.1109/CSNT54456.2022.9787654
+  http://dx.doi.org/10.1109/DASC.2014.24
+  http://dx.doi.org/10.1145/2897845.2897849
+  http://dx.doi.org/10.1145/2897845.2897879
+  http://dx.doi.org/10.4018/ijdcf.2014040103
+  http://dx.doi.org/10.1371/journal.pone.0121226
+  http://dx.doi.org/10.1093/comjnl/bxw030
+  http://dx.doi.org/10.1007/s10623-021-00926-z
+  http://dx.doi.org/10.1109/CANDAR.2019.00032
+  http://dx.doi.org/10.1007/s10623-017-0453-2
+  http://dx.doi.org/10.1007/s12083-019-00776-6
+  http://dx.doi.org/10.1155/2022/5498058
+  http://dx.doi.org/10.4018/IJCRE.2019010106
+  http://dx.doi.org/10.1016/j.inffus.2011.03.003
+  http://dx.doi.org/10.1093/comjnl/bxv050
+  http://dx.doi.org/10.1093/comjnl/bxv059
+  http://dx.doi.org/10.1109/ICISCE.2016.116
+  Copied from:
+  https://discord.com/channels/950816037853626438/1011114967463886910/1011115990370758656
+
+  [EMBED: Anonymous Hierarchical Identity-Based Encryption (Without Random Oracl] We present an identity-based cryptosystem that features fully anonymous ciphertexts and hierarchical key delegation. We give a proof of security in the standard model, based on the mild Decision Linear complexity assumption in bilinear groups. The system is efficient...
+  [URL: https://link.springer.com/chapter/10.1007/11818175_17]
+  [EMBED: On the Anonymity of Identity-Based Encryption] Anonymity of identity-based encryption (IBE) means that given a ciphertext, one cannot distinguish the target identity from a random identity. In this paper, we thoroughly discuss the anonymity of IBE systems. We found that the current definition of anonymity is obscure to describe some IBE systems, such as Gentry IBE system. Furthermore, curren...
+  [URL: http://dx.doi.org/10.1155/2013/217480]
+  [EMBED: IET Digital Library: Cryptanalysis and improvements of an anonymous...] In 2010, Fan et al. presented an anonymous multi-receiver identity-based encryption scheme where they adopt Lagrange interpolating polynomial mechanism. They showed that their scheme makes it impossible for an attacker or any other message receiver to derive the identity of a message receiver such that the privacy of every receiver can be guaran...
+  [URL: http://dx.doi.org/10.1049/iet-ifs.2010.0252]
+  [EMBED: An Efficient Cloud-Based Personal Health Records System Using Attri...] As an emerging patient-centric model of health information exchange, cloud-based personal health record (PHR) system holds great promise for empowering patients and ensuring more effective delivery of health care. In this paper, we propose a novel patient-centric cloud-based secure PHR system, which allows patients to securely store their PHR da...
+  [URL: http://dx.doi.org/10.1109/3PGCIC.2014.38]
+  [EMBED: Interdomain Identity-Based Key Agreement Schemes] In order to simplify key management, two-party and three-party key agreement schemes based on user identities have been proposed recently. Multiparty (including more than three parties) key agreement protocols, which also are called conference key schemes, can be applied to distributed systems and wireless environments, such as ad hoc networks, ...
+  [URL: http://dx.doi.org/10.1155/2014/865367]
+
+[2022-09-23T23:17:03] Gramma'J:
+  Other research
+  Anonymous Hierarchical Identity-Based Encryption with Constant Size Ciphertexts
+  https://www.researchgate.net/publication/221010662_Anonymous_Hierarchical_Identity-Based_Encryption_with_Constant_Size_Ciphertexts
+  https://www.researchgate.net/profile/Koutarou-Suzuki/publication/221010662_Anonymous_Hierarchical_Identity-Based_Encryption_with_Constant_Size_Ciphertexts/links/5436791b0cf2bf1f1f2ba06e/Anonymous-Hierarchical-Identity-Based-Encryption-with-Constant-Size-Ciphertexts.pdf
+  
+  Anonymous Hierarchical Identity-Based Encryption in Prime Order Groups
+  https://www.researchgate.net/profile/Yanli-Ren-2/publication/302212018_Anonymous_Hierarchical_Identity-Based_Encryption_in_Prime_Order_Groups/links/5858d30408aeabd9a58a02d6/Anonymous-Hierarchical-Identity-Based-Encryption-in-Prime-Order-Groups.pdf
+  
+  
+  
+  Blind and Anonymous Identity-Based Encryption and Authorised Private Searches on Public Key Encrypted Data
+  https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/main-59.pdf
+  
+  Compact Anonymous Hierarchical Identity-Based Encryption with Constant Size Private Keys 
+  https://academic.oup.com/comjnl/article-abstract/59/4/452/2568595?redirectedFrom=fulltext&login=false
+  
+  Leakage-Resilient Hierarchical Identity-Based Encryption with Recipient Anonymity
+  https://www.worldscientific.com/doi/abs/10.1142/S0129054119400197
+  
+  Anonymous Hierarchical Identity-Based Encryption with Constant Size Ciphertexts
+  https://asset-pdf.scinapse.io/prod/1483177297/1483177297.pdf
+  
+  New Hierarchical Identity Based Encryption with maximum hierarchy
+  https://www.semanticscholar.org/paper/New-Hierarchical-Identity-Based-Encryption-with-Kalyani-Sridevi/5bc6ee7357a236cb762b613a76a7571dfc8c07a7
+  Copied from:
+  https://discord.com/channels/950816037853626438/1011114967463886910/1011126219217043476
+
+  [EMBED: (PDF) Anonymous Hierarchical Identity-Based Encryption with Constan...] PDF | We propose an anonymous Hierarchical Identity-Based Encryption (anonymous HIBE) scheme that has constant size ciphertexts. This means the size of... | Find, read and cite all the research you need on ResearchGate
+  [URL: https://www.researchgate.net/publication/221010662_Anonymous_Hierarchical_Identity-Based_Encryption_with_Constant_Size_Ciphertexts]
+  [EMBED: Compact Anonymous Hierarchical Identity-Based Encryption with Const...] Abstract. We present a new construction of anonymous hierarchical identity-based encryption (HIBE) over prime order groups. The distinct feature of our proposed
+  [URL: https://academic.oup.com/comjnl/article-abstract/59/4/452/2568595?redirectedFrom=fulltext&login=false]
+
+[2022-09-23T23:19:35] Gramma'J:
+  Research list part 3    Anonymous Multireceiver Identity-Based Encryption against Chosen-Ciphertext Attacks with Tight Reduction in the Standard Model
+  https://www.hindawi.com/journals/scn/2021/5519721/
+  
+  Efficient and Provable Secure Anonymous Hierarchical Identity-based Broadcast Encryption (HIBBE) Scheme without Random Oracle
+  https://www.academia.edu/80091481/Efficient_and_Provable_Secure_Anonymous_Hierarchical_Identity_based_Broadcast_Encryption_HIBBE_Scheme_without_Random_Oracle
+  
+  Compact Anonymous Hierarchical Identity-Based Encryption with Constant Size Private Keys
+  https://ieeexplore.ieee.org/document/8213097
+  
+  Anonymous Hierarchical Identity-Based Encryption (Without Random Oracles).
+  https://dblp.org/rec/journals/iacr/BoyenW06.html
+  
+  Efficient Hierarchical Identity Based Encryption Scheme in the Standard Model
+  https://www.informatica.si/index.php/informatica/article/viewFile/192/188
+  
+  Anonymous hierarchical identity-based encryption without key delegation in decryption
+  Song Luo
+  https://www.inderscienceonline.com/doi/abs/10.1504/IJES.2015.072373
+  
+  Anonymous hierarchical identity-based encryption with bounded leakage resilience and its application
+  https://www.inderscience.com/info/inarticle.php?artid=84251
+  
+  Compact Anonymous Hierarchical Identity-Based Encryption with Constant Size Private Keys
+  https://en.x-mol.com/paper/article/1414721597216067584
+
+  [EMBED: Anonymous Multireceiver Identity-Based Encryption against Chosen-Ci...] Anonymous Multireceiver Identity-Based Encryption against Chosen-Ciphertext Attacks with Tight Reduction in the Standard Model: Multireceiver identity-based encryption is a cryptographic primitive, which allows a sender to encrypt a message for multiple receivers efficiently and securely. In some applications, the receivers may not want their id...
+  [URL: https://www.hindawi.com/journals/scn/2021/5519721/]
+  [EMBED: Efficient and Provable Secure Anonymous Hierarchical Identity-based...] Hierarchical identity-based broadcast encryption (HIBBE) organizes the users in a tree-like structure in which they can delegate the decryption ability to their subordinates. In addition, the trusted third party (TTP) can reduce its burden because
+  [URL: https://www.academia.edu/80091481/Efficient_and_Provable_Secure_Anonymous_Hierarchical_Identity_based_Broadcast_Encryption_HIBBE_Scheme_without_Random_Oracle]
+  [EMBED: Compact Anonymous Hierarchical Identity-Based Encryption with Const...] We present a new construction of anonymous hierarchical identity-based encryption (HIBE) over prime order groups. The distinct feature of our proposed scheme is that both private key and ciphertext have a constant size, which has never been achieved in all other existing anonymous HIBE schemes. Moreover, we utilized a double exponent technique t...
+  [URL: https://ieeexplore.ieee.org/document/8213097]
+  [EMBED: dblp: Anonymous Hierarchical Identity-Based Encryption (Without Ran...] Bibliographic details on Anonymous Hierarchical Identity-Based Encryption (Without Random Oracles).
+  [URL: https://dblp.org/rec/journals/iacr/BoyenW06.html]
+
+[2022-09-23T23:19:42] Gramma'J:
+  Anonymous Hierarchical Identity-Based Encryption with Short Ciphertexts
+  https://search.ieice.org/bin/summary.php?id=e94-a_1_45
+  
+  Efficient and Provable Secure Anonymous Hierarchical Identity-based Broadcast Encryption (HIBBE) Scheme without Random Oracle
+  https://askcryp.to/t/main-topic-2016-780-efficient-and-provable-secure-anonymous-hierarchical-identity-based-broadcast-encryption-hibbe-scheme-without-random-oracle/9531
+  
+  Anonymous Hierarchical Identity-Based Encryption (Without Random Oracles)
+  https://link.springer.com/chapter/10.1007/11818175_17
+  Copied from: https://discord.com/channels/950816037853626438/1011114967463886910/1011126318311686164
+
+  [EMBED: [Resource Topic] 2016/780: Efficient and Provable Secure Anonymous ...] Welcome to the resource topic for   2016/780   Title:  Efficient and Provable Secure Anonymous Hierarchical Identity-based Broadcast Encryption (HIBBE) Scheme without Random Oracle     Authors:   Mohammmad Hassan Ameri, Javad Mohajeri, Mahmoud Salmasizadeh   Abstract: Hierarchical identity-based broadcast encryption (HIBBE) organizes the users i...
+  [URL: https://askcryp.to/t/main-topic-2016-780-efficient-and-provable-secure-anonymous-hierarchical-identity-based-broadcast-encryption-hibbe-scheme-without-random-oracle/9531]
+  [EMBED: Anonymous Hierarchical Identity-Based Encryption (Without Random Oracl] We present an identity-based cryptosystem that features fully anonymous ciphertexts and hierarchical key delegation. We give a proof of security in the standard model, based on the mild Decision Linear complexity assumption in bilinear groups. The system is efficient...
+  [URL: https://link.springer.com/chapter/10.1007/11818175_17]
+
+[2022-09-23T23:22:07] Gramma'J:
+  Check out the Decentralized Identity Foundation : https://identity.foundation/
+  Copied from:
+  https://discord.com/channels/950816037853626438/1011114967463886910/1011127378866610256
+
+[2022-09-23T23:25:50] Gramma'J:
+  https://www.notebooklabs.xyz/ Check out this interesting project I came across at work today. Trying to solve the problems with current DID systems like PoH and Polygon ID. Here's some super brief notes on my conversation with the co-founder: 
+  
+  PoH - Problem: Ensures you only have 1 identity and civil resistance. But they don’t mask your identity. 
+  Solution - Notebook masks ID
+  
+  Polygon ID - Problem: Can create as many as you want.
+  Solution - KYC process, create a hash for it. Can only have 1 ID
+  
+  Super rough notes but certainly interesting
+  
+  mdear: Awesome!  Is it possible to attach badges to the public profile, such as membership in groups or certifications / skills obtained ?
+  cdogg: I'm not sure honestly, seems like a relatively early stages project in comparison to others. They have a 5 min demo on their website, but even for me the software talk was over my head
+  mdear: I've reached out to notebooklabs for a request for a session.  Much of this talk was over my head as well.
+  Copied from: https://discord.com/channels/950816037853626438/1011114967463886910/1012629897446952970
+
+[2022-09-23T23:26:25] Gramma'J:
+  Note to self : AVOID AT ALL COSTS any research that discusses "tracing keys", this is another word for "back door" and provides a way for a government to break crypto encryption for suspected law-breakers.  Back doors are bad for everybody.  Case in point : https://www.infoworld.com/article/2608141/snowden--the-nsa-planted-backdoors-in-cisco-products.html
+  Copied from: https://discord.com/channels/950816037853626438/1011114967463886910/1012767815054409788
+
+  [EMBED: Snowden: The NSA planted backdoors in Cisco products] 'No Place to Hide,' the new book by Glenn Greenwald, says the NSA eavesdrops on 20 billion communications a day -- and planted bugs in Cisco equipment headed overseas
+  [URL: https://www.infoworld.com/article/2608141/snowden--the-nsa-planted-backdoors-in-cisco-products.html]
+
+[2022-09-23T23:49:11] Gramma'J:
+  https://www.w3.org/TR/did-core/
+  Heavy doc but let me know what you think of this^ Proposed recommendation from W3C on Digital Identity. Had a wildly insightful call with Paul Figment, he's got a background working with an identity protocol for issuing self-sovereign credentials and DIDs!
+  Copied from: https://discord.com/channels/950816037853626438/956382894702596106/982806642427060255
+
+  [EMBED: Decentralized Identifiers (DIDs) v1.0] Decentralized identifiers (DIDs) are a new type of identifier that
+enables verifiable, decentralized digital identity. A DID refers to any
+subject (e.g., a person, organization, thing, data model, abstract entity, etc.)
+as determined by the controller of the DID. In contrast to
+typical, federated identifiers, DIDs have been designed so that they...
+  [URL: https://www.w3.org/TR/did-core/]
+
+[2022-09-23T23:51:03] Gramma'J:
+  Hi, cdogg , I'll take a look at this.  Interestingly, I was also looking at DIDs today and this (somewhat rambling) article may have some useful information as well : https://coinyuppie.com/decentralized-identity-the-passport-to-web3/
+  Copied from:
+  https://discord.com/channels/950816037853626438/956382894702596106/983180941277139014
+
+[2022-09-30T09:41:02] Gramma'J:
+  https://www.biometricupdate.com/202209/gates-foundation-commits-200m-to-digital-id-and-other-public-infrastructure
+
+  [EMBED: Gates Foundation commits $200M to digital ID and other public infra...] The latest funding commitment includes $200 million for digital public infrastructure, which includes digital ID and civil registry databases.
+  [URL: https://www.biometricupdate.com/202209/gates-foundation-commits-200m-to-digital-id-and-other-public-infrastructure]
+
+[2022-10-02T14:07:42] Gramma'J:
+  Here's an interesting technology, Blockcerts, defining an open standard for creating, issuing, viewing and verifying blockchain-based badges/certificates.  Works on either Bitcoin or Ethereum .  https://github.com/blockchain-certificates
+  Copied from:
+  https://discord.com/channels/950816037853626438/956382894702596106/1011076890783653888
+
+  [EMBED: Blockcerts] Blockcerts is an open standard for creating, issuing, viewing, and verifying blockchain-based certificates. - Blockcerts
+  [URL: https://github.com/blockchain-certificates]
+
+[2022-10-10T15:18:21] Cdogg:
+  https://go.gitcoin.co/gitcoin-passport-0?utm_source=gitcoinco&utm_medium=referral&utm_campaign=topnav&utm_content=Passport Interesting!
+
+  [EMBED: Gitcoin Passport] 
+  [URL: https://go.gitcoin.co/gitcoin-passport-0?utm_source=gitcoinco&utm_medium=referral&utm_campaign=topnav&utm_content=Passport]
+
+[2022-11-08T15:48:24] Gramma'J:
+  An interesting l.ink on digital badges : https://therisk.global/web3/digital-badges/
+  Copied from:
+
+[2022-11-08T15:53:35] Gramma'J:
+  I just had a chat with Nathanial Masfen-Yan (https://www.linkedin.com/in/nathaniel-masfen-yan-99701417b/) and Dhruv Mangtani, from  https://www.notebooklabs.xyz/, although new to the space, Nate  apparently knows his stuff, he has taken graduate level crypto courses at Stanford  and is working on decentralized identity full-time, went through Y Combinator (https://www.ycombinator.com/companies/notebook-labs).  I mentioned some of our use cases.  He said that he was trying to invent an Arbitrum rollup (https://whiteboardcrypto.com/what-is-a-rollup/) to enhance throughput and scalability, I suggested he pivot towards Radix DLT instead.   He said that he would be interested in having further conversations to see if there is any way we can help each other.     He is working on zk-proof  based anonymous voting and identity.  He said that Anonymous HIBE (hierarchical identity based encryption) requires a trusted third party, he is willing to look at this and also be a sounding board if we have crypto related questions.  I emphasized to him NO BACK DOORS ANYWHERE.  His code is Solidity but could be deployed on Vyper.   They are mostly decentralized, but do have a centralized component : AWS server with HSM (dedicated security hardware passed through virtual domain) is required to verify and sign credentials.  https://aws.amazon.com/cloudhsm/  He said that he would be willing to share some of his codeHe also pointed to the following coding standard which apparently covers some of the more hackable bad coding patterns in Solidity :  https://www.openzeppelin.com/ (edited)
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1013971849383776266
+
+  [EMBED: What is a Rollup? (Optimistic vs ZKSnarks Explained) - WhiteboardCr...] Imagine if you wanted to send your family in Alaska a letter. You have your uncle, your aunt, your two cousins, and their dog. If you were crazy, what you would do is write each of them separate letters, put them in separate cards, and then pay the shipping for 5 different letters. If you […]
+  [URL: https://whiteboardcrypto.com/what-is-a-rollup/]
+  [EMBED: Security HSM | AWS CloudHSM | Amazon Web Services] AWS CloudHSM provides total access management control and protection for your encryption keys with secure and compliant hardware security modules (HSMs).
+  [URL: https://aws.amazon.com/cloudhsm/]
+
+[2022-11-08T15:54:38] Gramma'J:
+  Here's a link to https://www.notebooklabs.xyz/ white papers : https://governance.aave.com/uploads/short-url/hf6cho5g7ji5I2bNO8wOdqrLOAG.pdf    https://governance.aave.com/uploads/short-url/ctS5MOAbK42QkyJfp5HnLMYp7Se.pdf
+  August 30, 2022
+  
+  @LukaBloomRox
+  Here's a link to https://www.notebooklabs.xyz/ white papers : https://governance.aave.com/uploads/short-url/hf6cho5g7ji5I2bNO8wOdqrLOAG.pdf    https://governance.aave.com/uploads/short-url/ctS5MOAbK42QkyJfp5HnLMYp7Se.pdf
+
+  [EMBED: Notebook Labs] Notebook helps you secure your identity and your data, so you can authenticate yourself in a trustless world.
+  [URL: https://www.notebooklabs.xyz/]
+
+[2022-11-08T17:35:38] Gramma'J:
+  The leading BFT engine for building blockchains.
+  https://tendermint.com/core/
+
+  [EMBED: Tendermint Core | Tendermint] The leading BFT engine for building blockchains.
+  [URL: https://tendermint.com/core/]
+
+[2022-11-08T17:58:04] Gramma'J:
+  ⌨️︱software-dev channel describing my meeting with Nathaniel, one of the lead developers at notebooklabs.  They're up for further collaboration and will send us some of their code (Solidity on Arbitrum at present, they're looking into doing their own rollup for scalability but are open to other technologies such as Radix DLT as well, especially since EVM is now available on Radix through the Notoros project).   I also pointed to the LiquidFeedback project so they can get some background on deliberation and voting.
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/1011114967463886910/1014204724104409190
+
+[2022-11-08T17:59:19] Gramma'J:
+  https://www.biometricupdate.com/202209/gates-foundation-commits-200m-to-digital-id-and-other-public-infrastructure
+
+  [EMBED: Gates Foundation commits $200M to digital ID and other public infra...] The latest funding commitment includes $200 million for digital public infrastructure, which includes digital ID and civil registry databases.
+  [URL: https://www.biometricupdate.com/202209/gates-foundation-commits-200m-to-digital-id-and-other-public-infrastructure]
+
+[2022-11-08T18:00:35] Gramma'J:
+  Ok, I've done a cursory review of available literature, in preparation for our meeting with https://notebooklabs.xyz/ next week and here's a few fun learning links, followed by a report of what I've distilled from the research:
+  
+  What is the Random Oracle model and why should you care?
+  https://blog.cryptographyengineering.com/2011/09/29/what-is-random-oracle-model-and-why-3/
+  
+  One important way hackers try to break crypto:
+  https://en.wikipedia.org/wiki/Chosen-ciphertext_attack 
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/1011114967463886910/1033585128783482950
+
+  [EMBED: Notebook Labs] Notebook helps you secure your identity and your data, so you can authenticate yourself in a trustless world.
+  [URL: https://notebooklabs.xyz/]
+  [EMBED: What is the Random Oracle Model and why should you care? (Part 1)] This is the first in a series of posts on the Random Oracle Model.  This might get a little wonky for some people’s tastes, so if you’re not interested in provable security, no problem.…
+  [URL: https://blog.cryptographyengineering.com/2011/09/29/what-is-random-oracle-model-and-why-3/]
+  [EMBED: Chosen-ciphertext attack] A chosen-ciphertext attack (CCA) is an attack model for cryptanalysis where the cryptanalyst can gather information by obtaining the decryptions of chosen ciphertexts. From these pieces of information the adversary can attempt to recover the hidden secret key used for decryption.
+For formal definitions of security against chosen-ciphertext attac...
+  [URL: https://en.wikipedia.org/wiki/Chosen-ciphertext_attack]
+
+[2022-11-08T18:03:49] Gramma'J:
+  Requirements wish list for CanaDAO’s identity based solution (with the understanding that some features would be built out over time around a relatively static core, trying of course to avoid forklift upgrades):
+  -    On-chain using distributed ledger technology
+  -    Deployable on a decentralized distributed ledger network (dapps)
+  -    Use arbitrary identifying strings (ie. User’s name, email address, serial number, MAC id) as public keys
+  -    Anonymous (cannot determine the signer’s identity when examining the encrypted data).
+  -    No back doors or skeleton (master secret or master private) keys if possible, ideally everybody goes in the front door and no single entity has the ability to decrypt everybody’s data.   No central authority that hands out keys.
+  -    No recovery of private keys if they are lost since doing so would create an attack vector.
+  -    Highly tested and audited
+  -    Proven collusion / hack / Chosen Ciphertext Attack resistant 
+  -    Proven to be secure
+  -    Proven to be Censorship Resistant
+  -    Private / public identities that are inextricably linked, easy to find public given private but not the other way around.
+  -    Capable of allowing search trapdoors to be defined that keep the search and the result private but rely on a trusted node to actually do the decryption and search.
+  -    Able to receive badges/metadata (such as experience / reputation scores tagged with specific area such as economics or environmental or foreign policy) at either private or public levels, and all private data must be appropriately secured and vaulted.
+  -    Quantum resistant (as much as possible given the evolving nature of this area) ie. Lattice-based crypto algorithms?
+  -    Useful for identifying oneself to online services for the purposes of membership/payment/voting/etc and for apps not thought of yet.
+
+[2022-11-08T18:06:06] Gramma'J:
+  -    Computationally / Communication efficient (pretty much synonymous from the perspective of a dapp running on-chain) – reduce the amount of message passing.  Use the least amount of gas when running on-chain as a dapp to encrypt/decrypt.
+  
+  -    Ability to robustly and efficiently revoke/reissue identity if corrupted / compromised / leaked / exposed (key-exposure resilience possibly through key insulation / trapdoor (one-way) functions).
+  
+  -    Guarantee forward and backward security of non-exposed decryption keys even if other decryption keys created by the same dapp are exposed.
+  
+  -    Musings – alive/dead RIP badge (so dead identities couldn’t be allowed to vote, only somebody with an approved doctor/coroner badge could authorize), but would want to prevent hackers from killing off the identities of their opponents so multisig requirement for this one?
+  
+  o    some metadata may be specified in protocol and accepted across all identities.    One common way of showing liveness.  Is there value to standardize on other common shared attributes as well?  Are there existing standards that could be leveraged (ie. Standard way to represent height, weight, hair color, etc etc etc)?  Travel/airline/passport industries, I’m looking at you.
+  
+  -    Deployable with the understanding that :
+  o    users are expected to have only very limited capacity mobile devices (iphone, Android), reliance on decentralized computing on more powerful machines is essential.
+  o    Some users who don’t own mobile devices would need to rely on local support (such as a faith-based group, senior’s support organization, veteran’s club, or local library) to be able to use the technology, which must lend itself to such use cases.
+
+[2022-11-08T18:06:35] Gramma'J:
+  -    ?? selective-ID secure versus adaptive-ID secure?  I don’t quite know what the difference is yet. Fill in placeholder when I learn more.
+  
+  -    ?? key leakage ??  I don’t know what this is yet but it sounds really bad.
+  
+  -    ?? Is multireceiver IBE a good model to use for membership-limited sets of users sharing data for their eyes only ?  I have seen use cases such as broadcast TV demonstrated for this technology.
+  
+  -    ?? Would HIBE (hierarchical IBE) be useful to look into?  This strategy delegates key production to a tree-like structure of supervisors and subordinates, based on a centralized master key.  It has characteristics that are what we need, but also breaks some of our no-centralization requirements.
+  
+  -    Escrow free and distributed private key generation strategy if possible
+  
+  -    (optional) Have more than one public identity spawned from a private identity (one person wears different public hats, 9-5 work, charity board work, organizer of local hockey team work, etc.)
+  
+  And … a few details regarding the encryption of other data in our system (such as the proposals themselves, which may not be for public consumption and may only be for the eyes of a particular group, keeping in mind that many groups would potentially use the same dapp, so proper sequestering of data must be built in from the ground up)
+  
+  -    We are looking at deploying either centralized but blockchain-secured SQL database technology or a fully distributed database SQL layer built on top of a blockchain
+  
+  -    Nonpublic data must be appropriately secured so that only particular authorized personnel (the list of which may grow or shrink over time as membership changes) are allowed to access.
+  Running list copied from:
+  https://discordapp.com/channels/950816037853626438/1011114967463886910/1033588367524376666
+
+[2022-11-08T18:26:29] Gramma'J:
+  Cross-posting from ⬜︱macro-ideas , proposer builder separation for censorship resistance on ETH : https://notes.ethereum.org/@vbuterin/pbs_censorship_resistance
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/1011114967463886910/1035784895290675351
+
+  [EMBED: State of research: increasing censorship resistance of transactions...] # State of research: increasing censorship resistance of transactions under proposer/builder separat
+  [URL: https://notes.ethereum.org/@vbuterin/pbs_censorship_resistance]
+
+[2022-11-08T18:27:59] Gramma'J [replying to msg 1039677346346717314]:
+  Note to self : badges, like typical certificates, must have an optional revocation date/time (or be open ended and never expire).  Case in point : an annual membership that must be renewed, if not done so, then voting is no longer allowed.
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/1011114967463886910/1036073215723835422
+
+[2022-11-08T18:30:51] Gramma'J [replying to msg 1039682732676108308]:
+  As mentioned in the 🧠︱learn channel, I'm commencing reading papers from https://liquid-democracy-journal.org/  , many of which are authored by the LiquidFeedback design team, to get up to date.  I'll post observations to this thread .  Wish me luck !
+  Commencing reading the notebooklabs.xyz white paper.  It is apparently based on Solidity and https://docs.circom.io/  (a language helping to create zero-knowledge proofs). 
+  The notebooklabs.xyz white paper describes a third-party KYC organization who accepts a user's private details (identification, video to ensure Sybil resistance and proof of humanity - ie. preventing the same person from applying twice).  The KYC provider creates a public/private ECDSA (elliptic curve) and hands the public key back to the user.   The user then creates their own private key for their identity, and sends a hash of it to the KYC provider, which signs it with their private ECDSA key and hands this signature back to the user, who can then verify it by rehashing their private key and comparing it against the signature decrypted with the KYC public key.
+  Credentials (ie. badges) may be applied to one of many anonymous (fragmented) identities (all linked together with the user's secret key so practically impossible to correlate without having the key).
+  A notebook contains all sub-identities the user creates.  One identity could be treated as a "private" identity and the rest as "public" identities.
+  Third-parties may request to write metadata (ie. credit score) to all identities linked to a user without these parties having to know the actual identities in question (ie. penalize all a user's identities if a bad debt occurs). 
+  Key recovery and identity theft are all possible, but it is practically impossible for bad actors to recover keys.  Tainted (ie. hacked) notebooks are put to sleep and the user will not have access to a notebook until six months later, when finally they are allowed to create a new notebook.
+
+[2022-11-08T18:31:41] Gramma'J:
+  he following metadata (at minimum) is kept for each identity : 
+  - fraud flag (true/false, was this identity reported as being part of a fraud, such as a pump/dump scheme), 
+  - DAO score (activities/contributions of user in decentralized governance), 
+  - social reputation (engagement in communities/forums, with high score meaning more participation, and a low score meaning the identity harmed communities they belonged to), 
+  - credit score (identity's engagement in DeFi, for example, how much fees/interest have you paid to online lenders, any $ defaulted would be directly subtracted from the credit score).
+  Other credentials may be petitioned to be added as well.    Credentials persist among different identities, but are never explicitly linked or exposed to others when aggregating credentials.  I would imagine that as a condition of a user being able to borrow from a particular lender, for example, that user would give the lender's contract the right to request an aggregated score across all the user's identities, but if the user grants this permission the lender still would never know the exact identities, as they only get back an aggregated score.
+  
+  A user may add credentials given to them by a third-party (for example, signed proof of completion of a university degree) to one or more of their identities.  At any time, a user may nullify a credential on an identity. 
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/1011114967463886910/1036396568653332520
+
+[2022-11-08T19:38:12] Gramma'J:
+  This must be investigated further : https://medium.com/suterusu/how-to-build-privacy-preserving-defi-based-on-suterusu-protocol-ebbd6bd140fe
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1008018438129729596
+
+  [EMBED: How to build privacy-preserving DeFi based on Suterusu protocol] Suterusu provides a privacy-preserving payment functionality for the smart contract platform. Since most DeFi functionalities are built on…
+  [URL: https://medium.com/suterusu/how-to-build-privacy-preserving-defi-based-on-suterusu-protocol-ebbd6bd140fe]
+
+[2022-11-08T19:40:58] Gramma'J:
+  An interesting l.ink on digital badges : https://therisk.global/web3/digital-badges/
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1011126717148053664
+
+[2022-11-08T20:39:34] Gramma'J:
+  Notebooklabs DIDs meeting notes, PDF file
+  https://discordapp.com/channels/950816037853626438/1035031684657193031/1035031763589812334
+
+[2022-11-08T20:46:28] Gramma'J [replying to msg 1039677346346717314]:
+
+  [ATTACHMENT: message.txt]
+
+[2022-11-08T20:53:30] Gramma'J:
+  https://otonomos.substack.com/p/from-violence-to-volition-bootstrapping
+  
+  Interesting read, the thumbnail describes an interesting model for DIDs in a nation state setting
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/982299646447726642/1029533388299841616
+
+  [EMBED: From Violence to Volition: Bootstrapping New Nations on Blockchain] This post is written as a fictitious dialogue between Alice and Bob of early crypto fame, about if and how a new nation can be bootstrapped on blockchain.
+  [URL: https://otonomos.substack.com/p/from-violence-to-volition-bootstrapping]
+
+[2022-11-08T20:54:24] Gramma'J:
+  Also, a new proposal coming through the Aragon forum here discusses allocating funds to build an on-chain credit scoring mechanism: pretty familiar product stack we are seeing here with Bright ID, Gitcoin ID, Notebooklabs and other being implemented 
+  https://forum.aragon.org/t/financial-proposal-chelo-finance-credit-scoring-and-real-world-testing-proposal/3819
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/982299646447726642/1029534445792923668
+
+  [EMBED: Aragon Forum] Build unstoppable organizations on Ethereum
+  [URL: https://forum.aragon.org/t/financial-proposal-chelo-finance-credit-scoring-and-real-world-testing-proposal/3819]
+
+[2022-11-08T20:55:50] Gramma'J:
+  In a self-custodial digital id, others can update metadata on your public identity (such as achievement of a certification or signing up as a member of an association), but the user can choose not to expose these badges / metadata publicly.  Doing so may mean they can no longer access certain services (such as those that require an active membership badge as a key to the door).     Experience metadata is less of an issue since it is very objective (course X completed on date Y).  I think the point @Gramma'J is making is that subjective metadata (like LinkedIn where others rate you on individual skills you have) can be misleading (case in point : spambots creating sock puppet identities that create thousands of positive reviews and skew an Amazon product rating to no longer represent the sentiment of real customers.    I wonder if badges themselves could have some kind of certification, for example we wouldn't accept a badge unless we recognize the identity as one that KYC has been done and we're reasonably sure it is a legit publisher.  Also, not everybody likes bad credit appearing on your score, but it is still possible to have erroneous/out of date information stricken from a traditional credit report, and it's always possible to make changes to ensure bad scores don't keep on coming in, gradually improving the score over time.   In other words, the owner of the identity would control PRESENTATION/scope/visibility, but NOT content of the metadata/badges.   They could choose to hide a bad credit rating badge, but this would limit access to some services (such as a crypto-based automotive loan). 
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/982299646447726642/1036077382345445477
+
+[2022-12-05T18:05:21] LukaBloomRox:
+  On my watch list : https://www.sharering.network/     https://www.youtube.com/watch?v=shNNcSauhxY     Update : they are using zero-knowledge technology
+
+  [EMBED: ShareRing | Secure your digital future] ShareRing is a digital identity blockchain ecosystem, with features that enable you to create and utilise your digital ID in the real world.
+  [URL: https://www.sharering.network/]
+  [EMBED: ShareRing: making identity and Web 3.0 work together.] The CEO and founder of ShareRing, Tim Bos, is the guest on this episode of the DeFi Download with host Piers Ridyard. Some of the subjects covered include how blockchain technology may benefit identity verification, how ShareRing manages the storing of personal information, and what the future holds for digital ID. 
+
+ShareRing is a digital ident...
+  [URL: https://www.youtube.com/watch?v=shNNcSauhxY]
+
+[2022-12-11T03:16:14] LukaBloomRox:
+  This decentralized identity solution bound to a social network platform just crossed my desk : https://docs.deso.org/for-developers/identity
+
+  [EMBED: Identity] 
+  [URL: https://docs.deso.org/for-developers/identity]
+
+[2022-12-17T09:26:47] LukaBloomRox:
+  This just crossed my desk, valuable to look into : https://developer.tbd.website/projects/web5/
+
+  [EMBED: Web5 | TBD] We build decentralized platforms, protocols, and tools that empower every individual to own their data and participate in the global economy.
+  [URL: https://developer.tbd.website/projects/web5/]
+
+[2022-12-22T14:12:47] Cdogg [replying to msg 1053679661181304902]:
+  I really like this. If there is any way we can build on the BTC network, I think that would be the most secure option and give users the most confidence
+
+[2023-01-06T08:35:50] Monkins:
+  DID's are not the most capable of things.  They have no revocability, recoverability no decentralized transfer mechanism.  They cannot hold currency, or underpin any crypto primitive you want to prove on a blockchain.  The evolution of Self Soverign ID's is to have all this and it goes back to @Cdogg point that this needs to happen on a UTXO network, although bitcoin is unhackable, any layer you try and shoe-horn in it has not been designed from the ground up with it in mind.  
+  
+  So this means that consensus is still unaware of what's going on.  Back in 2018 I stumbled upon a blockchain project that had took the same fair launch narrative as bitcoin, and added into the L1 Identities, Defi, Tokens, ZK-Transactions as an option, voting, polls, briding tech all without smartcontracts.  Now there you have the best solution IMO, high security, with a consensus that is underpinned by Identites and understands whats going on. 🙂
+
+[2023-01-07T00:40:07] Peter Kim [replying to msg 1060914597567135874]:
+  I don't believe in DID, i believe in Persona instead. For why, check https://discord.com/channels/950816037853626438/956381421268762644/1061149249083023421
+
+[2023-01-07T04:02:04] Monkins [replying to msg 1061157266046320641]:
+  How are Personas crypto primitives? Are they a L1 ID you register yourself?
+
+[2023-01-07T04:05:32] Monkins:
+  The idea is one thing, but how the technology implements it is the issue, if people can issue you an identity they can take it away and deplatform you
+
+[2023-01-07T04:22:05] Monkins:
+  Attestations from accepted authorities give you all the features you need to prove then verify a person's credentials in a public or private way. The identity  must be yours once the private keys that own it are transferred you, and you cannot have it taken off you. Your attestations may not be recognised by parties anymore but your ID is yours. This system is already fully usable on another blockchain that has Identities built into the L1 consensus.
+
+[2023-01-07T04:34:35] Peter Kim [replying to msg 1061208087828107315]:
+  For more information: https://www.youtube.com/watch?v=iynGh7rPKmM&ab_channel=RadixDLT
+
+  [EMBED: Radix Wallet: Making crypto wallets work for normal humans - RadFi ...] In this roundtable discussion, you’ll hear from CEO of RDX Works, Piers Ridyard, CPO, Matthew Hine, and CTO Russell Harvey explaining the intentional thinking that went into creating a “magically delicious” Web3 interface.
+
+If you have ever used a Web3 application, you are well aware of the anxiety, confusing terminology, and frankly horrific in...
+  [URL: https://www.youtube.com/watch?v=iynGh7rPKmM]
+
+[2023-01-07T04:35:49] Peter Kim [replying to msg 1061213127540228116]:
+  I believe identity is a given from others, not something you own, so you cannot have decentralized Identity
+
+[2023-01-07T04:36:53] Peter Kim:
+  What you own are actually Personas, and if people accept a Persona, they will say it's your Identity.
+
+[2023-01-07T04:37:49] Peter Kim:
+  After all, my name Peter use on discord here is a Persona I created, not my real name, but it still accepted by many as my Identity.
+
+[2023-01-07T04:39:56] Monkins:
+  Yes personas are just the word that radix have decided to use, I agree we all have multiple personas, that can just be Identities we register. We have our gaming name, our name we use to interact with the government for our driving licence
+
+[2023-01-07T04:40:57] Monkins:
+  As long as they are recognised by the 'accepted authority' that is being interacted with we can use what we want and keep things private when they need to be
+
+[2023-01-07T04:41:15] Peter Kim [replying to msg 1061217616657653912]:
+  Actually, your original Identity (name) is a given by your parents too
+
+[2023-01-07T04:42:11] Monkins:
+  I just don't see any new technology with radix that solves some pretty important issue with recovery , revoking,  and passing on your assets when you pass etc in a non custodial way
+
+[2023-01-07T04:43:17] Peter Kim [replying to msg 1061218184511885432]:
+  Wow, then you really haven't taken a deep dive into the technology yet, it already supported revoke assets as of right now on Betanet, where no other DLT can do that
+
+[2023-01-07T04:43:31] Monkins:
+  I've worked heavily in the actual technology and I know there are blockchains which have all this capability in now, with no programming just API calls to register Id's etc.
+
+[2023-01-07T04:44:19] Monkins:
+  Radix are way behind verus.io for example.
+
+[2023-01-07T04:44:37] Peter Kim [replying to msg 1061218184511885432]:
+  It would support multi-sig wallet, and you can define many authority layer for your assets too
+
+[2023-01-07T04:46:14] Peter Kim [replying to msg 1061218721873543218]:
+  Seem like they use DID as a main selling point, but as I said, I don't believe in DID because ID is a given, so you cannot have any control over it.
+
+[2023-01-07T04:47:09] Monkins:
+  Can I just put my identity up for sale on chain without any centralised service. And people would see that as a make take offer, and if they purchase it then the private keys get transferred to them along with all the assets in the ID?
+
+[2023-01-07T04:47:58] Peter Kim [replying to msg 1061219433714040882]:
+  What are you talking about, identity is not asset.
+
+[2023-01-07T04:48:16] Monkins:
+  I.e. when you attach a legal company to an ID you can sell the company in that way ( this has been done)
+
+[2023-01-07T04:48:54] Peter Kim [replying to msg 1061219714900185108]:
+  Then it's you selling the company, not selling it's identity, a company identity is still comany identity.
+
+[2023-01-07T04:49:57] Monkins [replying to msg 1061219640992354364]:
+  I'm talking about a verus.io decentralised identity. Which is everything. It can be an nft, a company, an official ID, a zero knowledge endpoint for people to send me assets to it privately, it's a wallet, it's a token, it's a blockchain
+
+[2023-01-07T04:50:17] Monkins:
+  And ID is car more than just a tagged on name
+
+[2023-01-07T04:50:53] Monkins:
+  IDs should underpin everything on the blockchain
+
+[2023-01-07T04:51:35] Peter Kim [replying to msg 1061220137300152360]:
+  It's not a good approach actually, you can have something represent the ownership of a real assets like a Real estate deed: https://github.com/radixdlt/community-scrypto-examples/tree/main/defi/real-estate-manager. But it totally not an ID.
+
+[2023-01-07T04:51:36] Monkins:
+  To give providence and credence to things, not just be something for the human to use. They underpin everything and are what things are spawned off
+
+[2023-01-07T04:52:24] Peter Kim:
+  Please don't misunderstand, in my point of view, identity is belief, where what represent the ID (like your ID card) is an asset.
+
+[2023-01-07T04:53:25] Peter Kim:
+  Again, the asset that represent your identity must be a given, like how your ID card is issued by government
+
+[2023-01-07T04:54:00] Monkins:
+  Yes, however I'm here to educate that the radix model doesn't offer the technology we need to prove and verify everything on the blockchain. There is different and more capable blockchains out there
+
+[2023-01-07T04:54:42] Peter Kim [replying to msg 1061221158894178354]:
+  You haven't tried it doesn't mean it should be bad, please don't be biased.
+
+[2023-01-07T04:55:02] Monkins:
+  E.g. on radix I can create a token without an identity
+
+[2023-01-07T04:55:44] Peter Kim [replying to msg 1061221415661097001]:
+  Then maybe you prefer a permissioned chain where only authorized people can create a token, I assume?
+
+[2023-01-07T04:57:14] Monkins:
+  So its another non provable token that people don't know if its real. If the act of token creating requires an ID to be made e.g. monkinsdolla. And I register that first. Then only I can make a token of that name as I have the ID. I can then make eco systems of that ID. Have ID In the L1 is key
+
+[2023-01-07T04:58:45] Monkins:
+  Identity is the missing key in current crpto currencies, without it being a primitive and a must, ID solutions are just layered on top, and cannot really own anything
+
+[2023-01-07T05:01:41] Peter Kim [replying to msg 1061221973251850270]:
+  I don't think we are at the same boat here, counterfeit exist even in real life, and with each asset on Radix DLT it have unique resource address so it cannot be counterfeited.
+
+[2023-01-07T05:03:07] Monkins:
+  As I've said since 2018 I've been working on Identity technology, in the core of the blockchain. Its the missing part people are only just beginning to realise. The DID group are not open to new ideas and working together.
+
+[2023-01-07T05:04:26] Monkins:
+  I recommend watching this video, I work with Mike he's the lead dev and his credentials speak for themselves. https://youtu.be/qN30YmG3nEg
+
+  [EMBED: Verus - Disruptive Blockchain Technology and its Vision with Mike T...] Verus is scalable public infrastructure for the world. Delivering public
+infrastructure services such as #blockchain and token creation,
+self-sovereign digital #identities, #DeFi, secure vaults and privacy.
+Organizations, companies and entrepreneurs use the rent-free,
+decentralized multichain network to build blockchain-based systems,
+businesses...
+  [URL: https://www.youtube.com/watch?v=qN30YmG3nEg]
+
+[2023-01-07T05:05:13] Monkins:
+  Also it's a lot more rewarding donating time to a blockchain with no premine, no company, no vcs
+
+[2023-01-07T05:12:11] Peter Kim [replying to msg 1061223451244896296]:
+  In my humble opition, Identity must be a given by other, so you can never have Decentralized Identity.
+  What you can actually have and control, is a badge, an asset that represent a Persona that you created your own, and Radix DLT have unique approach on that.
+  After that, whether the Persona is accepted as an Identity in any community, it's something that community will decide, not the Persona's  holder him/her-self.
+  Well, I see that you're now really biased and don't welcome any new ideas or approaches. I will not comment anymore on this topic.
+
+[2023-01-07T05:22:37] LukaBloomRox [replying to msg 1039676649840594954]:
+  PS. I just watched the RadFi 2022 presentation.  Apparently in the Radix Personas identity architecture, all personally identifiable information is kept exclusively on the wallet and only hashes/proofs are kept on-chain.  The user has ultimate control over which personal information the wallet is allowed to release and when and to whom.
+
+[2023-01-07T05:26:04] Monkins:
+  Yes that's common keeping the hashes on chain, there is a https://openattestation.com framework that can be used for claims and attestations. I would say you don't even need to keep the hashes on chain, you can keep the information private and encrypted as you say in your wallet. It doesn't have to be on chain
+
+[2023-01-07T05:28:23] Monkins:
+  In the systems I deal with the full KYC attestation is created by the accepted service. That has an ID VALU@. Once I use the wallet and fill in my personal information that is then used with the VALU@ service and they use a service to get me KYC'd.
+
+[2023-01-07T05:30:37] Monkins:
+  The attestation is the complete document with all the information on it, with VALU@ name in it and their signature. Then it it is put into the attestation. I can then use this attestation as it's tied to my ID monkins@ i chose for the KYC.  Then with the zero knowledge feature of the document I can obfuscate information when sharing it with other services. Keeping things private
+
+[2023-01-07T05:33:16] Monkins:
+  Every key pair value in the attestation document is hashed line by line and sorted by hash value  number. That way if I provide you with just two fields e.g. my name and my dob. I can supply you hashes of all the rest of the document. You can then hash all these hashes together and derive the root hash and that's what us proven against
+
+[2023-01-09T05:38:12] Uno [replying to msg 1061225733378289737]:
+  We already have decentralized identity. A truly decentralized and distributed blockchain enables this.
+
+[2023-01-09T12:43:17] Monkins:
+  I had a look at Radix to see what features the Persona's have versus Verus ID's @LukaBloomRox
+
+[2023-01-09T12:44:12] Monkins:
+
+  [ATTACHMENT: image.png]
+
+[2023-01-09T16:21:16] Uno:
+  Placing identity at the consensus level of the blockchain is a very nuance approach that can be difficult to really understand what it enables. Here is an article that explains some of what is now possible with identity:
+
+[2023-01-09T16:23:28] Uno:
+  https://medium.com/veruscoin/how-verus-tames-the-wild-private-key-3cc3b05c266
+
+  [EMBED: How Verus Tames the Wild Private Key] Verus ($VRSC) is an innovative, fast moving cryptocurrency project that has already completed an enormous amount of work and has some…
+  [URL: https://medium.com/veruscoin/how-verus-tames-the-wild-private-key-3cc3b05c266]
+
+[2023-01-09T18:19:49] LukaBloomRox [replying to msg 1062064033806700574]:
+  Thanks for this comparison, @Monkins .  I'd also be interested in seeing a column for NotebookLabs.xyz added to that list.
+
+[2023-01-10T02:47:47] Monkins [replying to msg 1062148724928806976]:
+  I'll do some research
+
+[2023-01-10T04:04:49] Monkins [replying to msg 1062148724928806976]:
+  As you know politics / main stream media / big techs all sing from the same hymn sheet. What they do is keep you caught up in the theatre and argue what the left and the right parties and don't address fundamental issues.  Coindesk and other crypto news outlets are similar.  They are internal PR machines.  They have millions of dollars of budget on media, promotion, (perception control) . They also most have vapour wear, ideas, and videos. This is the same with the large crypto currencies that are all VC backed.
+  
+  Looking at notebook.xyz for example, any project that is implemented on a L2 programmable Virtual machine e.g Ethereum, polygon etc. , has taken a choice not to build in identity into the fundamental consensus of the blockchain that the whole security relies on.  Rather they have tried to make IDentity fit in to what you can program into smart contracts. So it can never be a fundamental crypto primitive.  i.e. the consensus doesnt understand what is going on.  This means that it can never be a root trust, or have revoke and and recover technologies that are totally decentralized. All the Yes column of Verus on the lower 2/3 are unique to Verus because the ID has been designed in as primitive as a crypto address in the UTXO L1 layer.  
+  
+  Virtual machines e.g blockchains with smart contracts allow you to program what you want up until their limitations, at the cost of security / efficiency / features.  With Verus for example you can do calls like:
+  `registeridentity chris@ RCW3JnXqoVsMayxCMtopX82MfUu7SdaSCw` a simple call to a blockchain node now the identity `chris@` is known by every computer in the world running a node, and they agree I have the private key for the address to be able to make the identity, I pay a fee to the miners and stakers on the network for them processing the transaction.
+
+[2023-01-10T04:52:32] Monkins:
+  My point is that you can achieve A) Far more decentralization and have no 'rent seeking' structures in verus. (ultimately cheaper, better, more secure) B) To build your system needs no programming knowledge of a `new programming language` e.g. scrypto or Solidity. Programmers who can build UI/apps and web can just interact with the blockchain API commands and get things done (much quicker development process).
+  C) The model is novel, much more capable and can be used now, its not vapour ware.
+  D) The software that runs the blockchain matters, if its up to you to decide your security on how your systems smart contracts are written, or you trust another individuals audit then you are on the back foot.  Its in everyone's interest on L1 UTXO blockchain like Verus that run the same software to agree on the same security.  As they all use it. Conversely on smart contract systems every competing system has a different security model and it not in anyone's interest to fix bugs on other peoples smart contracts.  Hence you get millions of dollars of hacks every months with coders finding a new attack method.
+
+[2023-01-10T19:30:13] LukaBloomRox [replying to msg 1062307951160868924]:
+  The system we are looking to port (https://liquidfeedback.org) relies on Postgres and their domain-specific language.  We are looking to organizations such as https://sphere10.com/ who have expertise in building SQL solutions on blockchain : https://blockchainsql.io/.
+
+  [EMBED: LiquidFeedback - The Democracy Software] The official home page of the LiquidFeedback project.
+  [URL: https://liquidfeedback.org/]
+  [EMBED: Sphere10 Software] Full-Stack & Blockchain Development Services
+  [URL: https://sphere10.com/]
+  [EMBED: SQL Query - BlockchainSQL.io] 
+  [URL: https://blockchainsql.io/]
+
+[2023-01-11T04:04:40] Peter Kim [replying to msg 1062064261154754661]:
+  lol, some one-sided comparision, I see that some details are not correct, but I will not comment further on the matter. After all, I'm a free-developer, I will choose what technology suited my needs most.
+
+[2023-01-11T08:47:36] Monkins:
+  Sorry I am appearing to be 1 sided, i've worked on many blockchain projects, written large smart contracts, node software, gpu mining software, mobile phone mining software.  I'm a community developer.  I have been checking out your code in `https://github.com/radixdlt/scrypto-challenges/blob/main/5-DAO/Align/scrypto/src/align_dao.rs` And I see the attraction of a smart contract that has many functions put in it. may I ask some questions on it?
+
+[2023-01-11T20:35:03] Peter Kim [replying to msg 1062729495259381780]:
+  Okay, you can ask any question, but please ask it without bias.
+
+[2023-01-12T02:52:26] Monkins [replying to msg 1062907533309775892]:
+  A) How would one become a dao member privately e.g. if you wanted to modify the system to have a certain group of voters that are non public?
+  B) How do you export people/Identities to other interconnected chains provably, to scale when you need millions of people voting?
+  C) Is there any zk technology that you have leveraged, to enable anonymity of voters, e.g. to enable the voter to be anonymous , still know the outcome of the  vote, and the DAO owner still know who's voted?
+  D) The identity services you mention, isnt it dangerous to use another service that isnt provable to the blockchain you are using for users Identities?
+  E) Do SBT have the ability for a decentralized transferal with no middle man, or third party? Couldn't there be a better way of using a SSID onchain which would give many more features?
+
+[2023-01-12T03:43:49] Peter Kim [replying to msg 1063002504578736200]:
+  A/ One would not need to disclose any private information while joining Align DAO, instead, they will go through `Commitment Voting Mechanism`. The workflow is as described in the documentation: the wallet holder would only need to lock an amount of DAO share token to become a member.
+  B/ The DAO used DPoS model, so it will not have to work with real Identity, it's not a desired feature on Align DAO, where everyone collaborate for profit (Alignment of Interest).
+  C/ No, they're always anonymous, unless they disclose their identity themselves.
+  D/ Align DAO don't use or provide any identity service.
+  E/ Soul Bound Token cannot be transfered, FYI, Vitalik's paper: https://www.researchhub.com/paper/1270814/decentralized-society-finding-web3s-soul.
+  
+  Now I know that you don't understand Align DAO's system design and features at all, I see that I don't have to comment anymore on this matter.
+
+  [EMBED: Decentralized Society: Finding Web3's Soul] Web3 today centers around expressing transferable, financialized assets, rather than encoding social relationships of trust. Yet many core economic activities—such as uncollateralized lending and building personal brands—are built on persistent, non-transferable relationships. In this paper, we illustrate how non-transferable “soulbound” tokens ...
+  [URL: https://www.researchhub.com/paper/1270814/decentralized-society-finding-web3s-soul.]
+
+[2023-01-12T04:27:07] Monkins [replying to msg 1063015434732970014]:
+  Not sure what the constant belittling is about, I've read the smart contract code, and my questions were based on forward looking issues I wanted to know how you address them. Answers like Align DAO  do not provide any Identity service, even though you mention this could be done using BrightID, I expected some forward thinking answers. Instead just Radix centric biased answers.
+  The reason I looked at your code is that it could easily be ported over to verus with removing the smart contract coding, moving to an attestation, Identity metaData model and then be automatically upgraded with a load of new and more capable features of the network.  If I had time i'd be happy to do that.
+
+[2023-01-12T04:31:01] Monkins:
+  Trouble is everyone has their castle in crypto and very few projects are working together, I'm happy to help people but if you want to put up a fence what do I do?
+
+[2023-01-12T04:40:45] Peter Kim [replying to msg 1063026330117087302]:
+  Yes, that's right, you're correct that Align DAO do not provide any Identity service, and the document only suggest that ```would need delegators to prove their identity when joining the Community
+  (This could be done through decentralized service like Proof of Humanity, BrightID or through centralized service (google account, twitter,...) like how
+      [GitCoin](https://go.gitcoin.co/gitcoin-passport-0?utm_source=gitcoinco&utm_medium=referral&utm_campaign=topnav&utm_content=Passport) is doing).``` 
+  However, in the scope of Align DAO design, it didn't mentioned offer any Identity service, and an Identity service would also not required to run an Align DAO.
+  
+  My choice of word might not be correct, but I'm just saying you haven't understand the DAO's design, or maybe it's just my documentation is not good enough.
+  
+  Anyway, since I'm current developing for another project, I have to postpone Align DAO. I do wish to find a suitable Identity service to compliment the design (It can still work without one, but the Rage Quiting & Credibility Score System feature cannot be enabled), but I have to postpone it for now.
+
+[2023-01-12T04:44:09] Monkins [replying to msg 1063029763888918599]:
+  I wish you good luck, i'm happy to help with any community projects, I dont want there to be any bad blood. 👍
+
+[2023-01-12T04:46:52] Peter Kim [replying to msg 1063030618037960734]:
+  Well, you asked some question while you don't understand. I just think it would be better if you ask that "Do Align DAO use an Identity service" or "What is a Soul Bound Token".
+
+[2023-01-12T04:49:08] Peter Kim [replying to msg 1063030618037960734]:
+  If you interested, I suggest you follow the README.md instead of jumping right into the code: https://github.com/radixdlt/scrypto-challenges/tree/main/5-DAO/Align
+
+  [EMBED: scrypto-challenges/5-DAO/Align at main · radixdlt/scrypto-challenges] Compete with other Scrypto devs and claim your place among the Scrypto champions - scrypto-challenges/5-DAO/Align at main · radixdlt/scrypto-challenges
+  [URL: https://github.com/radixdlt/scrypto-challenges/tree/main/5-DAO/Align]
+
+[2023-01-12T04:49:45] Peter Kim:
+  you can test the usecases I provided on the DAO, and then study it if you're interested. But I think you have to install the Scrypto tool chains first, guide's still missing that: https://docs-babylon.radixdlt.com/main/getting-started-developers/first-component/install-scrypto.html
+
+[2023-01-12T04:49:57] Monkins:
+  I know what Vitaliks idea of a SBT is, and I dont agree it can be implemented on Ethereum or other smart contract blockchain, for various reasons
+
+[2023-01-12T04:50:39] Peter Kim [replying to msg 1063032077995487282]:
+  May you explain?
+
+[2023-01-12T05:27:35] Monkins [replying to msg 1063032255733313537]:
+  A) The accounts that hold these SBT's are one thing.  If as mentioned they can be `individuals, organizations, or other entities.` Then there are no decentralized mechanisms in Ethereum to transfer the tokens from one owners wallet to another.  Companies, organizations invariably get bought and sold. If the mechanism to transfer the SBT's to the new entity is to give them the private keys, and promise that you wont keep a copy, then this is bad.  
+  B) Again, if you died and you didn't want to trust your private keys with a third party to transfer your company or community to your heirs, I would want an automatic transfer mechanism to kick-in and let them have the SBT wallet transferred to their private keys. 
+  C) If you lose all the private keys to the SBT wallet, or your keys get compromised/stolen and you want to revoke signing authority on the wallet (as I assume a SBT wallet signing stuff is valuable as it is well respected) there is no mechanism to lock the ability for the wallet to sign then transfer it to a new set of private keys.
+  D) If i want to put my SBT wallet in a vault, basically lock the private keys from being able to sign/spend for say a month/year/ number of blocks till unlock. And if someone got hold of the keys the funds /assets/signing ability would still be unusable, There is no way to do this
+  E) if I wanted to send a transaction from my SBT wallet privately , with a message in, a password, anything I cant do this.
+  D) We have not mentioned the crypto currency side of the wallet too that if I wanted to put crypto inside a SBT I cant do that, 
+  F) If you want a SBT to be a parent to other SBT's as say a set, or collection e.g. `chrisbadgecommunity` is a SBT and I wanted to give you a `peter.chrisbadgecommunity` SBT that is not just a SBT but also a wallet, and provably spawned off the parent.  you cant do that, furthermore then say for example I transferred my community `chrisbadgecommunity` to someone else all the provability would come with it you cant do that. 
+  
+  I see the limiting factor is that there is no truly fully self sovereign Identity for `individuals, organizations, or other entities.` On Eth as much as people may think there is.  TO be truly self sovereign is to be fully autonomous.
+
+[2023-01-12T05:27:52] Monkins:
+  BTW **ALL** of this is solved with Verus
+
+[2023-01-12T05:52:12] Peter Kim [replying to msg 1063041547039420487]:
+  A) it makes sense that companies, or organizations can be sold, so it should not be Soul Bound Token, it could be held in shares (fungible token) or an identity proof NFT instead.
+  B) I wonder, versus enable this? How would the automatic transfer mechanism kick-in? Versus have a way to check if you are alive or not in real time?
+  C) Hmm, wallet is retrievable through multi-signature features on Radix Wallet (you can either set many keys from many devices that have access to your wallet or many keys are needed to access your wallet). But I'm willing to hear Versus's solution on this matter.
+  D) I don't understand this, you mean the ability to lock a wallet for a period of time?
+  E) I also don't understand this, can you explain more? 
+  D <- should be G) so it's a nested token feature, Ethereum chain has a token standard can do that.
+  F) hmm, I don't think that Vitalik defines SBT as a wallet, are you sure SBT is a wallet?
+
+[2023-01-12T06:19:44] Monkins [replying to msg 1063047741489557605]:
+  Thanks for the reply, healthy discussion.
+  A) Entities and Organisations should absolutely have SBT's `Within a DeSoc context, SBTs are issued by and held within accounts known as “Souls”. Souls are essentially wallets that hold SBTs and are used to establish provenance (the origin of something) and reputation. Souls can be associated with individuals, organizations, or other entities. Importantly, Souls are not intended to have a 1:1 representation to humans. That is, a human can have multiple Souls in DeSoc.`
+  B) the current paradigm is that pk -> pubkey -> pubaddress.  If you make identities a super-set of that i.e.
+  ```pk->pubkey->address->i-address (chris@ spending key)
+  pk->pubkey->address->i-address (chris@ revoking key)
+  pk->pubkey->address->i-address (chris@ recover key)```
+  then the `i-address` is the identity, its `chris@ `or a 20byte hex hash derived from `chris@` its an actual crypto endpoint that you register and setup yourself (no renting names like ENS). 
+  now i have pk's or even Multisig pk's to an identity. You can now do things with that identity, it is basically a NFT as it is 1 of 1, it is a SBT as it can have provable data in its meta-data to show how it was made).  Back to the question if I lock my identity on verus i issue a command to say it is locked and it needs 43,200 blocks (1 month) to unlock. The blockchain updates my identity with my transaction so it cant spend.  I then give my heirs my unlock keys, if they try and unlock it while im alive i just use my recover keys to transfer the identity to a new set of pk's and tell them off, and say dont do that again.  IF then i die, they can then unlock the id the month will pass and they have access.  A unique way of passing on your estate.
+  C) as the answer in C you can realise that you can completely lost your spend key, but as long as your recover key is locked somewhere secure like on a metal plate (that you never really need access to) only your spend and revoke key are day to day important.
+  D) as the i-address identity can be locked on chain so it cant spend yes its a good method of solving the $5 rench attack.
+  E) ZK-snarks technology enable an Identity (which can be a SBT )to have a `chris::private@` endpoint address, using zcash technolgy,  you can send a message from `peter::private@` to me with messages in that are completely private.
+  G) its not a token, its a nested wallet i-address wioth its own pk's fully capable as any other wallet.  Not apples to apples comparison.
+  F) I consider my organisation with its collection of SBT's that only are linked to the Nonfundgable identity name `Chriscommunity@` to be a community, i collect badges to that community name, it now becomes an ecosystem.  if i want you to be part of that eco system as i have control to issue ~~nested~~  sub-identities i havea great way to make branded eco system.
+  https://docs.verus.io/verusid more details here
+
+[2023-01-12T06:27:43] Monkins:
+  By the way any ERC721 can be sent from ETH to verus blockchain across the decentralized bridge, and be put into an identity with a unique name, it can be traded, locked in a vault etc.  I can show you the code on how this unique bridge is the most secure in crypto as it relies on no funds control just passing proofs across.  Solving all the weak bridge technology with hacks out there. you can try it on testnet also.
+
+[2023-01-12T06:50:00] Peter Kim [replying to msg 1063054672216207360]:
+  A) Well, Vitalik didn't said that `Souls should be` but `Souls can be`, so it's developer choice when use SBT for Entities and Organizations or not.
+  
+  B) `if they try and unlock it while im alive i just use my recover keys to transfer the identity to a new set of pk's and tell them off, and say dont do that again` 
+  Well, I have tried on Radix's Scryto, and I can design a feature where a parent NFT (which hold authority over a component - for example: bank account) can be retrieved by another badge that they want to be their inheritance.
+  With Scrypto, I can implement it like this:
+  - They will set their status duration > the person will deemed inactive if they don't use the account for N days (eg: 1 months, 2 months,...), and determine the inheritance NFT where who have the NFT can prove that they're able to use the account when the parent NFT is inactive.
+  - When they really don't use the account for N days, the determined person can then use the inheritance NFT to use the wallet.
+  There would be no case that I need to retrieve the key and tell them off, in this system.
+  So TLDR: it can be achieved through Scrypto.
+  
+  C) Right, on Radix the key can be a Yubiko fingerprint key, seed phases, or just like day-to-day 2 factor authentication & password you're using on google.
+  
+  D) Right, per the system I explained on B, Radix can also enforce that a bank account be locked for a period.
+  
+  E) Okay, so a ZK-enabled message where you can send private message. In my opinion, ZK might be old, you might want to check Nil Message Compute technology. I also planning to adopt NMC on my company when it's ready. It's a desired technology.
+  
+  G) You mean put crypto inside an SBT, SBT is Soul Bound Token, so it should be nested token - aka: put token into other token. Unless you understand SBT different?
+
+[2023-01-12T06:50:54] Peter Kim [replying to msg 1063054672216207360]:
+  F) So basically a built in name service then.
+
+[2023-01-12T06:51:39] Peter Kim [replying to msg 1063056680654471178]:
+  btw what's the technology to build the bridge, ZK?
+
+[2023-01-12T06:53:54] Monkins [replying to msg 1063062514033754265]:
+  note: your answer to B is only a NFT, then another system you make, to try and make it work where the whole block chain consensus doesnt understand.  im talking of a superset of that, i.e. a crypto primitive that everyone agrees on, they all use, its a wallet, that holds NFTS, holds SBT's hold real money.
+
+[2023-01-12T06:54:38] Monkins [replying to msg 1063062704488730645]:
+  The bridge technology uses miners and stakers to secure it
+
+[2023-01-12T06:55:27] Monkins:
+  Sharing cross chain MMR proofs from Verus (Merkel-mountain range) to ETH.  And ETH sharing its PATRICIA's Trie proofs over to Verus.
+
+[2023-01-12T06:56:37] Monkins:
+  its a delayed proof sharing model, where bridge keepers meerly witness proofs on the blockchain and send over the tips
+
+[2023-01-12T06:57:07] Monkins:
+  they have no multisig control of the money like in the secret bridge or other multisig bridges
+
+[2023-01-12T06:58:14] Monkins:
+  once the tips are on the other chain the miners and stakes agree that it is indeed the correct tip by everyone running the nodes
+
+[2023-01-12T06:58:45] Monkins:
+  then the transactions are rolled up and sent over, they only get processed if the chain agrees they mach to the last evidence they have
+
+[2023-01-12T06:59:36] Monkins:
+  ps maybe we should move to another thread
+
+[2023-01-12T06:59:46] Peter Kim [replying to msg 1063063270442930237]:
+  Don't understand, maybe I mostly work on application layer so I don't understand this explaination.
+  It work in my case, though, don't understand what you said.
+
+[2023-01-12T14:47:47] Uno [replying to msg 1063064746804383804]:
+  The model that Monkins is describing for identity is very nuance and the most powerful implementation that I have seen. This is because the identity, along with the recovery capabilities, exist at the consensus level of the blockchain.
+
+[2023-01-12T14:48:25] Uno:
+  https://medium.com/veruscoin/how-verus-tames-the-wild-private-key-3cc3b05c266
+
+  [EMBED: How Verus Tames the Wild Private Key] Verus ($VRSC) is an innovative, fast moving cryptocurrency project that has already completed an enormous amount of work and has some…
+  [URL: https://medium.com/veruscoin/how-verus-tames-the-wild-private-key-3cc3b05c266]
+
+[2023-01-12T14:56:48] Uno:
+  When identities are root cryptography on the blockchain, the architecture enables the highest degree of security, and unlimited scale built upon that security.
+
+[2023-01-12T14:57:10] Uno:
+  Each identity allows you to prove everything that went into that one unique launch point, which then instantiates an independent, provable network of its own that, by following the protocol, remains provably interoperable with the launching network.
+
+[2023-01-12T14:58:38] Uno:
+  All with a single command (no programming needed).
+
+[2023-01-12T16:08:10] Uno:
+  I believe that the purpose of the blockchain is to construct the best identity system. Everything is identity. It's from that foundation that you can then build provable tools for those identities to represent by following protocol rules. This results in a more secure system than a smart contract environment where security of code does not scale.
+
+[2023-01-16T04:06:57] LukaBloomRox [replying to msg 1063015434732970014]:
+  Hey guys, come on, please play nice.  We're all adults here.  Nobody understands each other's domain completely, that's why we're trying to build bridges between the islands.  That takes patience and requires professional communication.  I'm scouring the planet to find technically and ideologically compatible projects to work with, and am learning a boatload along the way.  Thanks so much for taking the time to contribute.  Any and all respectful and healthy debate is welcome here.
+
+[2023-01-16T05:03:58] Monkins [replying to msg 1064470805972533378]:
+  @LukaBloomRox @Peter Kim Hi Yes, sorry if we appeared hostile, I think in the end we worked out our differences.  We made a thread called Bridge, because the last conversation was explaining the unique cross chain bridge sharing proofs technology. So in the end some good came out of it I hope. As you say everyday is a learning day.
+
+[2023-01-16T08:58:16] LukaBloomRox [replying to msg 1064485155768635444]:
+  Please feel free to debate here. Engaging outside the echo chamber can be a productive experience if handled with respect and care.

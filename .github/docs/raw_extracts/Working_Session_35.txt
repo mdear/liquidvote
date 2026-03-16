@@ -1,0 +1,34 @@
+Channel: Working Session 35
+Category: 📝︱working-session-notes
+Message count: 8
+Date range: 2023-01-26 to 2023-02-03
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 35/1068299259805438023.json
+================================================================================
+
+[2023-01-26T17:40:08] Cdogg:
+  add agenda notes here
+
+[2023-01-26T22:58:25] LukaBloomRox:
+  I'm cooking up an awesome LiquidFeedback demo for tomorrow !
+
+[2023-01-27T09:58:44] Gramma'J:
+  Join us
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-01-28T04:26:46] LukaBloomRox [replying to msg 1068379428725461002]:
+  Almost there, had a few roadblocks, planning demo for next week.
+
+[2023-01-28T13:43:45] LukaBloomRox:
+  Also, @Darcy, @Monkins I wanted to give a shout out to the WeGovNow initiative, search for my past postings on this topic.  A digital ecosystem giving citizens of local municipal areas a basket of excellent services, including liquid feedback, geo-visualization and other interesting digital services of civic interest, all build on an IT platform that gives apps sitting on it access to common useful services.
+
+[2023-01-31T16:04:03] Gramma'J:
+  @Cdogg Hi! I see a lot of activity and updates with Aragon. Could you give us a synopsis and if there is anything CanaDAO can benefit from at our next meeting?
+
+[2023-02-03T09:21:08] Cdogg [replying to msg 1070087090177593536]:
+  Hey @Gramma'J, yes Aragon is putting out there new App soon which should revolultionize the way communities start and mange DAOs. Much more simple and easy to customize. They describe it as being more modular and composable to serve the next 10000 DAOs
+
+[2023-02-03T09:22:39] Cdogg:
+  I am as of recently no longer working with Aragon, still a fan of their team and product. I don't think that Aragon will be the solution that CanaDAO is looking for, but I think their sister product Vocdoni (which we tested last year) is a better fit for what we are trying to build

@@ -1,0 +1,15 @@
+Channel: Working Group Session 14
+Category: 📝︱working-session-notes
+Message count: 2
+Date range: 2022-08-25 to 2022-08-26
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Group Session 14/1012514259793616907.json
+================================================================================
+
+[2022-08-25T20:11:23] Cdogg:
+  Whitepaper
+  - Purpose for each part of the product stack: deliberation, polling and voting apps
+  - Decentralized digital ID values & specifications
+
+[2022-08-26T11:19:33] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_14.pdf]

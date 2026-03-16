@@ -1,0 +1,48 @@
+Channel: Jitsi Meet
+Category: 📝︱working-session-notes
+Message count: 12
+Date range: 2023-04-14 to 2023-10-26
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Jitsi Meet/1096436185414508564.json, /mnt/c/DiscordExport/CanaDAO🇨🇦/Jitsi Meet/1131946416063914024.json, /mnt/c/DiscordExport/CanaDAO🇨🇦/Jitsi Meet/1134362168394010644.json, /mnt/c/DiscordExport/CanaDAO🇨🇦/Jitsi Meet/1149591271141294202.json, /mnt/c/DiscordExport/CanaDAO🇨🇦/Jitsi Meet/1166959318348869692.json
+================================================================================
+
+[2023-04-14T11:13:05] Gramma'J:
+  Working Session 46 Notes
+
+[2023-04-14T11:14:59] Gramma'J:
+  In attendance: Myles, Darcy, and Judi
+
+[2023-04-14T11:15:21] Gramma'J:
+  Judi will be organizing recent posts into the Whitepaper set up
+
+[2023-07-28T01:47:13] Gramma'J:
+  Meeting Notes
+
+[2023-07-28T01:52:00] Gramma'J:
+  Requests for topics of discussion, list here:
+
+[2023-09-08T02:53:10] Gramma'J:
+  Qortal Blockchain, co-founder Jason Crowe presents his outlook and reasoning for the creation of Qortal and it's importance to our future. We can watch it during the meeting together, pause it, discuss it, whatever you would prefer. See you then.
+
+[2023-09-08T02:53:18] Gramma'J:
+  https://www.youtube.com/live/BZ4wTZHo1D0?feature=shared
+
+  [EMBED: Qortal Blockchain with Co-Founder, Jason Crowe (@crowetic)] Conversation with Co-Founder, Jason Crowe (@crowetic) on the Qortal blockchain project. What makes it different from Bitcoin? What improvements have been mad...
+  [URL: https://www.youtube.com/live/BZ4wTZHo1D0?feature=shared]
+
+[2023-09-08T03:00:20] Gramma'J:
+  The above attachment is a collaborative effort by Crowetic and G Factor which is meant to give a better overall understanding of the fundamental principles and concepts behind the
+  Qortal Blockchain Project.
+
+  [ATTACHMENT: What-is-the-Qortal-Project-March-2021.pdf]
+
+[2023-09-08T03:02:03] Gramma'J:
+  If you desire more information, the following link to their wiki is invaluable: https://wiki.qortal.org/doku.php?id=qortal_101
+
+[2023-09-08T03:08:03] Gramma'J:
+  I have been following Qortal's progress since 2015. They have maintained their commitment and promise throughout working deligently without funding, relying on community input. They are now marketing their new apps onchain such as Qortal Chat, Qortal Mail, and more going live shortly. The focus now is to generate income through the community to help pay for developers now that the chain is ready to go live.
+
+[2023-09-08T03:23:22] Gramma'J:
+  The document attached above outlines every aspect of the chain and will answer any concerns that you may have.  They are always willing to talk and welcome any questions. Their Discord servers are:  https://discord.gg/6msXxVeh6b    https://discord.gg/zVUU5uWswV
+
+[2023-10-26T00:40:54] Gramma'J:
+  Post suggested topics for discussion here. All welcomed

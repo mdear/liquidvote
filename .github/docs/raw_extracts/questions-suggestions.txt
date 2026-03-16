@@ -1,0 +1,303 @@
+Channel: ❓︱questions-suggestions
+Category: Community
+Message count: 66
+Date range: 2022-05-03 to 2024-01-01
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/❓︱questions-suggestions/951524762545430568.json
+================================================================================
+
+[2022-05-03T13:54:01] LukaBloomRox:
+  Should we have a channel for links to like-minded organizations such as https://discord.gg/lobby3   ?
+
+[2022-05-03T17:27:36] Cdogg [replying to msg 971107380395929710]:
+  I think that’s a good idea. Just made #🌐︱other-orgs . 
+  That being said, please beware of any spam, even from links in here never give out your seed phrase or sensitive information! So many on every platform these days, a real problem
+
+[2022-05-05T21:30:59] LukaBloomRox:
+  Does anybody think that the Known Traveller Digital Identity (KTDI) is just a grab for more centralized control?   If not this, then what, exactly?   KTDI claims to run on "distributed ledgers" but I suspect it's just another centralized identity.  What would a fully decentralized digital ID look like, and could it offer all the features shown in the video, while allowing us to truly retain control over our data (note: the video says people would retain control, but I suspect there's a dark side to this).  Discussion welcome / encouraged.  https://vimeo.com/343652153?embedded=true&source=vimeo_logo&owner=69077351
+
+  [EMBED: 810581_KTDI VIDEO_2.2 CLIENT] This is "810581_KTDI VIDEO_2.2 CLIENT" by Alissa Worley on Vimeo, the home for high quality videos and the people who love them.
+  [URL: https://vimeo.com/343652153?embedded=true&source=vimeo_logo&owner=69077351]
+
+[2022-05-06T13:23:06] landphil [replying to msg 971947154463678525]:
+  That video is my nightmare 
+  
+  What do you mean by fully decentralized digital ID? I think you might be confusing terms?
+
+[2022-05-07T15:35:44] LukaBloomRox [replying to msg 972186760597610526]:
+  Many companies are touting "full sovereignity of your personal data" when in fact you are actually giving up control.  How can we cut through the rhetoric and see more clearly when it comes to decentralized digital identity?
+
+[2022-05-07T15:36:25] LukaBloomRox:
+  Another article that talks about digital identity for discussion : https://www.businessworld.in/article/The-Future-Of-Identity-Is-Self-Sovereign-And-Enabled-By-Blockchain/29-10-2018-163096/
+
+  [EMBED: The Future Of Identity Is Self-Sovereign And Enabled By Blockchain] Dr. Pandurang Kamat - Digital identity is central to our digital lives and identity verification is expected to be a $20 Billion market by 2020 according to a Mckinsey report, , Identity, Blockchain, mckinsey, identification
+  [URL: https://www.businessworld.in/article/The-Future-Of-Identity-Is-Self-Sovereign-And-Enabled-By-Blockchain/29-10-2018-163096/]
+
+[2022-05-07T15:39:13] LukaBloomRox [replying to msg 972186760597610526]:
+  In my mind, what I mean by "decentralized digital id" is a way to prove you are who you say you are, in a trustless decentralized manner, on a blockchain, but somehow protective of your privacy as well as giving you a unique digital identity that cannot be controlled by any centralized authority.  It's a real conundrum, the tug of war between "letting it all hang out on the blockchain" with "protecting my personal information" and I'm struggling to understand more.   Please also see my comments pulled in from the Kleros channel about having a public versus anonymized digital id, adapting mixing technology such as Tornado or Suterusu.
+
+[2022-05-07T15:43:15] landphil [replying to msg 972583403679531078]:
+  I suggest you explore "ZK proofs". Still early in development and application, but a number of projects building interesting things related to identity 
+  
+  Just a Google search for some explained videos would be a good starting point. Then move into exploring specific projects
+
+[2022-05-07T15:47:44] LukaBloomRox [replying to msg 972584421762949212]:
+  Another source of information regarding decentralized identity : https://identity.foundation/   blockchain is mentioned, but only in passing.
+
+[2022-05-07T16:06:33] landphil [replying to msg 972585547925188698]:
+  I was asking what you meant by the term because imo "decentralized identity" is a misuse of a buzzword 
+  
+  Your identity can't be decentralized, it is quite literally centralized around you
+  
+  I personally would not consider that link a source of good information. I work in the space, and identity.foundation is not where the innovation is happening
+  
+  Again my opinion, but wanted to respond for context of my question
+
+[2022-05-07T16:41:16] koad:
+  I use keybase to identify myself.  Keybase holds my profile that I generated using keys and proofs  that I hold.  I am the central authority and keybase is my publisher.  All of which could be done without keybase if you are knowledgeable in PGP tools.  Perfect (somewhat) for a new user.
+
+[2022-05-07T16:41:46] koad:
+  Keybase dot io slash koad (is my profile)
+
+[2022-05-07T16:45:58] koad:
+  I'd prefer not have to pay to store my profile on a blockchain, and pay to update it anytime I need to.   I'd also prefer if i could host my own keybase server; but that isnt in the cards right now.   Keybase is owned by zoom, since zoom bought them to help fix zoom's privacy issues.  Not a lot of new innovation coming from keybase right now.  I hope and pray someday a self-hosted keybase server will become a `thing`.  Their client software is open source, and their documentation is really good and explains what is happening behind the UI. (and how you could accomplish the same things manually)
+
+[2022-05-09T16:39:48] LukaBloomRox [replying to msg 972590285093736480]:
+  Thanks, I appreciate the response, I am new to the space and I find it difficult to separate useful from non-useful information.
+
+[2022-05-09T16:45:09] landphil [replying to msg 973323429019271190]:
+  Yeah I feel the same way but you can apply that to pretty much anything currently, information supply chains are broken
+  
+  Based on what you've talked about, I do think ZK Proof projects are where you want to be exploring, that's where the innovation in this area is happening
+  
+  Good luck! It will be much easier to see which projects are worth attention in a bear market. The market drops will filter out some noise
+
+[2022-05-09T16:45:54] LukaBloomRox [replying to msg 972590285093736480]:
+  If you consider your physical person as the source of your identify, then naturally you can't decentralize that.  However, if you have some kind of digital asset that proxies for you to allow you to interact with www3 services (DeFi, decentralized health care, ...) then the question becomes : can your digital ID be hacked?   Decentralization of your digital ID would mean that it would possibly be more censorship resistant than a centralized solution.  Just my two cents.
+
+[2022-05-09T17:06:34] landphil [replying to msg 973324963346018364]:
+  Yeah so what you're describing is the decentralization of the data storage and management as well as other projects that may interface with that digital identity. The identity itself is still central, in this context we're still talking about something to represents and verifies the individual.
+  
+  i.e. Bill is a 6'1" 50year old double vaxxed Canadian with blue eyes and no criminal record and Canadian Airlines needs some way to verify that. (fake passports etc). We can change how, when and where these things are stored and verified but we can't remove them from Bill (for certain things)
+  
+  I think the conversation gets interesting when we look at the ability to have control over what information represents us. Things like online reputation as identifiers that can be separated from the individual but still carry a history that represent the individual. Easy examples of this are having an undoxxed twitter alias. Having a wallet that has held 10 BAYC NFTs since the minting launch. These kinds of things start to add imagination to the idea of what Identities are and how much control and privacy we can have and when
+
+[2022-05-20T14:05:48] LukaBloomRox:
+  I believe it’s always good to look at both sides of an argument. Let’s discuss what points of this article we agree or disagree with. https://andrewzuo.com/the-fundamental-problem-with-blockchain-tech-dfed932e30fa
+
+  [EMBED: The Fundamental Problem With Blockchain Tech] I’m a big proponent of NFTs. Yeah, they’re stupid. But a lot of things in real life are stupid.
+  [URL: https://andrewzuo.com/the-fundamental-problem-with-blockchain-tech-dfed932e30fa]
+
+[2022-05-20T14:37:45] bobrennie [replying to msg 977270937093300225]:
+  He lost me at “no one is going to ever find a use for this technology,” as the evidence suggests otherwise.
+
+[2022-05-20T16:04:33] LukaBloomRox [replying to msg 977278976869433344]:
+  Lol, a lot of very smart people are finding use for the technology!  I just throw those things in to remind us of what we're up against.  Agent of chaos, me.  I just attended a masterclass from 101blockchain on Blockchain/Health inroads and I see great potential, and I'm not the only one.
+
+[2022-05-30T03:32:45] Deleted User:
+  My 2 cents on digital identity:  what's wrong with a picture ID card like we have now?  If anyone is concerned that it may be fake, then they can enter a public PIN number on the central/official national ID website, the bearer tells them their public PIN number, and then the website says if it matches or not.  Voila.  The bearer can change their public PIN anytime they want to.
+
+[2022-06-09T11:19:49] LukaBloomRox:
+  Cross-posting from #🙋︱introduce-yourself  : In some of our discussions several group members had some concerns with RSK as a possible alternative.  @landphil @RyanCoordinator do you recall who had these concerns and exactly what the concerns were?  I think it right to discuss them in detail here.  Also tagging @AleCavallero
+
+[2022-06-09T11:27:44] AleCavallero [replying to msg 984476922996207648]:
+  Happy to help with the questions, just tag me
+
+[2022-06-09T23:20:27] LukaBloomRox [replying to msg 984476922996207648]:
+  This article has a decent analysis of RSK pros/cons FYI : https://medium.com/iovlabs-innovation-stories/a-review-of-the-stacks-blockchain-from-a-rsk-perspective-9e3361970f34.  @AleCavallero do you believe this is a fair analysis ?
+
+[2022-06-11T20:26:51] LukaBloomRox:
+  Here's an interesting article on decentralized university DAOs : https://daotalk.org/t/dao-university-dao-to-disrupt-education/1134
+
+  [EMBED: DAO University /Dao to disrupt education] I’m passionate about DAOs and Education.  Here is a tedtalk about the potential of daos /blockchain in education and a document with a detailed description of a use case.  If you want to create a pilot dao on this, let me know.  Talk    Use case      The pilot can be the following:   Create a dao for a decentralized university Create projects to...
+  [URL: https://daotalk.org/t/dao-university-dao-to-disrupt-education/1134]
+
+[2022-06-12T17:37:15] Cdogg [replying to msg 985339367008657491]:
+  Anything here related to the CityDAO university? @sc0tt
+
+[2022-06-12T17:40:40] LukaBloomRox:
+  Many people have recommended the following book to me, so I'll add it to my reading queue, will report back when I learn more.  https://www.manning.com/books/self-sovereign-identity
+
+  [EMBED: Self-Sovereign Identity] A comprehensive guide that explains how SSI empowers us to receive digitally-signed credentials, store them in private wallets, and securely prove our online identities.
+  [URL: https://www.manning.com/books/self-sovereign-identity]
+
+[2022-06-12T18:09:19] sc0tt [replying to msg 985659071547994132]:
+  I'm going to check this out for sure.  Thanks!
+
+[2022-06-12T20:15:35] Gramma'J [replying to msg 985659931782967336]:
+  I've recently started reading this book.  Hard copy, PDF version and a dashboard at Manning to join their Forums.
+
+[2022-06-15T09:26:52] AleCavallero [replying to msg 984658277684084796]:
+  Sorry, I missed this message. The article is written by Sergio Lerner, the _creator_ of RSK so everything said about RSK is very accurate.
+
+[2022-06-15T09:45:09] LukaBloomRox [replying to msg 986622825811034112]:
+  Thanks so much for confirming, @AleCavallero !
+
+[2022-07-03T15:05:18] Gramma'J:
+  How can we set up the DAO on a decentralized Blockchain or Ethereum giving juridical sovereignty of each province or state maintaining the rules of a democratic society? 
+  What If People Actually Controlled the Government? ⋆ Brownstone Institute
+
+  [ATTACHMENT: What_If_People_Actually_Controlled_the_Government__Brownstone_Institute]
+
+[2022-07-05T14:38:56] Gramma'J:
+  https://media.discordapp.net/attachments/898270895930478592/985635627351564320/IMG_5130.png
+
+  [URL: https://media.discordapp.net/attachments/898270895930478592/985635627351564320/IMG_5130.png]
+
+[2022-07-06T18:58:30] Gramma'J:
+  How about we do a project all together? 
+  https://buildspace.so/daos
+
+  [EMBED: DAOs] We'll be going over things like minting a membership NFT, creating/airdropping a token, public treasuries, and governance using a token!
+  [URL: https://buildspace.so/daos]
+
+[2022-07-07T12:17:48] Gramma'J:
+  Do we know how we'll define our DAO and what other cells we can maybe work with?
+  "When a new DAO cell is spun up in a DAO network, depending on the purpose it has, it needs to be set up to be either part of a scaling hierarchy or a creative network. "
+  https://superbenefit.mirror.xyz/zyP-6GZQz-DWcdbAa-4sqRiY58P1WvYvIs_2zNa9oYo
+
+  [EMBED: DAOs: From fractal primitives to network scale.] Rowan is a contributor to SuperBenefitDAO and works on scalable models of coordination and fractal DAO governance. Deep gratitude to Heenal Rajani and Michael Lewkowitz for contributing to this article. This article is the third in our series exploring the concept of DAOs as networks and their evolutionary nature.
+  [URL: https://superbenefit.mirror.xyz/zyP-6GZQz-DWcdbAa-4sqRiY58P1WvYvIs_2zNa9oYo]
+
+[2022-07-07T12:28:13] landphil [replying to msg 994638376554741850]:
+  I think a network of regional DAOs makes a lot of sense as the priority. If designed properly it can work across all scales. 
+  
+  There can also be additional layers that can sit overtop the regional foundation that can ignore it and focus on other points of connection/aligned interest
+
+[2022-07-08T12:10:16] gregoryarago:
+  Why not start a CanaDAO board on Miro (3 free boards, multiple user teams) to illustrate some of the existing DAO ecosystem and begin mapping out the (expected) contours and components? Visualisation might help towards organising the DAO's design & planning. This might help bring order to the spatial chaos of attempting to construct a "DAO".
+
+[2022-07-08T12:52:17] Cdogg [replying to msg 994998868737536130]:
+  Yes, this was a good suggestion. I can bring that to next week’s meeting
+
+[2022-07-08T12:54:53] gregoryarago:
+  Good. We spoke about it a couple of weeks ago. Just need to register the board. The board can be used during the meeting. That's indeed what it's for. Easy to sign up.
+
+[2022-07-08T12:55:30] gregoryarago:
+  Is there a CanaDAO email address yet? That's enough to get started.
+
+[2022-09-16T12:19:01] Gramma'J:
+  Recommended channel for all you DAO programmers out there : https://www.youtube.com/channel/UCn-3f8tw_E1jZvhuHatROwA
+  Copied from:
+  https://discord.com/channels/950816037853626438/956418432801325078/969835133404336128
+
+  [EMBED: Patrick Collins] Linktree: https://linktr.ee/PatrickAlphaC
+
+Smart Contracts, Blockchain, Defi, Fintech, Solidity, Python, Golang, Javascript...
+
+We do a lot of stuff here!
+
+I’m a developer advocate on the Chainlink project, founder and CEO of my own blockchain infrastructure company, and lover of web3!
+  [URL: https://www.youtube.com/channel/UCn-3f8tw_E1jZvhuHatROwA]
+
+[2022-12-28T10:00:53] Blain Cellars:
+  Is anyone familiar with https://nas.io/?  I found out about it and looked into it a bit yesterday evening.
+
+  [EMBED: Build Communities, Host Events, and Make Money.] Gather your people and your content in a private place that integrates with your existing chat apps. Start, run, and scale your online community. Learn more.
+  [URL: https://nas.io/?]
+
+[2023-01-11T01:35:19] deeehm:
+  Haven't used it, but looks interesting!
+
+[2023-01-11T11:22:31] LukaBloomRox [replying to msg 1057674508422615190]:
+  I love the idea of integrating existing chat apps, it raises many questions about privacy of information though, especially for discussions that must be kept secret or for member's view only.  I think Zoom has encrypted messaging.  PS. Google Votes integrates their Google+ chat app into their liquid democracy implementaiton.
+
+[2023-02-17T14:19:19] Monkins:
+  @LukaBloomRox what's that website you mentioned that had non mainstream media news like russle brand esq.?
+
+[2023-02-18T02:01:03] Gramma'J:
+  Here's some suggestions while you're waiting
+
+  [ATTACHMENT: Screenshot_20230217-224736.png]
+
+[2023-02-18T14:35:01] Gramma'J:
+  I just watched YouTube video making a Verus ID. It appeared that one can pick any name to make an ID. I had assumed making an ID on the Verus chain would be a verified, validated ID.   Can someone explain to end my confusion?
+
+[2023-02-18T15:36:22] LukaBloomRox [replying to msg 1076221324957069425]:
+  My go-to-sites are as follows:
+  
+  https://rebelnews.com
+  https://thecountersignal.com
+  https://tnc.news/
+  https://jordanbpeterson.com
+  https://www.thefp.com/
+
+  [EMBED: The Counter Signal | Alternative News and Media] The Counter Signal with Keean Bexte is a mainstream media alternative, news and culture podcast. Tune in to combat mainstream media lies.
+  [URL: https://thecountersignal.com/]
+  [EMBED: Home] Home
+  [URL: https://tnc.news/]
+  [EMBED: Home | Jordan Peterson] Recent Podcasts  Watch here - YouTube  Listen here - spotify  Listen Here - Apple PodcastsYoutube Videos  https://www.youtube.com/embed?listType=playlist&list=UUL_f53ZEJxp8TtlOkHwMV9Q&layout=gallery
+  [URL: https://jordanbpeterson.com/]
+  [EMBED: The Free Press] A new media company built on the ideals that were once the bedrock of American journalism.
+  [URL: https://www.thefp.com/]
+
+[2023-02-19T00:35:46] deeehm:
+  My understanding so far is that Verus itself doesn't verify who you are, you basically register a unique identity with them and nobody else can take that identity. There's no way to associate the Verus ID with a Government issued ID for example, or even a person unless that person publicly let's it be known (and assuming they aren't lying). Something that would do that is a KYC platform (Know Your Client). I personally prefer not to use KYC, at least not for everyday voters, but might be good for public officials.
+  
+  What you could do though is have a parent Verus ID that can create Sub IDs. Where I could potentially see this used is when you register to vote in real life, the officials could generate your Verus Sub ID for digital voting. A paper ballot that gets registered on the block chain should be feasible too, I listened to some think tanks discussing just that. Many who rightfully don't trust electronic voting machines would have a paper ballot to audit, but also a public block chain to verify their vote was cast, and recorded correctly (visibility we don't have today). A public Leger would also allow anyone to see what everyone else voted, without knowing who they are. This is why we shouldn't (in my opinion) know who a Versus ID belongs to l, because we would know how that person voted. BUT we would know they are an eligible voter because they were verified when registering to vote.
+  
+  This idea of creating Verus Sub IDs  is what I'm starting to dig into a bit, we would likely want at least 2 or 3 authorized people as a requirement to create a Sub ID (if possible with Verus).
+  
+  Sorry that got long winded, and only highlights part of a potential option we'd have at our disposal.
+
+[2023-02-19T00:40:25] deeehm [replying to msg 1076587664159031296]:
+  Others can chime in to comment or clarify but we have to figure out "what the tech should do" and how/where to integrate it into the political process, etc.
+
+[2023-02-19T19:01:05] Gramma'J [replying to msg 1076738848425508935]:
+  Thank you so much for your explanation and details on the possibilities for CanaDAO. I'm sure I've listened to the technical talk which I love to do. ☺️ You've connected it all thoroughly that I understood and I can rest easy.
+
+[2023-02-20T22:13:33] LukaBloomRox [replying to msg 1076738848425508935]:
+  My feeling is that creating sub IDs solely for the purposes of digital voting may be a little heavyweight. 
+  
+  I'm still reading the Verus papers, this assumption may not actually be true.  
+  
+  @Monkins is it an expensive operation to "fork a new blockchain for the purposes of a poll"  ?  How easy/difficult would it be to retrieve poll results if there are  a massive number of chains lying around?  Is it advisable / feasible to use subchains for the vote but repost back to parent chain to allow for possibly easier retrieval? 
+  
+  It should be possible to create "badges" : metadata on a particular identity that a governmental authority certifies is eligible to vote in a particular jurisdiction (municipal, provincial, federal, or any kind of membership necessary to vote on a set of initiatives appropriate to that jurisdiction).  
+  
+  Where I see sub IDs as being most useful is to create "instantiations" of our tool, some public and some private.  Let's say you have a national baseball organization, great, create a private sub ID under CanaDAO@  and only authorize validated members to participate.  Let's say you're a national government, create a sub ID under CanaDAO representing voting on federal issues (perhaps one sub ID for elections and another sub ID for more granular issues such as bills and other legislative changes).  Any Canadian citizen gets the authorization to vote in elections, but only citizens who prove they have knowledge of a particular area (such as immigration policy) would be eligible to vote on initiatives in that area, and would prove this by passing a multiple-choice test created by the author of the initiative to ensure those who vote are educated enough to vote responsibly.  If you don't pass initially you would prepare yourself more thoroughly so you would pass, effectively qualifying yourself to vote on issues of that category).
+
+[2023-02-20T22:17:24] LukaBloomRox [replying to msg 1076587664159031296]:
+  Anybody can get an ID, but it's only the metadata on that ID that allows you to do real voting with that ID.  For example, metadata written by a university stating that you graduated in year x with degree y, all anonymously provable without revealing your identity, for example you could prove that you have attained a bachelor's level of education without revealing which institution granted that degree.  Credit score would be written into your ID when you present it to apply for a loan, and would be negatively affected if you default on that loan, but you can choose whether or not you present your credit score along with your identity.  If you choose not to present it, an organization could choose not to serve you.  You wouldn't have the right to change information that others write into your identity under their authority, but you always have the right to determine if that information is considered private or public.
+
+[2023-02-21T01:18:04] Gramma'J [replying to msg 1077428805704089621]:
+  Thank you for further clarifying, much appreciated. Great information for a full scope of our endeavor.
+
+[2023-05-01T22:56:26] kage92.:
+  I wonder if the best way to get this rolling is to create a political party
+
+[2023-05-01T23:48:31] Gramma'J [replying to msg 1102790676288110662]:
+  Do you have one in mind?
+
+[2023-05-02T16:39:38] kage92.:
+  We should call it the decentralized party of Canada. I mean if the farmers of the Netherlands made one and overthrew the government. I feel like this would get more traction if it was formalized. But it would be kind of a disaster if it actually got elected and the DAO wasn't functional lol
+
+[2023-05-02T16:41:52] kage92.:
+  Where can I find info for what is already developed? I was doing some math and instead of seats we utilize more local government and each community is a vote with the liquid democracy approach
+
+[2023-05-02T18:33:19] kage92.:
+  Also one thing to keep in mind is the constitution of allowing all Canadians to vote. This only poses a problem to people in rural communities that don't have access to internet. Do they mail their votes to their local government branch?
+
+[2023-10-09T23:35:06] LukaBloomRox:
+  Hey, I want to create a top-level Verus ID that will be the parent identity that will spawn the CanaDAO self sovreign identity.  In the future, it would spawn other countries' variants build around our core.    Just a reminder : once an identity is spawned by a parent, the parent cannot delete it, only the identity holder may do that.  All identities are self-sovreign identities in Verus.  I checked.  
+  
+  I thought of using the name "DecVote" (ie. decentralized voting) but this name is a little boring (ie didn't appear to be taken as I couldn't find a DNS for it).
+  
+  All suggestions welcome.
+
+[2023-10-10T01:27:58] jspook16:
+  OmniVote
+
+[2023-10-10T06:45:00] LukaBloomRox [replying to msg 1161173257102303312]:
+  I appreciate the suggestion!  A problem though : this name appears to be tainted by security holes in the OmniBallot system 😟
+
+[2023-10-10T10:02:25] jspook16:
+  copy ... will churn away at a few other ideas and post later
+
+[2023-12-31T16:35:42] LukaBloomRox [replying to msg 1161144856597508146]:
+  Hey, what about LiquidVote?   We can have children IDs like LiquidVoteCanada and LiquidVoteNetherlands.  This one doesn't appear to be taken in DNS.    @jspook16 ?  @Gramma'J ? @landphil ?  @Ryan Makes D!scord Deprecated ? @Oasis Cover Band ?  It would be easy for me to pick up this DNS domain and let it redirect to canadao.org if we can agree.  All suggestions welcome.  Sadly, LiquiVote was already taken by the EVM-based LiquiChain.
+
+[2023-12-31T23:00:22] Gramma'J [replying to msg 1191132600463528067]:
+  Is there a way to make a poll or vote and make it available to the community?
+
+[2024-01-01T11:54:54] LukaBloomRox [replying to msg 1191229406493028443]:
+  Working on it. Doing Verus deep dive this week (finally).

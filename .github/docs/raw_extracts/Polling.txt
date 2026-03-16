@@ -1,0 +1,120 @@
+Channel: Polling
+Category: 📩︱whitepaper
+Message count: 14
+Date range: 2022-09-09 to 2022-11-08
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Polling/1017809976640671754.json
+================================================================================
+
+[2022-09-09T10:55:00] Cdogg:
+  Polling Thread:
+
+[2022-09-21T20:43:52] Gramma'J:
+  Here's a fascinating study done showing how easily it is to manipulate results obtained from electronic voting machines.  This raises the fascinating topic of which parts of a system have the largest "attack surface" and could become a weak link in the chain.  For example, a preexisting bug in the operating system of a mobile phone could allow an attacker to manipulate votes even when using an otherwise secure mobile voting app.
+  Linked from:
+   https://discord.com/channels/950816037853626438/956418432801325078/1011072351741423647
+
+[2022-09-21T21:09:12] Gramma'J:
+  https://twitter.com/CanadianPolling interesting "one man project" tracking Canadian polling
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/982809783960756275
+
+[2022-09-21T21:16:52] Gramma'J:
+  From: https://338canada.com/
+  Linked from:
+  https://discord.com/channels/950816037853626438/956418432801325078/982810239072079913
+
+  [URL: https://338canada.com/]
+
+[2022-09-23T23:38:51] Gramma'J:
+  mdear, UPDATE : Converso dodged all my questions about how their infra could be made more scalable to actually support 4,500 attendees without streams dropping out, and when I asked about onion routing support, all I got were crickets (how else would you prevent doxxing for politically sensitive interactions with an online service?  The organization that sponsored the meeting will NOT be using them again.  Sad.)       How could we offer a technical solution that requires zero crypto knowledge?  Just an app that a citizen would install, have a structured process to prove identity (think proofofhumanity.org), have appropriate tagging (I'm a Canadian citizen, resident of Ontario, living in Ottawa, and part of XXX trade union), and have categories of things for subscribers to vote on / segmented by industry/topic.   Votes would only come up on a leaderboard for a limited length of time.  Deadlines would need to be documented carefully.   Allow subscription to certain thematic channels (for example, immigration related issues) that would encompass many possible votes in this category.  Please also see some of my responsibility comments under the governance channel.  Archive sum total of votes made so a history is kept.    Reference : https://converso.co as one (non-blockchain) centralized platform that makes voting easy (I just joined a meeting last week with 4,500 attendees, making live presentations, and ultimately capturing votes from authorized users)
+  cdogg: I am not a tech guy so I don’t have the answer But I echo your call for  a zero knowledge Canadian/Provincial/Municipal decentralized ID will be key for us moving forward on building CanaDAO, especially for the voting and recent polling ideas
+  Copied from: https://discord.com/channels/950816037853626438/956382894702596106/962205890935672882
+
+  [EMBED: Converso] Converso empowers leaders to engage with large groups of their most important stakeholders using research, strategy and technology, like virtual or telephone town halls.
+  [URL: https://converso.co/]
+
+[2022-11-08T17:01:12] Gramma'J:
+  Vyper is a lesser-known language that also compiles down to EVM bytecode, and is considered significantly more secure than Solidity.  Check out a pertinent example: https://vyper.readthedocs.io/en/v0.1.0-beta.12/vyper-by-example.html#voting (edited)
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1028537780491530312
+
+[2022-11-08T17:26:57] Gramma'J:
+  Going with Vyper would definitely have a cost, reduced help community and training, but I think a better fit for our project. (edited)
+  October 10, 2022
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1028703424335847424
+
+[2022-11-08T17:37:22] Gramma'J:
+  NetZero CEO on zk attestation of governance votes : https://youtu.be/2P5XHAxrVCE?t=1140
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1029021729709891594
+
+  [EMBED: LayerZero & Stargate: connecting all blockchains together via the o...] In this episode of the DeFi Download, Piers Ridyard interviews Brian Pellegrino, co-founder, and CEO of LayerZero Labs, the team behind LayerZero, a generalised cross-chain messaging protocol, as well as Stargate, a cross-chain liquidity transfer layer.
+
+LayerZero is an omni-chain interoperability protocol. It is intended for lightweight message...
+  [URL: https://www.youtube.com/watch?v=2P5XHAxrVCE&start=1140]
+
+[2022-11-08T18:08:32] Gramma'J:
+  Here's some information about declining vs spoiling ballots in a municipal election in Ottawa (in contrast, at the provincial and federal levels, ballots that are defaced or damaged are considered spoiled and are NOT counted, whereas ballots that are declined (voter comes out but declines to cast a vote in protest as they are not happy with any candidate) are specifically counted.
+  
+  Things get trickier in municipal elections as a single ballot has multiple races on it (mayor, counsellor, school board, for example) :
+  
+  https://ottawa.ca/en/city-hall/elections/2022-municipal-elections/information-voters#section-1b177fab-ba56-4883-82c6-f21ec72b17e8
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/1011114967463886910/1034240916963196928
+
+[2022-11-08T18:09:10] Gramma'J:
+  When you go to your voting place(link is external), an election worker will issue you a ballot with a list of candidates running in your ward. You will then be direct to a voting privacy screen to mark your ballot to vote for your chosen candidate(s).
+  
+  To mark your ballot, use the black marker provided and for each office, completely fill in the voting oval to the right of the name of the candidate you wish to vote for. Once you have completed filing out your ballot, you will place it in a privacy sleeve and bring it to an election worker to process through a vote tabulator.
+  
+  If you make a mistake
+  If you make a mistake and mark your ballot incorrectly, you may return it to the election worker who issued you your ballot. The election worker will mark “cancelled” on the back of the ballot and place it in an envelope for cancelled ballots. The election worker will then issue you a new ballot.
+  
+  Declining your ballot
+  You have the right to decline your ballot. To decline your ballot, tell the election worker that you are declining your right to vote when they issue your ballot.
+  
+  The election worker will mark “declined” on the back of your ballot and place in an envelope for declined ballots.
+  
+  Declined ballots will be counted as part of the official results.
+
+[2022-11-08T18:10:02] Gramma'J:
+  Spoiling your ballot
+  You also have the right to “spoil” your ballot. If you wish to spoil your ballot, you may:
+  
+  Leave all of the ovals in every race blank (“under-vote”); or
+  Fill in more than one oval for candidates running in the same race (“over-vote”).
+  Please note that if you under or over-vote in all races, the entire ballot will be spoiled. If you under or over-vote in only one race, the other races will be counted.
+  
+  In each scenario, the vote tabulator will notify the election worker that the tabulator has detected an over or under vote. The election worker will confirm this with the elector and ask if this is how they intended to vote before casting the ballot.
+  
+  If a mistake was made, you may return it to the election worker who issued you your ballot. The election worker will mark “cancelled” on the back of the ballot and place it in an envelope for cancelled ballots. The election worker will then issue you a new ballot.
+  
+  Spoiled ballots will be counted as part of the official results. 
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/1011114967463886910/1034240916963196928
+
+[2022-11-08T19:39:02] Gramma'J:
+  Conservative Party, what the h*** are you doing?  You are advertising a ranked-choice ballot but appear to be redeploying my vote from an eliminated candidate to another candidate I didn't choose !?!?!?   If this is true,  I humbly suggest that we NEVER allow this kind of algorithm in our system.  For a  description of ranked choice ballot interpretation (including redeploying those votes to your next most preferred candidate or otherwise dumping them,  instead of redeploying them to a candidate you didn't vote for), please see articles such as : https://ballotpedia.org/Ranked-choice_voting_(RCV) or https://www.fairvote.org/prcv#how_prcv_works .   As always I'm open to dissenting opinions backed with reasonable and persuasive thinking and appropriate references.  Let the debate commence !     To be fair, I might have understood the algorithm based on hearing prospective leadership candidates talka bout it, as when I dig deeper it appears more above-board : https://www.conservative.ca/vote/info/  .  Continuing to dig to ensure I properly understand ... (edited)
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/956382894702596106/1009064972644524053
+
+  [EMBED: Ranked-choice voting (RCV)] 
+  [URL: https://ballotpedia.org/Ranked-choice_voting_(RCV)]
+
+[2022-11-08T20:36:20] Gramma'J:
+  For next week's test, check out Aragon Voice https://blog.aragon.org/introducing-aragon-voice/ 
+  (Built on the Vocdoni Openstack) this is specifically what we will use to test gasless voting & polling 
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/1027664536511201280/1028002053546582037
+
+  [EMBED: Introducing Aragon Voice] We are thrilled to announce that the first instance of the Aragon OpenStack - Aragon Voice - is now live on the Ethereum mainnet.
+  [URL: https://blog.aragon.org/introducing-aragon-voice/]
+
+[2022-11-08T20:41:33] Gramma'J:
+  Testing:
+  https://vocdoni.app/images/home/section-1/computer-device.png
+  Copied from:
+  https://discordapp.com/channels/950816037853626438/1038100034224394262/1038100034224394262
+
+  [URL: https://vocdoni.app/images/home/section-1/computer-device.png]

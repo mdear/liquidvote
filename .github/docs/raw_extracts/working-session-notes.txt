@@ -1,0 +1,1151 @@
+Channel: 📝︱working-session-notes
+Category: Community
+Message count: 213
+Date range: 2022-05-29 to 2024-08-26
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/📝︱working-session-notes/980226428660502569.json
+================================================================================
+
+[2022-05-29T17:57:28] Cdogg:
+  Working Session 1 Notes
+
+  [ATTACHMENT: Working_Group_Session_1_Notes.pdf]
+
+[2022-06-02T18:53:16] Cdogg:
+  @everyone 
+  Weekly Working Session #2 is happening in the CanaDAO discord (tomorrow) Friday June 3rd 10:00am ET. 
+  
+  Will be discussing: 
+  - How to create a sovereign alternative digital id for federal, provincial and municipal civic engagement.  
+  - Funding
+  - Becoming a DAO
+  - & more 
+  
+  Tap in👇
+  https://discord.gg/SNP75asmUs
+
+[2022-06-03T10:38:44] RyanCoordinator:
+  Roadmap:
+  - Public position paper published with call for allies and assistance
+  - Draft 1 of characteristics desired for specification, call for contributions
+  - Draft 1 of spec for software to be built for sentiment aggregation / polling / voting platform
+  - Fundraising for buildout of software system
+
+[2022-06-03T10:43:51] RyanCoordinator:
+  Characteristics needed for a legitimate next-generation governance system: 
+  - Free and Open Source
+  - Basic of democracy, like secret ballots
+  - Decentralized
+  - Delegation that allows: changing and revoking delegations, delegating parts to different representatives
+
+[2022-06-03T11:11:11] Cdogg [replying to msg 982292258340614144]:
+  added to notes
+
+[2022-06-03T11:11:41] Cdogg:
+  Working Session 2 Notes
+
+  [ATTACHMENT: Working_Group_Session_2_General.pdf]
+
+[2022-06-03T11:14:23] Cdogg:
+  @RyanCoordinator @LukaBloomRox @landphil see new #📩︱whitepaper channel. Let's chip away adding to this and make some edits as a group in next week's meeting. Looking forward to getting this initial documentation done and building the community🇨🇦
+
+[2022-06-08T22:12:20] Cdogg:
+  Working Session #3 - Friday, June 10th, 2022
+
+[2022-06-10T12:26:55] Cdogg:
+  CanaDAO Working Session #4 - Friday, June 17th, 2022
+
+[2022-06-17T11:59:42] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_4_General.pdf]
+
+[2022-06-24T10:50:49] Cdogg:
+  A shorter 30 min meeting today. None the less some good feedback from a new speaker
+
+  [ATTACHMENT: Working_Group_Session_5_General.pdf]
+
+[2022-07-07T20:23:34] Ryan Makes D!scord Deprecated:
+  We on for tomorrow?
+
+[2022-07-07T20:23:51] Ryan Makes D!scord Deprecated:
+  I don't see it on Calendar or anywhere
+
+[2022-07-07T20:24:13] Ryan Makes D!scord Deprecated:
+  @Cdogg are you still interested in driving these?
+
+[2022-07-07T21:14:35] Cdogg [replying to msg 994760788470411304]:
+  Yes we are on for tomorrow
+
+[2022-07-07T21:15:20] Ryan Makes D!scord Deprecated [replying to msg 994773463883587645]:
+  Great! Please put it on the calendar so I can invite some interested friends 🙂
+
+[2022-07-07T21:17:15] Cdogg [replying to msg 994773652115570698]:
+  Will do going forward
+
+[2022-07-08T09:16:47] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_6_General.pdf]
+
+[2022-07-08T11:39:29] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_7_General.pdf]
+
+[2022-07-15T16:33:25] Cdogg:
+
+  [ATTACHMENT: Working_Group_Session_8_General.pdf]
+
+[2022-07-15T23:25:34] LukaBloomRox:
+  Please see #🌐︱other-orgs for additional information on Google Votes, which came up in working group session 8.
+
+[2022-07-21T17:41:28] Cdogg:
+  Working Group Session #9
+
+[2022-07-22T11:17:24] Cdogg:
+  See notes in the Working Group Session #9 Thread ^. Awesome meeting today!! 😃
+
+[2022-07-22T11:17:37] Cdogg:
+  Working Group Session #10
+
+[2022-08-04T21:26:10] Gramma'J:
+  Link to Gdrive of spreadsheet for comparing Digital ID options. https://docs.google.com/spreadsheets/d/1JCEp3hLua1eaRTf-eCRZNmZWQV-p4jm7vNY0dm5hc3g/edit?usp=sharing
+
+  [EMBED: Copy of Wallet Security Comparison] Results
+
+Zeitstempel,Please enter your company name,Where is the headquarters of your company?,What is the name of your wallet/solution?,Which technology stacks are supported by your wallet/solution (e.g. did methods, AIP v.x? W3C/anoncreds/BBS+)?,Which SSI agents do you use (e.g. ACA-py, ACA.go)...
+  [URL: https://docs.google.com/spreadsheets/d/1JCEp3hLua1eaRTf-eCRZNmZWQV-p4jm7vNY0dm5hc3g/edit?usp=sharing]
+
+[2022-08-04T21:29:00] Gramma'J:
+  Maybe in the meeting we can go over the column headings to add, delete or clarify for further comparisons.?
+
+[2022-08-04T21:53:12] Cdogg [replying to msg 1004923237106458644]:
+  Interesting! I'm having trouble opening it but we can discuss tomorrow. Pretty sweet resource to keep around
+
+[2022-08-04T21:54:48] Gramma'J:
+  @Cdogg  I made it accessible for anyone that has the link. Do you have a recommendation so we can access it for sure?
+
+[2022-08-11T01:01:07] LukaBloomRox:
+  Reviewed, thanks everybody!
+
+[2022-08-16T22:45:06] Cdogg:
+  Working Group Session 13
+
+[2022-08-25T20:10:11] Cdogg:
+  Working Group Session 14
+
+[2022-09-01T16:09:28] Cdogg:
+  Working Group Session 15
+
+[2022-09-09T09:59:15] Cdogg:
+  Working Group Session 16
+
+[2022-09-15T20:39:36] Cdogg:
+  Working Session 17
+
+[2022-09-29T10:17:24] Cdogg:
+  Working Session 19
+
+[2022-10-06T15:31:58] Cdogg:
+  Working Session 20
+
+[2022-10-10T01:49:51] LukaBloomRox:
+  Hey!  I'm getting VPS service over at BlueHost in order to install a private version of LiquidFeedback : https://www.public-software-group.org/liquid_feedback     Perhaps this effort should be relegated to a test channel or thread.  What do you think?
+
+[2022-10-13T15:08:55] Cdogg:
+  Working Session 21
+
+[2022-10-20T11:55:22] Cdogg:
+  Working Session 22
+
+[2022-10-27T13:55:36] Cdogg:
+  Working Session 23
+
+[2022-11-03T13:41:47] Cdogg:
+  Working Session 24
+
+[2022-11-10T16:38:02] Cdogg:
+  Working Session 25
+
+[2022-11-17T13:08:11] Cdogg:
+  Working Session 26
+
+[2022-11-21T18:42:27] Cdogg:
+  @Gramma'J were you able to complete your vote on Vocdoni?
+
+[2022-11-21T18:44:19] Gramma'J [replying to msg 1044397413428895884]:
+  Hi Cdogg, I tried every which way from discord but I'll try now directly and let you know how it goes.
+
+[2022-11-21T18:45:08] Cdogg [replying to msg 1044397884524736532]:
+  Ok sounds good!
+
+[2022-11-21T18:57:00] Gramma'J [replying to msg 1044398090808991745]:
+  I copied the link and pasted directly in the browser and it worked just fine that way. Appears all votes are in. Thanks for the reminder.
+
+[2022-11-21T19:00:35] Cdogg [replying to msg 1044401076356526223]:
+  Awesome!
+
+[2022-11-21T19:00:47] Cdogg:
+  it appears however we now have a tie lol
+
+  [ATTACHMENT: image.png]
+
+[2022-11-21T19:01:00] Gramma'J [replying to msg 1044402028417388564]:
+  yep
+
+[2022-11-21T19:02:45] Cdogg:
+  Which is more realistic in terms of this Friday being the timeline to do the next test? @Ryan Makes D!scord Deprecated is Snapshot ready to go to continue testing? 
+  How about Liquid Feedback? @Blain Cellars @LukaBloomRox
+
+[2022-11-21T23:55:20] Blain Cellars:
+  I was thinking on Friday to change my vote to Snapshot, because while I'm super eager to dig into Liquid Feedback, I was thinking that Myles might not have time to get ready for Friday, and it would be good to finish off Snapshot.
+
+[2022-11-23T11:21:01] Cdogg:
+  Cool, I would also like to wrap up Snapshot before moving on. Last I heard Ryan was able to work through the snags we got caught up on last time. @Ryan Makes D!scord Deprecated would we be ready finish up with Snapshot on Friday?
+
+[2022-11-23T20:49:52] Ryan Makes D!scord Deprecated:
+  Hey yeah Snapshot is working fine
+
+[2022-11-23T22:36:50] Gramma'J:
+  Cool
+
+[2022-11-24T10:51:45] Cdogg:
+  Working Session 27
+
+[2022-11-25T11:32:33] Blain Cellars:
+  Sorry!  Missed the meeting.  Completely forgot about it.
+
+[2022-11-25T11:43:36] LukaBloomRox:
+  No problem, Judi and I had a lovely chat and traded a lot of great information.   I'm still planning on getting  a LiquidFeedback demo going for the team, many thanks for giving me the working instance and the keys to the kingdom.
+
+[2022-11-29T20:58:34] Gramma'J [replying to msg 1045741556709195826]:
+  I think I figured out (again) why I get problems with sound sometimes: on the laptop, if I go from the calendar link to the meeting, the Discord settings override the linked setting. Example, if I have microphone muted on Discord, then I have challenges in the meeting with the microphone. Wondering if that was the case with you?
+
+[2022-11-29T21:01:03] Gramma'J [replying to msg 1047330770232037396]:
+  Also, when I clicked a link in Discord to place my vote, it didn't work either. I had to copy the link, open the browser and then paste and go for me to gain access to place my vote. This was with @Cdogg in the last test.
+
+[2022-11-30T09:53:37] Blain Cellars:
+  I reached out to Ed Dowding, the creator of Represent.me, yesterday evening, advising him of this group and our Friday morning meetings.  He replied already and wrote "No time like the present - how about this Friday?!"  What do you think?
+
+[2022-11-30T09:54:39] Blain Cellars:
+  https://represent.me/
+
+  [EMBED: Represent: Everyday Democracy] Represent: Everyday democracy
+  [URL: https://represent.me/]
+
+[2022-11-30T13:34:42] Gramma'J [replying to msg 1047525820660457522]:
+  Wow @Cdogg @LukaBloomRox @Ryan Makes D!scord Deprecated   Ed Dowding just introduced himself!
+
+[2022-12-01T11:47:18] goodtech [replying to msg 1047581458480500766]:
+  *waves* - This is Ed Dowding 🙂
+
+[2022-12-01T11:51:24] goodtech:
+  I'm looking on the calendar but don't see the next session set - when is it, so I can get my timezones right?
+
+[2022-12-01T11:57:41] Cdogg [replying to msg 1047917847369756822]:
+  Hey @goodtech, excited to have you here! Seems like there is a lot CanaDAO can learn from the represent.me project. I am just about to post the link for next meeting tomorrow. We have them every Friday at 15:00 UTC. Hope you can make it!
+
+[2022-12-01T11:58:27] Cdogg:
+  Working Session 28
+
+[2022-12-01T12:00:35] Cdogg [replying to msg 1047917847369756822]:
+  would it be possible to demo represent.me and have our group test it in tomorrow's meeting?
+
+[2022-12-01T13:17:16] Blain Cellars:
+  Hi Cdogg.  Ed was planning on introducing represent.me to the group, and give us an opportunity to test it, if that works for the group.
+
+[2022-12-01T15:20:54] goodtech [replying to msg 1047920160272560128]:
+  Yeah I can do a bit of that. 🙂
+
+[2022-12-01T16:18:00] Cdogg [replying to msg 1047970570333073508]:
+  That definitely works @Blain Cellars, thank you for making the connection. Looking forward to it @goodtech 🙂
+
+[2022-12-01T17:06:31] goodtech [replying to msg 1047984940467376128]:
+  How many people are normally on the call?
+
+[2022-12-01T17:10:02] Cdogg [replying to msg 1047997148400193557]:
+  4-5
+
+[2022-12-08T11:44:57] Blain Cellars:
+  It just came to my mind that my plan to go skiing tomorrow will mean I won't be available to meet tomorrow morning.  Sorry for the late notice.  Since each of you can log into Represent.ME, you could still do some review of it without me, or dig into something else tomorrow and we'll do more on Represent.ME later.
+
+[2022-12-08T13:32:48] Cdogg:
+  Working Session 29
+
+[2022-12-08T14:07:42] goodtech:
+  I'll join if I can / be on hand to answer questions
+
+[2022-12-13T14:59:15] Oasis Cover Band [replying to msg 1047581458480500766]:
+  Not sure who he is but glad you're excited 😄
+
+[2022-12-13T21:36:55] LukaBloomRox [replying to msg 1052313777103712311]:
+  Ed is the creator of represent.me, one of the online voting apps we are evaluating.
+
+[2022-12-14T05:40:04] Oasis Cover Band [replying to msg 1052413851733336074]:
+  Thank you ❤️
+
+[2022-12-14T05:46:55] Oasis Cover Band:
+  Just checked it out quickly - one thing I want to note is their social voting is REALLY awesome. No need for elections as you can always delegate your vote to someone you trust, and remove your voting power from theirs when you find they aren't behaving in a fashion that you agree with. You can essentially have a representive democracy without elections. IMO one of the biggest issues in our current political system are elections (due to fraud), the lack of representation of voters by their representatives after they're elected and the power bequeathed to politicians upon their election.
+  
+  This type of social voting could also prove useful in the justice system. Why have a jury selection when the entire nation can vote on a case and the accused's culpability?
+  
+  No man should stand above another, whether that's the police, judges, politicians or even the prime minister. We live in such a society where these people are given extreme powers and are suppose to be held to a higher standard - but more often than not these powers are abused for financial gain, absolving themselves of responsibility and hindering investigations.
+  
+  That social voting concept is immensely powerful.
+
+[2022-12-14T05:47:53] goodtech:
+  ... with great power comes great responsibility.
+
+[2022-12-14T05:49:26] goodtech:
+  .. and a responsibility that we, if we're honest, are simply not yet ready for nor keen to take on.
+
+[2022-12-14T05:52:34] goodtech:
+  So I'd suggest caution in the zeal for expansion: a sure fire way to experience a quick backlash against more democracy would be to  talking about replacing the justice system with the popular vote.
+
+[2022-12-14T05:54:20] goodtech:
+  If I'm to be judged by a jury of my peers I want to be damned sure they are well informed of the fact and nuance, and not just tapping an app because 4chan or tiktok mobilised
+
+[2022-12-14T16:41:59] Oasis Cover Band [replying to msg 1052537800790122517]:
+  Yes - I agree to focus on one thing at a time.
+  
+  Am really excited about the idea, and what may spawn off from it once finished.
+
+[2022-12-14T16:44:51] Oasis Cover Band [replying to msg 1052539031252107265]:
+  A jury from a jury selection won't necessarily be well informed either, on the matter at hand nor the process of law. There would of course be checks and balances for who may vote, such as actually having the relevant facts of the case by a type of questionnaire/quiz. Downside of a simple system like that though is one person doing the research and handing out the answers to the questionnaire.
+  
+  Furthermore, the justice system is so terribly constructed (or purposefully constructed) that a popular vote system wouldn't be that much worse hah.
+
+[2022-12-14T16:45:24] Oasis Cover Band:
+  Anyways - just a rough idea I was excited about. 🙂 Not sold on it completely myself.
+
+[2022-12-15T13:38:42] Cdogg:
+  Working Session 30
+
+[2022-12-18T01:08:04] LukaBloomRox [replying to msg 1052539031252107265]:
+  Read some of my ideas on this discord about only allowing qualified people to vote, the creators of an initiative could set up a "quiz" that prospective voters would have to pass before being allowed to vote.  Thus, only people who understand multiple sides/viewpoints would be deemed qualified to vote.  Anybody who shows a nuanced understanding of the issues on the table could participate.  The one piece I also added was that the selection of questions for the quiz could itself be subject to a vote, again of people with a minimum level of maturity / reputation.  Also, have more questions than appears on the quiz so it's different every time.   Also keep in mind that a person's experience score is based on objective factors (x degrees earned, y articles published, ...) while a person's reputation score is based on subjective factors (how well liked / respected is this person in various areas such as environment, foreign policy, natural resource management, etc) : think how LinkedIn does it.  These would somehow need to be taken into account, perhaps people would have to not only pass a quiz but have a minimum experience score in a related field in order to qualify to vote.   Delegative democracy also plays into this, since in order for the system to be workable, elected reps would still do the majority of the work, but specific people would pull power away from the elected reps if they believe somebody else would do a better job.  I forsee a government in which well respected people with expertise in, for example, quantum mechanics would vote on legislation relating to regulation of quantum computers, while the elected official takes care of all other necessary jobs to keep the country running.
+
+[2022-12-18T01:19:01] LukaBloomRox [replying to msg 1052537166967877632]:
+  While I agree with you in principle, realistically our country has 200 years of history and, like it or hate it, has to be considered.  As stated multiple times this year, we are not advocating sedition, but rather seeking cooperation without requiring permission.  We would cooperate with the state by having them issue badges as part of a decentralized ID so a voter could prove they were a citizen without revealing their true identity, true anonymous voting, the voter chooses what they reveal from their identity.  Trusted friends with whom I have discussed these ideas plea with me to not advocate throwing the baby out with the bathwater, just make it very very difficult for regulators to say no because of the compelling value we offer.  Sadly, I expect resistance from those in power whose power base will be shaken by the technology we bring, that's why we have to build a solid unassailable foundation.   Just think how Uber came in and made themselves invaluable, and dissenting regulators had to come in line or become yesterday's news.   We need to be that invaluable, an idea whose time has come.   We don't need any more of this kind of childish foolishness where the government nixed ranked choice ballotting because "it was too expensive and produced similar results anyway" - a point of view utterly absurd to anybody who has even a cursory understanding of the woeful inadequacy of first-past-the-post  : https://www.cbc.ca/news/canada/london/ranked-ballots-london-history-1.6450544
+
+[2022-12-18T01:20:19] LukaBloomRox [replying to msg 1052702739601305682]:
+  Take a look at how https://liquidfeedback.org allows debate on initiatives, which have to go through a formation/maturity process before it's ready for vote.  An initiative may not even make it as far as a vote if it doesn't get a minimum amount of support.
+
+  [EMBED: LiquidFeedback - The Democracy Software] The official home page of the LiquidFeedback project.
+  [URL: https://liquidfeedback.org/]
+
+[2022-12-22T17:08:01] Cdogg:
+  Working Session 31
+
+[2023-01-05T19:05:56] Cdogg:
+  Working Session 32
+
+[2023-01-13T08:47:57] Cdogg:
+  Working Session 33
+
+[2023-01-13T08:55:34] Blain Cellars:
+  Going skiing right now.  Won't make it to the meeting this morning.
+
+[2023-01-19T10:00:44] Cdogg:
+  Working Session 34
+
+[2023-01-26T17:39:51] Cdogg:
+  Working Session 35
+
+[2023-01-27T08:47:38] Blain Cellars:
+  Sorry I'm going to miss this.  I'm heading to the mountains for a day of skiing.
+
+[2023-02-03T09:22:59] Cdogg:
+  Working Session 36
+
+[2023-02-09T09:41:13] Cdogg:
+  Working Session 37
+
+[2023-02-16T22:28:50] Cdogg:
+  Working Session 38
+
+[2023-02-23T11:34:07] Cdogg:
+  Working Session 39
+
+[2023-03-03T08:29:28] Cdogg:
+  Working Session 40
+
+[2023-03-09T15:58:09] Cdogg:
+  Working Session 41
+
+[2023-03-16T20:18:47] Cdogg:
+  Working Session 42
+
+[2023-03-24T09:57:43] LukaBloomRox:
+  Working Session 43 : Join us now!  https://us04web.zoom.us/j/79724175031?pwd=IacXMQhVnm0OqFJzfpZk3v6VBVsfLU.1
+
+  [EMBED: Join our Cloud HD Video Meeting] Zoom is the leader in modern enterprise video communications, with an easy, reliable cloud platform for video and audio conferencing, chat, and webinars across mobile, desktop, and room systems. Zoom Rooms is the original software-based conference room solution used around the world in board, conference, huddle, and training rooms, as well as ex...
+  [URL: https://us04web.zoom.us/j/79724175031?pwd=IacXMQhVnm0OqFJzfpZk3v6VBVsfLU.1]
+
+[2023-03-31T09:46:45] LukaBloomRox:
+  Working Session 44 : I have a working deadline and as such cannot attend today.  Could others create a Zoom meeting and meet on their own?  I'm really sorry.
+
+[2023-03-31T09:50:56] Gramma'J:
+  I'm available if anyone wants to meet up
+
+[2023-04-06T13:56:08] Gramma'J:
+  Working Session 45
+  April 7, Friday 10am EST 
+  Hope to see you all
+  Click the following link to join the meeting:
+  https://meet.jit.si/canadao
+  
+  =====
+  
+  Just want to dial in on your phone?
+  
+  Dial-in: +1.512.647.1431 PIN: 2753972412#
+  
+  Click this link to see the dial in phone numbers for this meeting
+  https://meet.jit.si/static/dialInInfo.html?room=canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/static/dialInInfo.html?room=canadao]
+
+[2023-04-14T10:05:57] Gramma'J:
+  Working Session 46
+  April 14, 10am EST
+  Click to join the meeting, see you there:
+  https://meet.jit.si/canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+
+[2023-04-28T10:02:29] Gramma'J:
+  Working Session 47
+  April 28, 10am EST
+  Click to join the meeting, see you there:
+  https://meet.jit.si/canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+
+[2023-05-04T15:39:54] Gramma'J:
+  Working Session 48
+  May 5, 10am EST, 14 UTC
+  Click to join the meeting, see you there:
+  https://meet.jit.si/canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+
+[2023-05-12T09:51:23] Gramma'J:
+  Working Session 49
+  May 12, 10am EST, 14 UTC
+  Click to join the meeting, hope to see you there:
+  https://meet.jit.si/canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+
+[2023-05-19T09:33:26] Gramma'J:
+  Working Session 49
+  May 19, 10am EST, 14 UTC
+  Click to join the meeting, hope to see you there:
+  https://meet.jit.si/canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+
+[2023-05-26T09:54:14] Gramma'J:
+  Working Session 50
+  May 26, 10am EST, 14 UTC
+  Click to join the meeting, hope to see you there:
+  https://meet.jit.si/canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+
+[2023-06-02T09:38:02] Gramma'J:
+  Working Session 51
+  June 2, 10am EST, 14 UTC
+  Click to join the meeting, hope to see you there:
+  https://meet.jit.si/canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+
+[2023-06-09T09:53:54] Gramma'J:
+  Working Session 52
+  June 9, 10am EST, 14 UTC
+  Click to join the meeting, hope to see you there:
+  https://meet.jit.si/canadao
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/canadao]
+
+[2023-06-09T23:11:32] Ryan Makes D!scord Deprecated [replying to msg 1116726873217581197]:
+  Any notes from the recent calls?
+
+[2023-06-12T16:47:31] Gramma'J [replying to msg 1116927604310679593]:
+  Yes, I'll ping you when I post them
+
+[2023-06-12T16:47:56] Gramma'J:
+  Good to hear from you
+
+[2023-06-15T20:32:23] Gramma'J:
+  Working Session 53
+  June 16, 2023 10am EST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-06-16T07:42:00] LukaBloomRox [replying to msg 1116927604310679593]:
+  Hi, @Ryan Makes D!scord Deprecated thanks for reaching out.  I'll let @Gramma'J summarize our conversations but I'll give you a few teasers.  We've had a busy month full of exciting ideas that will definitely round out our white paper.
+  
+  1. Self-funding model.  New users will likely install our app on their mobile phones, which automatically engages the Verus miner to mine CanaDAO chain and sub (fractal) chains, ultimately resulting in CanaDAO tokens being created.  Half of these tokens will accrue in a user wallet that will come with the app.  Users may turn off mining at any time (as it will consume some system resources), but we will enable it by default.  Users may stake these tokens into a Liquidity Pool that we would provide in order to support the network and earn more for themselves.  At any time, we plan to allow users to trade CanaDAO tokens for typical cryptocurrencies (we are working with Verus to better understand this process).   Now, for what happens to the other half of the created tokens : a portion will always go back to a common pool to support CanaDAO (like the overhead of any charity).  If we can find donors to invest in our Liquidity Pools then we will likely decrease this overhead.   Some of the remaining coins that the user mines but doesn't get to keep would accrue up the delegation chain (assuming the user has delegated), so if the user chooses to delegate their vote, the proceeds from mining on the chains pertaining to that delegation are sent up the delegation chain : the first delegate in the chain would receive a larger piece of the pie (think Amway inverted pyramid scheme in which any new comer has the potential to earn more than the original member), the second delegate would receive a smaller piece of the pie, and so on up the chain.  Just to pull some numbers out of the air, 25% of coins minted could flow back to the CanaDAO gas tank, and 25% could flow up to delegates (or go to the gas tank if no delegates).
+
+[2023-06-16T07:42:06] LukaBloomRox [replying to msg 1119230394097733664]:
+  2. "Level up" gamification model.  Why would users want to spend their time on their CanaDAO feed as opposed to their FB/Insta/TikTok feeds?  We must offer compelling value for the user's time in a fun and interesting way.  When the users install our tool, like many social media tools we would ask them for areas of interest, either topics such as environmentalism, foreign policy, issues related to the homeless, or foreign ownership of farmland just to name a few.  They could also name geographic areas that they are most interested in.  Their feed (organized according to the existing LiquidFeedback sorting algorithms which are tuned to allow minorities their 15 minutes of fame while still ensuring noisy minorities are muted) would present issues that they could deliberate and vote on that they are passionate about.   Now, here's the differentiation : we would gamify this approach, the user would only be presented with issues that they are INTERESTED and QUALIFIED to engage in.  Delegation requires no qualifications, but voting on complex issues in national governance requires prerequisites to be met.  We would create a "learning tree" which is a series of interdependent courses that, if passed by the user, would cause badges to show up on their decentralized identity that would cause them to "level up" and qualify to engage in more issues.  They would see "greyed out" issues on their feed that meet their stated preferences but they are "one level removed" from qualifying for, thus giving the user a learning path to qualifying to engage on issues that they care about.   Those who create those issues would use CanaDAO itself to democratize the process of creating that learning content, all echo chambers would have a chance to contribute to the course content (left, center, right, white, black, red, ...) and any course could be challenged as being too biased one way or another.    These thoughts still need to be further developed, but there's the kernel.
+
+[2023-06-17T05:33:44] LukaBloomRox [replying to msg 1119230419523600465]:
+  The biggest questions in my mind : who is responsible for the genesis of each course?  Elected representatives?  Members of the public?  Advisors the government currently trusts in the particular domain being taught?  High school political science teachers?  University experts in political science?  Experienced politicians or existing governmental consultants (ie. cronies)?  How do we bootstrap this process in a decentralized manner?  Once the course content is set, who maintains it?  If I pass a course does this give me a vote on updating/changing content over time?  Would we expect a course to be jaded from the outset and only over time become more representative of all echo chambers / political stripes?  I have to believe the system will be self-aligning over time as more and more people take the courses and then evaluate them.  A course evaluation could take the form of a suggestion for improvement (like a github issue), a comment of a point that was not adequately covered, or a full-blown proposal to add/remove/change something in the course (like a github pull request).  What mechanisms are in place that the originators who want to keep content skewed MUST respond to requests for update/evaluate change requests and pull requests?
+
+[2023-06-17T06:36:57] LukaBloomRox [replying to msg 1119560505401540619]:
+  **Courseware as democratized code**
+  
+  If the political courseware could be in a textual format with graphic collateral (ie. Markdown and Sphinx Restructured Text https://training.talkpython.fm/courses/static-sites-with-sphinx-and-markdown ) then LiquidFeedback's GitHub mode (https://liquid-democracy-journal.org/issue/4/The_Liquid_Democracy_Journal-Issue004-01-Democratic_Revision_Control_with_LiquidFeedback.html) would be most useful in democratizing access - no change would be made to the course unless those who already have badges indicating they passed the course and on what date vote on the change.    Sphinx has powerful cross-linking facilities so content in one course could link to content in another course.  
+  
+  Here's an example of training documentation-as-code that I have personally helped to create.  Images are combined with RST files and rendered as HTML, code drives documentation : 
+  https://pubhub.devnetcloud.com/media/pyats/docs/overview/index.html
+  
+  Here's another example (use left/right buttons to scroll through slideshow rendered as HTML page autogenerated from Markdown syntax, this content can come with images)
+  https://raw.githack.com/ajnafa/psci-3300-political-science-research/main/content/01-introduction-to-quantitative-political-research/slides/09-01-2022/psci-3300-introduction-to-quantitative-political-research-b.html#/5
+  
+  I had to show this example of firing billionaires into the sun (heh heh passive aggressive smirk) : 
+  https://raw.githack.com/ajnafa/psci-3300-political-science-research/main/content/01-introduction-to-quantitative-political-research/slides/09-01-2022/psci-3300-introduction-to-quantitative-political-research-b.html#/firing-billionaires-into-the-sun-1
+  
+  Link to raw file content : https://github.com/ajnafa/psci-3300-political-science-research/tree/main/content/01-introduction-to-quantitative-political-research/slides/09-01-2022
+  
+  Possible weaknesses of this approach : less interactivity than training sites like https://brilliant.org
+
+  [EMBED: Static Sites with Sphinx and Markdown course] This free course will teach you to build better documentation for your libraries, as well as stand-alone static courses in general, using Markdown and Sphinx. While Sphinx is usually associated with reStructuredText, the techniques taught in this course show you how to make Markdown a first-class citizen.
+  [URL: https://training.talkpython.fm/courses/static-sites-with-sphinx-and-markdown]
+
+[2023-06-22T13:21:57] Gramma'J:
+  Working Session 54
+  June 23, 2023 10am EST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-06-29T20:19:23] Gramma'J:
+  Working Session 55
+  June 30, 2023 10am EST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-07-06T13:36:15] Gramma'J:
+  Working Session 56
+  July 7, 2023 10am EST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-07-21T09:50:56] Gramma'J:
+  **Working Session 57**
+  July 21, 2023 10am EST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-07-21T11:19:58] LukaBloomRox [replying to msg 1131946416063914024]:
+  Some ideas from today's meeting :  https://discord.com/channels/950816037853626438/951330484930093076/1131968632793079929
+
+[2023-07-28T01:50:16] Gramma'J:
+  **Working Session 58**
+  Friday, July 28, 2023 10am EST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-08-10T13:41:40] Gramma'J:
+  Meetings will recommence in September.
+
+[2023-08-10T13:43:58] Gramma'J [replying to msg 1139252240738156544]:
+  In the meantime, please feel free to continue discussions, shares, and research in the designated topics.
+
+[2023-09-01T01:24:49] Gramma'J:
+  **Working Session 59**
+  Friday, September 1,  2023 10am EST, 7am PST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-09-08T02:25:17] Gramma'J:
+  **Working Session 60**
+  Friday, September 8,  2023 10am EST, 7am PST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-09-15T09:42:04] Gramma'J:
+  **Working Session 61**
+  Friday, September 15  2023 10am EST, 7am PST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-09-18T13:19:03] Gramma'J:
+  **Working Session 61**
+  Friday, September 22  2023 10am EST, 7am PST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+  Everyone is welcome 🤗
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-09-29T10:06:27] Gramma'J:
+  **Working Session 62**
+  Friday, September 29  2023 10am EST, 7am PST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-10-05T22:26:46] Gramma'J:
+  **Working Session 63
+  Friday, October 6, 2023 10am EST, 7am PST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-10-13T00:21:10] Gramma'J:
+  **Working Session 64
+  Friday, October 13, 2023 10am EST, 7am PST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-10-19T23:04:56] Gramma'J:
+  **Working Session 65
+  Friday, October 20, 2023 10am EST, 7am PST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-10-26T00:39:42] Gramma'J:
+  **Working Session 66
+  Friday, October 27, 2023 10am EST, 7am PST
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-10-27T12:27:40] LukaBloomRox:
+  @RyanCoordinator stopped into today's meeting and wanted to check out where we were at.  He said that he would check back in when we can demonstrate real voting capabilities on Verus because only then would this group operate in a truly democratic manner.
+  
+  Thus, I agreed to prioritize this first, and only after we have a basic test GUI working against a Verus testnet to demonstrate real onchain voting would I move towards the full LiquidFeedback demo.  
+  
+  @deeehm I wanted you to be aware of this because I know you've been kicking the tires of Verus and looking into voting primitives.
+
+[2023-10-27T12:28:38] LukaBloomRox:
+  Ryan also mentioned that he would feel much more secure going with an OpenSource solution instead of Discord to hold all our deliberations.  I promised to look into this.
+
+[2023-10-28T16:56:52] Gramma'J [replying to msg 1167499872522477688]:
+  Ryan also requested our goals and objectives along with our standards.
+  @ARK-RAY was kind enough to do a rough outline for the beginnings of the whitepaper 
+  https://discord.com/channels/950816037853626438/982299646447726642/1023268566943924304
+
+[2023-11-01T18:01:19] Gramma'J:
+  **Working Session 67
+  Friday, November 3, 2023 10am EDST, 7am PDST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-11-03T11:46:54] LukaBloomRox:
+  Great discussion today!  @Ryan Makes D!scord Deprecated dove into an impromptu LiquidFeedback demo (Myles to fix a few niggling issues with the server).  
+  
+  Discussion around moving from Discord to other tools that are open-source, Ryan has some ideas.
+  
+  Myles to (in priority order)  1. Fix LiquidFeedback server issues    2.  Get voting working on Verus testnet with test indentities   3. Look into getting and presenting real Government generated credentials (SIN, Canadian citizenship) and expressing zero-knowledge verifiable predicates such as "I'm a citizen of Canada" without revealing one's identity.  
+  
+  Myles also gave a shout out to @Oasis Cover Band 's cool GUI prototype that was such a hoot to review!  https://oasis-cover-band.github.io/canadao/
+  
+  Ryan to continue kicking the tires of LiquidFeedback.
+  
+  The question was asked : could we get the LiquidFeedback team do a demo for us?  Myles promised to follow up with the LiquidFeedback core devs.
+  
+  Update : Jan 14/2024 : After further discussions with @Ryan Makes D!scord Deprecated  in a followup meeting, I agreed to adjust my priorities to the following:
+  
+  
+  1.  Get voting working on Verus testnet with test indentities   (Working on this, I just reserved the name LiquidVote@ on the main Verus chain and am working on creating the Verus ID to match.  I'll also get some "funny money" (testnet currency) and do the same.  We can change the name of that identity when we actually get to cast votes, it's my best suggestion, and a name not already taken anywhere else).  
+  
+  2. Look into getting and presenting real Government generated credentials (SIN, Canadian citizenship) and expressing zero-knowledge verifiable predicates such as "I'm a citizen of Canada" without revealing one's identity.  
+  
+   3. Fix LiquidFeedback server issues    (which apparently requires an upgrade according to the LiquidFeedback core team)
+
+[2023-11-10T02:50:23] Gramma'J:
+  **Working Session 68
+  Friday, November 10, 2023 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-11-14T15:14:19] Gramma'J:
+  **Working Session 69
+  Friday, November 17, 2023 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-11-23T23:04:44] Gramma'J:
+  **Working Session 70
+  Friday, November 24, 2023 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-11-30T16:59:44] Gramma'J:
+  **Working Session 71
+  Friday, December 1, 2023 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-12-07T01:42:32] Gramma'J:
+  **Working Session 72
+  Friday, December 8, 2023 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-12-15T00:07:03] Gramma'J:
+  **Working Session 73
+  Friday, December 15, 2023 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-12-21T13:58:45] Gramma'J:
+  **Working Session 74
+  Friday, December 22, 2023 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-12-28T16:10:04] Gramma'J:
+  canceled  **Working Session 75
+  Friday, December 29, 2023 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-01-04T15:03:10] Gramma'J:
+  looking at this as an alternative,  CryptPad is a collaboration suite, encrypted and open-source.  https://cryptpad.fr/
+
+  [EMBED: CryptPad: end-to-end encrypted collaboration suite] CryptPad: end-to-end encrypted collaboration suite
+  [URL: https://cryptpad.fr/]
+
+[2024-01-04T20:20:28] Gramma'J:
+  **Working Session 76
+  Friday, January 5, 2024 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-01-10T17:46:05] Gramma'J:
+  **Working Session 77
+  Friday, January 12, 2024 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-01-18T22:58:43] Gramma'J:
+  **Working Session 78
+  Friday, January 19, 2024 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-01-25T20:27:10] Gramma'J:
+  **Working Session 79
+  Friday, January 26, 2024 10am EST, 7am PST, 2pm UTC
+  Click the following link at the time of the meeting to join.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-01-31T17:27:45] Gramma'J:
+  **Working Session 80
+  Friday, February 2, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-02-09T00:54:52] Gramma'J:
+  **Working Session 81
+  Friday, February 9, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-02-16T00:14:47] Gramma'J:
+  **Working Session 82
+  Friday, February 16, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-02-22T01:47:54] Gramma'J:
+  **Working Session 83
+  Friday, February 23, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-02-26T11:59:27] LukaBloomRox:
+  Had a good chat with @Cdogg and we began to better understand and appreciate each other's perspectives.  He believes that a tool such as CanaDAO just can't be viable until people get onto a more secure financial platform such as Bitcoin.  I believe that the two don't have to be mutually exclusive, I passed him a reference to living on a Bitcoin Standard https://github.com/btcpavao/practical-bitcoin-standard .
+
+  [EMBED: GitHub - btcpavao/practical-bitcoin-standard: How to live on a full...] How to live on a full Bitcoin standard. Contribute to btcpavao/practical-bitcoin-standard development by creating an account on GitHub.
+  [URL: https://github.com/btcpavao/practical-bitcoin-standard]
+
+[2024-02-29T00:23:22] Gramma'J:
+  **Working Session 84
+  Friday, March 1, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-03-01T22:36:46] Gramma'J:
+  **Working Session 85
+  Friday, March 8, 2024,  10am EST, 7am PST, 2pm UTC
+  Refer to previous meeting Suggested Topics for discussion which has been transferred to this meeting. Hope to see you there. @Everyone is welcome 🤗
+  Join us! Click the following link at the time of the meeting.
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-03-14T23:11:52] Gramma'J:
+  **Working Session 86
+  Friday, March 15, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. Everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-03-22T01:12:41] Gramma'J:
+  **Working Session 87
+  Friday, April 5, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @Everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-04-11T21:50:18] Gramma'J:
+  **Working Session 88
+  Friday, April 12, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-04-19T00:42:30] Gramma'J:
+  **Working Session 89
+  Friday, April 19, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-04-25T02:21:38] Gramma'J:
+  **Working Session 90
+  Friday, April 26, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-05-02T19:52:23] Gramma'J:
+  **Working Session 91
+  Friday, May 3, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-05-09T23:58:51] Gramma'J:
+  **Working Session 92
+  Friday, May 10, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-05-17T00:37:44] Gramma'J:
+  **Working Session 93
+  Friday, May 17, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-05-24T00:39:51] Gramma'J:
+  **Working Session 94
+  Friday, May 24, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-05-24T11:49:44] LukaBloomRox [replying to msg 1243423194275119206]:
+  To summarize some points brought up in this meeting:
+  
+  Delegations should have a grace period so the identity doing the delegating has time to rebut in case the identity was stolen and voting power is being improperly moved.  Tricky to figure out how to do this but most certainly any identity would have to have up to date contact information - email/SMS/phone.  
+  
+  Blaine mentioned that his constituency association is looking at bringing in a paid service to help with the daily work.  They looked at Elections Assistant but this was too expensive.  They also looked at Constant Contact at $150/month, they get email campaigns, SMS surveys, event marketing, etc.  
+  
+  If we become that survey tool we could conceivably monetize the public arm after paying for gas fees to operate the survey service (TBD : To be cross-checked by a crypto financial expert which I am not).
+  
+  Myles responded that we could allow people to register with "insipid KYC" by just giving a username/password and signing up like any web service and an on-chain digital identity would be created for them without the usual KYC backing, simply for the purposes of doing quick off-the-cuff surveys but having identity and results forever etched in a verifiable blockchain.   This is similar to the idea of "self-signed certificates".   Naturally, if they already had a digital identity under LiquidVote/CanaDAO/<their globally unique name> that a new one wouldn't be created.   No sock puppets in our world.    An "insipid" identity could be upgraded to a full identity by proper KYC at a later time.  
+  
+  Myles also mentioned that he is aware of technology that allows outside organizations to create "cookies" inside your digital identity without knowing who you are, for example a protected cookie that holds university program/year of graduation/gpa.  The credential holder wouldn't be able to change this cookie, but could choose to delete it or not show it to anybody.
+
+[2024-05-24T11:49:52] LukaBloomRox [replying to msg 1243591778481868811]:
+  Conceivably, there could be the idea of an "unprotected cookie", such as a delegation cookie which means I am delegating all my votes to candidate X (either total, or per-issue/category), and would also contain who else I have delegated to and by what criteria (I delegated environmental issues to Joe, military issue to Jane, and otherwise everything else falls to candidate X).   Initial installation of the cookie and any incremental changes would be represented in the blockchain.  
+   
+  I'm 90% sure this could be technically feasible, but there would have to be an accepted social agreement that the voter would have these kinds of powers.
+  
+  Now we could start talking "recall legislation", where you would "recall" a candidate not all at once (though that could also be done) but also on an issue-by-issue basis.  The "voting power" of a candidate overall, and for specific issues, could easily be checked and tracked by examining the blockchain.  A candidate could see their overall and issue-by-issue voting power ebb and flow In Real Time in response to things that they do, post or say.  
+  
+  When making a vote, a voter could ask our system for a digitally verifiable credential that they have a right to vote in election X (ie. electing a leader for a local hockey team), the KYC for which would require specific documents to be provided and specific timeframes to be respected (membership is good for a year until updated) also potentially backed by a traditional KYC proof.   The hockey team would place a "cookie" in your digital identity on your personal device, and would as previously mentioned also be saved in the blockchain.   The credential could be expressed in the form of a QR code and printed/attached to a paper ballot.  
+  
+  Certain fields of a cookie could have security profiles (read-only / read-write) granted by the agent that put the cookie there.  Any changes allowed and made would be reflected on the blockchain.
+
+[2024-05-24T12:00:00] LukaBloomRox [replying to msg 1243591809431502910]:
+  References : W3C Verifiable Credentials standard, can replace parts of a credential by re-issuing it and thus invalidating the previous credential.
+  
+  References : AAA (Authentication, Authorization and Accounting)
+  
+  My "Salus - digital security and privacy advisor" GPT also recommended https://www.netgral.com/ as a possible privacy consultant
+  
+  
+  Myles also mentioned that the team still needs a financial/crypto expert who is willing/able to help us figure out a monetization strategy to ensure the tool can self-sustain.
+
+  [EMBED: Secure Insight Hub] 
+  [URL: https://www.netgral.com/]
+
+[2024-05-30T19:43:13] Gramma'J:
+  **Working Session 95
+  Friday, May 31, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-06-07T09:35:23] Gramma'J:
+  **Working Session 96
+  Friday, June 7, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-06-13T23:45:46] Gramma'J:
+  **Working Session 97
+  Friday, June 14, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-06-21T07:06:22] LukaBloomRox:
+  **Working Session 98
+  Friday, June 21, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-06-21T11:48:04] Blain Cellars [replying to msg 1253667327464177745]:
+  I tried to attend, but never got let into the meeting.  Did it happen or was no one else available?
+
+[2024-06-21T11:48:37] LukaBloomRox:
+  Sorry, I was waiting on the meeting but didn’t see you come in. Apologies. Juggling.
+
+[2024-06-21T11:50:00] LukaBloomRox:
+  Judi has stepped away for a few months and I’m doing my best to run things in the interim. 
+  
+  I finally took my CanaDAO laptop to a computer technician who knows Linux and I’m hoping he can help me bootstrap this machine so I can move ahead with this project.
+
+[2024-06-21T11:50:13] Blain Cellars:
+  No worries.
+
+[2024-06-21T11:50:27] LukaBloomRox:
+  I have ten minutes until my next meeting, did you want to speak for a few minutes ?
+
+[2024-06-21T11:50:56] Blain Cellars:
+  Sure.  Have a look at this: https://www.abettercalgaryparty.ca/
+
+[2024-06-21T11:51:52] Blain Cellars:
+  I'll explain it.  It's a new local level political party that launched last week.
+
+[2024-06-21T11:52:23] Blain Cellars:
+  They will be very grass roots and will need a platform to provide engagement.
+
+[2024-06-21T11:52:38] LukaBloomRox:
+  Quickly reviewed this page. Sounds promising
+
+[2024-06-21T11:53:42] Blain Cellars:
+  How do we do a call?
+
+[2024-06-21T11:54:31] LukaBloomRox:
+  I’m waiting in the announced Jitsi room for a few more minutes.
+
+[2024-06-21T11:55:33] LukaBloomRox:
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-06-21T11:55:36] Blain Cellars:
+  Okay
+
+[2024-06-21T11:56:55] Blain Cellars:
+  Waiting for moderator now.
+
+[2024-06-21T11:57:42] LukaBloomRox:
+  I’ll have to step away shortly. Thanks for sharing that new party link. I hope this party gets a foothold. 
+  
+  I asked our City of  Ottawa about issuing their own digital credentials and they had no way to do that and pointed up to the provincial level.
+
+[2024-06-21T11:57:56] LukaBloomRox:
+  I don’t see you in the participant list
+
+[2024-06-21T11:58:01] Blain Cellars:
+  Your time is up.  We can connect later.
+
+[2024-06-21T11:58:21] LukaBloomRox:
+  Sorry, I’ll do better next week. Peace out, Blaine.
+
+[2024-06-21T11:58:30] Blain Cellars:
+  Have a good weekend.
+
+[2024-06-28T09:53:16] LukaBloomRox:
+  **Working Session 99
+  Friday, June 28, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-07-05T09:29:19] LukaBloomRox:
+  **Working Session 100
+  Friday, Jul 5, 2024,  10am EST, 7am PST, 2pm UTC
+  Join us! Click the following link at the time of the meeting. @everyone welcome!!
+  https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2024-07-05T09:31:01] Blain Cellars [replying to msg 1258776731884716074]:
+  Can't make it this morning.  Sorry.  Too busy.  FYI, I posted in software-dev this: https://github.com/arizakevin/Pollster
+
+  [EMBED: GitHub - arizakevin/Pollster: Polls is a Django app to conduct Web-...] Polls is a Django app to conduct Web-based polls. For each question, visitors can choose between a fixed number of answers. - arizakevin/Pollster
+  [URL: https://github.com/arizakevin/Pollster]
+
+[2024-07-05T09:32:21] LukaBloomRox:
+  Thanks, @Blain Cellars .  Hope to catch you next week!
+
+[2024-07-12T09:34:31] Blain Cellars:
+  Good morning Myles.  Unfortunately, I'm double booked this morning at 8.
+
+[2024-07-12T10:40:23] Blain Cellars:
+  Hey Myles.  I'm available now if you want to connect.
+
+[2024-07-15T05:16:38] LukaBloomRox:
+  Apologies, @Blain Cellars , DEFCON 1 with an advocacy client means all hands on deck. Will be sure to attend  Fri Jul 19/24
+
+[2024-08-17T20:47:16] RyanCoordinator:
+  One hundred!!!!!!!!
+
+[2024-08-17T20:47:20] RyanCoordinator:
+  Crazy
+
+[2024-08-17T20:47:37] RyanCoordinator:
+  Can hardly believe it
+
+[2024-08-26T04:28:19] RyanCoordinator:
+  Who saw the channel 5 interview?

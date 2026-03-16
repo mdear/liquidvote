@@ -1,0 +1,12 @@
+Channel: Topics of discussion:
+Category: 📝︱working-session-notes
+Message count: 2
+Date range: 2023-12-07 to 2023-12-07
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Topics of discussion_/1182210521638903818.json
+================================================================================
+
+[2023-12-07T01:47:39] Gramma'J:
+  1) Zapier and Miles communication letter dated December 5 & 6, 2023
+
+[2023-12-07T01:48:27] Gramma'J:
+  2) Discord bots

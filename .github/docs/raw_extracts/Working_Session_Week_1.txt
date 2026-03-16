@@ -1,0 +1,88 @@
+Channel: Working Session Week 1
+Category: 💬︱general-chat
+Message count: 17
+Date range: 2022-05-19 to 2022-05-23
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session Week 1/976508536748122183.json
+================================================================================
+
+[2022-05-19T11:41:48] Cdogg:
+  I have created a CanaDAO Notion. It is $10/month PER USER for the team version, will need to determine who is truly interested in committing to working on the core team before distributing access. 
+  
+  I will scribe for this upcoming working session and can share my screen while writing the notes. I will then publish the notes in a new channel here in discord. 
+  
+  For now, so that anyone can contribute to this, please use this thread to add discussion items for the first weekly working session May 27th 10:00am ET. I can compile onto the Notion 24hrs prior and post the agenda. @RyanCoordinator @landphil @LukaBloomRox @Gramma'J @Kemper | Degent General @devv
+
+[2022-05-19T12:08:35] Cdogg:
+  The 2 biggest items I would like to add the the agenda are: 
+  - Mission. Vision, Values. Use this to clearly and simply define what CanaDAO is trying to accomplish
+
+[2022-05-19T12:21:04] Cdogg:
+  *- ^above will determine answer to second agenda point: would developing or aiding in the adoption of alternative user-owned digital identity solutions actually improve the quality of life for Canadians? Could it feasibly serve as a starting point for a private zero-knowledge based user-owned identity solution that would allow municipal, provincial and national level civic engagement?
+  
+  Essentially would this actually provide value to Canadians, and is this possible with the tools that currently exist?
+
+[2022-05-19T16:16:36] bobrennie:
+  Humble suggestion to frame questions now with an eye to strategy, perhaps in place of yes/no questions. Real-world examples of how specifically people want privacy built for their needs could serve as a starting point, with some orientation.
+  
+  Eg, ‘How would developing or aiding in the adoption of alternative user-owned digital identity solutions actually improve the quality of life for you?’
+  ‘What kind of private zero-knowledge based user-owned identity solution(s) will strengthen your civic engagement at the municipal, provincial and national level?’
+  ‘How might a private zero-knowledge based user-owned identity solution(s) enable you to better pursue civic engagement at the municipal, provincial and national level?’
+  ‘What tools currently exist that enable you…’
+
+[2022-05-19T16:52:57] RyanCoordinator:
+  I think the larger success of this initiative in providing improved representation to Canadians will flow from constructing a legitimate dual-power structure. I'm going to suggest that following standard practices from other DAOs can help us reach consensus and take consistent action - a governance forum, a stable temporal structure, a committed core team, a recurring media strategy, etc
+
+[2022-05-19T16:53:49] RyanCoordinator:
+  Looking forward to jamming with everyone ❤️
+
+[2022-05-19T16:55:24] RyanCoordinator [replying to msg 976941468772106250]:
+  The life-benefits will take quite some time to directly accrue, because I expect that the perception (and reality) of providing legitimate (and ideally liquid) representation to the electorate is a pre-requisite for action by traditional power structures
+
+[2022-05-19T16:59:31] landphil [replying to msg 976879051107106826]:
+  Agree with this, this is not a small task to establish the vision and values of a project like this. The scope is broad so narrowing focus without marginalizing sections of the intended audience will be difficult and take time 
+  
+  This is especially important when growth is a priority
+
+[2022-05-19T17:00:45] landphil [replying to msg 976951232381976576]:
+  Couldn't agree more, the project may in fact need to be actively resistant to these kinds of qualities in the early stages
+
+[2022-05-19T17:11:50] RyanCoordinator [replying to msg 976952268811276328]:
+  Growing to "all technically advanced and materially secure Canadians with an interest in active digital democracy participation" is probably the highest growth goal we can aim at realistically in the first few years
+
+[2022-05-19T17:12:32] RyanCoordinator:
+  Growing to the entire Canadian electorate depends on changes in material conditions that won't arrive for at least another 15 years
+
+[2022-05-19T20:08:15] bobrennie [replying to msg 976951232381976576]:
+  Thanks. I’m keen to see where this goes, but unclear about the larger plan and some of the language. Will hang tight and do more reading 🙂
+
+[2022-05-20T16:02:36] LukaBloomRox:
+  Bitcoin in tourism - the simpler we make this, the more people will flock to it.  Keep your eye on Argentina!  https://99bitcoins.com/buenos-aires-bitcoin-revolution-of-argentina/  https://www.zyri.net/2022/05/20/bitcoin-pizza-day-in-buenos-aires-day-time-place-and-activities/
+
+  [EMBED: Bitcoin in Buenos Aires – The Argentinian crypto revolution] Bitcoin community in Buenos Aires,expecting a bright future,with almost 4 hundred people,bitcoin community may thrive in Argentina
+  [URL: https://99bitcoins.com/buenos-aires-bitcoin-revolution-of-argentina/]
+  [EMBED: Bitcoin Pizza Day in Buenos Aires: day, time, place and activities] This Sunday, May 22, is a special day for cryptocurrencies: a new is celebrated anniversary of the first purchase of a good with Bitcoins. With that milestone as an excuse (and with one of the favorite foods of Argentines in the center of the scene) the Bitcoin Pizza Day arrives for the first time in […]
+  [URL: https://www.zyri.net/2022/05/20/bitcoin-pizza-day-in-buenos-aires-day-time-place-and-activities/]
+
+[2022-05-23T11:47:40] Cdogg:
+  https://twitter.com/shanzzenith/status/1528698694635331584?s=21&t=rdzvdv36al0ltt_qEjJG5w 
+  
+  Mindmap for DAO tooling. Such a cool resource. Check it out. Will be helpful for building CanaDAO structure
+
+  [EMBED: ] MEGA mindmap of major DAOTooling. I use it for personal reference. Share it & bookmark it for reference, will be constantly updated. 
+
+Find here https://t.co/n3UNSNjHoH
+
+Thanks to @MessariCrypto, @Cooopahtroopa, @DAOMasters, @nichanank, @pet3rpan_, @1kxnetwork, @shreyjaineth
+  [URL: https://twitter.com/shanzzenith/status/1528698694635331584?s=21&t=rdzvdv36al0ltt_qEjJG5w]
+
+[2022-05-23T22:52:42] Cdogg:
+  Starting the agenda for the working session! 
+  If you would like to add something, please reply to this with a **concise** point-form note and I will add it here^. Cutoff for contribution to this is 24 hrs before the meet so we are all on the same page and prepared
+
+  [ATTACHMENT: unknown.png]
+
+[2022-05-23T22:53:04] Cdogg:
+  Excited 🇨🇦 ❤️
+
+[2022-05-23T22:53:48] Cdogg:
+  Even my notes there aren't concise enough lol

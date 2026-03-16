@@ -1,0 +1,23 @@
+Channel: Discussion with Peter Kim, Radix Liquid Democracy Developer, on KYC and identities
+Category: 🙋︱introduce-yourself
+Message count: 3
+Date range: 2023-01-07 to 2023-01-07
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Discussion with Peter Kim, Radix Liquid Democracy Developer, on KYC and identities/1061144953947947109.json
+================================================================================
+
+[2023-01-07T05:40:21] LukaBloomRox:
+  In our design, if the representative has their delegations suspended, their voting power is reduced.  The strength / power of a representative can be measured by how many delegated votes they have, spread out over potentially many tagged topics (plus their own one vote).  Another interesting innovation we are considering - allowing you to subdivide your vote and give pieces of it to multiple delegates.  
+  
+  On the topic of "what is an identity really?", as I understand it, an identity is strictly an assertion that this is a real human, no other assumptions made, like starting off an online role-playing game as a new character, you have an identity but no experience/reputation.  NotebookLabs take is that KYC must happen through a thoroughly trusted and vetted off-chain KYC partner, and if passed, the partner produces an unassailable cryptographic zk proof that you have passed KYC that may be easily verified by others without revealing your personal information.   In this way, only the partner custodies your personal information but none of it goes onchain.  Your in-the-flesh identity is strictly maintained anonymously, yet your on-chain identities (NotebookLabs gives your four sub-personas) are then free to accumulate experience and reputation (noteriety) points, as well as basic on-chain metadata such as liveness and credit score that can be written to by appropriate authorities (coroner's office, creditor).  You can of course also self-custody personal information such as physical addresses by keeping this in your wallet but are never obliged to reveal this to anybody.  To be fair, online services may refuse to serve you if you choose not to reveal particular required information about yourself.
+
+[2023-01-07T06:57:10] Peter Kim [replying to msg 1061232820753797130]:
+  - That's okay, I haven't thought much about how a citizen DAO would work, my Align DAO is totally based on the idea that it would be used by businesses, so it's capital driven after all, it might not be suitable to govern a citizen community.
+  - Subdivide vote would require to quantify the voting power first, so it might somehow make it become a capital-driven model instead of "one person one vote", so I don't really think it's suitable for your model. I think what you actually what is to let user delegate vote topic-based. So they can delegate their vote on Financial topic to one person, and delegate vote on Education topic for other,...
+  
+  - About that approach to create ID proof, I have the same idea previously when I write new paper for NeuRacle (an Oracle on Radix chain) and I think it would be better if you try to look at Nil Compute Message instead of ZK proof. After the process, the ID proof can then be stored on a ledger's badge for the person to use.
+
+[2023-01-07T11:33:46] LukaBloomRox [replying to msg 1061252153043324978]:
+  Thanks for the reply, we really appreciate the knowledge you're bringing.  We will look into NMC https://www.nillion.com/  and compare it against zk proofs.   I've also asked the guys over at NotebookLabs to comment on the same.
+
+  [EMBED: Nillion] The Secure Processing Layer of Web3
+  [URL: https://www.nillion.com/]

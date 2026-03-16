@@ -1,0 +1,591 @@
+Source PDF: /mnt/c/DiscordExport/CanaDAO🇨🇦/🧐︱research/1011114967463886910.json_Files/LiquidLabsPoliticalParty-7ef2c7fde621b016.pdf
+Pages: 14
+================================================================================
+
+--- Page 1 ---
+RSS feed
+Twitterliquidlabs.org
+REDEFINE POLITICS
+April 26, 2015
+Brandenburg platform starts with
+revised statutes
+Around half a year ago, in November 2014, the new party was founded in the
+state of Brandenburg  „ Brandenburg platform “ , which meanwhile also has
+one nationwide activity . The Brandenburg platform built its statutes on
+the 2nd. Proposed articles of association by liquidlabs.org  on. Therefore we
+have in our  last post  viewed and commented on the founding project from
+the eyes of liquidlabs.org.
+While we originally assumed that the Brandenburg Liquid Democracy
+platform and the necessary roll-call votes wanted to be implemented within
+the party, we were initially very disappointed by the foundation's statutes,
+because the statutes of the platform provided for a limitation of the
+transferred voting weight despite the otherwise large-scale statutes copied
+from liquidlabs.org ( to the question of why this is bad, see [ 1 ] ) and, shortlybefore the party was founded, completely removed the transferable votedelegation from the organizational statute.
+Unfortunately, our criticism remained without a public reaction from the
+Brandenburg platform. However, further changes to the statutes were made
+by the platform
+ announced and at the presence party conference on
+15. February 2015. The subsequent party congress on 25. April 2015 made no
+further changes to the content of the articles of association. ( * a )  In
+addition, the transitional regulations for the simplified amendment to the
+statutes of the 1st and 2nd. Book of the statutes of the platform. [ 2 ]
+This article tries to clarify whether the criticism we have now made has been
+taken into account in the party statutes that are now available or against
+ours  Sample replacement  other restrictions have been made that could affect
+the nature of democratic self-organization.
+Liquid democracy comprehensible and transparently regulated
+One of our main criticisms was the regulations on the public and traceability
+of the online conference. Remedial action was taken here at the presenceparty conference in February. The statutes now regulate
+ clear, that the public
+has full insight into the online conference and that the electronic opinion and
+decision-making processes can be traced on a permanent basis. ( * b
+) Likewise, at the previous party congress in January, the last minute limit
+for the transfer of voting rights ( added before the foundation was at least in
+relation to the online conference )  canceled . With regard to the regulations
+for the implementation of the permanent meeting of members with Liquid
+Democracy, our criticism was initially eliminated. ( * c )
+--- Page 2 ---
+Consistent assumption of political responsibility?
+After closer inspection, however, we found that at least at the face-to-face
+events, a secret vote is planned if this is decided by a minority of 10% „ “. [ 3 ]
+The extent to which such a regulation is permitted under party law in the
+wording here remains questionable, since the legislator has provided simple
+majorities as a minimum requirement for resolutions. [ 4 ] Regardless of this
+legal question, which could perhaps be avoided by a more clever wording in
+the articles of association, it should be noted that here of the one provided bythe liquidlabs.org statutes
+ „ Taking responsibility through open action “ is
+deliberately avoided, because in the case of secret voting, the assumption of
+personal responsibility for the decision is fundamentally avoided.
+We also have to criticize other areas:
+Competition Permanent meeting of members vs. Permanent
+meeting of the board
+With the establishment of a permanent meeting of the general assembly, the
+Brandenburg platform creates the possibility, that members can
+continuously influence the party's policies and not only be able to participate
+in policy decisions from time to time. This would allow the members of the
+Brandenburg platform to directly determine their party's daily politics,which is reserved for the board for organizational reasons in other parties.
+In addition to the permanent meeting of the members, the Brandenburg
+platform also provided for a political board that also meets constantly. Evenif the articles of association do not overlap the areas of responsibility of the
+general assembly and the board, competence disputes are foreseeable. The
+statutes of the Brandenburg platform stipulate that the board will take on all
+tasks, which were not expressly transferred to the general assembly. [ 5 ]
+From the point of view of liquidlabs.org, we imagine something else under aparty-based decision-making structure, namely that not the board but thegeneral assembly are generally granted all decision-making powers.
+It is also noteworthy in this context that the admission of new members is
+not decided by the general assembly, but by the board in a secret ballot.There is also no provision for a revision of this decision by the general
+assembly. The admission of new members is therefore completely beyond
+the decision but also control by the general assembly. [ 6 ]
+Further violations of the majority principle ( majority rule )
+One of the most basic principles of democratic decisions is the majority
+principle, i.e. the fact that decisions are always made by simple majorities.Even if some authors consider any deviation from this principle to be
+undemocratic [ 7 ] or higher majority requirements do not attribute „ higher
+democratic dignity “ [, parties often have a 2/3 majority required to changestatutes. So we still had one in our original liquidlabs.org draft statute
+ 2/3
+majority for changes to the statutes and program  intended. ( * d ) However,
+the Brandenburg platform went further and violates the majority principle
+with even higher hurdles, contrary to the otherwise far-reaching provisions
+of the Political Parties Act [ 8 ]: The articles of association can only be
+changed with a ¾ majority. The same applies to the election of additionalmembers of the executive board; a 2/3 majority is required for the basic and
+election program. [ 9 ]
+Such regulations often arise from the desire for a high degree of
+consensuality. However, it is easily overlooked that such expanded majority
+requirements give a minority a higher vote weight, namely always the
+minority who want to maintain the status quo. [ 10 ] In the case of theBrandenburg platform, the members who want to receive the status quo
+receive a triple ¾! ( higher voice weight than all other members.
+--- Page 3 ---
+The founding parents of an organization always have the greatest advantage
+of such regulations, since their ideas cast into the statutes can be cemented
+with the requirement of a ¾ majority.
+No software releasesIn its statutes, the Brandenburg platform apparently does not want to
+regulate that software developed by the party for party work is made
+available to the public without restriction. The original draft statute from
+liquidlabs.org, however, sees in
+ §2, para. 3rd  the following regulations ( „
+role model for strengthening democracy “ ):
+„ The party wants to be a role model for other parties and
+organizations with its democratic concepts and political goals; for this
+reason, it provides texts developed within the party, including the
+statutes and program, as well as created computer software availableto the general public for unrestricted, free and permanent use. “
+„ Reason: Party pluralism and functioning political competition are to
+be seen as something positive. The aim should not be to advance a
+particular party, but to advance certain ideas and achieve certainpolitical goals. For this reason, other parties should be able to take up
+all of the party's work. “
+This regulation can be found slightly modified in the current statutes of the
+Brandenburg platform:
+„ With our democratic concepts and political goals, we want to be a
+role model for other parties and organizations. For this reason, we
+make the texts drawn up within the framework of our party, including
+the articles of association and program, available to the general publicfor unrestricted, free and permanent use. “ [ 11 ]
+As can be seen, the publication of computer software is dispensed with. Thisis particularly noteworthy because the Brandenburg platform relies heavily
+on working with computers. The practical consequence is that improvements
+in political cooperation developed by the Brandenburg platform cannot betaken up by others without having to completely redevelop them. The
+potential to promote a free information society and the further development
+of democratic processes that go beyond individual parties can include. U. notplayed.
+Handicraft details
+Section 10, Paragraph 1 in the 2nd. Buch binds the board to thedecisions of the general assembly. Such a regulation may conflict
+with 
+PartG §15, para. 3rd , which prohibits the binding of the decisions
+of one institution to those of another institution.
+Although in the 1st. Book, §23 u. §24a roll-call votes are provided, their
+voting behavior „ immediately published and made available online
+human and machine readable “  the decision list does not provide for
+roll-call logging, but speaks of  „ final support and evaluation status of
+the application in summary form “  ( 2. Book, §19, paragraph 2, k ) and
+dated  „ Summary voting result “  ( 2. Book, §19, paragraph 2, i ). For
+comparison: The original liquidlabs.org statutes speak of one here  „
+Specification of the name and the member number “  (§4.4, para. 2nd ),
+which would also be the logical consequence of a publication of thevoting behavior. We assume here that this deviation is due to the ( and
+now revoked ) rejection of public roll-call votes that temporarily prevails
+--- Page 4 ---
+on the platform.
+The Implementation report 1  ( „ Aspects of communication design for
+online party days and permanent conferences “ ) for the concrete
+implementation of the agreed statutes by Jörg Preisendörfer ( Board
+member of the Brandenburg platform ) contains serious technical errors( Date: 24. February 2015, accessed on 23. April 2015 ). As an example,
+only the incorrect use of the term „ Condorcet winner “ is mentioned
+here, since a complete analysis of the implementation report would go
+beyond the scope of this consideration. ( * e )
+Fresh wind in the party landscape
+Despite all criticism and a different goal than liquidlabs.org, the
+Brandenburg platform represents a milestone in the further development of
+the international party landscape.
+The implementation of a permanent meeting of members,
+the consistent use of the Internet,
+the democratic division of labor through liquid democracy and
+the traceability and transparency of opinion and will formation ( here at
+least at the online conference )
+in our opinion, no party has decided so far.
+Just as the economy and society could not ignore the innovations in
+information technology, these changes driven by technology will continue to
+be introduced to all parties. The Brandenburg platform already shows a lot ofwhat will be possible in the future.
+Jan Behrens and Björn Swierczek
+Footnotes:
+( * a )
+ With the application  2015-OS-13 , who at the presence party
+conference on 25. April 2015  decided  have already passed ( i.e. no longer
+valid ) Introductory provisions removed from the articles of association.These included regulations for the shortened application deadline of 10 days.
+For the sake of completeness, it should be noted that even this application
+was apparently not submitted within the ( shortened ) application deadline („ Date of application: 24. April 2015. Applicant: Uwe, Kaminski, Jörg
+Preisendörfer, René Streich. “ ). The same applies to another ( here, however,
+content ) amendment to the articles of association
+ 2015-OS-9 . See also the
+following footnote ( * b ).
+( * b )  Due to the short-term submission of the application  2015-OS-9  two
+days before the meeting on 15. February 2015 it is unclear whether theresolution has become valid ( In our opinion, the application deadline was 10
+days ) at this time. Since this is a very critical statute point, we assume that
+remedial action will soon be taken by a ( timely ) confirming decision ( with a¾ majority ), to avoid future disputes before the arbitral tribunal or even
+regular courts.
+( * c )
+ Regulations remain in the articles of association, which in principle
+restrict these important principles. Literally it says in the 1st. Book, §23 or§24a each
+ „ Unless this organizational statute provides otherwise, ... “ . In
+principle, our assessment can only relate to the current status of the articlesof association; We cannot predict whether further restrictions will be made
+in the future.
+( * d )
+ A decision we u. U. would meet differently today, see also [ 10 ].
+( * e )  To what extent a practical implementation of the Liquid Democracy by
+the Brandenburg platform ultimately formulated democratic requirementsby us in various contexts ( see e.g. [ 12 ], [ 13 ] u. [ 14 ] ) will meet, due to
+--- Page 5 ---
+principle, we are not yet able to assess, because many details are important
+for a democratic implementation of the Liquid Democracy and the
+Brandenburg platform is still at the beginning of the implementation at this
+time. Here we can only carry out an assessment based on theimplementation report published so far, which, in our opinion,
+unfortunately, had considerable technical shortcomings, as mentioned
+above.
+Further references:
+[ 1 ] Behrens, Kistner, Nitsche, Swierczek: „ The Principles of
+LiquidFeedback “, Chapter 2 ( „ Liquid Democracy “ ), Subsection 2.4.2 ( „,
+Pages 30 to 37. ISBN 978-3-00-044795-2. Published in January 2014 by
+Interactive Democracy e. V., availableat
+ http://principles.liquidfeedback.org/
+[ 2 ] 2. Book, §32 ( „ Introductory provisions “ ) of the organizational statute
+of the Brandenburg platform with the. February 2015 or. 25. April 2015
+changes decided.
+[ 3 ] 1. Book, §34 ( „ Necessary majorities “ ) and 1. Book, §25 ( „ Secret
+elections and votes “ ), paragraph 2 of the organizational statute of the
+Brandenburg platform with the. February 2015 changes decided.
+[ 4 ] Kersten / Rixen: Political Parties Act ( PartG ) and European Party Law,
+§15, para. 1 ( „ Simple majority of votes as basic principle “ ), marg. 7.
+Commentary, Verlag W. Kohlhammer GmbH, Stuttgart, 2009, ISBN 978-3-
+17-019131-0.
+[ 5 ] 2. Book, §11, paragraph 1 of the organizational statute of the
+Brandenburg platform with the. February 2015 changes decided.
+[ 6 ] 2. Book, §2, paragraph 3 in conjunction with 1. Book, §25, paragraph 1
+of the organizational statute of the Brandenburg platform with the. February
+2015 changes decided.
+[ 7 ] Anthony J. McGann: „ The Tyranny of the Super-Majority: How
+Majority Rule Protects Minorities “, 2002. Published by the University of
+California, Irvine, USA, availableat
+ http://escholarship.org/uc/item/18b448r6
+[ 8 ] Kersten / Rixen: Political Parties Act ( PartG ) and European Party Law,
+§15, para. 1 ( „ Simple majority of votes as basic principle “ ), marg. 10.
+Commentary, Verlag W. Kohlhammer GmbH, Stuttgart, 2009, ISBN 978-3-
+17-019131-0.
+[ 9 ] 2. Book §24, paragraph 1 on amendments to the articles of association;
+2nd. Book, §25, paragraph 1 on changes to the basic and election program;
+2nd. Book, §12, paragraph 3 on the election of the executive board;2nd. Book, §14, paragraph 9 on the election of the chair of the meeting of the
+permanent conference; each of the organizational statutes of the
+Brandenburg platform with the. February 2015 changes decided.
+[ 10 ] Behrens, Kistner, Nitsche, Swierczek: „ The Principles of
+LiquidFeedback “, Chapter 4, Section 4.13 ( „ Majority rule “ ), pages 106 to
+109. ISBN 978-3-00-044795-2. Published in January 2014 by InteractiveDemocracy e. V., available at
+ http://principles.liquidfeedback.org/
+[ 11 ] Preface in the 1st. Book of the organizational statute of the
+Brandenburg platform with the. February 2015 changes decided.
+[ 12 ] Behrens, Kistner, Nitsche, Swierczek: „ The Principles of
+LiquidFeedback “, Chapter 4 ( „ LiquidFeedback and a fair process fordecision-making “ ), pages 59 to 1111. ISBN 978-3-00-044795-2. Published
+in January 2014 by Interactive Democracy e. V., available
+--- Page 6 ---
+at http://principles.liquidfeedback.org/
+[ 13 ] Jan Behrens: Game of Democracy. In „ The Liquid Democracy Journal
+on electronic participation, collective moderation, and voting systems, Issue
+2 “ ( 2014-10-07 ). ISSN 2198-9532. Published in October 2014 by
+Interactive Democracy e. V., available at  http://www.liquid-democracy-
+journal.org/issue/2/The_Liquid_Democracy_Journal-Issue002-02-
+Game_of_Democracy.html
+[ 14 ] Jan Behrens: How Chaos Protected the Status Quo ( more than we
+intended to ). In „ The Liquid Democracy Journal on electronic participation,
+collective moderation, and voting systems, Issue 2 “ ( 2014-10-07 ). ISSN
+2198-9532. Published in October 2014 by Interactive Democracy e. V.,available at
+ http://www.liquid-democracy-
+journal.org/issue/2/The_Liquid_Democracy_Journal-Issue002-04-
+How_Chaos_Protected_the_Status_Quo.html
+Update 2015-05-02:  In the section „ Liquid Democracy, we have
+understandably and transparently regulated “ the following sentence: „
+Likewise, at the previous party congress in January, the last minute limit for
+the transfer of voting rights ( added before the foundation was lifted at least
+in relation to the online conference ). “
+November 20, 2014
+Brandenburg platform is founded
+When we last year  2nd. Draft statutes  for a party where people  self-
+determined and free  organized, submitted, we also had to announce that we
+cannot continue the content work on it. As announced, however, we want to
+report on related projects.
+For a few weeks now we have been preparing to found a new party called  „
+Brandenburg platform “ . An organizational statute has now been submitted
+and for the 23rd. November 2014 is invited to the founding meeting.
+We were able to get many regulations from the  liquidlabs.org draft – partly
+find word for word – in the planned organizational statute of the
+Brandenburg platform. Among many others, e.g. the regulations onindependence from space and time in cooperation, on decentralized ballot
+boxes,
+ Liquid democracy  ( UPDATE see below ) and clone-resistant
+preference choice as well as for handling classified information.
+Our joy was clouded by the fact that in the draft of the organizational statute
+of the Brandenburg platform ( as of 19. November 2014 ) the one we
+proposed  „ Assumption of political responsibility through open action “  has
+practically only been preserved as a section heading. The proposed copyright
+marking creates transparency about the origin of applications, but there is
+no publication of the support, evaluation and voting behavior. Thus, the
+decision-makers mentioned „ assumption of political responsibility “ is atleast waived in front of the public. Inspection is limited to party members.
+It is difficult to predict to what extent in practice a distinction can actually
+and permanently be made between “ party public ” and the general public.However, if you want to carry out verifiable votes electronically for the
+participants, the participants must also be able to distribute the voting data
+in many different ways. We would like to refer to the book here
+ „ The
+Principles of LiquidFeedback “  refer where it says on page 117:
+--- Page 7 ---
+„ [ ... ], it is important that the data […] is made available to all
+participants in such way that it can be spread on various channels and
+talked about or referenced such that it is not possible to cheat voters by
+showing different data to different voters. “ ( see also pages 46 to49, 
+ibid)
+The organizational statute does not regulate the necessary data transferbetween the participants. In practice, the simultaneous exclusion of the
+public can lead to a considerable restriction of the verifiability of the
+electronic voting by name if an open exchange about the data is notpermitted.
+Despite these detailed questions, which should not be underestimated, we
+are pleased that our work has been taken up. We wish the founding assembly
+of the Brandenburg platform and the future members the necessary strength
+to work on the goals set themselves and also the courage to, to takeresponsibility for your own political actions before the public.
+Jan Behrens and Björn Swierczek
+UPDATE 2014-11-24:
+ In the meantime, the Brandenburg platform has
+been founded as a party and has now also published the agreedorganizational statute, which we have therefore subjected to a more detailed
+assessment.
+We were very surprised to find that the principles of liquid democracy
+detailed in the First Book of Statutes are practically undermined by two
+small regulations in the Second Book. The number of incoming delegations
+is limited to a maximum of 5 per participant and, moreover, the centralelement of liquid democracy, the transitive passing on of votes, is expressly
+prohibited.
+„ ( 6 ) Each member entitled to vote can have a maximum of five votingrights of other members transferred. “
+„ ( 7 ) The further delegation of voting rights received to third parties is
+not permitted. “( from § 9 Second book, organizational statute of the Brandenburg
+platform )
+Why the advantages of liquid democracy are emphasized in one place in a
+statute and then the central characteristics of liquid democracy are
+undermined in a completely different place in the articles of association, we
+cannot understand. As an example, Section 16 of the first book is mentionedhere, which expressly regulates the chainability of delegations, and only to
+completely remove them in Section 9 of the Second Book. This could still be
+understood in a historically grown statute, but in a newly foundedorganization it seems to be a sign of ambiguity in its own objectives or
+internal disputes.
+We also refer to Chapter 2, esp. 2.4.2, in the technical background of the
+transitive delegation
+ The Principles of LiquidFeedback  there.
+( In the above article we deleted „ Liquid Democracy “ from the list of
+statutes largely adopted by liquidlabs.org, since the limit to 5 voting rights
+already existed in the draft organizational statute at this time, but was
+overlooked by us due to the contradiction. We apologize for this. Thecomplete abolition of the transitive voting delegation was apparently only
+carried out “ at the last minute ” before the foundation. )
+UPDATE 2015-01-25:
+ In the meantime there have been further changes to
+the statutes of the Brandenburg platform. Some of the regulations we
+--- Page 8 ---
+criticized have been improved. Nevertheless, from our point of view, there
+are still regulations worthy of criticism. The admission of new members by
+the board instead of the general assembly ( 2 is exemplary. Book §2
+Paragraph 3 ), the inaccessibility of the voting data by the public ( 2. Book§14 paragraph 5 ) and the lack of publicity of party software ( cf.
+ §Section 2
+(3) of the original liquidlabs.org draft statute ) mentioned. However, since
+the platform says that further changes to the statutes are imminent, we will
+only carry out a comprehensive analysis at a later date.
+April 15, 2013
+Second draft statute in annotated
+version
+A little over a month ago we had in our  previous blog post  submitted the first
+draft statute for a party in which people can organize themselves freely and
+independently. Such a statute is one of the prerequisites for founding such a
+party.
+In the past few weeks we have further developed the statute text and
+commented on it completely. The commentary is intended to show the
+effects of the individual regulations in the overall context of the articles ofassociation.
+Today we publish the resulting 2nd. Draft statutes. This can be obtained in a
+commented as well as in an uncommented version from the following
+address:
+http://liquidlabs.org/satzung
+This draft statute created a potential start for a first liquid-democratically
+organized party. As we said in the previous blog post, there is still a lot ofother work to be done in addition to the articles of association in order to
+create all organizational and technical requirements for an online party.
+Unfortunately, in recent months we have found that we can no longer
+continue the work we have done under liquidlabs.org, because other aspects
+and projects of our life have been neglected. We therefore withdraw fromfurther party political work at this point and hope that other people will take
+up our ideas and continue them. We do not know whether a liquid-
+democratically organized party will actually be founded in the medium term.With the development of
+ LiquidFeedback and the contributions made as part
+of liquidlabs.org, however, showed a possible way to go.
+At this point we would like to thank all the people who have given us
+feedback, who have worked on texts, and of course all the people, who
+otherwise inspired us or strengthened our backs.
+We will report on the progress of related projects on this blog in the future.
+Jan Behrens and Björn Swierczek
+March 3, 2013
+--- Page 9 ---
+The time has come: The first draft
+statute
+We had the project a good 2 months ago  liquidlabs.org founded to develop
+the conditions for the establishment of a party in which people can organize
+themselves freely and independently.
+In blog posts in December and January we processed our thoughts on the
+canon of values and the practical procedure:
+When if not now?
+Of neutrality and partiality
+or: why a new party?
+LiquidFeedback and a picture of people
+Who if not us?
+Democracy and the free man
+The hen / egg problem
+Of cannabis and ban on dancing
+Right to secure existence and social participation
+Liquid democracy and the free mandate
+Bootstrapping – How does it go on?
+Now the time has come and we are happy to present a statute at the heart of
+a new party:
+To the draft statute
+We ask for your feedback on the draft by email to feedback@liquidlabs.org
+In addition to the final completion of the statutes, there is still a lot of further
+work to be done. In addition to the regulations belonging to the articles of
+association, e.g. the financial or arbitration rules as well as the rules of
+procedure for a general assembly, all technical requirements must also be
+created for an online party.
+If you would like to work on this, we ask for expressions of interest by email
+to feedback@liquidlabs.org
+February 19, 2013
+From our first working meeting
+This weekend there was a first personal meeting with those interested inworking. We have agreed to continue working together on the canon of
+values and the structure of a party, and have agreed that we want to create all
+the prerequisites that are necessary, to found a party where self-determinedand free-acting people can organize.
+First of all, we will continue to work on the statutes so that we can put a first
+draft online in the next few weeks. This enables us to receive feedback from awider public.
+In addition to the completion of the articles of association, including
+associated orders, the further steps will be the drafting of rules of procedurefor the general assembly and the drafting of a first party program.
+In addition, we will create the technical requirements that are necessary for a
+party that is constantly online and asynchronously meeting.
+--- Page 10 ---
+Further information will follow in a few weeks with the first draft of the
+articles of association.
+January 26, 2013
+Bootstrapping – How does it go on?
+Last week we completed our first series of articles, in which we tried to putour value model and derivation into words. As a reader, we would like toexpressly encourage you once again to contact us
+ Feedback  to give about
+what you understood or did not understand, what particularly appealed to
+you and where you are involved in the content or what you cannot
+understand or where you disagree.
+ It continues in February with a first personal meeting. As we do in the article
+“
+Of neutrality and partiality ”, it needs to pursue a common consensus of
+values together. While a party that later acts on this consensus will make
+majority decisions, we would like to present consensual ( i.e. act like an
+initiator group in LiquidFeedback ). Since we still have to work out the
+structure and value frameworks due to the principle, we only want to expandthe number of people involved in the work very carefully in order to
+maintain the group's ability to work. We therefore only invite a limited
+number of people interested in working with each meeting and ask for yourunderstanding, especially for those we have not yet invited.
+ 
+We will report on our progress on this blog and look forward to constructivefeedback.
+January 15, 2013
+Liquid democracy and the free
+mandate
+Article 38  Our Basic Law regulates clearly and unequivocally: the deputies
+are “ Representative of the whole people, not bound by orders and
+instructions and only subject to their conscience ” . How can such a free
+mandate be combined with the concepts of liquid democracy?
+First of all, it should be said that not every Member of Parliament has to
+represent the opinion of the majority of citizens, because Parliament is
+formed on the basis of a  Ratio choice . Furthermore, it should be said that a
+party is free to whom it is a candidate for the list. List candidates, and who
+doesn't.
+During our membership in the Pirate Party, we asked then candidates (
+today's MPs from the Berlin House of Representatives ), WHEN they areactually represented: the party, all citizens, the pirate voters? – We didn't get
+a clear answer at the time. But it must be clear BEFORE the candidates are
+nominated who or what these candidates actually want to represent later inparliament.
+The voter?
+Democracy includes a free, equal and secret election of the parliament. It is
+--- Page 11 ---
+precisely because of the secrecy of this election that it is later impossible to
+determine WHO is actually “ of the voters ”. MPs cannot determine the
+opinion of their voters after the election.
+The citizen?
+As in our blog post “ Of neutrality and partiality – or: Why a new party? ”
+explains, usually represents a party. a  part of the population. Parties are
+party. I choose e.g. the Green Party hoping for an immediate nuclear phase-
+out, I would be very disappointed if, after the election, the party's officialswould not work to, because e.g. Surveys show that 60% of the population
+prefer to purchase cheap electricity.
+The party?Each party starts an election program. Party and election programs should
+form the basis for the election decision. But the mantra
+ “ Topics instead of
+heads ” , which is particularly widespread in the area of the pirate party, is
+misleading. Whether Greens or Pirates: the people on the list are chosen, and
+no topics! Due to the free mandate, these people can later decide what they
+want. Basically, that's a good thing. Nevertheless, we consider it wise to hire
+people who feel committed to the party and election program. But politicalquestions often go beyond the party and election program. Who should make
+decisions in such a case? The MP? His employees? Business interest groups?
+We want to enable political detailed work through a broad base using liquid-democratic structures in order to counter negative effects of conventional
+politics.MPs should therefore represent the decisions of the party base.
+If we want to demonstrate a liquid-democratic structure, then we have to
+choose candidates on list positions who are committed to the basic vote and
+who, in the event of a conflict of conscience, either resign their mandate or
+party membership. The free mandate does not conflict with such an electionpromise. Members who do not keep such an election promise remained in
+parliament, but could at least be excluded from the parliamentary group and
+party. In this way, a party could make it credible that it is serious aboutliquid democracy.
+January 13, 2013
+Right to secure existence and social
+participation
+It is not just fear of discrimination or criminalization that stands in the way
+of free political self-organization. As in our article “ Democracy and the free
+man ” mentioned, fears of existence can also hinder or even make it
+impossible to openly stand up for your own values. For this reason too, we
+consider the political demand for a “ right to secure existence and social
+participation ” to be necessary. This could either be implemented in the form
+of an unconditional basic income ( BGE ) or in another way. The necessarydetailed work must of course be done by experts. The
+ Liquid
+democracy  makes it possible to do this without creating hierarchical
+structures.
+January 11, 2013
+--- Page 12 ---
+Of cannabis and ban on dancing
+In our  very first blog post  we have spoken of the fact that we want to stand
+up for personal freedom where the freedom and integrity of other people is
+not affected. In our other articles, we also explained to what extent the open
+commitment to such freedoms is directly related to free self-organization.
+But we also pointed out that freedom to demand clear demarcations anddoes not mean that everything can be allowed. We want to explain this in thefollowing article using a few examples from the reality of life.
+First of all, it should be noted that certain behaviors are to be approved and
+allowed are two things. Not everything that is allowed must also approve of acommunity. This article is about what things should be allowed due to the
+self-determination of people, but also about showing that individual
+freedoms must have their limits. It should always be remembered that
+imposing penalties on certain acts as a society ultimately means the use of
+real violence in the event of a violation ( e.g. To justify deprivation of liberty /imprisonment ). For this reason, demarcations should not be based on
+historical or religious morals. The use of real violence may ideally only take
+place,if there is actually a restriction on the freedom or integrity of otherpeople.
+The following examples are only exemplary and do not claim to be complete.
+In none of the cases do we want to make a final demarcation: For eachexample, we only name something that we believe must be allowed ( + ), aswell as something, that must actually remain prohibited or be punished ( 
+− ).
+We do not want to endorse all the facts to be permitted. For example, a state
+anti-drug campaign does not conflict with the legalization of certain drugs.
+Example narcotics ( Narcotics Traffic Act, BTMG ):
+( + ) Procurement of cannabis to smoke a joint
+( − ) Submission of drugs to children
+example  Dance ban  ( State Laws ):
+( + ) Dancing and celebrating at any time
+( − ) Trouble
+Example blasphemy ( StGB §166  Vaccination of confessions,
+religious societies and belief associations ):
+( + ) Unrespectful representations of icons of a religion ( cf.  Monty Python )
+( − ) incitement to hatred of religious communities or other parts of the
+population
+example  paintball /Airsoft ( Weapons Act, WaffG):
+( + ) Play paintball or Airsoft on a enclosed private area with “ Auto fire ” or
+laser pointer target marker help
+( − ) Run a dangerous weapon in public without permission
+Example incest ( StGB §173  Sleeping between relatives ):
+( + ) Protected or contraceptive sexual intercourse between adult siblings
+( − ) Child abuse
+Example of violence, animal, child and youth pornography
+writings ( StGB §184a , §184b, §184c ):
+--- Page 13 ---
+( + ) Satisfaction of pedophile fantasies by obtaining appropriate ones  more
+fictional  Texts or drawings
+( − ) Production, distribution or purchase of child pornography photo or
+video recordings
+Example hackertools ( StGB §202c  Preparing to spy and intercept
+data ):
+( + ) Production, possession and distribution of computer programs with
+which it is possible to penetrate insufficiently secured computer systems (
+e.g. for research and demonstration purposes )
+( − ) Unauthorized penetration into third-party computer systems or
+exposure to malicious code
+Example killer games ( StGB §131, see also legal
+application  Federal Council printed matter 76/07 , Proposal §131a
+“ Virtual Killer Games ” ):
+( + ) Production, purchase and use of computer games in which the killing of
+people is represented by computer graphics
+( − ) Incitement to exercise real acts of violence
+Finding precise boundaries is hard work, and ultimately can only be done by
+a broad base of people. Different values must be weighed up against each
+other and specialist knowledge must be taken into account. It is crucial,
+however, that these considerations and assessments primarily against thebackground of the freedom and integrity of other people and not e.g. may be
+made on the basis of religious morals or for fear of being different. But
+enabling free living together requires much more than dealing with bans andlegalizations: sound economic decisions, concepts for school education or
+foreign policy are just a few of the political questions, whose answers must
+be required of a political party. Just that
+ Liquid democracy makes it possible
+to have detailed questions dealt with by experts without creating hierarchical
+structures. — We want to take this opportunity!
+UPDATE: In the above text in the wording “ as well as something that must
+actually remain prohibited and be punished ( − ) ” the word “ and ” by “ or ”
+replaced, so that the following wording results: “ as well as something that
+must actually remain prohibited  or. ( − ) ” is to be punished.
+This article should show what we believe should be allowed or prohibited
+without doing so at this point to differentiate between criminal law and
+administrative offenses. In particular, we did not want to demand that rest
+disorders be prosecuted as crimes.
+January 9, 2013
+The hen / egg problem
+In the two blog posts
+“Who if not us?” and
+“Democracy and the free man ”
+we have shown that political self-organization has certain basic social
+requirements. Fear of existence, fear of criminalization or discrimination
+stand in the way of an open political appearance. Ultimately, we are dealing
+--- Page 14 ---
+Next pagewith a hen / egg problem:
+An obligation to openly act politically excludes people,  We have been held
+up many times in recent years when we tried to support the Pirate Party in
+establishing a Liquid Democracy platform. Even if such concerns were less
+important in a freer society to be sought, we must recognize that such a
+society is an unprecedented goal.
+However, no political hide-and-seek game or even a conscious solution can
+be found  Ignore the voting computer problem  be.
+Therefore, we would first like to address those people who are already ready
+to take the step to participate in open and transparent decision-making
+processes. The common values and ideas should be exemplified as far as
+possible in order to ultimately incorporate them into the laws – in the eventof election success or by influencing other political parties –, to get a littlecloser to a free society.
+We are aware that this will not be an easy task. For this very reason, we hope
+for broad support.
+Page 1 of 2
+imprint · We love  Tumblr & Stationery by Thijs

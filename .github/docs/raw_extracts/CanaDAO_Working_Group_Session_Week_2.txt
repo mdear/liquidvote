@@ -1,0 +1,12 @@
+Channel: CanaDAO Working Group Session Week 2
+Category: 💬︱general-chat
+Message count: 2
+Date range: 2022-05-27 to 2022-06-02
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/CanaDAO Working Group Session Week 2/979775572928528384.json
+================================================================================
+
+[2022-05-27T12:00:43] Cdogg:
+  Use this thread to add in any notes for this meeting's agenda so we can have it ready and published 24hrs prior to meeting!
+
+[2022-06-02T00:00:29] Cdogg:
+  I am thinking we should lean in on the topic of sovereign digital ID as it will be the foundation of a verified Canadian/provincial/municipal resident polling & voting system. As well as looking at some of the first steps required to become a DAO. Possibly 3 attainable sources of initial funding so we can have consistent work being done on this project

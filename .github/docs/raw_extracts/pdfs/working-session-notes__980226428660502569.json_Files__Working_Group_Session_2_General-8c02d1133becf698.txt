@@ -1,0 +1,102 @@
+Source PDF: /mnt/c/DiscordExport/CanaDAO🇨🇦/📝︱working-session-notes/980226428660502569.json_Files/Working_Group_Session_2_General-8c02d1133becf698.pdf
+Pages: 4
+================================================================================
+
+--- Page 1 ---
+Working Group Session 2 (General)
+1Working Group Session 2 
+(General)
+Month May
+Assign
+Date
+Session 1
+Attendees:
+Myle s - Software developer , tech wizard  early contributor to CanaDAO
+Corey - CanDAO community management, Aragon DAO contributor
+Ryan - DAO x Software x Digital Democracy . Ops lead at Developer DAO. Public  
+Goods community
+Landphil - Day 1 Bitcoiner , working with YGG business ops manager , started  
+another CanaDAO prior  
+Calisto - Portfolio manager , super web3 passionate, Calgary . Artist, writer . 
+Agenda: 
+Mission, Vision, Values 
+Current: Purpose: Restore Power to the People | V ision: Enable Liquid  
+Democracy | Mission: Build a Civic DAO
+Iterated:  
+Values: T ransparent operations, individual security of data and keys,  
+individual privacy , individual sovereignty , community integrity , open access,  
+secure foundation, free and open source, public goods focus, freedom of the  
+individual, censorship resistance, independent of Canadian law
+--- Page 2 ---
+Working Group Session 2 (General)
+2Mission: Provide a next-generation democratic operating system for Canada
+Vision: T o build and deploy a politically-agnostic, legitimate, secure voting  
+and governance platform that can scale to represent the will and interest of  
+all Canadians and Canadian communities.
+Extra context:
+Open letter to Canadians
+secure, trustworthy , durable, reliable, legitimate decentralized democratic  
+system to represent the will & interests of Canadians.  
+Informed by but not bound to the lessons of the past, infuse our own  
+Canadian culture into our infra
+Tech for Digital ID
+-ens
+-0knowledge
+-signature based, gasless  
+-RSK, L2 for BTC  
+-gnosis  - focused on security for governance
+-optimism - focused on public goods  
+HOW CAN WE BEST SERVE CANADIANS?
+Dual Power Structure
+1.  Civic engagement via polling, eventually some level of liquid democracy  
+starting at a municipal level
+2.  Governance proposals (change.org/swiss/daos)
+3.  Community for Canadians to find resources, people and information around  
+building DAOs
+Action Items:
+--- Page 3 ---
+Working Group Session 2 (General)
+3 Setup Governance Forum
+Session 2
+Myle s - 
+Corey -
+Ryan - 
+Landphil -  
+Judy -
+Agenda: 
+How to create a sovereign alternative digital id for federal, provincial and  
+municipal civic engagement.  
+Proof of Humanity
+Sybil Resistance - adding assurance that the individual is a verifiably  
+unique human
+Bright ID
+Gitcoin Proof of Humanity Passport  
+Aggregators - Defining, building, testing voting systems
+Requirements: Most pieces exist, we require specification of what needs to  
+be done
+Spec characteristics: reputation, accountability , 1 human 1 vote w selective  
+liquid delegation with revoking, decentralized, free & opensource, scalability , 
+observability , privacy , permissionless, resistance to censorship/interference  
+(deterrence).  
+*FOCUS ON FINISHING INITIAL DOCUMENT ATION & BUILDING  
+COMMUNITY BEFORE BUILDING THE PRODUCT*   
+Open letter to Canadians:  
+--- Page 4 ---
+Working Group Session 2 (General)
+4Multidirectional, acceptable to a variety of dif ferent demographics and  
+political backgrounds, professionals, famers, oil workers, housewives etc.  
+Mission: Provide a next-generation democratic operating system for Canada
+Piece of software that produces legitimate decisions  
+Open letter to democracy - not rigid on Canadian perspective
+Trojan horse into delivering democratic system through model leadership
+Canada in a unique position  
+Core DAO with Canada plugin = CanaDAO
+decision making on software keeping in mind other countries adopting  
+Roadmap  
+- Public position paper published with call for allies and assistance  
+- Draft 1 of characteristics desired for specification, call for contributions  
+- Draft 1 of spec for software to be built for sentiment aggregation / polling / voting  
+platform  
+- Fundraising for buildout of software system
+Action Items:
+ Open letter to Canadians

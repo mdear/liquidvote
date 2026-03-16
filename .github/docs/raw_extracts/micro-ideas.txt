@@ -1,0 +1,124 @@
+Channel: ▫︱micro-ideas
+Category: CanaDAO Brainstorm
+Message count: 28
+Date range: 2022-03-10 to 2024-01-14
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/▫︱micro-ideas/951330688706154516.json
+================================================================================
+
+[2022-03-10T00:06:07] Deleted User 📌:
+  “You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete.” -Buckminster Fuller
+
+[2022-03-11T13:15:29] Cdogg:
+  Selling a 10K item NFT collection for $1000 each, that’s $10,000,000 raised for the initiative of choice. Fuck a Go-Fund-Me. Go fund yourself.
+
+[2022-03-11T13:15:49] Cdogg:
+  Even $500 for $5,000,000
+  In the short term, as a MVP for this type of model, CANADAO should choose a specific task to take on and raise capital for. Something simple we can absolutely knock out of the park.
+  Something in support of freedom🇨🇦
+
+[2022-03-11T13:27:31] Cdogg:
+  https://opensea.io/collection/convoyfreedom2022
+
+  [EMBED: Freedom 2022 - Collection | OpenSea] We The North is a collection of urban photography from Canada's Freedom Convoy 2022 captured by Francois Garcia (Sir Oculos) Between January 28 and February 14 2022. What started as a protest from Canadian truckers and an alleged "Fringe Minority With Unacceptable Views" against extreme government mandates quickly evolved to a national movement ...
+  [URL: https://opensea.io/collection/convoyfreedom2022]
+
+[2022-03-11T13:27:48] Cdogg:
+  I was thinking of something similar to this.^ But maybe backed by the CANADAO community. a 10k collection. In partnership with some of the boots on the ground content creators who were posting what it was like to be there. shotsbyhill, kristen nagle etc. Could raise money for those with frozen accounts, for those who got their trucks sold, independent news organiztions etc.
+
+[2022-03-11T15:26:23] Kemper | Degent General:
+  Agreed. And did you see juicebox.money?
+
+[2022-03-11T15:26:53] Kemper | Degent General:
+  And also Daohaus.club
+
+[2022-03-11T15:27:16] Kemper | Degent General:
+  The constitution dao was done using juicebox
+
+[2022-03-11T15:27:42] Kemper | Degent General:
+  And the Assange DAO was on DauHaus I believe
+
+[2022-03-11T15:28:00] Kemper | Degent General:
+  Proven platforms and they make it simple to create a basic DAO.
+
+[2022-03-11T15:28:15] Kemper | Degent General:
+  I think it’s really important we test and try out all these tools
+
+[2022-03-11T21:06:32] Cdogg:
+  Yes very cool. I think we will end up with a stack of tools
+
+[2022-03-11T21:06:41] Cdogg:
+
+  [ATTACHMENT: IMG_5986.png]
+
+[2022-03-11T21:07:59] Cdogg:
+  @Kemper | Degent General Here is a brand new project off of beta. Aiming at being all encompassing with tooling to minimize the stack.
+
+[2022-03-11T21:11:20] Cdogg:
+  https://twitter.com/ajt/status/1501600824987951119?s=21
+
+  [EMBED: ] Pumped to announce @joinupstream’s $12.5M Series A from @Boldstartvc, Tiger Global, Vayner Fund (@garyvee), @ibexinvestors & more, to power equitable, transparent, and community-owned groups.
+ 
+We couldn’t be more excited about the future of DAOs.
+ 
+https://t.co/nGWKOPRKu5 https://t.co/0x1wZRWf6f
+  [URL: https://twitter.com/ajt/status/1501600824987951119?s=21]
+
+[2022-03-11T21:17:36] Cdogg:
+  Check out https://otoco.io/ as well. Instantly spin up on-chain DAO Series LLC. Gives you a gnosis multisig to start, allows you to mint tokens too
+
+[2022-03-11T21:19:47] Cdogg:
+  Might be worth looking at creating its own DAO LLC entity in Wyoming/Delaware. Who knows maybe we could lobby for some DAO governed meat space entities in the true north strong n free🇨🇦
+
+[2022-03-21T20:09:07] landphil:
+  If Canadao starts a treasury what will the ownership and access to spending look like? 
+  
+  I'd recommend:
+  - Multisig with transparent and diverse signing authority
+  - Lockup/Vaulted assets to sit and accrue value while the vision and operational systems are built. 
+  
+  If people want to direct funds specifically for actionable spending, then those would be directed to single purpose DAOs (Constitution DAO for example)
+
+[2022-03-30T06:30:58] LukaBloomRox [replying to msg 952024804993691659]:
+  https://blog.juicebox.money/dao-tooling-101/ for those interested in reading the article
+
+  [EMBED: DAO Tooling 101 by @aeolianeth] by [@aeolianeth] Entering the world of decentralized autonomous organizations (DAOs) is kind of like opening the gates to Narnia: it's thrilling, it's confusing, and because real money is involved, it's somewhat scary. Late 2021 appears to be the frontier of DAOs, and best practices and playbooks for starting and governing
+  [URL: https://blog.juicebox.money/dao-tooling-101/]
+
+[2022-03-30T06:32:31] LukaBloomRox [replying to msg 955619099260649533]:
+  Could there be a yield farming component where money staked with CanaDAO can be working if not being spent, and never allowed to be at rest ?
+
+[2022-03-30T10:12:03] landphil [replying to msg 958675082983661628]:
+  Absolutely, this would be my approach for sure
+
+[2022-03-30T10:52:05] Cdogg [replying to msg 958730332469887036]:
+  100%^
+
+[2022-03-30T10:57:43] Cdogg [replying to msg 958675082983661628]:
+  Great convo to start in #🏦︱treasury chat
+
+[2023-06-19T00:56:31] LukaBloomRox [replying to msg 958740405434847232]:
+  Just waking up this thread, @Monkins has told us in  #🏦︱treasury  that https://verus.io has liquidity pools that we could exploit, not only to allow users to stake their CanaDAO tokens but to allow angel investors to also deposit conventional crypto or stablecoins and gain a return.  Please see the following link for other ideas I had on how we would monetize CanaDAO : https://discord.com/channels/950816037853626438/980226428660502569/1119230394097733664.  All comments welcome !
+
+  [EMBED: Verus - Truth and Privacy for All] Use Verus scalable public infrastructure and blockchain technology to create products, services and systems. Or start earning in the global network economy.
+  [URL: https://verus.io/]
+  [EMBED: Discord - A New Way to Chat with Friends & Communities] Discord is the easiest way to communicate over voice, video, and text.  Chat, hang out, and stay close with your friends and communities.
+  [URL: https://discord.com/channels/950816037853626438/980226428660502569/1119230394097733664.]
+
+[2024-01-12T23:15:55] Gramma'J:
+  What happened to all the talk and ideas in this thread? Was anything tested  or expanded on? I see, https://upstreamapp.com/ is still around. Why wasn't this utilized?
+
+  [EMBED: Upstream | The easiest way to start a dao.] Upstream makes it simple to launch a DAO with its no-code, full-stack platform. No technical experience required.
+  [URL: https://upstreamapp.com/]
+
+[2024-01-14T18:09:54] LukaBloomRox [replying to msg 1195581973964537988]:
+  Honestly, there were multiple suggestions on how we might proceed as a DAO moving forward and we as a team have not yet evaluated the alternatives.  There were some concerns brought up about whether the DAO model was suitable for our group (despite the name) given the turmoil we have seen in some large DAOs, many of which moved from decentralized to a more centralized approach.  
+  
+  I admit that I've been focusing my efforts in contributing to CanaDAO in laying its tech foundations over the past 20 months since I joined, since that is my primary skillset.  As mentioned by @Ryan Makes D!scord Deprecated in a recent weekly meeting, he expects to see on-chain voting at the very minimum.  I laid out my priorities moving forward in the following post (which I've been keeping up to date with progress notes) : https://discord.com/channels/950816037853626438/980226428660502569/1170026327538147439
+  
+  All contributions are welcome.
+
+[2024-01-14T19:51:13] Gramma'J [replying to msg 1196229738931421275]:
+  Understood. Our own skillsets are benefitting the group. More contribution in this pursuit would be valuable. Subjects raised in this particular channel should be reviewed and implemented to get group decision  making possible. Imo
+
+[2024-01-14T23:46:19] LukaBloomRox [replying to msg 1196255237393109022]:
+  Definitely. Working on making this possible by “eating our own dog food”, using the same technology to vote for our DAO that we would use for our users to vote in their initiatives.

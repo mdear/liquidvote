@@ -1,0 +1,150 @@
+Channel: Verus
+Category: 🌐︱other-orgs
+Message count: 20
+Date range: 2023-01-25 to 2023-04-29
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Verus/1067893403557318686.json
+================================================================================
+
+[2023-01-25T14:47:09] LukaBloomRox:
+  This thread is for notes and observations on how Verus may work well as a platform for CanaDAO.
+  
+  First of all, I'd like to link to the excellent two-hour discussion I had with Mike (https://ggmesh.medium.com/the-verus-review-with-mike-toutonghi-6df3f7f0ebf5) and @Monkins :  https://discord.com/channels/950816037853626438/1063454358370525286/1064405557194272768
+
+  [EMBED: The Verus Review with Mike Toutonghi] This article was originally published on The Daily Chain, 28th May 2020.
+  [URL: https://ggmesh.medium.com/the-verus-review-with-mike-toutonghi-6df3f7f0ebf5]
+
+[2023-01-25T14:48:52] LukaBloomRox:
+  I like the idea of timelocked mining rewards (Blocks larger than 96 VRSC need to mature before spending), as it promotes loyalty rather than pump/dump behavior (kind of like stock options I think).
+
+[2023-01-25T16:25:17] LukaBloomRox:
+  Verus' consensus is 50% PoW (Proof of Work) and 50% PoS (Proof of Stake), Mike Toutonghi, the inventor of Verus, calls it PoP (Proof of Power), he claims to have solved the "Nothing at Stake" issue by creating anti-cheat technology that forces those who are caught defrauding the system to forfeit their rewards and give them to the good actor who caught them.  Pretty sweet.  
+  
+  https://web.archive.org/web/20200517155055/https://www.youtube.com/watch?v=pzIl3vmEytY
+  
+  https://web.archive.org/web/20200517155055/https://medium.com/coinmonks/understanding-proof-of-stake-the-nothing-at-stake-theory-1f0d71bc027
+
+  [EMBED: Understanding Proof of Stake: The Nothing at Stake Theory] Ethereum is not the first protocol to attempt to use proof of stake (PoS) as a consensus method. Peercoin implemented PoS in 2013 and other…
+  [URL: https://web.archive.org/web/20200517155055/https://medium.com/coinmonks/understanding-proof-of-stake-the-nothing-at-stake-theory-1f0d71bc027]
+
+[2023-02-21T02:20:50] LukaBloomRox:
+  I'm reading on pages 13/14 of the Verus strategy paper from 2018 that it supports a subset of voting types : multiple choice, weighted multiple choice, ranking, rating.  It also defines several types of polls : classify, select, rank, rate.  Not all these are planned on being available until Phase IV.  LiquidFeedback intersects with these aspects of Verus and it remains to be seen whether we would use our native chain's capabilities (and thus limit portability) or leave the capabilities at the LiquidFeedback / database layer.
+  
+  https://verus.io/papers/VerusVision.pdf
+
+[2023-02-21T02:23:42] LukaBloomRox:
+  One interesting point is that if Verus' native voting/polling models are utilized, there are financial incentives for miners to actually offer these services.  The concept of "Virtue" is one of aligning the concepts of "reputation" and "owning virtue currency that can neither be bought and sold, but only earned as you contribute".  It introduced the concept of a "PoV" or "Proof of Virtue" reward system, which they describe as a modified form of PoS (Proof of Stake) that is *not based just on monetary value, but also on long term measurement of contribution, which will affect trustworthiness and earning power in the Verus network* (excerpt from Verus strategy paper, section 3.2.2).  
+  
+  > *3.3.5 Intrinsic Polls
+  > Once Virtue is activated, the Verus network itself will run specic, intrinsic polls that will
+  > be regularly available to identities with Virtue, based on a statistical lottery and weighted
+  > by their actual measure of Virtue. Participating in these polls, which will be used to classify
+  > content and perform basic, human verication functions, enables participants to help the
+  > system classify and rate content across Verus applications, enabling a rating system rather
+  > than censorship to allow each voter to set preferences for the ratings of polls they may wish
+  > to see.
+  > Miners who provision autochains for these intrinsic polls will get the same rewards as
+  > miners setting up autochains for commissioned polls. The content for these polls will be taken
+  > from other polls and will be used to classify and rate those polls for easier discoverability
+  > and the user experience of poll services.*
+
+[2023-02-21T02:36:40] LukaBloomRox:
+  Section 3.3.7 of the strategy paper ties together the terms "content classification" and "censorship" in order to "not allow the underbelly of humanity to show through".
+  
+  It would seem that, since one of the pillars of CanaDAO is censorship resistance, adding censorship features to the tool would go against this ethos.  However, classifying content as potentially  'toxic' might be something we could look at, keeping it from being displayed or appearing in search results but allowing users to opt in with a manual configuration on their profile.  At no point should we completely hide any data from users, no matter how disturbing it might be.  This includes defamatory and potentially hateful content as well as annoying content that may slip in from unhelpful bots.  Are there legal hangups we might encounter if we host, classify, restrict but ultimately not remove hateful remarks?    @Cdogg @Gramma'J @Monkins  @Oasis Cover Band @deeehm  @RyanCoordinator @ARK-RAY @goodtech  ?  Who gets to make these decisions and to what clearly defined standard?  Typical government classifications as to what constitutes "hate speech" is fraught with weak, sweeping ideological statements that are practically impossible to quantify.
+
+[2023-02-21T02:44:22] LukaBloomRox:
+  Verus's "Virtue Proof of Stake" model attempts to define "virtue" as "answering in a manner that matches consensus" which I read as "echoing the same thoughts as everybody else in the echo chamber".  This is a slippery slope that I think we should avoid.  We need to carefully consider what kinds of behavior we wish to incentivize and how much "morality" we want to bake into the system.  I would tend towards the "justice is blind" ethos and keep our tool as morally neutral as humanly possible to avoid these potential pitfalls/snares.  To quote from section 3.3.8 of the Verus strategy paper : *Verus voters will often be able to stake and either earn or lose Verus and in later phases, Virtue, by answering in a manner that matches consensus.*
+  
+  How can to avoid conflating truth and opinion?  We really need a lawyer to comment on this.  Do we have one in the team?
+  
+  [Update] @Monkins says that there are lawyers on the Verus Discord who may be able to comment, he promises to cross-post some of these questions and to report back here.
+
+[2023-02-21T02:54:13] LukaBloomRox:
+  I strongly suggest we not use the Verus capability of running decentralized lotteries, as we could get really hung up in wrangling with the government, who typically owns this space and would likely want to regulate us if we engage in it (ref : section 3.4 of the Verus strategy paper).
+
+[2023-02-21T02:59:56] LukaBloomRox:
+  @Monkins Section 3.5 of the Verus strategy paper insinuates that, by default, "resulting information from voting mechanisms will be made public, unless those making polls pay the Verus community a going rate to keep the data for themselves".  Can you elaborate further on this ?  There are CanaDAO instantiations which are not doing voting for the public good but rather for a closed organization (such as a political party), and all deliberations/voting must be kept private.  Will there be heightened cost to the user base to maintain that privacy?
+
+[2023-02-21T03:02:02] LukaBloomRox:
+  @Oasis Cover Band in section 3.6 of the Verus strategy paper (linked earlier in this thread), there are some mobile screenshots of a proposed polling/voting front end.
+
+[2023-02-21T03:09:17] LukaBloomRox:
+  The Verus strategy paper discusses integration of machine learning support - this approach could have both benefits and pitfalls.  What's your appetite for this, @everyone, and do you think it might align with our mandate?   The upshot is that we teach an AI how to vote like real humans would, possibly in order to recommend possible courses of action, in my opinion this might be considered a mis-use of AI since this could make it easier for our technology to lead us rather than the other way around.   My medically fragile son falls prey to this - I have actually removed all predictive capabilities of his eye-tracking keyboards until he learns to lead his tech instead of blindly following its recommendations.
+
+[2023-02-21T20:28:10] Gramma'J [replying to msg 1077502258654220329]:
+  That's a perfect example of not using AI. I find anything with AI questionable at this point.
+
+[2023-04-05T21:30:01] LukaBloomRox:
+  Hey, @Monkins , I don't recall you ever replying to the second and third parts of our identity system requirement checklist : https://discord.com/channels/950816037853626438/1011114967463886910/1033588325623283732
+  
+  https://discord.com/channels/950816037853626438/1011114967463886910/1033588367524376666
+
+[2023-04-22T16:05:53] LukaBloomRox:
+  I just met with @miketout and @Oink on the Verus Discord twice per week chat (https://calendar.google.com/calendar/b/2?cid=OWZ2cjB2dDc3MDV2bzdxcTNkbXViM2JiaGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)  and I have some notes that @deeehm may be interested in : 
+  
+  I asked Mike what the best approaches are to achieve both public and private voting and deliberation on Verus.  Public data must be easily read/verified.  Private data (ie. a political party voting within its membership) is not meant to be publicly read/verified, only accessible by bona fide members.
+  It would be better to use existing verusd.rpc and invoke from Rust rather than implementing a Verus client entirely in Rust.
+  Front end for nodes that puts RPC API on the internet and allows you to have a regular server stack to protect your infra.
+  better scalability, gives you the same RPC API.
+  How provable is your database content?
+  Hard part is proving data.
+  Now we are the 1.0 PBaaS capabilities.
+  Next level vision together with community still needed, extended from vision paper
+  AI and what we're doing is what this was built for.
+  Mike was working on AGI at the beginning before co-founding the Verus project (Artificial General Intelligence)
+  New architecture called Hyena, as good as transformers, way more efficient, exactly the model used in public repo, developed six years ago, working on AGI before helped to found Verus to make this platform, the biggest problem, we can get all sorts of data, can't know that's it true or from humans.
+  world scale well,  provable platform.
+  Use same kind as proof points, notarizations, with single notarization can prove anything on blockchain behind that notarization.
+  PostGres SQL, adapters, vector search, nearest neighbor search, if you have a database, Mike's thinking, likely all the queries you'll want to be able to do, can do on chains themselves, if you want deep insights and analysis.  If you want to archive a blockchain used for voting.
+
+  [EMBED: Google Calendar - Sign in to Access & Edit Your Schedule] Access Google Calendar with a Google account (for personal use) or Google Workspace account (for business use).
+  [URL: https://calendar.google.com/calendar/b/2?cid=OWZ2cjB2dDc3MDV2bzdxcTNkbXViM2JiaGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ]
+
+[2023-04-22T16:06:05] LukaBloomRox [replying to msg 1099425868528504962]:
+  Launch chain, do a voting over period of time.  Use the database to archive results and analysis.   
+  
+  Verus ID solves sock puppet problem.
+  Database decentralization is orthogonal to the proof process.
+  Nationwide / worldwide process could be archived in an absolutely provable way, abandon blockchains.
+  Chains that could be launched, only for the purpose of voting.  The whole vote itself, archive all data.  Archive single of proof.  Entire database is provable.
+  Offering a model, when you have a database, reasons you may want to have it, things you may want to do that.
+  10,000 Verus to launch blockchain, can launch fractal, could imagine, each chain is independent bandwidth, doesn't congest anything else.
+  In launch, you can have an end block if you want all your voting done at once, this chain is marked as being done.  Native currency on the chain.   
+  May or may not be too expensive.
+  The model is the same, could be done in existing PBaaS, or a less expensive way, launch a voting chain, the voters protect the chain through their staking power.   5,000 Verus that starts the chain gives motivation because they earn Verus.
+  Chain doesn't have to survive, database can be archived store of all data, proof points allow the database to contain provable data, irrelevant.    Data stores actual data, proof point, without havingt the blockchain continue its life, could abandon chain, use DB and proof point.  
+  32 byte number, proof point, could replicate a trillion times, if you replicate data without a proof point, its worthless.   
+  Blockchain gives you bandwidth and the ability to vote, original vision, gives voters the ability to be personally responsible for the platform they are voting on.  When they are done with their voting, take the notarization and take the numbers, the data is the proof point, no matter how many times you replicate it.
+
+[2023-04-22T16:06:39] LukaBloomRox [replying to msg 1099425918616862720]:
+  Mike has in mind numerous different ways to implement voting with existing Verus features and tools, what we have to be used to do any form of voting that we want to talk about.   He is happy to meet with myself and @deeehm to discuss the various options.
+
+[2023-04-22T18:38:27] deeehm [replying to msg 1099426061294502028]:
+  I'd be interested in hearing his thoughts on different options. Are we concerned at this point about multisig + chain of custody options?
+
+[2023-04-22T19:34:53] LukaBloomRox:
+  Well, it depends on what we're trying to do.  If it's using utility tokens to change some aspect of how CanaDAO works, then multisig is very important to ensure not a single party has the power to enact changes.  However, for voting, as we have a "one person one vote" requirement, I don't see that multisig would be required.    If you're talking about things such as NFT provenance then I don't see a need for this kind of chain of custody.  As I understand it, LiquidFeedback tracks all proposals created by the user base that would then compete and be voted on to address a particular issue, so the "forks" and "joins" (to borrow Linux multithread/process terminology) would be stored in the database currently.  
+  
+  We must keep in mind that LiquidFeedback keeps voting results in the database as well, but we have better native features available to us in Verus so we would cut out portions of the LiquidFeedback code base that we do not require.  Ultimately we need to figure out what information belongs on the native CanaDAO (or fractal derivative) blockchain, what information belongs on a DB overlay also on-chain, and which information belongs off-chain.   We need to figure out what chains need to be launched and when chains need to be retired.  Which chains would be just for specific voting / referendum procedures and which chains would be for data storage or other kinds of utility ?
+
+[2023-04-24T01:09:40] Gramma'J [replying to msg 1099478465016770570]:
+  You guys rock!
+
+[2023-04-29T12:09:01] LukaBloomRox:
+  This just in from #jorian, referred to us by #miketout the lead developer over at Verus : 
+  
+  PS. Navid over at  https://mgdb.io/ told me that his southbound blockchain connector was written in Rust.
+  
+   Hi! 
+  
+  I am from Europe so when the Verus meetings take place it's at Saturday evening 9pm for me and so I'm not always around at those times. I heard you talk about CanaDAO and the plan to maybe continue with the Verus protocols and that you were planning on building out things using Rust.
+  
+  I was the one Mike mentioned regarding building a staking pool in Rust, and I am in fact working on that. I also have worked on building out a RPC wrapper for Verus in Rust:
+  https://github.com/jorian/rust-vrsc-rpc
+  It has been a personal hobby project for me, so it's nothing too serious yet, but I built out quite some RPC calls that I use in  my various applications 
+  I also have quite a bit of experience with the actual RPC calls in Verus, so I guess I'm just reaching out to let you know I could maybe be of some help, if you need any
+
+  [EMBED: Blockchain sql DB | Mangrovesdb] MangrovesDB is a SQL Layer over any Blockchain Network. Using mangroves' SQL, you can read/write data (on-chain, NFT, Defi, layer 2) from/to blockchain networks, including Ethereum and Hyperledger.
+  [URL: https://mgdb.io/]
+  [EMBED: GitHub - jorian/rust-vrsc-rpc] Contribute to jorian/rust-vrsc-rpc development by creating an account on GitHub.
+  [URL: https://github.com/jorian/rust-vrsc-rpc]

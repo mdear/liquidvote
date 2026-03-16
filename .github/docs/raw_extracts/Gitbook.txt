@@ -1,0 +1,27 @@
+Channel: Gitbook
+Category: 📩︱whitepaper
+Message count: 5
+Date range: 2023-01-14 to 2023-01-15
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Gitbook/1063975835620618270.json
+================================================================================
+
+[2023-01-14T19:32:58] Gramma'J:
+  Gitbook could be used to hold the research, outcomes, and summaries. The Whitepaper with statements of status meaning, if we are or are not requesting funds, and also that the document may be updated and considered evolving.
+
+[2023-01-15T07:42:54] Monkins:
+  Theres a free version of gitbook, called https://retype.com/
+
+  [EMBED: Welcome to Retype - Generate, publish, and share documentation] Retype is an ✨ ultra-high-performance ✨ generator that builds a website based on simple text files. Focus on your writing while Retype builds the rest.
+  [URL: https://retype.com/]
+
+[2023-01-15T07:43:07] Monkins:
+  i just made an example page on github where you can host your website
+
+[2023-01-15T07:43:15] Monkins:
+  https://monkins1010.github.io/
+
+  [EMBED: Doc Testing Page] TODO add Motoko code piece
+  [URL: https://monkins1010.github.io/]
+
+[2023-01-15T07:43:40] Monkins:
+  if you have a user name called `canadao` then you will get a `canadao.github.io` web site for free

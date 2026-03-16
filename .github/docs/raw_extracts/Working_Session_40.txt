@@ -1,0 +1,15 @@
+Channel: Working Session 40
+Category: 📝︱working-session-notes
+Message count: 2
+Date range: 2023-03-03 to 2023-03-03
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Session 40/1081206714306662460.json
+================================================================================
+
+[2023-03-03T08:29:43] Cdogg:
+  Meeting Link: https://meet.jit.si/CanaDAO
+
+  [EMBED: Jitsi Meet] Join a WebRTC video conference powered by the Jitsi Videobridge
+  [URL: https://meet.jit.si/CanaDAO]
+
+[2023-03-03T10:35:28] LukaBloomRox:
+  Myles joined and ended the call after 30 minutes, I hope to chat with everybody next week.

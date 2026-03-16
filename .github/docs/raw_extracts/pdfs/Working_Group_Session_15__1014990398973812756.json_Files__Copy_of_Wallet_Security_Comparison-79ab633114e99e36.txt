@@ -1,0 +1,54 @@
+Source PDF: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Group Session 15/1014990398973812756.json_Files/Copy_of_Wallet_Security_Comparison-79ab633114e99e36.pdf
+Pages: 1
+================================================================================
+
+--- Page 1 ---
+Copy of Wallet Security Comparison Results
+9/8/2022Zeitstempel Please enter your company nameWhere is the headquarters of your 
+company? What is the name of your wallet/solution?Which technology stacks are supported by your wallet/solution (e.g. did 
+methods, AIP v.x? W3C/anoncreds/BBS+)?Which SSI agents do you use (e.g. ACA-py, ACA.
+go)?Which security architecture (mobile/edge crossplatform/nativ, 
+cloud/platform, hybrid/other) do you use?Does your wallet support different security 
+levels in accordance to the stored credentials 
+(e.g. differential credential security)?What security mechanisms for key storage 
+do you already use?Which means of holder 
+authentication are used?Which means of wallet authentication are used? How is the 
+authenticity of the wallet itself be proved? Does your wallet support recovery mechanisms? Please give us your email address, so that we can keep you informed.
+12/14/2021 16:29:39 jhuh
+1/7/2022 19:28:07 Entidad Los Angeles, CA Esencial Trinsic v1.0 API Trinsic v1.0 API crossplatform/native Interested in learning more about this trusted execution environment PIN, biometrics Not sure Not yet jorge@entidad.io
+1/7/2022 19:26:24 IFESA Panama Ancon Protocol did-web, did-key, did-ethr Aries GO onchain / offchain no we don't store private keys public key digital signatures public key digital signatures no rogelio@ifesa.tech
+1/10/2022 11:57:04 Trusted Digital Web Alberta, Canada Trusted Digital AssistantDID Identifiers, DID Documents, DID Agent Clusters, DID Objects, Structured 
+Credentials Trusted Digital Web Agentmobile/edge, crossplatform/native, hybrid, Trusted Digital Web 
+Clustered Agent Service Endpoints, Trinity Decentralized Storage, Muli-
+level Structured Credentials yes, 4 level trust security/encryption model Microsoft.AsoNetCore.DataProtection PIN Every component had its own verifiable DID Identifier Yes ... actual mechanism TBD mwherman@parallelspace.net
+1/11/2022 07:52:36 Workday Pleasanton CA WayTo DIDs, VCs, ED25519, IDHubs, ION, None crossplatform/native no secure element PIN, biometricsPlatform focuses on authenticity of Holder, Issuer, Verifier. Trust 
+is more at platform rather than wallet level. Yes keith.kowal@workday.com
+1/11/2022 10:41:25 Jolocom Berlin Jolocom SmartWalletdid:un (did:keri) & did:jolo | DIDCommV2 & Jolocom Protocol | JSON LD 
+Verifiable Credentials & BBS+ (in development) | Jolocom SDK 1.0 (soon Jolocom SDK 2.0) mobile/edgenot yet, but will be implemented in the coming 
+year secure enclave, strongbox PIN, biometrics tbdYes, it supports Identity recovery via seedphrase and will soon 
+support recovery from a backup to recover credentials issued to the 
+SSI identity (already follwoing the concept of differential credential 
+security)kai@jolocom.com
+1/11/2022 18:31:17Government of the Province of British 
+Columbia Victoria, BC, Canada BC Wallet (Not released to the public yet) AIP 1 & 2, Anoncreds as supported by AFJ ACA-py (mediator), AFJ crossplatform/native no secure enclavePIN, biometrics, Whatever is 
+supported by underline OSWe relying an existing high assurance identification app (BC 
+Services Card Mobile App) Not yet. Planned clecio.varjao@gov.bc.ca
+1/12/2022 07:59:38 DSGV Berlin ID Wallet later maybe S-App or S-Wallet ID Wallet AIP 1 ACA PY mobile/edge, ID Wallet Architecture nosecure enclave, strongbox, ID Wallet 
+Architecture PIN ID Wallet Architecture (PIN) Not oliver.lauer@dsgv.de
+1/14/2022 13:57:27 Main Incubator GmbH Frankfurt, Germany Lissi Wallet AIP 1.0; Hyperledger Indy; Anoncreds; AIP 2.0 (partial) Aries Framework .NET mobile/edge no secure enclave PIN, biometrics Currently the wallet does not authenticate itself Local and cloud backups are planned sebastian.bickerle@main-incubator.com
+1/14/2022 17:50:42 Spherity GmbH Dortmund Spherity Wallet, Spherity Credentialing ServiceAIP1.0 with Anoncreds
+AIP2.0 with JSON-LD, BBS+
+SVIP Tech Stack with VC-http-API und JSON-LD
+Ethereum Veramo Acapy, other hybridWe focus on use case specific implementation of 
+security levels. secure element, cloud hsm, SW KMS biometricsVerification against conformance criteria by 3rd party (for our 
+ATP Credentialing Service). Wallet authenticity and attestation 
+credentials are not yet implemented. Backup and recovery of cloud infrastructure carsten.stoecker@spherity.com
+1/17/2022 11:44:17 esatus AG Langen, Germany esatus Wallet AppAIP 1.0, Transaction Protocol, Device2Device Proofs, EmbeddedDocuments, 
+EmbeddedImages, Auto-Accept Credentials, Auto-Proof Aries Agent Framework for .net mobile/edge no PIN, biometrics No wallet authentication. https://trinsic.id/ssi-digital-w allet-portability/ s.weidenbach@esatus.com
+1/17/2022 11:50:43 esatus AG Langen, Germany inGoAIP 1.0, Transaction Protocol, EmbeddedDocuments, EmbeddedImages, Auto-
+Accept Credentials, Auto-Proof, Call-For-Proof, Geofencing Aries Agent Framework for .net mobile/edge no PIN, biometrics No wallet authentication. Yes, manual backup & restore via backup file s.weidenbach@esatus.com
+1/17/2022 11:58:59 esatus AG Langen, Germany ID WalletAIP 1.0, Transaction Protocol, EmbeddedDocuments, EmbeddedImages, Auto-
+Accept Credentials, Auto-Proof, Credentials with hardware binding Aries Agent Framework for .net mobile/edge yessecure enclave, strongbox, trusted execution 
+environment PINCredentials with hardware binding use Google SafetyNet Check 
+(Android devices) or Apple iOS Device Check (iOS devices) for 
+wallet authenticity. No, not activated s.weidenbach@esatus.com

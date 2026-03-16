@@ -1,0 +1,42 @@
+Channel: 🔧︱crypto-toolbox
+Category: Community
+Message count: 7
+Date range: 2022-03-10 to 2022-03-22
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/🔧︱crypto-toolbox/951329428200366100.json
+================================================================================
+
+[2022-03-10T00:19:26] Deleted User:
+  Help others discover decentralized alternatives to the centralized systems, tools and apps!
+
+[2022-03-22T11:52:17] Cdogg:
+  For anyone beginning their journey in crypto, here are a few tools to consider when getting started:
+
+[2022-03-22T11:53:17] Cdogg:
+  Nord VPN: https://ref.nordvpn.com/XbkmYWRcRcx
+
+  [EMBED: Refer a friend, get 1 month free | NordVPN] You'll receive 1 free month for every friend who buys NordVPN through your referral link and stays with us for 30 days. The more friends you refer, the more months you get!
+  [URL: https://ref.nordvpn.com/XbkmYWRcRcx]
+
+[2022-03-22T11:56:27] Cdogg:
+  Brave Browser: https://brave.com/
+
+  [EMBED: Secure, Fast & Private Web Browser with Adblocker | Brave Browser] The Brave browser is a fast, private and secure web browser for PC, Mac and mobile. Download now to enjoy a faster ad-free browsing experience that saves data and battery life by blocking tracking software.
+  [URL: https://brave.com/]
+
+[2022-03-22T11:58:35] Cdogg:
+  Protonmail: https://Protonmail.com
+
+  [EMBED: Secure email: ProtonMail is free encrypted email.] ProtonMail is the world's largest secure email service, developed by CERN and MIT scientists. We are open source and protected by Swiss privacy law
+  [URL: https://protonmail.com/]
+
+[2022-03-22T12:01:17] Cdogg:
+  Ledger Hardware Wallet - Cold Storage https://www.ledger.com/
+
+  [EMBED: Hardware Wallet - State-of-the-art security for crypto assets | Ledger] Secure your crypto assets such as Bitcoin, Ethereum, XRP, Monero and more. Give yourself peace of mind by knowing that your cryptocurrencies are safe
+  [URL: https://www.ledger.com/]
+
+[2022-03-22T12:08:09] Cdogg:
+  Metamask Crypto & NFT Wallet https://metamask.io/
+
+  [EMBED: A crypto wallet & gateway to blockchain apps | MetaMask] A crypto wallet & gateway to blockchain apps
+  [URL: https://metamask.io/]

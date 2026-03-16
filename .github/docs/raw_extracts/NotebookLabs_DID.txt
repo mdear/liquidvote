@@ -1,0 +1,22 @@
+Channel: NotebookLabs DID
+Category: testing
+Message count: 5
+Date range: 2022-10-26 to 2022-11-04
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/NotebookLabs DID/1035031684657193031.json
+================================================================================
+
+[2022-10-26T23:26:23] Cdogg:
+  First meeting Oct 26th
+
+[2022-10-26T23:26:42] Cdogg:
+
+  [ATTACHMENT: Notebooklabs_Meeting.pdf]
+
+[2022-10-26T23:28:14] Cdogg:
+  @LukaBloomRox @Gramma'J notes from today's meeting. Add in here anything I missed!
+
+[2022-10-26T23:28:25] Cdogg:
+  Thanks for setting it up Myles
+
+[2022-11-04T09:51:17] Gramma'J [replying to msg 1035031763589812334]:
+  Great meeting notes Cdogg, the only thing I would suggest is listing the people attended and online source. 🤓

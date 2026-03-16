@@ -1,0 +1,25 @@
+Channel: Working Group Session 16
+Category: 📝︱working-session-notes
+Message count: 4
+Date range: 2022-09-09 to 2022-09-16
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Working Group Session 16/1017796334209728574.json
+================================================================================
+
+[2022-09-09T09:59:24] Cdogg:
+  White Paper
+
+[2022-09-09T15:27:28] Cdogg:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-09-09T20:32:33] Gramma'J:
+  💫
+
+[2022-09-16T11:37:05] Cdogg:
+  @devv White Paper super rough outline^ just started. 
+  
+  We need to get a better understanding of how to structure a professional white-paper
+  
+  Also need to congregate all the info from our discord into organized threads to support each separate element of the product stack in the white paper. @Gramma'J is on that.
+  
+  Here is the mission statement: Building a decentralized democratic operating system for Canada, including deliberation, polling, and liquid democracy applications.

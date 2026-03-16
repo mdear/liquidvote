@@ -1,0 +1,96 @@
+Channel: 🤝︱partnerships
+Category: working groups
+Message count: 15
+Date range: 2022-05-16 to 2024-03-21
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/🤝︱partnerships/956382782517559326.json
+================================================================================
+
+[2022-05-16T10:11:36] RyanCoordinator:
+  Hello 🙂 Developer DAO is planning a weekly governance tooling testing session, I'd love to collaborate on making sure we drive the builders in the right direction for the needs of Canadians
+
+[2022-05-30T19:19:11] heisMar:
+  Hi Team Canadao,
+  
+  I am contacting for a partnership as representing Blockchain Community at York University.
+  
+  We are a community that is keen on helping students to understand the enormous potential of Blockchain Technology and how to benefit from it as a digital skill.
+  
+  We would like to be part of your DAO as the educative sector to teach and not only current students by widely across Canada.
+  
+  I would like to be contacted by a team member of Canadao to see how we can work together and proceed on this.
+  
+  Thank you
+
+[2022-05-30T19:19:32] heisMar [replying to msg 980973682300182608]:
+  @everyone
+
+[2022-05-31T11:44:53] Cdogg:
+  Hi @heisMar thanks for reaching out. Sounds like a great initiative. Do you have availability for a 15-30 minute call tomorrow afternoon or evening?
+
+[2022-06-01T11:36:47] Cdogg [replying to msg 981221742372597761]:
+  Hey @heisMar, let me know! Tomorrow works, can have a discussion right here in our discord https://discord.gg/QwGEhdFP
+
+[2022-06-01T11:37:19] Cdogg:
+  tomorrow works as well* I also have some availability this aft/eve
+
+[2022-06-04T22:15:25] heisMar:
+  I sent you a request, please accept!
+
+[2023-01-06T05:05:10] LukaBloomRox:
+  In the spirit of transparency, I include a key thread with the Radix developer forum on their Discord. I hope I have spoken well, please feel free to approach me if you think I’m off-base, I’m seeking accountability from the larger group here.   The developer’s response : Afaik, there are no plans to be evm compatible. In fact, there is a big reason why the whole stack starting from consensus is completely different. Its not about safety or security, because its a ledger, state is queried for completely differently compared to blockchains. Imo, its not going to be hard to pick up scrypto. Is there a reason why you have a hard requirement for evm compatibility? Are the devs more inclined to solidity?
+
+[2023-01-06T05:05:52] LukaBloomRox [replying to msg 1060861580692172890]:
+  My response on CanaDAO’s behalf :  Honestly, technically and architecturally, I love what you are doing and believe you are poised to mitigate much of the friction we’re seeing today in web3 ; if the stakes were lower I would be prepared to buy into it in  a true pioneering spirit with fewer questions asked.    
+  
+  We are fully able to pick up Scrypto, our concerns are not technical, but rather ideological. There are still several unanswered questions that I had asked repeatedly on various forums on this server, with no answer yet forthcoming. I reiterate : 1. Given the current PoS consensus design, What safeguards are being put into place to mitigate the potentially deleterious effects of oligarchical influences (Tornado, and ETH validators, I’m looking at you) ?  I know Dan had spoken about the potential value of PoW incorporation into certain parts of the architecture, but it’s unclear what active measures have yet been taken towards this aim. 
+  
+  2. What reassurances could Radix possibly give us at this early stage that if we start building national voting apps on your infrastructure that you would continue to be there to support us in the long term? 
+  
+  To accomplish our goals we must play the long game, this means mitigating vendor lock-in.   This means accepting that on and off ramps are a crucially necessary part of your ecosystem. This kind of hedging is not an unusual strategy in today’s fragile web3 economy. 
+  
+  With all this said, as far as I can tell right now you’re the only game in town when it comes to achieving massive scalability.  If a nation of tens of millions of people is to run a referendum through any web3 infra without it collapsing, we need what you have. If we had to off-ramp we would most certainly be limiting our reach to smaller, local, or reduced use cases in which significant voting delegation webs are expected to be in place, reducing the computational burden for the majority of the expected use cases.
+
+[2023-01-07T15:17:33] Uno:
+  It is my belief that you should use rent-free, public infrastructure with unlimited scale for your solution. These identity technologies exist and I’m happy to connect you with communities building what is needed.
+
+[2023-01-08T22:14:57] Dario | EOSsupport.io [replying to msg 975762446549651476]:
+  Hi all  👋 
+  
+  I came across you guys by chance. We have already programmed a fractal democracy voting system (everything fully on a blockchain). We call it political playoffs or consensus playoffs, where the best consensus builders and people who keep their promises usually get elected and liars and sociopath's get filtered out naturally. We will soon have it ready to customize and deploy according to your needs (liquid democracy). We can adapt whatever you need. You could save a lot of effort I think. We have been developing the system for two years now and we already have 4 communities using it (different forks of the OS). If you want to know more, let me know. Then I will organize a meeting and we can talk. If you want to see the system in action, an invitation to our community would be possible. We use it to find consensus in a democratic way within our community.
+  
+  Or you can book a meeting here if you are interested:
+  https://calendly.com/d/z9br-4n9k/eos-support-marketing?month=2023-01
+
+  [EMBED: EOS Support & Marketing] Let's talk
+  [URL: https://calendly.com/d/z9br-4n9k/eos-support-marketing?month=2023-01]
+
+[2023-01-09T00:35:24] LukaBloomRox [replying to msg 1061845507145740360]:
+  Thanks for stopping by, @Dario | EOSsupport.io  !  Do you have a white paper describing your system?   At this stage, we're happy to look at multiple possible implementations / designs as we are still forming our own white paper.
+
+[2023-01-09T13:33:19] Dario | EOSsupport.io [replying to msg 1061880856517558272]:
+  The original OS is based on these principles: 
+  
+  https://moreequalanimals.com/assets/MoreEqualAnimals-1.15.2021.pdf
+  
+  https://medium.com/edenoneos/decentralized-dispute-resolution-25cf812861a9
+  
+  https://medium.com/edenoneos/first-blockchain-election-using-eden-on-eos-receives-grant-from-eos-foundation-3447221d8980
+  
+  First iteration - English Eden on EOS Community: https://genesis.eden.eoscommunity.org/
+  
+  Fork and second iteration EOS Respect:
+  https://eosrespect.io/
+
+  [EMBED: Decentralized Dispute Resolution] How does decentralized dispute resolution work to protect the fractal democratic governance of communities?
+  [URL: https://medium.com/edenoneos/decentralized-dispute-resolution-25cf812861a9]
+  [EMBED: First Blockchain Election using Eden on EOS receives grant from EOS...] EOS Foundation grants Eden community over 200,000 EOS ($1.2m) as community schedules first on chain fractal election for October 9th.
+  [URL: https://medium.com/edenoneos/first-blockchain-election-using-eden-on-eos-receives-grant-from-eos-foundation-3447221d8980]
+
+[2024-03-20T23:22:09] Gramma'J:
+  April 8th 2024 at the Ottawa Sheraton.    https://www.digitalabc.ca/?trk=feed_main-feed-card-text
+
+  [EMBED: The Digital Asset Business Council represents Canadian companies in...] 
+  [URL: https://www.digitalabc.ca/?trk=feed_main-feed-card-text]
+
+[2024-03-21T06:19:15] LukaBloomRox [replying to msg 1220210820118483015]:
+  I think I’ll pass. Canada is proving to a very crypto-averse country so as we grow our network  it will be in the form of servers hosted out of supporters’ individual homes.

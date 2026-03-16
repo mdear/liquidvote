@@ -1,0 +1,270 @@
+Channel: Snapshot
+Category: testing
+Message count: 76
+Date range: 2022-10-21 to 2023-01-18
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/Snapshot/1033101950071341076.json
+================================================================================
+
+[2022-10-21T15:38:19] Ryan Makes D!scord Deprecated:
+  I set up a testnet snapshot at https://demo.snapshot.org/#/canadavote.eth
+  Let's keep track of our testing here 🙂
+
+[2022-10-21T15:39:25] Ryan Makes D!scord Deprecated:
+  @Gramma'J  @Cdogg @LukaBloomRox For the record, what addresses should I grant your voting power to, please?
+
+[2022-10-21T15:39:51] Ryan Makes D!scord Deprecated:
+  and I don't want to rudely @ everyone, but this might be a time it's warranted
+
+[2022-10-21T15:40:19] Ryan Makes D!scord Deprecated:
+  Everyone who wants to be given voting power, please drop your eth address that you'll use on the Gorli testnet
+
+[2022-10-21T15:40:24] Gramma'J [replying to msg 1033102227155472444]:
+  I gotcha. Will forward shortly
+
+[2022-10-21T15:40:31] Ryan Makes D!scord Deprecated:
+  Thanks! 🙂
+
+[2022-10-21T15:40:52] Ryan Makes D!scord Deprecated:
+  I plan to finish setting up some time next week
+
+[2022-10-21T15:41:36] Gramma'J:
+  Great going!
+
+[2022-10-21T15:49:56] Gramma'J [replying to msg 1033102227155472444]:
+  0x0bdDf8A37D4809c06859831a76A1FcD8A4d29dB9
+
+[2022-10-21T17:23:23] Cdogg:
+  0x539487A44BC1f47d41646dB7Ba7A41DabC9CB886
+
+[2022-10-21T17:23:52] Cdogg:
+  Unreal thanks @RyanCoordinator! Let me know if there is anything I can do to help next week
+
+[2022-10-22T16:11:41] Ryan Makes D!scord Deprecated:
+  Anyone who wants to is free to make their own test snapshot, too - there are so many features that just witnessing them is educational
+
+[2022-10-23T15:36:01] Ryan Makes D!scord Deprecated:
+  https://snapshot.mirror.xyz/yGz91njKbw-sXsnAT6RkoMzPwvuddZritz37h1OWO8o
+
+  [EMBED: Shielded voting is live!] We are excited to announce that shielded voting, the privacy voting system power by Shutter Network is live on Snapshot! This article explain what shielded voting is and how you can use it today.
+  [URL: https://snapshot.mirror.xyz/yGz91njKbw-sXsnAT6RkoMzPwvuddZritz37h1OWO8o]
+
+[2022-10-24T00:15:16] LukaBloomRox:
+  0xdb70dbF3660b6c6BC77D8632E55471abe13729a5
+
+[2022-10-24T21:51:44] RyanCoordinator:
+  Okay, there are some test votes up now, please try them!
+
+[2022-10-25T11:50:16] RyanCoordinator:
+  Support is active too! https://discord.com/channels/707079246388133940/1034224779810570240/1034389776561881101
+  
+  I'm taking requests now, and I'll set up subspace for anything we want to try out.
+  
+  Any desires or ideas?
+
+[2022-10-25T18:14:20] Cdogg [replying to msg 1034283089674899566]:
+  Awesome, was just messing around. Cool! Do you know why we aren't able to vote on the "what should our next demo be of"? Should we try and get our votes in before Friday to make sure we are able to discuss at the meeting?
+
+[2022-10-25T18:15:20] Cdogg [replying to msg 1034494111434154014]:
+  This support link seems gated
+
+[2022-10-25T18:15:37] Cdogg:
+
+  [ATTACHMENT: unknown.png]
+
+[2022-10-28T10:55:05] Cdogg:
+  goerlifaucet.com @RyanCoordinator @LukaBloomRox @Gramma'J @Blain Cellars
+
+[2022-10-28T11:00:05] Ryan Makes D!scord Deprecated:
+  Todo for Ryan: Set up gorli gnosis-safe and issue gorli token (instead of mumbai-matic)
+
+[2022-10-28T14:48:29] RyanCoordinator:
+  Another suggested tool I'll look into over the week https://twitter.com/emudoteth/status/1586060079966474240?t=r-WnIh3wYmu9n_O0gnM2PQ&s=19
+
+[2022-11-03T17:18:59] RyanCoordinator:
+  Hey, I'm having some tech trouble setting things up today, so tomorrow may be a test demo of safe setup. I'll try one more time later tonight
+
+[2022-11-04T09:33:33] RyanCoordinator:
+  On it now!
+
+[2022-11-04T09:33:48] RyanCoordinator:
+  Creating Gnosis Safe on Gorli gor:0xc8d6032d6afdcc9385df8e9a3f9f9f25452612cc12fd74a77f5d8f822c6f3a7a
+
+[2022-11-04T09:48:13] RyanCoordinator:
+  safe registering canadao.eth on gorli
+
+[2022-11-04T09:50:08] RyanCoordinator:
+  some extra process links: simulation report ( could be useful in the future) https://dashboard.tenderly.co/public/safe/safe-apps/simulator/e0ec5904-6b3f-4161-9771-ffc54a7ba64f
+
+  [EMBED: Tenderly Dashboard] Tenderly is an Ethereum monitoring, debugging and analytics platform. It empowers blockchain teams and individuals by providing a powerful Debugger, intuitive Gas Profiler, Transaction Simulations, Monitoring and Alerting capabilities, Advanced Analytics and so much more.
+  [URL: https://dashboard.tenderly.co/public/safe/safe-apps/simulator/e0ec5904-6b3f-4161-9771-ffc54a7ba64f]
+
+[2022-11-04T09:52:47] RyanCoordinator:
+  Minted 10000 CVOTE ERC20 tokens, sent one to myself
+
+[2022-11-04T09:52:55] RyanCoordinator:
+  We'll send one to each voter
+
+[2022-11-04T09:55:42] RyanCoordinator:
+  This link is erroring now, but it may resolve later - it's the otoco 'dao creation nft' https://rarible.com/token/0x5b9ae6234cf1e447680c245200e066091e631bf3:142?tab=details
+
+  [EMBED: Rarible: Low Fee NFT Marketplace — Buy NFTs on 5 Blockchains] Discover, sell and buy NFTs on Rarible! Whether it's Ethereum NFTs, Solana NFTs or Tezos NFTs, get them on Web3's first multichain marketplace.
+  [URL: https://rarible.com/token/0x5b9ae6234cf1e447680c245200e066091e631bf3:142?tab=details]
+
+[2022-11-04T09:56:04] RyanCoordinator:
+  otoco is the name of the tool used to mint the ERC20 tokens , otoco supplies a gnosis safe plugin
+
+[2022-11-04T09:58:17] RyanCoordinator:
+  Choosing a snapshot execution plugin, many are available - gnosis zodiac supplies three options
+
+[2022-11-04T09:58:51] Cdogg:
+  Thank you for prepping this!!
+
+[2022-11-04T09:59:09] RyanCoordinator [replying to msg 1033104874163929138]:
+  1 CVOTE sent
+
+[2022-11-04T09:59:58] RyanCoordinator [replying to msg 1033128394453430352]:
+  1 CVOTE sent
+
+[2022-11-04T10:00:50] RyanCoordinator [replying to msg 1033956822027091978]:
+  1 CVOTE sent
+
+[2022-11-04T10:06:28] RyanCoordinator:
+  https://gnosis-safe.io/app/gor:0x5d584fF47B1Afd849f9721A799C0b90E342F9847/transactions/history
+
+  [EMBED: Safe] Safe (formerly Gnosis Safe) is the most trusted platform to manage digital assets on Ethereum
+  [URL: https://gnosis-safe.io/app/gor:0x5d584fF47B1Afd849f9721A799C0b90E342F9847/transactions/history]
+
+[2022-11-04T10:06:43] RyanCoordinator:
+  Having some trouble with this computer, switching over, I'll join the call in a couple minutes
+
+[2022-11-04T10:07:20] Cdogg [replying to msg 1038091931282055188]:
+  All good!
+
+[2022-11-04T10:53:01] Gramma'J:
+  0x78D201c47402A30Cf338369638840910B3C1422d
+  wallet address
+
+[2022-11-04T15:46:58] Gramma'J [replying to msg 1038090451724542053]:
+  Great meeting today! It may have appeared that I wasn't engaged but I was paying attention to your conversations and comments, watching the chat, watching your screen, restarting my familiarity with MetaMask and trying to find the link to participate in the voting on Snapshot Labs. Felt like a juggling act and I betcha any money when I was saying thank yous and goodbyes, my mic was off. 🤪   Your efforts are appreciated and your's and @Cdogg's patience are too. Can we do this again next week and just maybe I'll be up to speed by then?
+
+[2022-11-04T15:58:07] RyanCoordinator:
+  Yeah no worries! It turns out that using the gorli testnet was part of why I was having trouble. I selected it so we could test things without spending real money, but I was hitting new development testing bugs because, duh, testnet is where experimental code is deployed!
+
+[2022-11-04T15:58:36] RyanCoordinator:
+  I will be publishing an article about the 8 different bugs this adventure ran in to
+
+[2022-11-11T09:50:49] Ryan Makes D!scord Deprecated:
+  Back at it this morning, trying to get things working after much back and forth with support teams
+
+[2022-11-11T09:51:44] Ryan Makes D!scord Deprecated:
+  Using a gnosis-safe on gorli testnet, to connect to snapshot on gorli testnet, looks like it's working.
+  With the safe connected to snapshot, /connecting/ requires an onchain TX, so good we're on testnet
+
+[2022-11-11T09:54:01] Ryan Makes D!scord Deprecated:
+  safe's can't vote, and it seems can't join/be members of spaces, only host them.
+
+[2022-11-11T10:00:39] Ryan Makes D!scord Deprecated:
+  Well, the new gnosis-safe frontend is an improvement, but demo.snapshot will not let the safe create the canadao.eth voting space on gorli
+
+[2022-11-11T10:00:59] Ryan Makes D!scord Deprecated:
+  I'm thinking I'll spend some real ETH to make this experiment sing, and move the space to mainnet
+
+[2022-11-11T10:01:37] Ryan Makes D!scord Deprecated:
+  I still want to try safesnap
+
+[2022-11-11T10:28:58] Ryan Makes D!scord Deprecated:
+  I spent some mainnet ETH to set this up - I think it's currently set so anyone anywhere can vote https://snapshot.org/#/hotryan.eth/proposal/0x939c63016bd53f0c8be0aa0c66fb7a8bcbeaaa55f13b29aeeb1a0f7df0923431
+
+[2022-11-11T10:32:58] Ryan Makes D!scord Deprecated:
+  Ahh maybe ... maybe snapshot only likes it when you do exactly one thing at a time. 
+  Obviously no matter what I accomplish today this system is not public ready.
+
+[2022-11-11T19:10:57] RyanCoordinator:
+  Okay new result
+
+[2022-11-11T19:11:59] RyanCoordinator:
+  I spent a little money and the SPACE is on my mainnet ENS, but the token, treasury, delegations, and 'network' are on Gorli testnet , for Snapshot space hotryan.eth
+
+[2022-11-11T19:12:07] RyanCoordinator:
+  https://snapshot.org/#/hotryan.eth
+
+[2022-11-11T19:13:02] RyanCoordinator:
+  All changes take x min to propagate, and testnet network connector is not top-notch, but this works and should work for free for us for the foreseeable future
+
+[2022-11-11T19:13:35] RyanCoordinator:
+  So! Try voting, creating proposals, etc please!
+
+[2022-11-11T19:14:46] RyanCoordinator:
+  Delegations are on and working for CVOTE on Gorli. Setting or changing a delegate consumes gorli eth, so you'll need some in your wallet (free from any gorli faucet online)
+
+[2022-11-11T19:26:39] RyanCoordinator:
+  I wanted to learn about and demo delegation, partial delegation, redelegation, etc. The 'liquid' part of fluid democracy. A delegated vote is cast by the delegated voter until/unless the original votes votes, automatically reclaiming voting power for that single vote cast.
+  Right now snapshot can do the following:
+  -complete delegation of all votes on all spaces (Mary delegates all votes for any reason to Alice)
+  -space specific delegation
+
+[2022-11-11T19:29:34] RyanCoordinator:
+  Using subspaces, a sort of fractional delegation is possible
+  
+  Like Mary could choose a different delegate for intellectualproperty.votingspace.eth 
+  And a different delegate for monetarypolicy.votingspace.eth
+
+[2022-11-11T19:30:33] RyanCoordinator:
+  It seems write ins, and continuous writeins , do not currently seem possible
+
+[2022-11-11T19:30:50] RyanCoordinator:
+  Future testing of multiple space delegation is warranted
+
+[2022-11-11T19:31:01] RyanCoordinator:
+  As is : SAFESNAP integration
+
+[2022-11-11T19:31:25] RyanCoordinator:
+  Delegation chains, like A->B->C
+
+[2022-11-11T19:31:36] RyanCoordinator:
+  Does C get three votes or 2?
+
+[2022-11-11T19:33:15] RyanCoordinator:
+  if someone(s) want to put up some mainnet ETH, we can buy the DAO a nice mainnet ENS and put it in a mainnet safe
+
+[2022-11-11T19:33:28] RyanCoordinator:
+  We can wait until after safesnap testing, too
+
+[2022-11-11T19:47:49] RyanCoordinator:
+  Can one make a checklist of tasks here in Discord?
+
+[2022-11-11T20:28:36] Ryan Makes D!scord Deprecated:
+  Tally.xyz may also work on gorli, so maybe a test alongside safesnap
+
+[2022-11-11T20:30:13] Ryan Makes D!scord Deprecated:
+  ( example of a gorli dao executing on tally https://www.tally.xyz/governance/eip155:5:0x222554e2373fb50Aa726A60301Bf9BCEb903663f )
+
+  [EMBED: Goerli DAO 1] Goerli DAO 1 proposals and contributors
+  [URL: https://www.tally.xyz/governance/eip155:5:0x222554e2373fb50Aa726A60301Bf9BCEb903663f]
+
+[2022-11-11T20:31:05] Ryan Makes D!scord Deprecated:
+  I'd also like to try making ZK identities for voting and test that - sismo tech will be first on my list. This may be a challenging adventure.
+
+[2022-11-17T00:24:33] Gramma'J [replying to msg 1040789986338947092]:
+  Hi Ryan, I've looked at several examples for a checklist that is easy to follow in a complex subject with many variables. Other requirements I thought was important was full team access, open source, available on all OS systems and mobiles, able to access personal clouds and documents uploaded or linked, and not too restricted on space. Based on that, it was a challenge but I did find one that I hope everyone is happy with. Previously, I made one with excel for Mdear but it gets complicated when you want to add documents, and have it accessible to everyone to comment etc. 
+  The following link is where it's at:
+  https://www.taskade.com/invites/tnSeTRxpaJqXGXDf?share=edit&edit=MgzvdJr4jAQDXDzF
+
+  [EMBED: Taskade] Taskade is the fastest way to get work done. Manage tasks, write notes, and chat in real-time. Organize anything in structured to-do list, mind map, and more.
+  [URL: https://www.taskade.com/invites/tnSeTRxpaJqXGXDf?share=edit&edit=MgzvdJr4jAQDXDzF]
+
+[2022-11-17T00:28:25] RyanCoordinator:
+  Cool! Thank you!
+
+[2022-11-17T00:38:31] Gramma'J [replying to msg 1042671567760523294]:
+  @Cdogg @LukaBloomRox Check out the above link posted to Ryan in response to his request for a task list. Under this one project, Testing Voting Systems, there can be a task list for each product, detailing conflicts, outcomes and any pertinent details. There are videos to help you get familiar with the program. I found it user-friendly, more so then the others out there with all the bells and whistles and monthly fees.
+  You have full access, build it to suit your needs. If you don't have the time, let me know how I can help.
+
+[2022-11-19T01:35:36] Blain Cellars:
+  I looked at Taskade.  Seems like a great thing, but I see that in the free version it only stores the history for 7 days.  That seems like a deal breaker for me.
+
+[2022-11-19T12:31:25] Gramma'J [replying to msg 1043414225185423390]:
+  Ya that sounds ominous, like losing all data input? or is it like the RAM data but the input stays there? Warrants further investigation.
+
+[2023-01-18T02:25:38] Gramma'J:
+  @RyanCoordinator we're missing you

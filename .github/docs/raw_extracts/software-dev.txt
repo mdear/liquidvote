@@ -1,0 +1,725 @@
+Channel: ⌨︱software-dev
+Category: working groups
+Message count: 115
+Date range: 2022-04-09 to 2024-10-11
+Source files: /mnt/c/DiscordExport/CanaDAO🇨🇦/⌨︱software-dev/956382894702596106.json
+================================================================================
+
+[2022-04-09T00:22:41] LukaBloomRox:
+  UPDATE : Converso dodged all my questions about how their infra could be made more scalable to actually support 4,500 attendees without streams dropping out, and when I asked about onion routing support, all I got were crickets (how else would you prevent doxxing for politically sensitive interactions with an online service?  The organization that sponsored the meeting will NOT be using them again.  Sad.)       How could we offer a technical solution that requires zero crypto knowledge?  Just an app that a citizen would install, have a structured process to prove identity (think proofofhumanity.org), have appropriate tagging (I'm a Canadian citizen, resident of Ontario, living in Ottawa, and part of XXX trade union), and have categories of things for subscribers to vote on / segmented by industry/topic.   Votes would only come up on a leaderboard for a limited length of time.  Deadlines would need to be documented carefully.   Allow subscription to certain thematic channels (for example, immigration related issues) that would encompass many possible votes in this category.  Please also see some of my responsibility comments under the governance channel.  Archive sum total of votes made so a history is kept.    Reference : https://converso.co as one (non-blockchain) centralized platform that makes voting easy (I just joined a meeting last week with 4,500 attendees, making live presentations, and ultimately capturing votes from authorized users)
+
+  [EMBED: Converso] Converso empowers leaders to engage with large groups of their most important stakeholders using research, strategy and technology, like virtual or telephone town halls.
+  [URL: https://converso.co/]
+
+[2022-04-09T22:13:09] Cdogg [replying to msg 962205890935672882]:
+  I am not a tech guy so I don’t have the answer But I echo your call for  a zero knowledge Canadian/Provincial/Municipal decentralized ID will be key for us moving forward on building CanaDAO, especially for the voting and recent polling ideas
+
+[2022-04-30T02:40:16] LukaBloomRox:
+  Developers!  Learn to code DAOs with this code along exercise from chain.link!  May 4/22 at 7:30A EDT  https://www.youtube.com/watch?v=i5-3Wx_BrSA
+
+  [EMBED: How To Build a DAO: Code Along] Code along with this smart contract tutorial and build a Decentralized Autonomous Organization (DAO). Specifically, this walkthrough focuses on applications using an ERC20 governance token with 100% on-chain voting.
+
+Chainlink is the industry standard for building, accessing, and selling oracle services needed to power hybrid smart contracts on ...
+  [URL: https://www.youtube.com/watch?v=i5-3Wx_BrSA]
+
+[2022-05-02T20:10:38] EpicFire:
+  There are kyc services Jumio is cheap one
+
+[2022-05-16T23:39:36] LukaBloomRox:
+  https://www.dappuniversity.com/videos/LI4Ns77Upug  DAO coding tutorial.    (Later update : after further investigation this appears to be a little too shallow for my liking, I'm trying to get some depth, not just try to get rich quick).
+
+  [EMBED: How to Code a D.A.O. (Decentralized Autonomous Organization, DAO) |...] Become An In-Demand Blockchain Master
+  [URL: https://www.dappuniversity.com/videos/LI4Ns77Upug]
+
+[2022-05-18T04:52:37] LukaBloomRox:
+  Smart contract toolchain : https://trufflesuite.com/
+
+  [EMBED: Home - Truffle Suite] The Truffle Suite gets developers from idea to dapp as comfortably as possible.
+  [URL: https://trufflesuite.com/]
+
+[2022-05-26T22:16:47] LukaBloomRox:
+  Check this out!  Port your Etherium dApps to Bitcoin!  https://developers.rsk.co/
+
+  [EMBED: RSK Developers Portal] RSK is the first open source Smart Contract platform secured by the Bitcoin Network. RSK adds value and expand functionality to the Bitcoin ecosystem by providing smart contracts and greater scalability.
+  [URL: https://developers.rsk.co/]
+
+[2022-05-27T12:49:46] LukaBloomRox:
+  Posting here after discussions in today's meeting trying to hammer out the mission statement.  https://www.whonix.org/wiki/Comparison_with_Others
+
+  [EMBED: Comparison with Others] Comparison of Whonix ™, Tails, Tor Browser Bundle, QubesOS TorVM and corridor. About anonymity, privacy, security, circumvention, attacks, fingerprinting, usability, features, etc.
+  [URL: https://www.whonix.org/wiki/Comparison_with_Others]
+
+[2022-06-04T20:34:04] Cdogg:
+  https://www.w3.org/TR/did-core/
+
+  [EMBED: Decentralized Identifiers (DIDs) v1.0] Decentralized identifiers (DIDs) are a new type of identifier that
+enables verifiable, decentralized digital identity. A DID refers to any
+subject (e.g., a person, organization, thing, data model, abstract entity, etc.)
+as determined by the controller of the DID. In contrast to
+typical, federated identifiers, DIDs have been designed so that they...
+  [URL: https://www.w3.org/TR/did-core/]
+
+[2022-06-04T20:42:43] Cdogg:
+  @LukaBloomRox Heavy doc but let me know what you think of this^ Proposed recommendation from W3C on Digital Identity. Had a wildly insightful call with @Deleted User, he's got a background working with an identity protocol for issuing self-sovereign credentials and DIDs!
+
+[2022-06-05T21:30:03] LukaBloomRox:
+  Hi, @Cdogg , I'll take a look at this.  Interestingly, I was also looking at DIDs today and this (somewhat rambling) article may have some useful information as well : https://coinyuppie.com/decentralized-identity-the-passport-to-web3/
+
+  [EMBED: Decentralized Identity: The Passport to Web3] introduction TheInternetdidnotprovideuserswithanativeidentitylayer,soitbecamedigitalidentitiesissuedbywebsitesandapplications. Thesiloapproachmayhaveworkedinthe...
+  [URL: https://coinyuppie.com/decentralized-identity-the-passport-to-web3/]
+
+[2022-06-09T23:22:11] LukaBloomRox:
+  Solidity vs Vyper : check it out : https://www.quicknode.com/guides/vyper/solidity-vs-vyper
+
+  [EMBED: Solidity vs Vyper explained - step-by-step beginners guides | Quick...] QuickNode guides are designed with beginners in mind. Learn all about developing on Web3.
+  [URL: https://www.quicknode.com/guides/vyper/solidity-vs-vyper]
+
+[2022-06-09T23:27:49] LukaBloomRox:
+  As a Python dev, I can't help but quote the following : https://ethereum.org/en/developers/docs/programming-languages/python/
+
+  [EMBED: Ethereum for Python Developers | ethereum.org] Learn how to develop for Ethereum using python-based projects and tooling
+  [URL: https://ethereum.org/en/developers/docs/programming-languages/python/]
+
+[2022-06-12T08:49:02] LukaBloomRox:
+  Still bullish on Radix + EVM : https://www.reddit.com/r/ethereum/comments/p0log0/ethereum_20_vs_radix_dlt
+
+  [EMBED: r/ethereum - Ethereum 2.0 vs Radix DLT] 0 votes and 9 comments so far on Reddit
+  [URL: https://www.reddit.com/r/ethereum/comments/p0log0/ethereum_20_vs_radix_dlt]
+
+[2022-06-12T14:53:43] Gramma'J [replying to msg 983180941277139014]:
+  Great detail and easy to follow explanations. Question: will the DAO we have in mind have an underlying financial governance?  
+  My questions obviously show how green I am 😂.
+
+[2022-07-15T23:26:54] LukaBloomRox:
+  Check out this technical video on the algorithms behind Google Votes (liquid democracy internal implementation - not made public) : https://www.youtube.com/watch?v=7UqV3eN9Pa8&t=0s     Update: I've attempted to contact the original three developers of Google Votes via email and LinkedIn in the hopes to connect them to this project.  Fingers crossed.    https://www.tdcommons.org/dpubs_series/79/
+
+  [EMBED: Voting Methods with Google Votes] Google Tech Talk
+March 3, 2014
+(show more for more details)
+Presented by Steve Hardt
+
+ABSTRACT
+Learn the ins-and-outs of common voting methods and algorithms for group-decision-making with illustrated examples in Google Votes.  Google Votes is a Google-internal voting platform used for decisions like food selections, cafe names, t-shirt designs,...
+  [URL: https://www.youtube.com/watch?v=7UqV3eN9Pa8&start=0]
+  [EMBED: Google Votes: A Liquid Democracy Experiment on a Corporate Social N...] This paper introduces Google Votes, an experiment in liquid democracy built on Google's internal corporate Google+ social network. Liquid democracy decision-making systems can scale to cover large groups by enabling voters to delegate their votes to other voters. This approach is in contrast to direct democracy systems where voters vote directly...
+  [URL: https://www.tdcommons.org/dpubs_series/79/]
+
+[2022-07-23T23:59:25] LukaBloomRox:
+  A fairly technical post on Aragon liquid democracy algorithms.  I'll go through this and post back findings here.  https://forum.kleros.io/t/liquid-voting-complexity/71
+
+  [EMBED: Liquid Voting Complexity] Following this post on Aragon. My thought on how to implement liquid voting.  Definitions  First let’s define the variable we will use to compute complexity of a voting round.  n: The amount of accounts.  d: The amount of delegation/undelegation in this round.  r: The amount of accounts required for the proposal to win. For example imagine there...
+  [URL: https://forum.kleros.io/t/liquid-voting-complexity/71]
+
+[2022-08-13T10:25:23] LukaBloomRox:
+  This must be investigated further : https://medium.com/suterusu/how-to-build-privacy-preserving-defi-based-on-suterusu-protocol-ebbd6bd140fe
+
+  [EMBED: How to build privacy-preserving DeFi based on Suterusu protocol] Suterusu provides a privacy-preserving payment functionality for the smart contract platform. Since most DeFi functionalities are built on…
+  [URL: https://medium.com/suterusu/how-to-build-privacy-preserving-defi-based-on-suterusu-protocol-ebbd6bd140fe]
+
+[2022-08-16T07:43:56] LukaBloomRox [replying to msg 997705863353602068]:
+  Conservative Party, what the h*** are you doing?  You are advertising a ranked-choice ballot but appear to be redeploying my vote from an eliminated candidate to another candidate I didn't choose !?!?!?   If this is true,  I humbly suggest that we NEVER allow this kind of algorithm in our system.  For a  description of ranked choice ballot interpretation (including redeploying those votes to your next most preferred candidate or otherwise dumping them,  instead of redeploying them to a candidate you didn't vote for), please see articles such as : https://ballotpedia.org/Ranked-choice_voting_(RCV) or https://www.fairvote.org/prcv#how_prcv_works .   As always I'm open to dissenting opinions backed with reasonable and persuasive thinking and appropriate references.  Let the debate commence !     To be fair, I might have understood the algorithm based on hearing prospective leadership candidates talka bout it, as when I dig deeper it appears more above-board : https://www.conservative.ca/vote/info/  .  Continuing to dig to ensure I properly understand ...
+
+  [EMBED: Ranked-choice voting (RCV)] 
+  [URL: https://ballotpedia.org/Ranked-choice_voting_(RCV)]
+  [EMBED: Leadership Voting Information - Conservative Party of Canada] 
+  [URL: https://www.conservative.ca/vote/info/]
+  [EMBED: Proportional Ranked Choice Voting - FairVote] 
+  [URL: https://www.fairvote.org/prcv]
+
+[2022-08-16T16:55:51] Cdogg [replying to msg 1009064972644524053]:
+  I would be interested to hear any explanation of the intended benefits of that system, I mean somebody at one point thought that was a good idea if that's the protocol. Also really curious to see if this is present in other parties (likely). I mean if this is how all parties do it...damn.. As a citizen it certainly seems strictly nonsensical and unethical
+
+[2022-08-16T22:38:06] LukaBloomRox [replying to msg 1009203863229829260]:
+  I sent a message to Leslyn Lewis since I think she’s the only candidate who might care to answer.   I also emailed the Conservative party themselves. I’ll post back with replies.
+
+[2022-08-16T22:40:29] Cdogg [replying to msg 1009289995175088158]:
+  Nice! Excited to hear their response. Will be surprised if they actually have a response tbh
+
+[2022-08-17T00:23:55] LukaBloomRox [replying to msg 1009290596717953076]:
+  True, typical playbook is "ignore it hope it will go away, if you can't do that, attack it."
+
+[2022-08-21T17:56:29] LukaBloomRox [replying to msg 997705863353602068]:
+  Another video discussing similar voting algorithms as the Google Votes video (please note errata in description)    https://youtu.be/HoAnYQZrNrQ?list=PLa6IE8XPP_glwNKmFfl2tEL0b7E9D0WRr    https://www.reddit.com/r/math/comments/6hh9sb/comment/diyft53/
+
+  [EMBED: Voting Systems and the Condorcet Paradox | Infinite Series] Viewers like you help make PBS (Thank you 😃) . Support your local PBS Member Station here: https://to.pbs.org/donateinfi
+
+What is the best voting system? Voting seems relatively straightforward, yet four of the most widely used voting systems can produce four completely different winners. Get 10% off a custom domain and email address by going to...
+  [URL: https://www.youtube.com/watch?v=HoAnYQZrNrQ]
+  [EMBED: r/math - Comment by u/bwsullivan on ”Voting Systems and the Condorc...] 106 votes and 14 comments so far on Reddit
+  [URL: https://www.reddit.com/r/math/comments/6hh9sb/comment/diyft53/]
+
+[2022-08-21T20:58:35] LukaBloomRox:
+  Here's an interesting technology, Blockcerts, defining an open standard for creating, issuing, viewing and verifying blockchain-based badges/certificates.  Works on either Bitcoin or Ethereum .  https://github.com/blockchain-certificates
+
+  [EMBED: Blockcerts] Blockcerts is an open standard for creating, issuing, viewing, and verifying blockchain-based certificates. - Blockcerts
+  [URL: https://github.com/blockchain-certificates]
+
+[2022-08-22T00:16:35] LukaBloomRox:
+  An interesting l.ink on digital badges : https://therisk.global/web3/digital-badges/
+
+  [EMBED: Digital Badges] 
+  [URL: https://therisk.global/web3/digital-badges/]
+
+[2022-08-23T09:07:30] Cdogg [replying to msg 1011076890783653888]:
+  on bitcoin you say? nice!
+
+[2022-08-29T20:42:07] LukaBloomRox:
+  I just had a chat with Nathanial Masfen-Yan (https://www.linkedin.com/in/nathaniel-masfen-yan-99701417b/) and Dhruv Mangtani, from  https://www.notebooklabs.xyz/, although new to the space, Nate  apparently knows his stuff, he has taken graduate level crypto courses at Stanford  and is working on decentralized identity full-time, went through Y Combinator (https://www.ycombinator.com/companies/notebook-labs).  I mentioned some of our use cases.  He said that he was trying to invent an Arbitrum rollup (https://whiteboardcrypto.com/what-is-a-rollup/) to enhance throughput and scalability, I suggested he pivot towards Radix DLT instead.   He said that he would be interested in having further conversations to see if there is any way we can help each other.     He is working on zk-proof  based anonymous voting and identity.  He said that Anonymous HIBE (hierarchical identity based encryption) requires a trusted third party, he is willing to look at this and also be a sounding board if we have crypto related questions.  I emphasized to him NO BACK DOORS ANYWHERE.  His code is Solidity but could be deployed on Vyper.   They are mostly decentralized, but do have a centralized component : AWS server with HSM (dedicated security hardware passed through virtual domain) is required to verify and sign credentials.  https://aws.amazon.com/cloudhsm/  He said that he would be willing to share some of his codeHe also pointed to the following coding standard which apparently covers some of the more hackable bad coding patterns in Solidity :  https://www.openzeppelin.com/
+
+  [EMBED: What is a Rollup? (Optimistic vs ZKSnarks Explained) - WhiteboardCr...] Imagine if you wanted to send your family in Alaska a letter. You have your uncle, your aunt, your two cousins, and their dog. If you were crazy, what you would do is write each of them separate letters, put them in separate cards, and then pay the shipping for 5 different letters. If you […]
+  [URL: https://whiteboardcrypto.com/what-is-a-rollup/]
+  [EMBED: Security HSM | AWS CloudHSM | Amazon Web Services] AWS CloudHSM provides total access management control and protection for your encryption keys with secure and compliant hardware security modules (HSMs).
+  [URL: https://aws.amazon.com/cloudhsm/]
+
+[2022-08-29T22:58:40] LukaBloomRox [replying to msg 1013971849383776266]:
+  Here's a link to https://www.notebooklabs.xyz white papers : https://governance.aave.com/uploads/short-url/hf6cho5g7ji5I2bNO8wOdqrLOAG.pdf    https://governance.aave.com/uploads/short-url/ctS5MOAbK42QkyJfp5HnLMYp7Se.pdf
+
+[2022-08-30T13:09:05] Gramma'J [replying to msg 1014006213752668223]:
+  Great connection, may be a giant leap forward. Wow
+
+[2022-08-30T13:34:27] Cdogg [replying to msg 1014006213752668223]:
+  Wow that's awesome Myles, nice work. Happy to hear that it sounds like they are getting value from meeting with you as well
+
+[2022-08-30T15:47:11] LukaBloomRox:
+  Youch, let's not do this : https://www.coindesk.com/business/2022/08/30/solana-based-defi-protocol-optifi-loses-661k-in-programming-blunder/
+
+  [EMBED: Solana-Based DeFi Protocol OptiFi Loses $661K in Programming Blunder] The platform said it will reimburse all users' funds.
+  [URL: https://www.coindesk.com/business/2022/08/30/solana-based-defi-protocol-optifi-loses-661k-in-programming-blunder/]
+
+[2022-08-31T17:01:31] Gramma'J [replying to msg 1014260014774505573]:
+  😳
+
+[2022-09-21T10:42:41] AaronG33K:
+  Any code bases in the works? Repos kicking around? Services being worked on?
+
+[2022-09-21T10:48:51] LukaBloomRox:
+  Some interesting links I just found in a Github search : https://github.com/alej0varas/django-liquidfeedback   and https://github.com/trufae/docker-liquidfeedback
+
+  [EMBED: GitHub - alej0varas/django-liquidfeedback: Django clone of LiquidFe...] Django clone of LiquidFeedback. Contribute to alej0varas/django-liquidfeedback development by creating an account on GitHub.
+  [URL: https://github.com/alej0varas/django-liquidfeedback]
+  [EMBED: GitHub - trufae/docker-liquidfeedback: Docker image to run the Liqu...] Docker image to run the LiquidFeedback voting system - GitHub - trufae/docker-liquidfeedback: Docker image to run the LiquidFeedback voting system
+  [URL: https://github.com/trufae/docker-liquidfeedback]
+
+[2022-09-21T10:50:42] LukaBloomRox:
+  Official Mercurial LiquidFeedback Core : https://www.public-software-group.org/mercurial/liquid_feedback_core/file    and Frontend : https://www.public-software-group.org/mercurial/liquid_feedback_frontend/file      I'm still slowly going over their white paper and subsequent research publications - it's fascinating reading but very complex and deep, so I'm having to digest it slowly.
+
+[2022-09-21T11:21:27] Oasis Cover Band:
+  ello ello
+
+[2022-09-21T11:51:42] Gramma'J [replying to msg 1022155918508576839]:
+  https://discord.com/channels/950816037853626438/956381421268762644/1022171723384225904
+
+[2022-09-22T04:31:59] LukaBloomRox:
+  Checking a few key tech links today that may be foundational for us : https://www.provendb.c/solutions/developer/  https://www.mongodb.com/databases/blockchain-database  https://blockgeni.com/creating-a-blockchain-database/  https://blog.logrocket.com/top-7-blockchain-based-databases/  https://blockchainmagazine.net/can-blockchain-replace-sql-database-or-it-is-just-an-aberration/  https://en.wikipedia.org/wiki/Blockchain-based_database   https://stackoverflow.com/questions/48418461/can-blockchain-be-stored-in-sql-or-even-nosql-database
+
+  [EMBED: Blockchain Database: A Comprehensive Guide] Learn what a blockchain is and how it can be used with MongoDB to create a blockchain database.
+  [URL: https://www.mongodb.com/databases/blockchain-database]
+  [EMBED: Creating a blockchain database] Every day more and more blockchain-based applications appear. And this is not surprising. Due to one of the key features of this technology, decentralization. I
+  [URL: https://blockgeni.com/creating-a-blockchain-database/]
+  [EMBED: Top 7 blockchain-based databases - LogRocket Blog] Let's explore the concept of a blockchain-based database and evaluate the top database solutions available to blockchain developers.
+  [URL: https://blog.logrocket.com/top-7-blockchain-based-databases/]
+  [EMBED: Can Blockchain Replace SQL Database? Or It is Just An Aberration] I was re-listening to a Future Thinkers podcast episode with Vinay Gupta recently and he gave a very different perspective to this bitcoin maximalist rhetoric that I was proverbially sword fencing with the evening prior. It is this difference I want to talk about. SQL Databases When ‘SQL’ was invented in the early 1970’s by IBM, it monopolized t...
+  [URL: https://blockchainmagazine.net/can-blockchain-replace-sql-database-or-it-is-just-an-aberration/]
+
+[2022-09-30T12:22:47] LukaBloomRox:
+  I'm trying to figure out whether or not Radix DLT offers a distributed SQL API that resolves to their on-chain Cerebrus consensus layer.  The Radix support team points to the following page : https://docs.radixdlt.com/main/node-and-gateway/network-gateway.html
+
+[2022-10-08T04:50:25] LukaBloomRox:
+  Important posting regarding database design for crypto workloads : from the genius behind Radix DLT’s Cerberus shard space  consensus  :      https://twitter.com/fuserleer/status/1575839325224595457?s=46&t=VllSOIwt1_Zdyq1AtCmQhw
+
+  [EMBED: ] Lets talk databases, specifically from a #crypto perspective!
+
+Unless you're a wizard from another realm, your #crypto / #blockchain protocol is going to need some persistent storage to keep track of things like UTXOs, balances, smart-contract variables and a ton of other stuff.
+  [URL: https://twitter.com/fuserleer/status/1575839325224595457?s=46&t=VllSOIwt1_Zdyq1AtCmQhw]
+
+[2022-10-08T10:07:17] Gramma'J [replying to msg 1028227862463000596]:
+  Explaining the problem even I understood 😁 and the suggestion genius, worked on while sick with the flu 🤧 🤩 amazing
+
+[2022-10-08T23:05:48] Gramma'J:
+  A new Operating System: BlockchainOS
+  https://cartesi.io/
+
+  [EMBED: Cartesi - The First Decentralized and Secure Blockchain OS] Cartesi is the first blockchain OS allowing developers to build decentralized logic preserving the decentralization and security of blockchains.
+  [URL: https://cartesi.io/]
+
+[2022-10-09T01:21:56] LukaBloomRox:
+  Vyper is a lesser-known language that also compiles down to EVM bytecode, and is considered significantly more secure than Solidity.  Check out a pertinent example: https://vyper.readthedocs.io/en/v0.1.0-beta.12/vyper-by-example.html#voting
+
+[2022-10-09T01:37:16] Gramma'J:
+  It's too bad it hasn't taken hold before now considering it's easy to read and being more secure.
+
+[2022-10-09T11:53:13] LukaBloomRox:
+  Key concepts we require on top of a noSQL or SQL database abstraction : ORM (Object Relational Model) and automatic migrations.  Some interestingt links : https://www.geeksforgeeks.org/django-orm-inserting-updating-deleting-data/    https://codeforgeek.com/mongodb-orm-for-python/   I have a meeting with MongoDB to discuss noSQL database mappings in more detail.  Not sure yet if we would require SQL DB as a minimum, I only know for sure that noSQL ORMs are in existence.  Learning more and posting when I do ...
+
+  [EMBED: Django ORM - Inserting, Updating & Deleting Data - GeeksforGeeks] Django lets us interact with its database models, i.e. add, delete, modify and query objects, using a database-abstraction API called ORM.
+  [URL: https://www.geeksforgeeks.org/django-orm-inserting-updating-deleting-data/]
+  [EMBED: MongoDB ORM for Python - A Complete Guide | CodeForGeek] Are you a Python developer looking around for a MongoDB ORM for Python for your amazing application? Then this tutorial is just for you!
+  [URL: https://codeforgeek.com/mongodb-orm-for-python/]
+
+[2022-10-09T12:20:08] LukaBloomRox:
+  Going with Vyper would definitely have a cost, reduced help community and training, but I think a better fit for our project.  https://www.vyper.rocks/evm/
+
+[2022-10-10T05:57:22] LukaBloomRox:
+  This distributed noSQL database may be interesting to look at : https://www.bigchaindb.com/features/ built on Tendermint core https://tendermint.com/core/
+
+  [EMBED: Features & Use Cases • • BigchainDB] Rather than trying to enhance blockchain technology, BigchainDB starts with a big data distributed database and then adds blockchain characteristics - decentralized control, immutability and the transfer of digital assets.
+  [URL: https://www.bigchaindb.com/features/]
+  [EMBED: Tendermint Core | Tendermint] The leading BFT engine for building blockchains.
+  [URL: https://tendermint.com/core/]
+
+[2022-10-10T09:24:58] LukaBloomRox:
+  NetZero CEO on zk attestation of governance votes : https://youtu.be/2P5XHAxrVCE?t=1140
+
+  [EMBED: LayerZero & Stargate: connecting all blockchains together via the o...] In this episode of the DeFi Download, Piers Ridyard interviews Brian Pellegrino, co-founder, and CEO of LayerZero Labs, the team behind LayerZero, a generalised cross-chain messaging protocol, as well as Stargate, a cross-chain liquidity transfer layer.
+
+LayerZero is an omni-chain interoperability protocol. It is intended for lightweight message...
+  [URL: https://www.youtube.com/watch?v=2P5XHAxrVCE&start=1140]
+
+[2022-10-18T05:45:17] LukaBloomRox:
+  Note to@myself to check these out :     https://blog.logrocket.com/top-7-blockchain-based-databases/     https://covenantsql.io/. https://blockchainsql.io/
+
+  [EMBED: Top 7 blockchain-based databases - LogRocket Blog] Let's explore the concept of a blockchain-based database and evaluate the top database solutions available to blockchain developers.
+  [URL: https://blog.logrocket.com/top-7-blockchain-based-databases/]
+  [EMBED: CovenantSQL - The Blockchain SQL Database] CovenantSQL provides decentralized, immutable, and serverless support to ĐApps and non-blockchain projects. CovenantSQL aims to build a better infrastrcture that allows you to have full control over your data and reduces your migration cost.
+  [URL: https://covenantsql.io/]
+  [EMBED: SQL Query - BlockchainSQL.io] 
+  [URL: https://blockchainsql.io/]
+
+[2022-10-29T01:01:26] LukaBloomRox:
+  Important component for web3 front-ends : https://thegraph.com/en/
+
+  [EMBED: The Graph] The Graph is an indexing protocol for organizing blockchain data and making it easily accessible with GraphQL.
+  [URL: https://thegraph.com/en/]
+
+[2022-11-17T18:00:17] LukaBloomRox:
+  This is hot hot hot!  Twitter clone dApp kept live and up to date with web2 twitter running entirely on web3 Radix DLT #cassie (the internal version of their fully sharded solution to go live next year) : http://flexathon.net/twitter/index.html     https://learn.radixdlt.com/article/what-are-radix-labs-and-cassandra 🔥   Also, here's a streaming video service also built on top of #cassie  https://flexathon.net/radflix/index.html?file=/radflix/1668272124968.mp4    decentralized streaming video of silly dancing man is kinda cute too https://flexathon.net/radflix/index.html?file=/radflix/1668330303666.mp4
+
+  [EMBED: FAQ: Radix Overview] What are Radix Labs and Cassandra?
+  [URL: https://learn.radixdlt.com/article/what-are-radix-labs-and-cassandra]
+
+[2022-11-17T19:17:23] Gramma'J [replying to msg 1042937249806950480]:
+  I'll be counting the days
+
+[2022-11-18T10:19:22] LukaBloomRox:
+  Requirement : embed links/attachments along with proposals to give additional context
+
+[2022-11-18T10:58:26] LukaBloomRox:
+  GUI Requirement : any web site viewing the results must be dynamic (think Angular) so screen refreshes are not necessary to see progress of votes.
+
+[2022-11-20T23:57:13] LukaBloomRox:
+  Wonder no more why I've been gushing on Notoros + Radix : Notoros allows multiple EVM blockchains to run independently, meaning multiple installations of CanaDAO could coexist in the Radix ecosystem without interacting with one another - think VPNs (Virtual Private Networks) and extend the concept to web3.  I'm looking to the Ethereum Prime module to be a key component of the CanaDAO software architecture.  https://www.yugenpedia.org/index.php?title=Notoros,_Inc.
+
+  [EMBED: Index.php] 
+  [URL: https://www.yugenpedia.org/index.php?title=Notoros,_Inc.]
+
+[2022-11-21T08:13:00] LukaBloomRox:
+  Interesting article about running a PostGres relational database on top of EVM (The Ethereum Virtual Machine) : https://dragonchain.com/blog/postgresql-blockchain-databases-immediate-eventual-consistency
+
+  [EMBED: How PostgreSQL and databases can be used with blockchain.] What is PostgreSQL and what does it have to do with blockchain? We'll address differences between immediate and eventual consistency regarding blockchain consensus, and much more.
+  [URL: https://dragonchain.com/blog/postgresql-blockchain-databases-immediate-eventual-consistency]
+
+[2022-11-24T08:09:13] LukaBloomRox:
+  Heads-up, I’m have a meeting with Herman over at https://blockchainsql.io on Sunday Nov 27 at 7:30p EST. All are welcome to join.     https://us04web.zoom.us/j/77609587378?pwd=3putBFDg87glk71b1b0IUUY5qCwPd4.1.
+
+  [EMBED: SQL Query - BlockchainSQL.io] 
+  [URL: https://blockchainsql.io/]
+  [EMBED: Join our Cloud HD Video Meeting] Zoom is the leader in modern enterprise video communications, with an easy, reliable cloud platform for video and audio conferencing, chat, and webinars across mobile, desktop, and room systems. Zoom Rooms is the original software-based conference room solution used around the world in board, conference, huddle, and training rooms, as well as ex...
+  [URL: https://us04web.zoom.us/j/77609587378?pwd=3putBFDg87glk71b1b0IUUY5qCwPd4.1.]
+
+[2022-12-02T07:23:21] LukaBloomRox:
+  I just contacted Herman over at Sphere10 and Brendan at Notoros asking them about whether the FileCoin Virtual Machine could be made to run in Radix.     https://fvm.filecoin.io/
+
+  [EMBED: Filecoin Virtual Machine] Smart contracts + provable storage = Filecoin Virtual Machine. Learn about the technology, the possibilities, and the roadmap. Find developer resources, and apply for grants.
+  [URL: https://fvm.filecoin.io/]
+
+[2022-12-02T07:24:04] LukaBloomRox [replying to msg 1048212780475482122]:
+  Also time code 57:00 at  https://youtu.be/NHdZaAIGQnM
+
+  [EMBED: Juan Benet is Working to Upgrade the Heart of The Internet with Blo...] Juan Benet is the founder of Protocol Labs and the inventor of the Inter Planetary File System, a peer-to-peer network for storing and sharing data. He’s also the creator of Filecoin, a storage network incentivised by crypto. Both of Juan’s ventures are hugely ambitious as they are in direct competition with the basic rails of the internet, with...
+  [URL: https://www.youtube.com/watch?v=NHdZaAIGQnM]
+
+[2022-12-05T21:19:10] LukaBloomRox:
+  This just in from Herman over at Sphere10 networks : Attached is our case studies page: https://sphere10.com/cases
+  
+  Also, you can see some of the technology we've built here: https://sphere10.com/tech
+
+  [EMBED: Sphere10 Software] Full-Stack & Blockchain Development Services
+  [URL: https://sphere10.com/cases]
+  [EMBED: Sphere10 Software] Full-Stack & Blockchain Development Services
+  [URL: https://sphere10.com/tech]
+
+[2022-12-05T21:25:16] LukaBloomRox:
+  I just heard back from Herman over at Sphere10: 
+  
+  ```Hi Myles,
+  
+  I've published our new website which contains a services page that lists our services. You can also refer to the About page which details things we've built and done for clients. It's only a small sample of what we're capable of, but it's enough for you to assess our capabilities.
+  
+  With regard to Notoros dropping Radix, I'm not surprised since as I mentioned in the meeting, this sort of thing is expected on new platforms. Something like CanaDAO could be agnostic to chains and have chain integration abstraction layer. Depending on what you want to achieve with CanaDAO determines the level of integration required. Typically, we need to do some workshops to determine what is being built before we can determine how. We have a document that describes this (https://sphere10.com/home/who-we-are/our-development-process).
+  
+  We can begin with an MVP half-day workshop to explore the happy path for your proposed solution. This includes User Story Mapping and some business analysis. Sphere 10 will then send you a report containing suggested user stories and an estimate for developing the MVP. We charge USD $2500 for this process, and it gives you something tangible to help further decision making and engagements.
+  
+  Regards,
+  Herman Schoenfeld    M  +61 437 553 144
+  AU    T  +61 7 3177 7843    F  +61 7 3177 7843
+  US    T  +1 (562) 661 8263    F  +1 (562) 661 8263
+  ```
+
+[2022-12-05T21:26:05] LukaBloomRox [replying to msg 1049511819364028526]:
+  ```Hi Myles,
+  
+  I've published our new website which contains a services page that lists our services. You can also refer to the About page which details things we've built and done for clients. It's only a small sample of what we're capable of, but it's enough for you to assess our capabilities.
+  
+  With regard to Notoros dropping Radix, I'm not surprised since as I mentioned in the meeting, this sort of thing is expected on new platforms. Something like CanaDAO could be agnostic to chains and have chain integration abstraction layer. Depending on what you want to achieve with CanaDAO determines the level of integration required. Typically, we need to do some workshops to determine what is being built before we can determine how. We have a document that describes this (https://sphere10.com/home/who-we-are/our-development-process).
+  
+  We can begin with an MVP half-day workshop to explore the happy path for your proposed solution. This includes User Story Mapping and some business analysis. Sphere 10 will then send you a report containing suggested user stories and an estimate for developing the MVP. We charge USD $2500 for this process, and it gives you something tangible to help further decision making and engagements.
+  
+  Regards,
+  Herman Schoenfeld    M  +61 437 553 144
+  AU    T  +61 7 3177 7843    F  +61 7 3177 7843
+  US    T  +1 (562) 661 8263    F  +1 (562) 661 8263
+  ```
+
+[2022-12-08T06:11:12] goodtech:
+  What software / blockchain dev capabilities are on the group already? Are there docs auditing which other software stacks / options you've looked at?
+
+[2022-12-08T23:29:22] deeehm:
+  Yeah there's potential to fork an existing project depending on what's been done so far (if anything). I've looked at colony.io a bit but I'm sure there's others.
+
+[2022-12-09T07:45:24] LukaBloomRox:
+  We’re looking at many options but II think this stack with https://notebooklabs.xyz , https://sqlblockchain.com  and Radix DLT  https://youtu.be/5iSK3rTjPMw is the way forward.  What’s missing is an abstraction layer as Notoros just dropped Radix. It seems to me as though EVM normalization is the wisest move since we won’t achieve loose coupling if we build in Scrypto. Paying attention to movement in https://layerzero.network/   We gotta make this so simple even your grandma could use it.   Also looking at forking/porting https://liquidfeedback.com/en/ , hence the need for write-once-read-many SQL In blockchain.
+
+  [EMBED: Notebook Labs] Notebook helps you secure your identity and your data, so you can authenticate yourself in a trustless world.
+  [URL: https://notebooklabs.xyz/]
+  [EMBED: RadFi 2022] Web3 is Broken. There’s a way to fix it.
+
+Radix has spent 9 years intentionally building the world’s only full-stack solution for Web3.
+
+If you’re cynical or doubtful about how Satoshi’s vision becomes reality or you’re just frustrated by frequent hacks, skeptical that other platforms can truly scale, and realize that your mom will never use Met...
+  [URL: https://www.youtube.com/watch?v=5iSK3rTjPMw]
+  [EMBED: Home | LayerZero] 
+  [URL: https://layerzero.network/]
+  [EMBED: LiquidFeedback - The Democracy Software] The official home page of the LiquidFeedback project.
+  [URL: https://liquidfeedback.com/en/]
+
+[2022-12-09T07:51:02] LukaBloomRox [replying to msg 1050368947763023872]:
+  Great question!  I’m the self-proclaimed software lead of CanaDAO, a developer of 28 years and somebody who has held crypto for ten years and has been on a rapid web3 learning curve / on-ramp these past six months. At present is a volunteer/passion project and since I picked up a new contract two months ago my time has been more divided but regardless I’m committed to seeing this through.  Canada needs this. The world needs this.
+
+[2022-12-09T11:57:31] deeehm:
+  Nice, I'll look into those, I also found some interesting info on Proof-of-trust (different direction) and Starting a DAO considerations which we could probably conceptually borrow from.
+  
+  Proof-of-trust:
+  https://academy.moralis.io/blog/what-is-a-proof-of-trust-consensus-protocol
+  
+  How to create a DAO:
+  https://academy.moralis.io/blockchain-guides/beginners-guide-how-to-create-a-dao
+
+  [EMBED: The Proof of Trust (PoT) Consensus Protocol Explained] Follow along as we explore and explain the proof of trust (PoT) consensus protocol. Read more here at Moralis Academy.
+  [URL: https://academy.moralis.io/blog/what-is-a-proof-of-trust-consensus-protocol]
+  [EMBED: Creating Your First DAO - Tips & Tricks - Moralis Academy] An easily explained guide on how to create your own DAO. Find more articles and news here in our Blockchain blog.
+  [URL: https://academy.moralis.io/blockchain-guides/beginners-guide-how-to-create-a-dao]
+
+[2022-12-11T00:40:34] deeehm [replying to msg 1050755043755823164]:
+  Is there a vision yet as to what the platform should be capable of doing?
+
+[2022-12-11T00:41:26] deeehm:
+  It might be stated somewhere, I'm just trying to get up to speed.
+
+[2022-12-11T04:09:29] LukaBloomRox [replying to msg 1051372908120911952]:
+  Mission: Build a next-generation decentralized democratic web3 operating
+  system for Canada, including deliberation, polling and liquid democracy
+  applications.
+  
+  Vision: To build and deploy a politically-agnostic, resilient, secure governance
+  platform that can scale to represent the will and interest of all Canadians, while
+  providing an open-source governance ecosystem for the world
+  
+  Values: Transparency, individual privacy, self-sovereignty, security, free and
+  open source, public goods focus, freedom of the individual, censorship
+  resistance, individual accountability, universally accessible.
+  
+  https://discord.com/channels/950816037853626438/1005276086734684212
+
+[2022-12-13T15:01:42] Oasis Cover Band [replying to msg 1035780379099013121]:
+  the graph is immensely helpful 😄
+  
+  i have quite a bit of experience working with it
+
+[2022-12-13T21:38:50] LukaBloomRox [replying to msg 1052314392366153869]:
+  Fabulous!  I'm not a front end expert but I'm trying to scour the web and find the best technologies for us to make our tool platform-agnostic and universally accessible (read WCAG 2.1).
+
+[2022-12-14T05:39:11] Oasis Cover Band [replying to msg 1052414335605026816]:
+  Also check out ICP - with their "canisters" - you're able to interact & gather data from other chains, such as BTC, EVM's (starting only with ETH I believe) & more.
+  
+  I like what you've shared about Radix - not fully done reading on it but I'm close! I like it a lot as well
+
+[2022-12-14T05:39:37] Oasis Cover Band:
+  Cool thing about ICP is that payment for usage of your smart contract is offloaded from the user to the developer "cycles".
+
+[2022-12-14T05:39:53] Oasis Cover Band [replying to msg 1052414335605026816]:
+  Good info + research provided by you mdear
+
+[2022-12-28T01:07:48] LukaBloomRox [replying to msg 1052535395130290267]:
+  Thanks!  I love this project, my concern is many technologies we need to make a go of this solution either don't exist yet or we haven't found them.  I'm still pushing and learning.
+
+[2022-12-28T01:10:31] LukaBloomRox [replying to msg 1052535220898902046]:
+  I found this link : https://academy.moralis.io/blog/what-is-internet-computer-protocol-and-the-icp-token
+
+  [EMBED: What Is Internet Computer Protocol and the ICP Token? - Moralis Aca...] The Internet Computer protocol, created by DFINITY Foundation, has recently launched its long-awaited public mainnet. Moreover, the native Internet Computer Protocol (ICP) token has seen a surge in price action following a successful launch. The Internet Computer is a cryptocurrency project like no other, aiming to recreate the full internet sta...
+  [URL: https://academy.moralis.io/blog/what-is-internet-computer-protocol-and-the-icp-token]
+
+[2022-12-28T02:29:02] Gramma'J:
+  Informative article with great links to resources 
+  
+  https://en.wikipedia.org/wiki/LiquidFeedback
+
+  [EMBED: LiquidFeedback] LiquidFeedback is free software for political opinion formation and decision making, combining aspects of representative and direct democracy. Its most important feature is the implementation of a delegated voting system ("liquid democracy") which is to establish a new form of political representation and participation that takes into account th...
+  [URL: https://en.wikipedia.org/wiki/LiquidFeedback]
+
+[2022-12-29T09:35:17] LukaBloomRox [replying to msg 1057560796399407114]:
+  Looks great!  Why not check out some of those resources and bring findings back to the team?  I'm going through their research papers in chronological order and I'll eventually hit and evaluate their LiquidFeedback blockchain solution.
+
+[2022-12-30T18:18:03] Blain Cellars:
+  Hi.  Searching for an explanation of "pars  capare" this morning, for a brochure that I was creating, I stumbled upon https://metadecidim.s3.amazonaws.com/uploads/decidim/attachment/file/2005/White_Paper.pdf a White Paper from Decidim.  Search this server for Decidim, I found nothing, so it looks like I'm introducing you to another platform.  It's one of the ones I found in my first search, 3 years ago.  I exchanged a couple emails with them, Andrés, but didn't have any success in getting it up and running.  One fellow that was helping me commented at the outset, "The current problem I have with decidim is that it is built on Ruby-on-Rails, which can be a very cumbersome and high maintenance."
+  https://youtu.be/zhMMW0TENNA (Good quality intro video, for potential users & non-tech evaluators, 1m58s)
+  https://decidim.org/
+  https://docs.decidim.org/features/en/general-description/ (one of the links in my notes, Dec 13, 2019)
+  https://youtu.be/M1MNwu4t7w0 (Recording of a presentation, 3 years ago, 7m20s, recommends modular design, high level design ideas/things to consider.)
+  https://www.oidp.net/docs/repo/doc827.pdf (A presentation, 141 slides, that I found this morning.)
+
+  [EMBED: Decidim: Free Open-Source participatory democracy for cities and or...] Decidim is a digital platform that helps citizens, organizations and public institutions self-organize democratically at every scale. It’s a common's free and open project and infrastructure involving code, documentation, design, training courses, a legal framework, collaborative interfaces, user and facilitation communities, and a common vision.
+  [URL: https://www.youtube.com/watch?v=zhMMW0TENNA]
+  [EMBED: Decidim, free open-source participatory democracy for cities and or...] Decidim, free open-source participatory democracy for cities and organizations
+Pablo Aragón, Universitat Pompeu Fabra/Eurecat
+Festival of Civic Tech for Democracy at Personal Democracy Forum CEE 2019
+April 6, 2019 | Gdańsk, Poland
+  [URL: https://www.youtube.com/watch?v=M1MNwu4t7w0]
+
+[2022-12-30T18:24:47] Blain Cellars:
+  Here's another intro video.  This one uses narration of a cartoon video, 1m57s.  https://youtu.be/f6JMgJAQ2tc 
+  I'll note here that the largest instance of use was in Barcelona (in case someone searches for Barcelona, as the only thing they can recall).
+
+  [EMBED: Decidim: From social to political network] Free Open-Source participatory democracy for cities and organizations. Because democracy never felt so real
+Decidim is a digital platform for citizen participation. Free and safe technology. Will all democratic guarantees. Reprogramming democracy is now possible with Decidim
+Decidim és una plataforma de participació ciutadana per ciutats i organ...
+  [URL: https://www.youtube.com/watch?v=f6JMgJAQ2tc]
+
+[2022-12-31T21:04:11] LukaBloomRox:
+  Here are some technical details about how the WeGovNow configured an instance of LiquidFeedback for civic engagement experiments in three European cities : https://wegovnow.eu/fileadmin/wegovnow/images/wegovnow_uwum_manual.pdf .  In LiquidFeedback 4.0 (which was used for this three-year trial involving over 10,000 people), they include OAuth 2.0 integration (similar to the authentication used by Google SSO).  https://liquid-democracy-journal.org/issue/6/The_Liquid_Democracy_Journal-Issue006-02-Unified_User_Management_with_LiquidFeedback.html     
+  
+  Update : check out this paper presented on WeGovNow in 2018 : "WeGovNow: A Map Based Platform to Engage the Local Civic Society" .  Added to LiquidFeedback are other interesting civic tools of local interest, including OpenStreetMap integration,  federated institutional/crowdsourced information concerning urban life, a tracable ticketing system to improve the urban area by noting and tracking needed repairs noticed by citizens, customized local maps that users can interact with, and a trusted marketplace for goods and services.   Common infrastructure is provided to allow dissimilar apps to coexist while taking advantage of a single landing page, authentication, and cross-app logging.  Common map rendering module to ensure maps have a harmonized look and feel across apps.  Integration with existing e-government apps is also provided.  Custom skins with municipal branding are now possible.  @Oasis Cover Band https://dl.acm.org/doi/pdf/10.1145/3184558.3191560
+
+  [URL: https://dl.acm.org/doi/pdf/10.1145/3184558.3191560]
+
+[2022-12-31T22:28:13] LukaBloomRox:
+  I took a look at the following articles, which describe LiquidFeedback's blockchain implementation, but a few things look unusual : first of all, they do not have immutable history, but rather can mutate recent history until content eventually becomes "frozen", they appear to mix application level logic with platform level logic (such as cross-node gossiping), I'm not getting a warm fuzzy feeling that they have properly separated out their architectural layers properly, but I'll continue to study their implementation and will try to give better feedback when I understand it better.  I've also posted in the Radix Discord for some help in determining if their model could be made to run on the Radix DLT infrastructure.    https://liquid-democracy-journal.org/issue/6/The_Liquid_Democracy_Journal-Issue006-03-Roadmap_to_a_Decentralized_LiquidFeedback.html  https://liquid-democracy-journal.org/issue/6/The_Liquid_Democracy_Journal-Issue006-04-The_LiquidFeedback_Blockchain.html  https://liquid-democracy-journal.org/issue/6/The_Liquid_Democracy_Journal-Issue006-05-Decentralized_Accreditation.html
+
+[2023-01-02T00:06:21] djpsantos:
+  Incredible paper man thanks for the insight
+
+[2023-01-06T07:55:01] Monkins:
+  Any blockchain that is chosen should have all these hallmarks:
+  1) Have no ICO, pre-mine or dev-reward as part of their structure and have a true 'fair-launch' (i.e. no VC's that have incentive for the price to moon)
+  2) Be a UTXO blockchain that has L1 Identities on chain that enable the underpinning of all the primitives i.e. tokens, voting, zk-transactions, blockchain creation, LP's.  With Identities underpinning everything, all the interactions a user needs to do can be verified by themselves using attestations that the identities have. 
+  3) A true self sovereign way of recovering revoking and transferring ID's without any intermediates involved.
+  4) Security of voting, Defi, ZK- transactions,  token creation all in L1 with no smart contracts that do not understand the code running in them.  And solve MEV in L1
+  5) A name space system and sub domains e.g. primary ID `CanaDAO@` is an ID in its own right that is owned by a set of private keys.  IT has its own multisig signing rights, is a wallet, can be a token or blockchain.  Then sub ID's can be spawned off `CanaDAO@` to make `johnDOe.CanaDAO@` this can be a ID that is either registerd directly on the blokchcain by users, or `CanaDAO` can have centralized issuace of sub id's.  These ID's can be used to login, vote, create sub-currency tokens etc..
+  6) Solve scalability by having a infinite number of interconnected blockchains with a bridging technologyu that is as secure as the main L1 transactions.
+
+[2023-01-06T19:41:27] LukaBloomRox [replying to msg 1060904322151489606]:
+  Thanks, @Monkins for this list!
+  
+  1. Definitely, we don't want to conflate DeFi with DID.
+  
+  2. Easy validation of personally identifiable information presented by users is a must, this information would likely need to be kept off-chain covered by cryptographic proofs.  I know Radix DLT Personas keep PII in their wallet rather than on-chain.  Unsure at this point whether UTXO / Bitcoin like chains are the way to go our not.
+  
+  3. Notebook Labs has the idea of multiple sub-identities whose association is only known to the user themselves, but onto which "black marks" (such as bad credit score) may be written to by creditors without them knowing exactly what identities they just "hit".   Thumbs up on the recovering/revoking.
+  
+  4. see my response to 1, I am bullish on zk-transactions as long as our provider's KYC circuit implementations have been thoroughly audited and are hack proof.  Notebook labs is going this route.  Not sure about Radix.
+  
+  5. Interesting idea, along the idea of DNS  domains/subdomains.  I'll keep this in mind, thanks.  
+  
+  6. I'm keeping my eye on https://layerzero.network/.  We're also really hoping to be able to have NotebookLabs deploy on massively scalable Radix DLT using their Cerberus consensus, but not all details have been worked out yet (we still have some ideological questions that Radix hasn't answered yet, see https://discord.com/channels/417762285172555786/803425066678222870/1060860050744283256).
+  
+  Here's the requirements list we have so far for our DID solution (likely things are still missing but it's a result of my first pass through the literature as a crypto noob) : 
+  https://discord.com/channels/950816037853626438/1020342242298302594/1039676649840594954
+
+  [EMBED: Home | LayerZero] 
+  [URL: https://layerzero.network/]
+  [EMBED: Discord - A New Way to Chat with Friends & Communities] Discord is the easiest way to communicate over voice, video, and text.  Chat, hang out, and stay close with your friends and communities.
+  [URL: https://discord.com/channels/417762285172555786/803425066678222870/1060860050744283256).]
+
+[2023-01-07T11:20:59] LukaBloomRox:
+  @Oasis Cover Band have you seen the discussion on Google Votes UX?  They also use the Google+ chat platform that give features such as upvotes, etc.  https://youtu.be/F4lkCECSBFw?t=1073
+
+  [EMBED: Liquid Democracy with Google Votes] Google Tech Talk
+March 12, 2014
+(show more for more details)
+Presented by Steve Hardt
+
+ABSTRACT
+Google Votes is an experiment in liquid democracy built on Google's internal corporate Google+ social network.  A Liquid Democracy system gives all the control of Direct Democracy with the scalability of Representative Democracy.  Users can vote direc...
+  [URL: https://www.youtube.com/watch?v=F4lkCECSBFw&start=1073]
+
+[2023-01-13T09:28:05] LukaBloomRox:
+  I just found a reference to https://www.blockchain-council.org/blockchain/can-a-blockchain-be-queried-like-a-normal-database/. Which points to the now-defunct Factom which was trying to run SQL in blockchain.  https://github.com/FactomProject/FactomDocs/
+
+  [EMBED: Can a Blockchain Be Queried Like a Normal Database? | Blockchain Co...] Database systems became so popular in the last two decades because they are highly optimized and offer quick results. Database systems provide several bounds on commonly used operations like adding a record, editing a record, etc.
+  [URL: https://www.blockchain-council.org/blockchain/can-a-blockchain-be-queried-like-a-normal-database/]
+  [EMBED: GitHub - FactomProject/FactomDocs: Repository for the documentation...] Repository for the documentation for Factom. Contribute to FactomProject/FactomDocs development by creating an account on GitHub.
+  [URL: https://github.com/FactomProject/FactomDocs/]
+
+[2023-01-19T13:27:07] Oasis Cover Band [replying to msg 1061318546388435025]:
+  I've not - checking this out now
+
+[2023-01-22T17:10:07] LukaBloomRox:
+  Hey!  I found this interesting looking site -  @Oasis Cover Band do you know much about composable decoupled frontends?  https://microfrontend.dev/
+
+  [EMBED: Micro-frontends: composable frontend architectures] Frontend architecture and cloud-native infrastructure resources, to successfully decouple frontend monoliths, specify APIs and understand databases.
+  [URL: https://microfrontend.dev/]
+
+[2023-01-23T23:22:18] deeehm:
+  Found some interesting related technologies.
+  Decentralized database on IPFS (not crypto): https://github.com/orbitdb/orbit-db
+
+  [EMBED: GitHub - orbitdb/orbit-db: Peer-to-Peer Databases for the Decentral...] Peer-to-Peer Databases for the Decentralized Web. Contribute to orbitdb/orbit-db development by creating an account on GitHub.
+  [URL: https://github.com/orbitdb/orbit-db]
+
+[2023-01-23T23:23:05] deeehm:
+  Postgres connector for luabase:
+  https://luabase.notion.site/Postgres-c6abe018218d49348ad754982ac4ee25
+
+  [EMBED: Postgres] Overview
+  [URL: https://luabase.notion.site/Postgres-c6abe018218d49348ad754982ac4ee25]
+
+[2023-01-23T23:24:16] deeehm:
+  Lua language blockchain with SQL (port liquid feedback?): https://www.aergo.io/
+
+  [EMBED: Aergo] The Blockchain For The World
+  [URL: https://www.aergo.io/]
+
+[2023-01-25T12:50:29] LukaBloomRox [replying to msg 1067298773023326248]:
+  Aergo appears to be in a similar category as Hyperledger, providing an enterprise-grade service on high performing cloud-based servers.  Its smart contract language is a variant of SQL (!?!) as well as EVM compatibility, and it has integrated git-like behavior and publishes their code on github.  Although an interesting alternative, there are a few cons:  DPoS (delegated proof of stake) based consensys, in which stakers elect actors called "witnesses" who are allowed to validate transactions in a continuous process whereby witnesses are periodically replaced.  Delegates are also elected by stakeholders to maintain (ie. create blocks for) and possibly propose changes to the network, with the stakeholders making the final decision on any such proposals.  Witnesses have a reputation scoring system.  It attempts to reduce energy use and to promote decentralization as compared to PoW (Proof of Work consensus) but also make it possible for the organization to be more susceptible to oligarchical influences, which runs counter to CanaDAO's stated goals.     https://www.mycryptopedia.com/delegated-proof-stake-dpos-explained/
+     @Monkins have you done a compare/contrast with this ecosystem ?  In particular, could you comment on their dependency analysis form of parallelism (page 29 of the non-technical white paper) and whether or not Verus has an equivalent ?   (aside : this strategy looks an awful lot like what ChainifyDB is doing to achieve parallelism of its database transactions).  
+  
+  https://aergo.readthedocs.io/en/2.2/
+
+  [EMBED: Delegated Proof-of-Stake (DPoS) Explained - Mycryptopedia] Invented by Daniel Larimer, Delegated Proof-of-Stake (DPoS) is an alternative to the more commonly known, Proof-of-Stake (PoS) model
+  [URL: https://www.mycryptopedia.com/delegated-proof-stake-dpos-explained/]
+
+  [ATTACHMENT: AERGO_Chain_Technical_Whitepaper_V1.0.pdf]
+  [ATTACHMENT: AERGO_Whitepaper_v5.2.pdf]
+
+[2023-01-25T13:19:32] deeehm [replying to msg 1067864051847278807]:
+  I agree that pure PoS is a concern, at least for trusting the ledger, but we can separate roles and store voting results separately. I don't even think we need tokenized crypto for the app itself (IPFS for example), but Aergo uses Lua which is what liquid feedback is written in, so it might be a good fit if we leveraged it.
+  
+  IMO though if we're talking about a unicorn platform, we wouldn't be depending on any third party for the infrastructure, its a security and availability risk. But at a bare minimum, voting results need to be in a verifiable public immutable ledger.
+
+[2023-01-25T13:41:41] LukaBloomRox:
+  Interesting presentation talking about virtual machines (heavyweight), containers (middleweight) and Web Assembly with WASI (lightweight) : https://www.docker.com/blog/why-containers-and-webassembly-work-well-together/
+
+  [EMBED: Why Containers and WebAssembly Work Well Together | Docker] Despite being framed as dueling technologies, containers and WebAssembly can jointly power cloud applications. Follow along to learn how!
+  [URL: https://www.docker.com/blog/why-containers-and-webassembly-work-well-together/]
+
+[2023-01-25T14:03:12] LukaBloomRox [replying to msg 1067864051847278807]:
+  Another con : their whitepaper hints that their technology may not be made available to everybody, and when made available with restrictions - this smells of centralized control, which is in ideologically opposition (anathema) to our stated values.
+
+[2023-01-28T12:30:05] deeehm:
+  Very interesting decentralized vote platform - https://vocdoni.io/
+
+  [EMBED: Vocdoni - Digital voting] 
+  [URL: https://vocdoni.io/]
+
+[2023-01-29T20:13:48] LukaBloomRox [replying to msg 1068946079871152228]:
+  lol, @Cdogg could tell you LOTS about this!  Search for Vocdoni on this site and you'll find some of this history.
+
+[2023-02-19T00:43:24] deeehm [replying to msg 1069425165844365373]:
+  I'll search some more, but if someone wants to give a quick summary, I won't complain 🙂
+
+[2023-02-19T19:30:05] Gramma'J [replying to msg 1076740769760686130]:
+  Quick links for you: 
+  https://discord.com/channels/950816037853626438/982299646447726642/984121619150696509
+  https://discord.com/channels/950816037853626438/982299646447726642/1029533388299841616
+  This link is to the meeting notes concerning our testing of Vocdoni voting results:
+  https://discord.com/channels/950816037853626438/1042863740812525628/1043206689354162277
+
+[2023-02-19T19:35:40] Gramma'J [replying to msg 1077024309752635412]:
+  Here's the link to the list of tests we have performed to date:
+  https://discord.com/channels/950816037853626438/1029153107436896296
+
+[2023-02-20T01:29:08] deeehm [replying to msg 1077025714743803934]:
+  Thanks for these! The notes on Vocdoni all seem positive, I'm not sure about the white listing of email addresses, I'd have to see what the association of that and the crypto address is..
+
+[2023-04-23T13:59:12] LukaBloomRox:
+  Cross-posting from #🌐︱other-orgs #Verus  : What features of Verus are most appropriate for CanaDAO and which parts of LiquidFeedback would we need to cut out to use native on-chain mechanisms ?  https://discord.com/channels/950816037853626438/1067893403557318686/1099478465016770570
+
+[2023-04-29T11:53:55] LukaBloomRox:
+  Cross-posting from #⬜︱macro-ideas , details about FOAM decentralized location-based services, useful for geofencing voting initiatives in a way that's harder to spoof than GPS : https://discord.com/channels/950816037853626438/951330484930093076/1101898731588161596
+
+[2023-04-29T12:09:41] LukaBloomRox:
+  This just in from #jorian who was referred to us by #miketout the lead developer of Verus : 
+  
+  Cross-posted in #Verus 
+  
+  https://discord.com/channels/950816037853626438/1067893403557318686/1101902975456251974
+
+[2023-05-18T08:49:21] LukaBloomRox:
+  Hey, I just posted some interesting details on the Mangrove DB-over-blockchain solution in #Database on the Blockchain
+
+[2023-10-10T21:56:11] LukaBloomRox:
+  Apparently Verus uses Merckle Mountain Range technology in its zero-knowledge proofs:
+  
+  https://research.polytope.technology/merkle-mountain-range-multi-proofs
+
+  [EMBED: Merkle Mountain Range Multi Proofs] Merkle mountain ranges are an improvement over conventional merkle trees for growing, potentially unbounded lists. Where conventional merkle tree constructions over growing lists prove very inefficient to compute, as all nodes in the tree must be recomputed. Merkle mountain ranges amortise this cost by growing subtrees incrementally and merging ...
+  [URL: https://research.polytope.technology/merkle-mountain-range-multi-proofs]
+
+[2023-10-30T16:13:33] Monkins:
+  The `verus-typescript-primitives` library is what you need in order to work with verus.  This is not final but 99% there, a MMR library that allows you to put in an attestation and get a root hash.
+  
+  `// Attestation library that is the main object`
+  https://github.com/monkins1010/verus-typescript-primitives/blob/master/src/vdxf/classes/Attestation.ts
+  
+  `//The MMR class the above uses`
+  https://github.com/monkins1010/verus-typescript-primitives/blob/master/src/vdxf/classes/MMR.ts
+  
+  `//A unit test showing how simple key pair data is put in the atttestation`
+  https://github.com/monkins1010/verus-typescript-primitives/blob/master/src/__tests__/attestation/attestation.test.ts
+
+[2023-11-02T08:15:08] LukaBloomRox [replying to msg 1168643881278124093]:
+  That is SERIOUSLY awesome and helpful, thanks so much, will dig in!
+
+[2024-01-01T15:14:01] LukaBloomRox:
+  I'm checking out https://radicle.xyz/ (decentralized git-based storage for our political training video scripts and artifacts) to see if they may fit our use case, which includes support for Git LFS (Large Format Storage) which may be required to support collateral such as images forming part of our input to AI video generators such as https://heygen.com or https://synthesia.io.
+
+  [EMBED: Radicle] Sovereign code infrastructure.
+  [URL: https://radicle.xyz/]
+  [EMBED: HeyGen - AI Video Generator] HeyGen is an innovative video platform that harnesses the power of generative AI to streamline your video creation process. Unleash your creativity with HeyGen - the future of video production.
+  [URL: https://heygen.com/]
+  [EMBED: Synthesia - #1 AI Video Generator] Create professional videos without mics, cameras, or actors with AI Video Generator with the help of AI avatars and voiceovers — in over 120 languages.
+  [URL: https://synthesia.io./]
+
+[2024-05-03T06:44:22] LukaBloomRox:
+  Today I was musing what a dApp in the CanaDAO / Verus.io ecosystem would look like since Verus dApps don't work quite the same way as EVM on-chain apps.  
+  
+  I foresee a geographically disparate cluster of nodes running our dApp with a "well known address" in front of a load balancer.  Each copy of the dApp would access on-chain services on the CanaDAO chain and its fractal subchains in order to satisfy user's queries and requests.    Each node in the CanaDAO backbone would ideally be hosted in a private home rather than in a cloud lab (truly decentralized).    
+  
+  Each node would potentially run mining/validation functions as well as host the dApp for user consumption.  
+  
+  With this said, realistically I expect that temporarily scaling up for big votes (ie. nation wide referendums) would likely require some cloud resources (I'm thinking Digital Ocean which has so far been quite censorship resistant when challenged to take down resources that some groups don't agree with).  
+  
+  https://blog.bytebytego.com/i/103707419/what-are-the-common-load-balancing-algorithms
+
+  [EMBED: EP47: Common Load-balancing Algorithms] This week’s system design refresher: Top 5 Uses of Redis (Youtube video) Common load-balancing algorithms Types of VPNs Possible experiment platform architecture Top 5 Uses of Redis Most people think Redis is just for caching. But Redis can do so much more than that. It is good for:
+  [URL: https://blog.bytebytego.com/i/103707419/what-are-the-common-load-balancing-algorithms]
+
+[2024-07-05T09:29:10] Blain Cellars:
+  Here's something that a friend of mine created a few years ago.  I don't know if it's something we can use or not.  https://github.com/arizakevin/Pollster
+
+  [EMBED: GitHub - arizakevin/Pollster: Polls is a Django app to conduct Web-...] Polls is a Django app to conduct Web-based polls. For each question, visitors can choose between a fixed number of answers. - arizakevin/Pollster
+  [URL: https://github.com/arizakevin/Pollster]
+
+[2024-10-11T05:23:26] Monkins:
+  @RyanCoordinator HI, yes the bounty is real, the biggest hurdle so far is for any designer to understand how to get a state root proof from solana  for a transaction that happens on there like the eth_getproof
+  https://docs.alchemy.com/reference/eth-getproof
+  did you leave the Verus server?
