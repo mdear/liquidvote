@@ -9,7 +9,7 @@
 <h3 align="center"><em>A Decentralized Democratic Operating System<br/>for Canada — and the World</em></h3>
 
 <p align="center">
-  <strong>White Paper · v1.0 · March 2026</strong><br/>
+  <strong>White Paper · v1.1 · March 2026</strong><br/>
   <a href="https://liquidvote.ca">liquidvote.ca</a>
 </p>
 
@@ -23,7 +23,7 @@
 
 <p align="center">
 <strong>Authors</strong><br/>
-Myles Dear · Kyle Kemper · Judy (Gramma'J)<br/>
+Myles Dear · Kyle Kemper<br/>
 and the LiquidVote community
 </p>
 
@@ -952,7 +952,6 @@ Canada has 13 provinces/territories with ~717 total provincial ridings, ~3,500 m
 
 **What exists today:**
 - A dedicated technical architect (Myles Dear / LukaBloomRox)
-- A tireless community researcher and archivist (Gramma'J)
 - A political liaison with real-world deployment contacts (Blain Cellars)
 - Periodic contributions from Gregory Arago (Vote Smash), Monkins (Verus expertise), and others
 - A substantial body of research, design, and documentation (this white paper among it)
@@ -1134,7 +1133,6 @@ LiquidVote is built by a volunteer community of Canadians passionate about gover
 |---|---|---|
 | **Kyle Kemper** | Founder & Visionary | Author of *CanaDAO: How We Return Power to The People*; former Executive Director, Blockchain Association of Canada |
 | **Myles Dear** | Technical Lead & Architect | 28+ years in software engineering (Cisco, Ericsson); Python, C/C++, blockchain |
-| **Judy (Gramma'J)** | Community Researcher & Archivist | Meticulously categorized all community research; meeting facilitator |
 | **Blain Cellars** | Political Liaison | Chair of Calgary political associations; LiquidFeedback hosting; real-world deployment contacts |
 | **Gregory Arago** | Governance Critic & Contributor | Developer of Vote Smash prototype; connected project to Plexus |
 | **Monkins (Chris)** | Verus Technical Advisor | Deep expertise in Verus blockchain, PBaaS, and VerusID |
@@ -1160,4 +1158,5 @@ We welcome new contributors from all backgrounds, skill sets, and political pers
 
 | Version | Date | Author | Summary of Changes |
 |---------|------|--------|--------------------|
+| 1.1 | 2026-03-19 | Myles Dear | Removed a team member from the document at their request. |
 | 1.0 | 2026-03-16 | Myles Dear | Initial whitepaper: compiled from 16+ working sessions. Covers vision, identity, deliberation, delegation, voting, shadow parliament, civic education, architecture, security, phased delivery, 6-stream funding model, legal framework, governance, and known gaps. Incorporates all-on-chain correction, three-tier voting, participation-scaled chains, GaaS-Government (municipalities only), light-client staking pool model, PII/ZK privacy guarantees, and 100-year horizon. |

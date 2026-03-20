@@ -1028,7 +1028,7 @@ Level 4: GOVERNANCE CONTRIBUTOR
   └─ Complete: "Platform Governance" course + X months active
   └─ Unlocks: Can propose constitutional changes to LiquidVote itself
 ```
-> Source: #🧠︱learn, Gramma'J, Jul 2022; WS12
+> Source: #🧠︱learn, Jul 2022; WS12
 
 ### 5.2 Courseware Architecture
 

@@ -116,7 +116,7 @@ The team adopted a **100-year horizon** and rejected confrontational language in
 On July 19, 2022, LukaBloomRox discovered **LiquidFeedback** — the open-source liquid democracy software from Germany built by Interaktive Demokratie e.V. This became a turning point:
 
 > *"[LiquidFeedback] has appendices that show all the algorithms they use to sort issues up for debate, as well as suggestions within these issues, to ensure minorities get a voice but noisy minorities are filtered."*
-> — Gramma'J, #Liquid Democracy, 2022-11-08
+> — #Liquid Democracy, 2022-11-08
 
 The team studied the LiquidFeedback white paper extensively, noting its Schulze beatpath ranked-choice voting, phased deliberation model, and PostgreSQL backend.
 
@@ -160,8 +160,8 @@ A persistent thread throughout Phase 2 was the broader Canadian electoral reform
 > *"It seems to me that moving from FPTP to PR is, at best, like going from horse and buggy to a Model-T. The Fair Vote Canada discussion group is amazingly active, but they ignore the tail wagging the dog problem, and they have been completely uninterested in my suggestions that some form of liquid democracy would be FAR superior."*
 
 Key events tracked by the team:
-- **London, Ontario ranked ballot saga:** The city adopted ranked-choice voting in 2018, only to have it **removed by the Ford government** via Bill in October 2020. Gramma'J documented this with a quote from Dave Meslin (#🌐︱other-orgs, 2022-10-13). Cambridge and Kingston were also exploring ranked-choice ballots.
-- **Alaska ranked-choice voting under attack** — Gramma'J tracked efforts to repeal Alaska's open nonpartisan primary and ranked-choice general election (#🌐︱other-orgs, 2022-08-29).
+- **London, Ontario ranked ballot saga:** The city adopted ranked-choice voting in 2018, only to have it **removed by the Ford government** via Bill in October 2020. The team documented this with a quote from Dave Meslin (#🌐︱other-orgs, 2022-10-13). Cambridge and Kingston were also exploring ranked-choice ballots.
+- **Alaska ranked-choice voting under attack** — The team tracked efforts to repeal Alaska's open nonpartisan primary and ranked-choice general election (#🌐︱other-orgs, 2022-08-29).
 - **Charter Challenge for Fair Voting:** LukaBloomRox flagged a constitutional challenge (charterchallenge.ca) with a **court date of September 2023**, arguing that Canada's first-past-the-post system violates the Charter of Rights (#💼︱legal-and-tax, 2023-05-18).
 - **Ontario Citizens' Assembly on Electoral Reform:** RyanCoordinator shared the official government document from citizensassembly.gov.on.ca (#💬︱general-chat, 2022-08-04).
 - **Elon Musk on direct democracy:** LukaBloomRox noted Musk's public statement that it should be harder to create laws than to remove them, resonating with the project's "100-year horizon" approach (#💬︱general-chat, 2022-05-14).
@@ -178,7 +178,7 @@ The team surveyed real-world citizen assembly experiments to validate the delibe
 - **WeGovNow:** A three-year EU-funded trial across three European cities with **10,000+ participants** using LiquidFeedback — one of the largest liquid democracy deployments ever (#⚖︱governance, 2022-12-31).
 - **Yorkshire Citizen Consultation:** Used LiquidFeedback for regional policy input (#⚖︱governance, 2023-01-03).
 - **LiquidFriesland:** A German county's liquid democracy experiment, studied for lessons on adoption and attrition (#🧐︱research, 2022-12-26).
-- **National Citizens' Inquiry (Canada):** Preston Manning announced a national citizens' inquiry, tracked by Gramma'J (#🌐︱other-orgs, 2022-11-03), with follow-up "way forward" discussions in late 2023.
+- **National Citizens' Inquiry (Canada):** Preston Manning announced a national citizens' inquiry, tracked by the team (#🌐︱other-orgs, 2022-11-03), with follow-up "way forward" discussions in late 2023.
 - **Lawrence Lessig's deliberations.us:** Recommended by Joshua Tan (Metagov) as a reference deliberation platform (#🌐︱other-orgs, 2023-01-08).
 
 ### Direct vs. Representative Democracy Philosophy (March–May 2022)
@@ -203,7 +203,7 @@ He was skeptical of Arweave's "pay once, store forever" model (#🌐︱other-org
 
 **LukaBloomRox** analyzed Arweave's storage endowment economic model in detail — a 200-year archival guarantee funded by declining storage costs, but with possible Ponzi-scheme concerns (#🌐︱other-orgs, 2022-06-08).
 
-**Gramma'J** introduced **Jackal Protocol** (Cosmos ecosystem) as a "decentralized Dropbox" with instant retrieval, unlike Arweave's archival focus (#🌐︱other-orgs, 2022-10-10). The distinction was clarified: Arweave was archival (not instantly retrievable), while Jackal was live-access. **Sia SkyNet** was also compared for short-term decentralized storage.
+A community researcher introduced **Jackal Protocol** (Cosmos ecosystem) as a "decentralized Dropbox" with instant retrieval, unlike Arweave's archival focus (#🌐︱other-orgs, 2022-10-10). The distinction was clarified: Arweave was archival (not instantly retrievable), while Jackal was live-access. **Sia SkyNet** was also compared for short-term decentralized storage.
 
 **Monkins** noted a critical IPFS limitation — files are **garbage collected if not pinned** — and suggested Filecoin as the incentivized pinning layer (#🌐︱other-orgs, 2023-01-24). Monkins personally preferred Arweave and stored VerusID bio data on it.
 
@@ -215,7 +215,7 @@ This crystallized the **on-chain vs. off-chain boundary**: voting results on-cha
 ### BC Self-Sovereign Identity Pilots (August 2022–February 2024)
 British Columbia's pioneering SSI work was tracked closely:
 
-- **Gramma'J** reported (#🌐︱other-orgs, 2022-08-26): *"British Columbia has been at the forefront with Self-Sovereign Identity… Manning published a book, Self-Sovereign Identity… contains a chapter titled 'Canada: Enabling Self-Sovereign Identity' — Chapter 23."*
+- A community researcher reported (#🌐︱other-orgs, 2022-08-26): *"British Columbia has been at the forefront with Self-Sovereign Identity… Manning published a book, Self-Sovereign Identity… contains a chapter titled 'Canada: Enabling Self-Sovereign Identity' — Chapter 23."*
 - **Sovrin** was identified as the organization powering BC's SSI provider (#🌐︱other-orgs, 2022-08-28).
 - Alberta and BC both offered **CRA sign-in via Digital ID** (#🌐︱other-orgs, 2022-08-29).
 - **DIACC Proof of Concept report:** LukaBloomRox reviewed BC Government's verifiable credential issuer kit POC via diacc.ca and bc-digital-trust (#🍁︱british-colombia, 2024-02-06).
@@ -231,7 +231,7 @@ British Columbia's pioneering SSI work was tracked closely:
 **Source:** Session PDFs/channels, #Snapshot, #Vocdoni, #Aragon
 
 ### Session 15: Wallet Security Comparison
-Gramma'J produced a comprehensive **Wallet Security Comparison** spreadsheet evaluating SSI wallet solutions (BC Wallet, Jolocom, Lissi, esatus, Spherity) comparing key storage, authentication, and recovery mechanisms.
+The team produced a comprehensive **Wallet Security Comparison** spreadsheet evaluating SSI wallet solutions (BC Wallet, Jolocom, Lissi, esatus, Spherity) comparing key storage, authentication, and recovery mechanisms.
 
 ### DID Requirements Specification (October 22, 2022)
 LukaBloomRox published the most detailed requirements specification in the project's history (#🧐︱research, 2022-10-22):
@@ -454,24 +454,24 @@ A key strategic principle was established: **CanaDAO must be rent-free for end u
 The #💼︱legal-and-tax channel became a hub for exploring how CanaDAO/LiquidVote could exist within legal systems:
 
 - **Ooki DAO enforcement action:** LukaBloomRox tracked the CFTC's precedent-setting ruling that treated a DAO as a legal person — a cautionary example demonstrating that ignoring legal structure was not an option (#💼︱legal-and-tax, 2023-06-18).
-- **LexDAO engagement:** Gramma'J discovered LexDAO — a *"cutting-edge, decentralized collective of forward-thinking lawyers"* (#🌐︱other-orgs, 2023-06-15). LukaBloomRox and Toronto lawyer **StinkyPinky (Andres Dovale)** explored pro bono legal support through LexDAO (#💼︱legal-and-tax, 2023-06-26).
+- **LexDAO engagement:** A community researcher discovered LexDAO — a *"cutting-edge, decentralized collective of forward-thinking lawyers"* (#🌐︱other-orgs, 2023-06-15). LukaBloomRox and Toronto lawyer **StinkyPinky (Andres Dovale)** explored pro bono legal support through LexDAO (#💼︱legal-and-tax, 2023-06-26).
 - **"Code Deference" and Firm Protocol:** StinkyPinky introduced the key legal concept (#💼︱legal-and-tax, 2023-07-11):
   > *"Whatever happens on-chain is subsequently recognized by the bylaws as a valid corporate action, i.e. 'code deference'."*
   
   This referenced the **Firm Protocol** academic paper (SSRN), which proposed a legal architecture where a corporation's bylaws explicitly recognize blockchain-recorded actions as binding corporate decisions.
-- **Wyoming DAO Acts:** LukaBloomRox analyzed Wyoming's pioneering DAO legislation but noted limitations (#⚖︱governance, 2023-06-19). Gramma'J tracked subsequent Wyoming DAO bill updates (#⚖︱governance, 2024-03-17).
-- **Jacob Robinson podcast:** Gramma'J found a Canadian lawyer specifically focused on legal frameworks for blockchains and DAOs (#🌐︱other-orgs, 2023-01-05).
+- **Wyoming DAO Acts:** LukaBloomRox analyzed Wyoming's pioneering DAO legislation but noted limitations (#⚖︱governance, 2023-06-19). The team tracked subsequent Wyoming DAO bill updates (#⚖︱governance, 2024-03-17).
+- **Jacob Robinson podcast:** A community researcher found a Canadian lawyer specifically focused on legal frameworks for blockchains and DAOs (#🌐︱other-orgs, 2023-01-05).
 - **CanaDAO trademark registration:** Estimated at **$3,500 + $750 for logo** (#💼︱legal-and-tax, 2022-08-25).
-- **LexDAO risk strategy:** A Crypto Valley Association research paper on DAO risk management was reviewed (#🌐︱other-orgs, 2023-11-30). Gramma'J shared a pivotal reframing from a LexDAO member: *"Focus as little as possible on cryptocurrency and more towards cryptography and how that can help improve existing systems"* (#💬︱general-chat, 2023-11-19).
+- **LexDAO risk strategy:** A Crypto Valley Association research paper on DAO risk management was reviewed (#🌐︱other-orgs, 2023-11-30). A community researcher shared a pivotal reframing from a LexDAO member: *"Focus as little as possible on cryptocurrency and more towards cryptography and how that can help improve existing systems"* (#💬︱general-chat, 2023-11-19).
 - **Canadian tax expertise:** **cryptotaxlawyr** joined the Discord (2024-01-14), identifying as a Canadian tax lawyer with practice in traditional and Web3-focused tax planning, tax litigation, and corporate tax — a potential future advisor.
 
 ### Digital Identity Constitutional Concerns (August 2022–February 2024)
 Running parallel to the SSI technical research was a thread of deep concern about **government overreach in digital identity**:
 
-- **JCCF Workshop:** Gramma'J flagged the Justice Centre for Constitutional Freedoms' workshop on *"The growing threat of Digital ID technologies in Canada"* (#🌐︱other-orgs, 2022-08-14).
-- **WHO Digital Passport:** Gramma'J tracked the WHO's digital passport/ID system tied to pandemic treaty negotiations (#🌐︱other-orgs, 2022-06-29).
-- **Known Traveler Digital ID:** Gramma'J reported on a **$105 million Liberal government partnership with the World Economic Forum** for a Known Traveler Digital ID program (#💬︱general-chat, 2022-10-05).
-- **Bill C-26 Backdoors:** Gramma'J highlighted a Globe and Mail article exposing that Ottawa was seeking power to create **secret backdoors in Canadian networks** (#🧐︱research, 2024-05-30). LukaBloomRox's response was unequivocal:
+- **JCCF Workshop:** The team flagged the Justice Centre for Constitutional Freedoms' workshop on *"The growing threat of Digital ID technologies in Canada"* (#🌐︱other-orgs, 2022-08-14).
+- **WHO Digital Passport:** The team tracked the WHO's digital passport/ID system tied to pandemic treaty negotiations (#🌐︱other-orgs, 2022-06-29).
+- **Known Traveler Digital ID:** The team reported on a **$105 million Liberal government partnership with the World Economic Forum** for a Known Traveler Digital ID program (#💬︱general-chat, 2022-10-05).
+- **Bill C-26 Backdoors:** The team highlighted a Globe and Mail article exposing that Ottawa was seeking power to create **secret backdoors in Canadian networks** (#🧐︱research, 2024-05-30). LukaBloomRox's response was unequivocal:
   > *"NO BACK DOORS FOR CANADAO. Period."*
   > — #🧐︱research, 2024-06-07
 - **Pan-Canadian Trust Framework (PCTF):** LukaBloomRox critiqued it as *"very heavy on full disclosure, no zero knowledge proof"* — meaning it required revealing personal data rather than proving attributes without disclosure (#🧐︱research, 2023-10-10).
@@ -733,7 +733,6 @@ The last messages in the Discord were from March 2026, with gregoryarago sharing
 | Kyle Kemper | Kemper \| Degent General | Founder, author of Booklet #1, public face | 2022–present |
 | Corey | Cdogg | Community Lead, ran WS3–39, Twitter/meeting coordinator | 2022-06 to 2024-02 |
 | Myles Dear | LukaBloomRox, mdear | Technical Lead, software architect, 28+ years experience | 2022-05 to present |
-| Judy | Gramma'J | Researcher, archivist, meeting facilitator, categorized all Discord posts | 2022-06 to present |
 | Ryan | RyanCoordinator | Early contributor, Snapshot tester, accountability voice | 2022-05 to 2024-08 (intermittent) |
 | Chris | Monkins | Verus community developer, Verus technical expert | 2023-01 to 2023-10 |
 | Darcy | deeehm, DM | Technical contributor, Verus testing, IPFS/OrbitDB | 2023-01 to 2023-04 |

@@ -180,7 +180,6 @@ def extract_topics_from_messages(messages):
         
         # Specific Projects / People
         'blain cellars / calgary': r'(?:blain|cellars|calgary|wildrose|UPC)',
-        'gramma.*j / judy': r'(?:gramma|judy|meeting notes)',
         'navid / mangrovesdb': r'(?:navid|mangrovesdb|mangroves)',
         'deeehm / dev': r'(?:deeehm)',
         'miketout / toutonghi': r'(?:miketout|toutonghi|mike t)',

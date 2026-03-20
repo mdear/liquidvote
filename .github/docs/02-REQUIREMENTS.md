@@ -97,7 +97,7 @@ The system MAY implement a reputation/credibility scoring system. Reputation sco
 - Subjective and time-limited (rolling year average)
 - Tag-annotated (e.g., high Environmental credibility, low Foreign Policy credibility)
 - Decoupled from voting power
-> Source: #⚖︱governance, LukaBloomRox, Apr 2024; Gramma'J opposition noted
+> Source: #⚖︱governance, LukaBloomRox, Apr 2024
 
 ### GOV-007: Apathy Safeguards
 The system MUST implement mechanisms to combat delegation apathy (the "super-delegate" problem observed in German Pirate Party's LiquidFeedback):
@@ -238,7 +238,7 @@ Initiative creators SHOULD have the right to add "prerequisites" — quizzes or 
 
 ### DLB-004: Minority Voice Protection
 The system MUST implement algorithmic sorting that ensures minority perspectives are surfaced, while filtering out "noisy minorities" who game the system.
-> Source: #Liquid Democracy, Gramma'J, Nov 2022
+> Source: #Liquid Democracy, Nov 2022
 
 ### DLB-005: Real-Time Sentiment Indicators
 The deliberation platform SHOULD display real-time sentiment indicators during discussions.
