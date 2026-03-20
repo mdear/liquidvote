@@ -1304,7 +1304,7 @@ Gregory's demand for this to be *"officially in writing"* was valid. This white 
 
 LiquidVote needs **you.** Whether you are:
 
--- **A developer** — Our codebase is open source. We need frontend engineers, blockchain developers, ZK circuit designers, and DevOps specialists. Contribute at [github.com/liquidvote](https://github.com/).
+-- **A developer** — Our codebase is open source. We need frontend engineers, blockchain developers, ZK circuit designers, and DevOps specialists. Contribute at [github.com/mdear/liquidvote](https://github.com/mdear/liquidvote).
 
 -- **A teacher** — We are looking for high school civics and political science teachers from across Canada to help author the first generation of civic education courses that will prepare citizens to govern.
 
@@ -1434,7 +1434,7 @@ We welcome new contributors from all backgrounds, skill sets, and political pers
   <strong>LiquidVote</strong><br/>
   <em>Build the model. Make the old one obsolete.</em><br/><br/>
   <a href="https://liquidvote.ca">liquidvote.ca</a> · 
-  <a href="https://github.com/">GitHub</a> · 
+  <a href="https://github.com/mdear/liquidvote">GitHub</a> · 
   <a href="https://discord.gg/liquidvote">Discord</a>
   <br/><br/>
   <em>Copyright © 2026 LiquidVote Contributors · No rights reserved · Creative Commons Zero (CC0)</em>
