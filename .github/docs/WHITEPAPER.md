@@ -152,6 +152,18 @@ and the LiquidVote community
 
 </div>
 
+## Table of Figures
+
+| Figure | Title | Section |
+|--------|-------|---------|
+| 1 | Deliberation Four Phases | [§8 Deliberation](#8-deliberation--where-ideas-grow) |
+| 2 | Topic-Based Delegation | [§9 Delegation](#9-delegation--liquid-representation) |
+| 3 | Delegation Reward Decay | [§9 Delegation](#9-delegation--liquid-representation) |
+| 4 | Shadow Parliament Flow | [§11 Shadow Parliament](#11-the-shadow-parliament) |
+| 5 | Civic Education Learning Tree | [§12 Civic Education](#12-civic-education--learn-to-govern) |
+| 6 | Five-Layer Architecture Stack | [§14 The Five Layers](#14-the-five-layers) |
+| 7 | Fractal Blockchain Hierarchy | [§14 Fractal Blockchains](#fractal-blockchains--how-liquidvote-scales-to-a-nation) |
+
 <div style="break-before: page;"></div>
 
 ## Executive Summary
@@ -382,16 +394,27 @@ Voting without deliberation is just opinion polling. LiquidVote's deliberation e
 
 ### The Four Phases
 
-```
-  ┌─────────────┐     ┌──────────────┐     ┌─────────┐     ┌────────┐
-  │  DISCUSSION  │────►│ VERIFICATION │────►│ VOTING  │────►│ RESULT │
-  │              │     │              │     │         │     │        │
-  │ Propose ideas│     │ Freeze ideas │     │ Ranked  │     │Schulze │
-  │ Add competing│     │ Verify       │     │ secret  │     │method  │
-  │ initiatives  │     │ supporters   │     │ or open │     │winner  │
-  │ Suggest      │     │ Administer   │     │ ballot  │     │        │
-  │ improvements │     │ prerequisites│     │         │     │        │
-  └─────────────┘     └──────────────┘     └─────────┘     └────────┘
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+graph LR
+    D["**Discussion**<br/>Propose ideas<br/>Add competing initiatives<br/>Suggest improvements"]
+    V["**Verification**<br/>Freeze ideas<br/>Verify supporters<br/>Administer prerequisites"]
+    Vo["**Voting**<br/>Ranked secret<br/>or open ballot"]
+    R["**Result**<br/>Schulze method<br/>winner"]
+
+    D --> V --> Vo --> R
+
+    classDef phase1 fill:#4a90d9,stroke:#2c6cb0,stroke-width:2px
+    classDef phase2 fill:#8a78a8,stroke:#6e5c90,stroke-width:2px
+    classDef phase3 fill:#34a870,stroke:#1e8850,stroke-width:2px
+    classDef phase4 fill:#c49858,stroke:#a87c3c,stroke-width:2px
+
+    class D phase1
+    class V phase2
+    class Vo phase3
+    class R phase4
+
+    linkStyle 0,1,2 stroke:#4a90d9,stroke-width:2px
 ```
 
 **What makes this different from a poll:**
@@ -407,11 +430,30 @@ Voting without deliberation is just opinion polling. LiquidVote's deliberation e
 
 Delegation is the beating heart of liquid democracy. In LiquidVote, you can assign your vote on any topic to a delegate you trust:
 
-```
-  You ──[Environment]──► Dr. Sarah Chen (climate scientist)
-  You ──[Education]──────► Marcus Williams (teacher)
-  You ──[Healthcare]─────► (keep for yourself — vote directly)
-  You ──[Everything else]► Aunt Jean (general trust)
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+graph LR
+    You["**You**"]
+    SC["Dr. Sarah Chen<br/>_climate scientist_"]
+    MW["Marcus Williams<br/>_teacher_"]
+    HC["**Vote directly**"]
+    AJ["Aunt Jean<br/>_general trust_"]
+
+    You -->|Environment| SC
+    You -->|Education| MW
+    You -->|Healthcare| HC
+    You -->|Everything else| AJ
+
+    classDef voter fill:#4a90d9,stroke:#2c6cb0,stroke-width:2px
+    classDef delegate fill:#34a870,stroke:#1e8850,stroke-width:2px
+    classDef direct fill:#c49858,stroke:#a87c3c,stroke-width:2px
+
+    class You voter
+    class SC,MW,AJ delegate
+    class HC direct
+
+    linkStyle 0,1,3 stroke:#34a870,stroke-width:2px
+    linkStyle 2 stroke:#c49858,stroke-width:2px
 ```
 
 Your delegates can re-delegate to further experts (transitive delegation), creating chains of trust. At every point in the chain:
@@ -436,14 +478,37 @@ Why would anyone accept the responsibility of being a delegate? In LiquidVote, d
 
 **How it works:** When a voter delegates, 25% of their staking-pool reward flows up the delegation chain with **geometric decay** — each hop halves the amount. The voter keeps the other 75%. Voters who vote directly keep 100%.
 
-```
-  Voter's staking-pool reward: 32 units (example)
-    ├── 75% kept by voter: 24 units
-    └── 25% delegation pool: 8 units
-          ├── D₁ (direct delegate): 4 units    (50% of pool)
-          ├── D₂ (delegate's delegate): 2 units (25%)
-          ├── D₃: 1 unit (12.5%)
-          └── ... halves at each hop
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+graph TD
+    R["**Staking reward: 32 units**"]
+    VK["75% kept by voter<br/>24 units"]
+    DP["25% delegation pool<br/>8 units"]
+    D1["D1 direct delegate<br/>4 units — 50% of pool"]
+    D2["D2 delegate's delegate<br/>2 units — 25%"]
+    D3["D3: 1 unit — 12.5%"]
+    DN["... halves at each hop"]
+
+    R --> VK
+    R --> DP
+    DP --> D1
+    DP --> D2
+    DP --> D3
+    DP --> DN
+
+    classDef reward fill:#4a90d9,stroke:#2c6cb0,stroke-width:2px
+    classDef voter fill:#34a870,stroke:#1e8850,stroke-width:2px
+    classDef pool fill:#c49858,stroke:#a87c3c,stroke-width:2px
+    classDef delegate fill:#8a78a8,stroke:#6e5c90,stroke-width:2px
+
+    class R reward
+    class VK voter
+    class DP pool
+    class D1,D2,D3,DN delegate
+
+    linkStyle 0 stroke:#34a870,stroke-width:2px
+    linkStyle 1 stroke:#c49858,stroke-width:2px
+    linkStyle 2,3,4,5 stroke:#8a78a8,stroke-width:2px
 ```
 
 **The "inverted pyramid":** Unlike traditional power structures where those at the top earn the most, LiquidVote's degradation function ensures that the **direct delegate** — the person closest to the voter — earns the largest share. Being a trusted, accessible community representative is more rewarding than being a distant power-broker.
@@ -494,22 +559,28 @@ LiquidVote solves this with **zero-knowledge proofs.** When you vote:
 
 One of LiquidVote's most powerful features is the **Shadow Parliament**: a live mirror of actual government legislation where citizens deliberate and vote on the same bills that Parliament is considering.
 
-```
-  Government introduces Bill C-XXX
-         │
-         ▼
-  LiquidVote automatically federates the bill
-         │
-         ▼
-  Citizens deliberate using the full
-  LiquidFeedback initiative model
-         │
-         ▼
-  Citizens vote using Schulze ranked-choice
-         │
-         ▼
-  Result: the citizen signal on Bill C-XXX
-  is published and shared with elected officials
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+graph TD
+    A["Gov introduces Bill C-XXX"]
+    B["LiquidVote federates<br/>the bill automatically"]
+    C["Citizens deliberate via<br/>LiquidFeedback initiative model"]
+    D["Citizens vote using<br/>Schulze ranked-choice"]
+    E["Citizen signal published<br/>& shared with officials"]
+
+    A --> B --> C --> D --> E
+
+    classDef gov fill:#5a7a90,stroke:#3e5e74,stroke-width:2px
+    classDef platform fill:#4a90d9,stroke:#2c6cb0,stroke-width:2px
+    classDef citizen fill:#34a870,stroke:#1e8850,stroke-width:2px
+    classDef result fill:#c49858,stroke:#a87c3c,stroke-width:2px
+
+    class A gov
+    class B platform
+    class C,D citizen
+    class E result
+
+    linkStyle 0,1,2,3 stroke:#4a90d9,stroke-width:2px
 ```
 
 The Shadow Parliament covers **all three levels of government** — federal, provincial, and municipal. Bills are automatically presented to users based on their geographic jurisdiction. Over time, this creates an unprecedented, continuous, granular record of what Canadians actually want — not what pollsters infer from a sample of 1,000 phone calls.
@@ -525,26 +596,30 @@ LiquidVote does not assume that every citizen is prepared to vote on every issue
 
 ### The Learning Tree
 
-```
-  Level 0: OBSERVER
-   └── Create account, verify email
-   └── >>> View issues, participate in open polls
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+graph TD
+    L0["**Level 0: Observer**<br/>Create account, verify email<br/>_View issues, join open polls_"]
+    L1["**Level 1: Citizen**<br/>Complete 'How Democracy Works'<br/>_Deliberate, delegate, join all polls_"]
+    L2["**Level 2: Topic Learner**<br/>Complete a topic course<br/>_Qualify as delegate in that topic_"]
+    L3["**Level 3: Topic Expert**<br/>Advanced course + endorsement<br/>_Author courses, issue credentials_"]
+    L4["**Level 4: Governance Contributor**<br/>Platform governance course<br/>_Propose changes to LiquidVote_"]
 
-  Level 1: CITIZEN
-   └── Complete "How Democracy Works" (5 modules)
-   └── >>> Deliberate, delegate, and join all polls
+    L0 --> L1 --> L2 --> L3 --> L4
 
-  Level 2: TOPIC LEARNER
-   └── Complete a topic course (e.g., "Environmental Policy 101")
-   └── >>> Qualify as a delegate in that topic
+    classDef level0 fill:#5a7a90,stroke:#3e5e74,stroke-width:2px
+    classDef level1 fill:#4a90d9,stroke:#2c6cb0,stroke-width:2px
+    classDef level2 fill:#34a870,stroke:#1e8850,stroke-width:2px
+    classDef level3 fill:#8a78a8,stroke:#6e5c90,stroke-width:2px
+    classDef level4 fill:#c49858,stroke:#a87c3c,stroke-width:2px
 
-  Level 3: TOPIC EXPERT
-   └── Advanced course + community endorsement
-   └── >>> Author courses, serve as credential issuer
+    class L0 level0
+    class L1 level1
+    class L2 level2
+    class L3 level3
+    class L4 level4
 
-  Level 4: GOVERNANCE CONTRIBUTOR
-   └── Platform governance course + sustained participation
-   └── >>> Propose changes to LiquidVote itself
+    linkStyle 0,1,2,3 stroke:#4a90d9,stroke-width:2px
 ```
 
 Each course completion is written as a **badge on your VerusID** — a W3C Verifiable Credential that is cryptographically provable and optionally time-limited (requiring periodic refresher training).
@@ -689,27 +764,30 @@ LiquidVote is built entirely on proven, open-source, decentralized technology:
 
 ## 14. The Five Layers
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│    Layer 5: PRESENTATION                                        │
-│    Angular SPA · Cordova mobile · WCAG 2.1 / AODA               │
-├─────────────────────────────────────────────────────────────────┤
-│    Layer 4: LIQUIDVOTE EXTENSIONS                                │
-│    Gamified learning · Shadow Parliament · Geofencing            │
-│    Multi-tier KYC · AI video pipeline · Credential cookies       │
-├─────────────────────────────────────────────────────────────────┤
-│    Layer 3: LIQUIDFEEDBACK CORE                                  │
-│    Schulze voting · Phased deliberation · Initiative model       │
-│    Minority voice algorithms · Democratic revision control       │
-├─────────────────────────────────────────────────────────────────┤
-│    Layer 2: DISTRIBUTED DATABASE                                 │
-│    PostgreSQL + WLC consensus · Write-once-read-many             │
-│    SQL-99 triggers · Tamper-evident · Recoverable                │
-├─────────────────────────────────────────────────────────────────┤
-│    Layer 1: VERUS BLOCKCHAIN                                     │
-│    VerusID (L1 identity) · PBaaS sub-chains · ZK-SNARKs          │
-│    50% PoW / 50% PoS · Quantum resistance · Ethereum bridge      │
-└─────────────────────────────────────────────────────────────────┘
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+graph TD
+    L5["**Layer 5: Presentation**<br/>Angular SPA · Cordova mobile<br/>WCAG 2.1 / AODA"]
+    L4["**Layer 4: LiquidVote Extensions**<br/>Gamified learning · Shadow Parliament<br/>Geofencing · Multi-tier KYC · AI pipeline"]
+    L3["**Layer 3: LiquidFeedback Core**<br/>Schulze voting · Phased deliberation<br/>Initiative model · Minority voice"]
+    L2["**Layer 2: Distributed Database**<br/>PostgreSQL + WLC consensus<br/>Write-once-read-many · Tamper-evident"]
+    L1["**Layer 1: Verus Blockchain**<br/>VerusID · PBaaS sub-chains · ZK-SNARKs<br/>50% PoW / 50% PoS · Quantum resistance"]
+
+    L5 --> L4 --> L3 --> L2 --> L1
+
+    classDef layer5 fill:#4a90d9,stroke:#2c6cb0,stroke-width:2px
+    classDef layer4 fill:#8a78a8,stroke:#6e5c90,stroke-width:2px
+    classDef layer3 fill:#34a870,stroke:#1e8850,stroke-width:2px
+    classDef layer2 fill:#c49858,stroke:#a87c3c,stroke-width:2px
+    classDef layer1 fill:#5a7a90,stroke:#3e5e74,stroke-width:2px
+
+    class L5 layer5
+    class L4 layer4
+    class L3 layer3
+    class L2 layer2
+    class L1 layer1
+
+    linkStyle 0,1,2,3 stroke:#8a8a8a,stroke-width:2px
 ```
 
 <div style="break-before: page;"></div>
@@ -774,22 +852,38 @@ This quote captures something profound: on a riding's voting chain, the legitima
 
 The word "fractal" is not metaphorical. Just as a PBaaS chain can be launched from the main Verus chain, PBaaS chains can themselves launch sub-chains. This creates a tree-like structure that mirrors LiquidVote's jurisdictional hierarchy:
 
-```
-Main Verus Chain
-  ├── CanaDAO National Chain
-  │     ├── Federal Referendum Tally Chain (aggregates 338 riding results)
-  │     │     ├── Riding-001 Voting Chain (Avalon, NL — ~80K voters)
-  │     │     ├── Riding-002 Voting Chain (Bonavista—Burin—Trinity — ~75K voters)
-  │     │     ├── ...
-  │     │     └── Riding-338 Voting Chain (Yukon — ~25K voters)
-  │     │
-  │     ├── Ontario Provincial Chain
-  │     │     ├── Toronto Municipal Vote Chain
-  │     │     └── Ottawa Municipal Vote Chain
-  │     ├── British Columbia Provincial Chain
-  │     │     └── Vancouver Municipal Vote Chain
-  │     └── ... (13 provinces/territories)
-  └── Other PBaaS chains (DeFi, other nations, other applications)
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+graph TD
+    subgraph L1["Main Verus Chain"]
+        subgraph L2["CanaDAO National Chain"]
+            subgraph L3_fed["Federal Referendum Tally"]
+                R1["Riding-001<br/>Avalon, NL"]
+                Rdots["· · ·"]
+                R338["Riding-338<br/>Yukon"]
+            end
+            subgraph L3_on["Ontario Provincial"]
+                TO["Toronto Municipal"]
+                OT["Ottawa Municipal"]
+            end
+            subgraph L3_bc["BC Provincial"]
+                VA["Vancouver Municipal"]
+            end
+        end
+        Other["Other PBaaS chains<br/>DeFi, other nations"]
+    end
+
+    style L1 fill:#5888a833,stroke:#3c6c904D,stroke-width:2px
+    style L2 fill:#5888a866,stroke:#3c6c908C,stroke-width:2px
+    style L3_fed fill:#5888a8A6,stroke:#3c6c90CC,stroke-width:2px
+    style L3_on fill:#5888a8A6,stroke:#3c6c90CC,stroke-width:2px
+    style L3_bc fill:#5888a8A6,stroke:#3c6c90CC,stroke-width:2px
+
+    classDef L4 fill:#5888a8,stroke:#3c6c90,stroke-width:2px
+    classDef other fill:#8a78a8,stroke:#6e5c90,stroke-width:2px
+
+    class R1,Rdots,R338,TO,OT,VA L4
+    class Other other
 ```
 
 Each level of this tree is fully independent in bandwidth and processing. A Toronto municipal vote does not compete for resources with a federal referendum. Riding 001 in Newfoundland does not compete with Riding 338 in Yukon. A community association poll does not slow down a provincial election. They all run simultaneously, on their own chains, with their own validators.
@@ -879,45 +973,45 @@ LiquidVote will be built and deployed in five phases over approximately 24 month
 
 ### Phase 1 — Foundation (Months 1–4)
 - [x] LiquidFeedback running in containerized environment
-- [x] VerusID authentication bridge
-- [x] Basic Angular frontend with issue browsing
-- [x] Verus testnet integration
+- [ ] VerusID authentication bridge
+- [ ] Basic Angular frontend with issue browsing
+- [ ] Verus testnet integration
 - **Milestone:** A small team can create identities, browse issues, and deliberate
 
 ### Phase 2 — Core Features (Months 5–8)
-- [x] Jurisdiction hierarchy (federal → provincial → municipal)
-- [x] Topic-based delegation with visualization
-- [x] Learning system MVP (3 foundational courses)
-- [x] Shadow Parliament feed (federal bills)
+- [ ] Jurisdiction hierarchy (federal → provincial → municipal)
+- [ ] Topic-based delegation with visualization
+- [ ] Learning system MVP (3 foundational courses)
+- [ ] Shadow Parliament feed (federal bills)
 - **Milestone:** A political party or municipality can pilot the platform
 
 ### Phase 3 — Decentralization (Months 9–12)
-- [x] Multi-node home deployment (10–20 infrastructure nodes)
-- [x] 10–50 dedicated mining devices in LiquidVote mining pool
-- [x] WLC database consensus layer
-- [x] ZK secret ballot prototype
-- [x] Mobile app with Verus mining on dedicated devices
+- [ ] Multi-node home deployment (10–20 infrastructure nodes)
+- [ ] 10–50 dedicated mining devices in LiquidVote mining pool
+- [ ] WLC database consensus layer
+- [ ] ZK secret ballot prototype
+- [ ] Mobile app with Verus mining on dedicated devices
 - **Milestone:** The platform runs on decentralized infrastructure with provably secret ballots
 
 ### Phase 4 — Scale (Months 13–18)
-- [x] PBaaS ephemeral voting chains
-- [x] Full gamification tree (20+ courses)
-- [x] Provincial + municipal bill feeds
-- [x] 50–200 infrastructure nodes across 8–10 provinces + 5–10 international
-- [x] 100–500 dedicated mining devices in mining pool
-- [x] ≥100 active PoW miners during referendum (merge-mining 22-chain bands)
-- [x] Voter Gas Faucet + non-custodial staking pool operational for all public voters
-- [x] First GaaS clients: 3–5 private orgs on dedicated chains
-- [x] Comprehensive stress testing (SmallBank, TPC-C, Chaos Monkey, faucet load, chain isolation)
+- [ ] PBaaS ephemeral voting chains
+- [ ] Full gamification tree (20+ courses)
+- [ ] Provincial + municipal bill feeds
+- [ ] 50–200 infrastructure nodes across 8–10 provinces + 5–10 international
+- [ ] 100–500 dedicated mining devices in mining pool
+- [ ] ≥100 active PoW miners during referendum (merge-mining 22-chain bands)
+- [ ] Voter Gas Faucet + non-custodial staking pool operational for all public voters
+- [ ] First GaaS clients: 3–5 private orgs on dedicated chains
+- [ ] Comprehensive stress testing (SmallBank, TPC-C, Chaos Monkey, faucet load, chain isolation)
 - **Milestone:** Minimum viable censorship resistance achieved; GaaS revenue active; ready for constituency-scale deployment
 
 ### Phase 5 — Production (Months 19–24)
-- [x] Public launch
-- [x] Government-level KYC integration
-- [x] 200–1,000 infrastructure nodes across all 13 provinces/territories + 20–50 international
-- [x] 500–2,000 dedicated mining devices
-- [x] Complete bilingual (English/French) support
-- [x] Independent security audit
+- [ ] Public launch
+- [ ] Government-level KYC integration
+- [ ] 200–1,000 infrastructure nodes across all 13 provinces/territories + 20–50 international
+- [ ] 500–2,000 dedicated mining devices
+- [ ] Complete bilingual (English/French) support
+- [ ] Independent security audit
 - **Milestone:** LiquidVote is available to all Canadians with strong censorship resistance
 
 <div style="break-before: page;"></div>
@@ -1450,6 +1544,7 @@ We welcome new contributors from all backgrounds, skill sets, and political pers
 
 <table class="version-table">
 <tr><th>Version</th><th>Date</th><th>Author</th><th>Summary of Changes</th></tr>
+<tr><td>1.5</td><td>2026-03-23</td><td>Myles Dear</td><td>Converted all 7 ASCII art diagrams to Mermaid (§8 Four Phases, §9 Delegation and Reward Decay, §11 Shadow Parliament, §12 Learning Tree, §14 Five Layers and Fractal Blockchains). Added Table of Figures after Table of Contents. Corrected roadmap checkboxes for incomplete items.</td></tr>
 <tr><td>1.4</td><td>2026-03-20</td><td>Myles Dear</td><td>Complete Prince PDF typesetting overhaul: removed global h1/h2 page-break rules; added explicit page-break divs and keep-together wrappers per PRINCE_FORMATTING_RULES.md. Fixed title page (removed broken emoji glyph). Converted Design Principles, Security, and Version History tables to compact HTML for single-page fit. Added Verus Falcon-512 quantum-safe distinction to No Backdoors section. Escaped all dollar signs to prevent KaTeX math interpretation. Replaced all emoji with text-safe alternatives. Fixed TOC heading stranded on its own page. Added keep-together wrappers for orphaned paragraph tails. Allowed appendix tables to break across pages.</td></tr>
 <tr><td>1.3</td><td>2026-03-19</td><td>Myles Dear</td><td>Expanded §7 Self-Sovereign Identity with detailed identity acquisition process, VerusID three-authority model (primary/revocation/recovery), and Verus Vault time-lock. Added §12a subsections for low/no-tech identity acquisition and key recovery. All VerusID claims verified against official Verus documentation and "How Verus Tames the Wild Private Key" (Crypto Letters, 2020).</td></tr>
 <tr><td>1.2</td><td>2026-03-19</td><td>Myles Dear</td><td>Typesetting improvements: added Prince PDF page-break CSS; replaced question-mark headings with declarative titles; added §7 Key Recovery subsection addressing credential loss and VerusID recovery.</td></tr>
