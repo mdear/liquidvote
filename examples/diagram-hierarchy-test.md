@@ -1,4 +1,4 @@
-# Hierarchy Diagram Test
+erarchy Diagram Test
 
 This file tests the 4-level hierarchy color system using **alpha-transparent container fills**
 to achieve automatic bi-directional hierarchy across all rendering targets:

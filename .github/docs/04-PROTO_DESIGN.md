@@ -135,6 +135,8 @@ class LivenessManager:
 
 #### 1.4.1 Verus Light Client on Mobile
 
+> **Whitepaper reference:** [WHITEPAPER.md §17 — How Voters Earn Rewards](WHITEPAPER.md#17-funding--sustainability)
+
 The LiquidVote mobile app embeds a **Verus light client** (Electrum-mode), not a full node. This is a deliberate constraint: a full Verus node (verusd) requires continuous blockchain synchronization, significant storage, and sustained CPU/memory — none of which are reasonable for a citizen's everyday mobile phone.
 
 **Verus light client capabilities (confirmed from Verus documentation):**
@@ -366,6 +368,8 @@ This means PII cannot be decrypted even if the device filesystem is cloned, beca
 > Source: WS19-22, Aug-Oct 2022
 
 ### 2.4 Delegation Reward Economics ("Trickle-Up" Incentives)
+
+> **Whitepaper reference:** [WHITEPAPER.md §9 — Delegation Rewards](WHITEPAPER.md#9-delegation--liquid-representation)
 
 **Origin:** LukaBloomRox proposed (WS53, Jun 2023) that "some of the remaining coins that the user mines but doesn't get to keep would accrue up the delegation chain... the first delegate in the chain would receive a larger piece of the pie (think Amway inverted pyramid scheme in which any new comer has the potential to earn more than the original member), the second delegate would receive a smaller piece of the pie, and so on up the chain."
 
@@ -1303,6 +1307,8 @@ WLC Consensus:
 
 ## 8. Node Economics, Infrastructure Requirements & Funding Model
 
+> **Whitepaper reference:** [WHITEPAPER.md §17 — Funding & Sustainability](WHITEPAPER.md#17-funding--sustainability)
+
 This section quantifies the concrete infrastructure needed to run LiquidVote at national scale: how many physical nodes, operated by how many people, in how many homes, at what cost — and how the whole operation pays for itself.
 
 ### 8.1 Node Roles and Populations
@@ -1445,6 +1451,8 @@ ON THE TALLY CHAIN (transient, during referendum only):
 **Key takeaway:** LiquidVote does NOT need to recruit separate "validator" populations. On voting chains, voters validate. On infrastructure chains, node operators validate. The 50/50 PoW/PoS split is handled naturally by merge-miners (PoW) and participants (PoS).
 
 ### 8.4 Censorship Resistance: How Many Home Nodes?
+
+> **Whitepaper reference:** [WHITEPAPER.md §15 — Security & Resilience](WHITEPAPER.md#15-security--resilience)
 
 The primary threat model is not a 51% attack — it is **physical seizure or legal compulsion** by a state actor attempting to shut down the network.
 
@@ -1781,6 +1789,8 @@ BOOTSTRAP SEQUENCE:
 
 #### 8.7.6 Sustainability Analysis: Does This Model Require Perpetual Donations?
 
+> **Whitepaper reference:** [WHITEPAPER.md §20.2 — Funding Model](WHITEPAPER.md#20-known-weaknesses--open-gaps--an-honest-assessment)
+
 Stream 5 (Grants & Community Funding) is, by definition, donation-dependent. The critical business question is whether Streams 1–4 can sustain operations without it.
 
 ```
@@ -2095,6 +2105,8 @@ Mining rewards distributed:
 
 ### 8.9 Voter Gas Bootstrap: Self-Funding Public Staking
 
+> **Whitepaper reference:** [WHITEPAPER.md §20.1 — The Gas Cost Problem](WHITEPAPER.md#20-known-weaknesses--open-gaps--an-honest-assessment)
+
 The founding principle is that **citizens never pay to vote.** But on a blockchain, every transaction costs gas, and staking requires holding native tokens. How do voters get staking power without buying cryptocurrency and without a government handout (with strings attached)?
 
 **Answer:** The voting chain itself generates the tokens it needs. The system self-funds through a circular loop seeded by the chain launch cost.
@@ -2201,6 +2213,8 @@ Voters never interact with cryptocurrency. The app presents a clean civic interf
 > Source: #💬︱general-chat, LukaBloomRox, Jun 2023 (self-funding model); #🏦︱treasury, Monkins, Jan 2023 (chain economics); #📝︱working-session-notes, WS33 (token gas fees)
 
 ### 8.10 Public/Private Chain Separation & Governance-as-a-Service
+
+> **Whitepaper reference:** [WHITEPAPER.md §17 — Public/Private Chain Separation](WHITEPAPER.md#17-funding--sustainability)
 
 The community deliberated early on that political parties, unions, cooperatives, and corporations should be able to use LiquidVote's infrastructure for their own governance. But a hard architectural constraint applies: **private organizational use must NEVER take capacity away from public governance at any level of government.**
 
@@ -2334,6 +2348,8 @@ CROSS-SUBSIDY FLOW:
 > Source: #💬︱general-chat, LukaBloomRox, Jun 2023 (self-funding); #🏦︱treasury, Monkins, Jan 2023 (chain economics, LP tokens, sub-ID pricing); #📝︱working-session-notes, WS33 (gas fees as utility token); Blain Cellars, Aug 2025 (UCP/PPC pitch offer)
 
 ### 8.11 Scalable Governance Economics: Resolving the Full-Scale Gap
+
+> **Whitepaper reference:** [WHITEPAPER.md §20.3 — Full-Scale Governance Cost](WHITEPAPER.md#20-known-weaknesses--open-gaps--an-honest-assessment)
 
 §8.7.7 demonstrated that the financial model — designed for occasional federal referendums — does not scale to continuous multi-level governance. The chain-per-vote assumption (10,000 VRSC each) makes Shadow Parliament operations, provincial elections, and municipal governance unaffordable at the rates described.
 

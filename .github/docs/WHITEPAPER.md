@@ -525,8 +525,6 @@ graph TD
 
 Across multiple referendums per year, a respected community figure with a few hundred delegations can earn meaningful — but not corrupting — income. This is the delegation equivalent of "running for office": earn trust, accumulate delegations, receive proportional rewards. No campaign donations, no fundraising dinners — just demonstrated civic competence.
 
-For the full economic model including the degradation function, quantified earnings tables, and perverse-incentive safeguards, see Proto-Design §2.4.
-
 <div style="break-before: page;"></div>
 
 ## 10. Voting — Private, Provable, Permanent
@@ -928,7 +926,7 @@ For LiquidVote, this means the platform can serve the entire population of Canad
 
 ### Home-Hosted Resilience
 
-In production, LiquidVote nodes run **in private homes** — not in data centers owned by companies that can be served with court orders. The quantified analysis (Proto-Design §8.4) is clear:
+In production, LiquidVote nodes run **in private homes** — not in data centers owned by companies that can be served with court orders. The quantified analysis is clear:
 
 - **10 nodes:** trivially vulnerable to coordinated seizure
 - **50 nodes across 8 provinces:** costly to attack but feasible
@@ -1018,11 +1016,11 @@ LiquidVote will be built and deployed in five phases over approximately 24 month
 
 ## 17. Funding & Sustainability
 
-LiquidVote is designed to be **free for all citizens, forever.** The platform sustains itself through **six complementary revenue streams** — no single stream must carry the entire burden. The model was originally designed around five streams for occasional federal referendums; it was subsequently extended with a sixth stream (GaaS-Government) and three structural innovations to support continuous multi-level governance across all three levels of Canadian government (see Proto-Design §8.11).
+LiquidVote is designed to be **free for all citizens, forever.** The platform sustains itself through **six complementary revenue streams** — no single stream must carry the entire burden. The model was originally designed around five streams for occasional federal referendums; it was subsequently extended with a sixth stream (GaaS-Government) and three structural innovations to support continuous multi-level governance across all three levels of Canadian government.
 
 ### Infrastructure Requirements
 
-A national-scale governance platform requires real hardware in real homes. The numbers are concrete (see the full analysis in the Proto-Design §8):
+A national-scale governance platform requires real hardware in real homes. The numbers are concrete:
 
 | Phase | Infrastructure Nodes (24/7) | Mining Devices | Provinces Covered | Censorship Resistance |
 |-------|---------------------------|---------------|-------------------|----------------------|
@@ -1102,7 +1100,7 @@ Municipalities — and only municipalities — are treated as GaaS-Government *c
 | Major City | 100,000–500,000 | \$30K–80K | \$8K–20K |
 | Metro | 500,000+ | \$80K–200K | \$20K–50K |
 
-**The critical distinction:** Government-as-customer is not government-as-funder. A municipality purchasing LiquidVote is buying a product, like buying Microsoft 365 — no strings attached, no influence on platform rules, no access to other jurisdictions' data. The platform's independence is preserved. At moderate municipal adoption (200 of 3,500 Canadian municipalities = 5.7%), this stream generates \$1M–\$6M/year — making continuous multi-level governance financially viable. See Proto-Design §8.11.3 for the full economics.
+**The critical distinction:** Government-as-customer is not government-as-funder. A municipality purchasing LiquidVote is buying a product, like buying Microsoft 365 — no strings attached, no influence on platform rules, no access to other jurisdictions' data. The platform's independence is preserved. At moderate municipal adoption (200 of 3,500 Canadian municipalities = 5.7%), this stream generates \$1M–\$6M/year — making continuous multi-level governance financially viable.
 
 ### The Charity:Water Principle
 
@@ -1110,17 +1108,15 @@ Inspired by the charity:water model: **all end-user-facing resources are free.**
 
 ### Delegation Rewards: Incentivizing Civic Leadership
 
-Beyond the six organizational revenue streams, LiquidVote includes an economic incentive for **individual delegates**. When a voter delegates, 25% of their staking-pool reward flows up the delegation chain with geometric decay — the direct delegate earns the most, and each subsequent hop halves the amount (see §9 for details). This creates a "lightweight version of running for office" where accumulating delegations provides proportional financial reward without requiring campaign fundraising. Delegation rewards are not an organizational revenue stream — they flow between individual citizens — but they are a critical part of the platform's economic design that ensures delegates have a tangible reason to serve their community responsibly. See Proto-Design §2.4 for the full quantified model.
+Beyond the six organizational revenue streams, LiquidVote includes an economic incentive for **individual delegates**. When a voter delegates, 25% of their staking-pool reward flows up the delegation chain with geometric decay — the direct delegate earns the most, and each subsequent hop halves the amount (see §9 for details). This creates a "lightweight version of running for office" where accumulating delegations provides proportional financial reward without requiring campaign fundraising. Delegation rewards are not an organizational revenue stream — they flow between individual citizens — but they are a critical part of the platform's economic design that ensures delegates have a tangible reason to serve their community responsibly.
 
 ### How Voters Earn Rewards — Without a Government Handout
 
 A frequently asked question: if voters' balances help secure the voting chain, how do they get the native tokens in the first place — without buying cryptocurrency and without taxpayer funding?
 
-The answer is elegant: **the voting chain pays for itself.** When a riding chain is launched (costing 10,000 VRSC from the operating fund), the Verus protocol generates block rewards in the chain's native currency. Infrastructure nodes bootstrap PoS during the first few hours. When voters connect, the app automatically receives a micro-grant (~0.01 native units) from the operating fund's Voter Gas Faucet — enough for 100+ transactions. The app then delegates the voter's balance to a **non-custodial staking pool** operated by LiquidVote's infrastructure nodes (see Proto-Design §1.4.1). The voter's private keys never leave their device — only staking authority is delegated via VerusID, meaning the voter retains full spending control at all times. The infrastructure nodes perform the actual PoS consensus (which requires a full node), and the voter earns PoS rewards proportional to their delegated stake — rewards that quickly exceed the initial faucet grant. The voter sees none of this complexity — they see a clean civic interface: tap to join, read the issue, vote.
+The answer is elegant: **the voting chain pays for itself.** When a riding chain is launched (costing 10,000 VRSC from the operating fund), the Verus protocol generates block rewards in the chain's native currency. Infrastructure nodes bootstrap PoS during the first few hours. When voters connect, the app automatically receives a micro-grant (~0.01 native units) from the operating fund's Voter Gas Faucet — enough for 100+ transactions. The app then delegates the voter's balance to a **non-custodial staking pool** operated by LiquidVote's infrastructure nodes. The voter's private keys never leave their device — only staking authority is delegated via VerusID, meaning the voter retains full spending control at all times. The infrastructure nodes perform the actual PoS consensus (which requires a full node), and the voter earns PoS rewards proportional to their delegated stake — rewards that quickly exceed the initial faucet grant. The voter sees none of this complexity — they see a clean civic interface: tap to join, read the issue, vote.
 
 The faucet is trivially cheap: for a national referendum, total faucet cost is ~339,000 native units against a treasury share of 10,251,360 — the faucet consumes just 3.3% of what the chains generate. No government money, no ICO, no token sale. The operating fund is fueled by GaaS revenue from private organizations, mining pool contributions, CanaDAO staking, and treasury allocations — all earned from providing useful services to willing participants.
-
-For the full economic model, see Proto-Design §8.9.
 
 <div class="keep-together">
 
@@ -1128,7 +1124,7 @@ For the full economic model, see Proto-Design §8.9.
 
 Private organizations — political parties, unions, cooperatives, corporations — use LiquidVote for their own governance on **their own dedicated PBaaS chains**, completely separate from public governance infrastructure. Even during peak private-org voting, not a single byte of bandwidth is diverted from public chains. This is not a software policy — it is enforced by the PBaaS architecture itself, where each chain is a fully independent blockchain.
 
-Private GaaS revenue cross-subsidizes free public democracy. The model: organizations pay for useful governance infrastructure; that revenue funds the operating fund that launches public voting chains and runs the voter gas faucet. No government handout required. For the full architecture and pricing, see Proto-Design §8.10.
+Private GaaS revenue cross-subsidizes free public democracy. The model: organizations pay for useful governance infrastructure; that revenue funds the operating fund that launches public voting chains and runs the voter gas faucet. No government handout required.
 
 </div>
 
@@ -1186,7 +1182,7 @@ Several community members, most notably **Gregory Arago**, have raised pointed a
 
 **The problem:** Every vote on a blockchain costs gas — a tiny transaction fee. LiquidVote's founding principle is that **citizens never pay to vote.** These two facts must be reconciled.
 
-**Current answer:** The voting chain pays for itself through a self-funding loop (Proto-Design §8.9):
+**Current answer:** The voting chain pays for itself through a self-funding loop:
 
 1. **Chain launch seeds the economy.** When LiquidVote launches a riding chain (10,000 VRSC), the Verus protocol generates block rewards in the chain's native currency — this is math, not money. No government grant required.
 2. **Infrastructure nodes bootstrap PoS.** During the first few hours, infrastructure node operators stake on the chain and validate initial blocks. The chain is live before the first citizen arrives.
@@ -1233,7 +1229,7 @@ Against estimated annual operating costs of \$320K–740K CAD, the conservative 
 
 **Our updated assessment:** The funding gap is narrower than it was. The six-stream model is materially stronger than "mobile mining alone," because it diversifies risk across streams that scale differently (GaaS-Private scales with organizational adoption, GaaS-Government scales with municipal adoption, mining scales with device count, treasury scales with voting activity). The cross-subsidy model — where private organizations and municipal governments fund public democracy by paying for their own governance infrastructure — is a genuinely new revenue opportunity with a broad addressable market. The weakest link is the bootstrap phase (Year 0–2), which still depends on grants, volunteer labor, and the first GaaS client. The model's viability hinges on three assumptions: (1) Blain Cellars or similar contacts deliver at least one paying GaaS client, (2) the Verus community continues to grow and VRSC maintains meaningful value, and (3) at least 500 people are willing to dedicate a device to mining. None of these are guaranteed. **The funding model is now concrete and plausible, but it remains untested.**
 
-**Sustainability verdict (added after business evaluation):** Grants (Stream 5) are a **bridge, not a life-support machine.** Without any grant revenue, Streams 1–4 and 6 (protocol-generated + earned: treasury allocations, staking, mining, GaaS-Private, GaaS-Government) produce more than enough revenue to sustain operations at every scale. At the pilot stage (Scenario A), Streams 1–3 produce ~\$153K/year conservatively and GaaS-Private needs to deliver ~\$167K/year to reach the \$320K minimum. At maturity (Scenario C–D), GaaS-Government (\$300K–\$6M/year) becomes the dominant growth engine. **The model does not require perpetual donations — but it does require GaaS (both Private and Government) to achieve moderate market traction. GaaS is not optional; it is the engine that makes continuous multi-level governance self-sustaining.** For the breakeven analysis, see Proto-Design §8.7.6; for the full-scale model, see §8.11.
+**Sustainability verdict (added after business evaluation):** Grants (Stream 5) are a **bridge, not a life-support machine.** Without any grant revenue, Streams 1–4 and 6 (protocol-generated + earned: treasury allocations, staking, mining, GaaS-Private, GaaS-Government) produce more than enough revenue to sustain operations at every scale. At the pilot stage (Scenario A), Streams 1–3 produce ~\$153K/year conservatively and GaaS-Private needs to deliver ~\$167K/year to reach the \$320K minimum. At maturity (Scenario C–D), GaaS-Government (\$300K–\$6M/year) becomes the dominant growth engine. **The model does not require perpetual donations — but it does require GaaS (both Private and Government) to achieve moderate market traction. GaaS is not optional; it is the engine that makes continuous multi-level governance self-sustaining.**
 
 <div style="break-before: page;"></div>
 
@@ -1252,7 +1248,7 @@ Against estimated annual operating costs of \$320K–740K CAD, the conservative 
 
 Canada has 13 provinces/territories with ~717 total provincial ridings, ~3,500 municipalities (50+ with populations over 50,000), and city councils voting on hundreds of motions per year. The Shadow Parliament covers all three levels year-round.
 
-**Three structural innovations resolve this gap** (see Proto-Design §8.11 for the full analysis):
+**Three structural innovations resolve this gap:**
 
 1. **Three-Tier Voting Architecture** — All data is on-chain, but not every interaction needs its own chain. 75% of activity runs on shared persistent PBaaS chains (Tier 1, multi-tenant, transaction fees only). 20% are weighted deliberations on dedicated persistent chains per jurisdiction (Tier 2, one-time 10,000 VRSC launch). Only 5% — issues that cross a significance threshold in LiquidFeedback's quorum mechanics — trigger an ephemeral PBaaS chain with ZK secret ballot (Tier 3). Chain-sharing heuristics determine when a client outgrows a shared chain and needs a dedicated one. This reduces the chain launch cost by ~99.7% on Tier 1+2.
 
@@ -1285,7 +1281,7 @@ Canada has 13 provinces/territories with ~717 total provincial ridings, ~3,500 m
 
 </div>
 
-**What this means:** The financial model is no longer incomplete. Three structural innovations — three-tier voting (all on-chain via shared/dedicated/ephemeral chains), participation-scaled chains, and GaaS-Government — close the gap between "referendum platform" and "continuous multi-level governance platform." All deliberation and voting data is committed to chain for long-term recoverability and distributed archival — the distributed PostgreSQL layer uses Verus fractal chains as its storage layer. The remaining challenge is execution, particularly GaaS business development, not architecture. For the complete analysis including revenue model v2 (6 streams) and scenario projections, see Proto-Design §8.11.
+**What this means:** The financial model is no longer incomplete. Three structural innovations — three-tier voting (all on-chain via shared/dedicated/ephemeral chains), participation-scaled chains, and GaaS-Government — close the gap between "referendum platform" and "continuous multi-level governance platform." All deliberation and voting data is committed to chain for long-term recoverability and distributed archival — the distributed PostgreSQL layer uses Verus fractal chains as its storage layer. The remaining challenge is execution, particularly GaaS business development, not architecture.
 
 <div style="break-before: page;"></div>
 
@@ -1339,7 +1335,7 @@ Revenue Stream 6 (§17) identifies municipalities as the GaaS-Government growth 
 <div style="break-before: page;"></div>
 
 3. **Build the case from GaaS-Private first.** If a political party, union, or cooperative demonstrates that LiquidVote governance works at scale, the case to a city council becomes "other organizations like yours already use this." GaaS-Private (Stream 4) is the proving ground; GaaS-Government (Stream 6) follows.
-4. **Accept that the timeline may be longer than projected.** The Proto-Design assumes 200 municipalities at maturity. Realistically, municipal adoption may begin with 5–10 early movers and grow slowly over a decade, not a funding cycle. Revenue projections for Stream 6 should be treated as ceiling estimates, not base cases.
+4. **Accept that the timeline may be longer than projected.** The revenue model assumes 200 municipalities at maturity. Realistically, municipal adoption may begin with 5–10 early movers and grow slowly over a decade, not a funding cycle. Revenue projections for Stream 6 should be treated as ceiling estimates, not base cases.
 
 </div>
 
@@ -1544,7 +1540,7 @@ We welcome new contributors from all backgrounds, skill sets, and political pers
 
 <table class="version-table">
 <tr><th>Version</th><th>Date</th><th>Author</th><th>Summary of Changes</th></tr>
-<tr><td>1.5</td><td>2026-03-23</td><td>Myles Dear</td><td>Converted all 7 ASCII art diagrams to Mermaid (§8 Four Phases, §9 Delegation and Reward Decay, §11 Shadow Parliament, §12 Learning Tree, §14 Five Layers and Fractal Blockchains). Added Table of Figures after Table of Contents. Corrected roadmap checkboxes for incomplete items.</td></tr>
+<tr><td>1.5</td><td>2026-03-23</td><td>Myles Dear</td><td>Converted all 7 ASCII art diagrams to Mermaid (§8 Four Phases, §9 Delegation and Reward Decay, §11 Shadow Parliament, §12 Learning Tree, §14 Five Layers and Fractal Blockchains). Added Table of Figures after Table of Contents. Corrected roadmap checkboxes for incomplete items. Removed all internal Proto-Design/Proto-Architecture cross-references; whitepaper now stands alone. Added corresponding backlinks from Proto-Design sections to whitepaper.</td></tr>
 <tr><td>1.4</td><td>2026-03-20</td><td>Myles Dear</td><td>Complete Prince PDF typesetting overhaul: removed global h1/h2 page-break rules; added explicit page-break divs and keep-together wrappers per PRINCE_FORMATTING_RULES.md. Fixed title page (removed broken emoji glyph). Converted Design Principles, Security, and Version History tables to compact HTML for single-page fit. Added Verus Falcon-512 quantum-safe distinction to No Backdoors section. Escaped all dollar signs to prevent KaTeX math interpretation. Replaced all emoji with text-safe alternatives. Fixed TOC heading stranded on its own page. Added keep-together wrappers for orphaned paragraph tails. Allowed appendix tables to break across pages.</td></tr>
 <tr><td>1.3</td><td>2026-03-19</td><td>Myles Dear</td><td>Expanded §7 Self-Sovereign Identity with detailed identity acquisition process, VerusID three-authority model (primary/revocation/recovery), and Verus Vault time-lock. Added §12a subsections for low/no-tech identity acquisition and key recovery. All VerusID claims verified against official Verus documentation and "How Verus Tames the Wild Private Key" (Crypto Letters, 2020).</td></tr>
 <tr><td>1.2</td><td>2026-03-19</td><td>Myles Dear</td><td>Typesetting improvements: added Prince PDF page-break CSS; replaced question-mark headings with declarative titles; added §7 Key Recovery subsection addressing credential loss and VerusID recovery.</td></tr>
