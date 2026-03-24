@@ -251,3 +251,101 @@ for mode, bg in [("Light", LIGHT_BG), ("Dark", DARK_BG)]:
 | Solid orange | `stroke:#c49858` | Async / job flow |
 | Dashed gray | `stroke:#8a8a8a, dasharray` | Asset / static delivery |
 | Dashed red | `stroke:#d06050, dasharray` | Fallback / error path |
+
+---
+
+## Flat Peer Subgraphs — Color-Coordinated Groups
+
+This pattern is for diagrams where **multiple peer-level subgraphs** each represent a distinct
+semantic domain (not nested hierarchy). Each group gets its own color family: the subgraph
+container uses the base color at **40% alpha** (`66` suffix), and child nodes use the same base
+color at **100% opacity**.
+
+### Color-Coordinated Group Palette
+
+| Group | Container Fill | Container Stroke | Node Fill | Node Stroke |
+|-------|---------------|-----------------|-----------|-------------|
+| Green | `#34a87066` | `#1e88508C` | `#34a870` | `#1e8850` |
+| Blue | `#4a90d966` | `#2c6cb08C` | `#4a90d9` | `#2c6cb0` |
+| Orange | `#e8a83866` | `#c088288C` | `#e8a838` | `#c08828` |
+| Purple | `#8e6aad66` | `#6e4a8d8C` | `#8e6aad` | `#6e4a8d` |
+| Blue-gray | `#5a7a9066` | `#3e5e748C` | `#5a7a90` | `#3e5e74` |
+| Red | `#d0605066` | `#a848388C` | `#d06050` | `#a84838` |
+
+### Common Mistakes
+
+> **`classDef`/`class` does NOT style subgraphs.** Subgraphs MUST use `style` directives.
+> If you only define `classDef` and `class`, nodes will be colored but subgraph containers
+> will render with the default transparent background — invisible against the document.
+
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+flowchart TD
+    subgraph TRUST["Consensus Layer"]
+        T1["Block Validation"]
+        T2["Notarization"]
+        T3["Proof of Power"]
+    end
+
+    subgraph IDENTITY["Identity Layer"]
+        I1["Self-Sovereign ID"]
+        I2["KYC Badges"]
+    end
+
+    subgraph VOTE["Voting Layer"]
+        V1["ZK Ballot"]
+        V2["Schulze Tally"]
+        V3["Result Archive"]
+    end
+
+    subgraph DATA["Data Layer"]
+        D1["Chain-Backed DB"]
+        D2["WORM Storage"]
+    end
+
+    subgraph APP["Application Layer"]
+        A1["Deliberation UX"]
+        A2["Delegation Viz"]
+    end
+
+    TRUST -->|"secures"| IDENTITY
+    TRUST -->|"anchors"| DATA
+    IDENTITY -->|"authorizes"| VOTE
+    VOTE -->|"results to"| DATA
+    APP -->|"reads/writes"| DATA
+    APP -->|"submits ballots"| VOTE
+
+    style TRUST fill:#34a87066,stroke:#1e88508C,stroke-width:2px
+    style IDENTITY fill:#4a90d966,stroke:#2c6cb08C,stroke-width:2px
+    style VOTE fill:#8e6aad66,stroke:#6e4a8d8C,stroke-width:2px
+    style DATA fill:#e8a83866,stroke:#c088288C,stroke-width:2px
+    style APP fill:#5a7a9066,stroke:#3e5e748C,stroke-width:2px
+
+    classDef trust fill:#34a870,stroke:#1e8850,stroke-width:2px
+    classDef identity fill:#4a90d9,stroke:#2c6cb0,stroke-width:2px
+    classDef vote fill:#8e6aad,stroke:#6e4a8d,stroke-width:2px
+    classDef data fill:#e8a838,stroke:#c08828,stroke-width:2px
+    classDef app fill:#5a7a90,stroke:#3e5e74,stroke-width:2px
+
+    class T1,T2,T3 trust
+    class I1,I2 identity
+    class V1,V2,V3 vote
+    class D1,D2 data
+    class A1,A2 app
+
+    linkStyle 0 stroke:#34a870,stroke-width:2px
+    linkStyle 1 stroke:#34a870,stroke-width:2px
+    linkStyle 2 stroke:#4a90d9,stroke-width:2px
+    linkStyle 3 stroke:#8e6aad,stroke-width:2px
+    linkStyle 4 stroke:#5a7a90,stroke-width:2px
+    linkStyle 5 stroke:#5a7a90,stroke-width:2px,stroke-dasharray:5 5
+```
+
+### Flat Peer Verification Checklist
+
+- [ ] Each subgraph container is visually distinct from the document background
+- [ ] Each group's container and nodes share the same color family
+- [ ] Containers are lighter/subtler than their child nodes
+- [ ] Five color groups are distinguishable from each other
+- [ ] Edge colors match their source subgraph's color family
+- [ ] All of the above hold in both light and dark mode

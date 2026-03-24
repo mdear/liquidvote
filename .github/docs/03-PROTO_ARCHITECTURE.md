@@ -287,7 +287,7 @@ Main Verus Chain ─────────────────────
 **Multi-chain pattern** (national referendums — see 04-PROTO_DESIGN.md §4.5):
 
 ```
-CanaDAO Chain ──────────────────────────────────────────────────────────────────►
+LiquidVote Chain ──────────────────────────────────────────────────────────────────►
        │                                                           ▲
        │  launch 339 chains                                        │ notarize
        ▼                                                           │
@@ -302,7 +302,7 @@ CanaDAO Chain ──────────────────────
     │  └──────────────┘ └──────────────┘       └──────────────┘  │       │
     │                                                             │       │
     │  338 results collected → matrices summed → national result  │       │
-    │  All chains archived → proof point → CanaDAO → Verus main  │       │
+    │  All chains archived → proof point → LiquidVote → Verus main  │       │
     └─────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -328,13 +328,13 @@ A PBaaS chain is launched via a protocol-level transaction (no smart contracts, 
 ```
 LAUNCH PARAMETERS:
   name:             "LiquidVote-FedRef-2027-C42"
-  parent:           "CanaDAO"                     // parent chain
+  parent:           "LiquidVote"                     // parent chain
   launch_cost:      10,000 VRSC                   // split: 5,000 to parent miners, 5,000 to new chain miners
   consensus:        VerusPoP (50% PoW / 50% PoS)  // inherited from parent
   block_time:       60 seconds (configurable)
   end_block:        20,160 (≈ 14 days)            // optional: finite-life chain
   native_currency:  auto-created                   // voters earn staking rewards
-  notarization:     to parent ("CanaDAO")          // proof points flow upward
+  notarization:     to parent ("LiquidVote")          // proof points flow upward
   capabilities:     ZK-SNARKs, VerusID, DeFi      // inherited from Verus L1
 ```
 
@@ -355,9 +355,9 @@ PBaaS Voting Chain (running)
   │     proof:           32 bytes (compact cryptographic commitment)
   │   }
   │
-  └──► Notarization posted to parent chain ("CanaDAO")
+  └──► Notarization posted to parent chain ("LiquidVote")
          │
-         └──► CanaDAO notarized to main Verus chain
+         └──► LiquidVote notarized to main Verus chain
                 │
                 └──► (Optional) Verus notarized to Ethereum via bridge
 ```
@@ -366,7 +366,7 @@ PBaaS Voting Chain (running)
 - A single 32-byte notarization can **prove anything** on the blockchain behind it
 - After a voting chain is abandoned, the notarization + archived database = permanently provable record
 - Data can be replicated a trillion times; without the proof point, it is unverifiable — with it, every copy is provable
-- Notarizations flow **upward** through the fractal hierarchy: voting chain → CanaDAO chain → Verus main chain
+- Notarizations flow **upward** through the fractal hierarchy: voting chain → LiquidVote chain → Verus main chain
 
 > *"Use same kind as proof points, notarizations, with single notarization can prove anything on blockchain behind that notarization."*
 > — Mike Toutonghi, CanaDAO Discord, April 2023
@@ -378,23 +378,23 @@ PBaaS chains map directly to LiquidVote's geographic/jurisdictional hierarchy:
 ```
 Verus Main Chain (global root)
   │
-  ├── CanaDAO Chain (persistent — national identity, governance, DeFi)
+  ├── LiquidVote Chain (persistent — national identity, governance, DeFi)
   │     │
   │     ├── Federal Referendum Tally Chain (transient — aggregates 338 riding results)
   │     │     ├── Riding-001 Chain (transient — ~80K voters, ZK ballots, local result)
   │     │     ├── Riding-002 Chain (transient — ~75K voters)
   │     │     ├── ... (338 riding chains total)
   │     │     ├── Riding-338 Chain (transient — ~25K voters)
-  │     │     └── Tally aggregates all riding results → notarize → CanaDAO → Verus
+  │     │     └── Tally aggregates all riding results → notarize → LiquidVote → Verus
   │     │
   │     ├── Ontario Chain (semi-persistent — provincial governance)
   │     │     ├── Toronto Municipal Chain (transient — per vote)
   │     │     ├── Ottawa Municipal Chain (transient)
-  │     │     └── Notarization → CanaDAO → Verus
+  │     │     └── Notarization → LiquidVote → Verus
   │     │
   │     ├── BC Chain (semi-persistent)
   │     │     ├── Vancouver Municipal Chain (transient)
-  │     │     └── Notarization → CanaDAO → Verus
+  │     │     └── Notarization → LiquidVote → Verus
   │     │
   │     └── [13 provinces/territories...]
   │
@@ -410,7 +410,7 @@ Verus Main Chain (global root)
 - Each riding: ~100K voters → trivially handled by a single chain (100K ballots at 75 TPS = 22 minutes)
 - Total aggregate capacity: 25,350–270,400 TPS — massive surplus for 30M voters
 - Each riding's voters stake and secure their own chain — decentralized by design
-- Results roll up: riding chains → tally chain → CanaDAO → Verus main chain
+- Results roll up: riding chains → tally chain → LiquidVote → Verus main chain
 - For Schulze ranked-choice: pairwise preference matrices are additively decomposed per riding, summed on the tally chain (see 04-PROTO_DESIGN.md §4.5.4)
 
 #### Security Isolation
@@ -431,7 +431,7 @@ Each PBaaS chain is **security-isolated** from all others:
 
 #### Data Boundary: Native Chain vs Chain-Backed PostgreSQL (from LukaBloomRox)
 
-> *"Ultimately we need to figure out what information belongs on the native CanaDAO (or fractal derivative) blockchain natively, and what information belongs on a DB overlay also on-chain. All data is on-chain — the question is which Verus mechanism stores it."*
+> *"Ultimately we need to figure out what information belongs on the native LiquidVote (or fractal derivative) blockchain natively, and what information belongs on a DB overlay also on-chain. All data is on-chain — the question is which Verus mechanism stores it."*
 > — LukaBloomRox, #Verus channel, April 2023 (updated Mar 2026: off-chain storage eliminated from design)
 
 | Data Type | Location | Rationale |
@@ -439,7 +439,7 @@ Each PBaaS chain is **security-isolated** from all others:
 | Vote ballots (ZK-encrypted) | Voting sub-chain (Verus native) | Immutable, provable, bandwidth-isolated |
 | Vote results (Schulze output) | Voting sub-chain + chain-backed DB replica | Permanently queryable + provably correct |
 | Voter eligibility proofs | Voting sub-chain (Verus native) | ZK-SNARKs verify without revealing identity |
-| VerusID identity data | Main Verus chain / CanaDAO chain (Verus native) | Persistent, consensus-level, key-rotatable |
+| VerusID identity data | Main Verus chain / LiquidVote chain (Verus native) | Persistent, consensus-level, key-rotatable |
 | Deliberation threads | Chain-backed distributed PostgreSQL | High-volume text; stored on persistent PBaaS chains via distributed PG storage layer |
 | Learning records / badges | On-chain (VerusID attestations) | Portable, verifiable credentials |
 | Delegation graphs | Verus chain (authoritative) + chain-backed PG (queryable replica) | Queryable for visualization + tamper-evident |
@@ -652,6 +652,10 @@ External Clients
 
 ## 9. Security Architecture
 
+> **Whitepaper reference:** [WHITEPAPER.md §15 — Security & Resilience](WHITEPAPER.md#15-security--resilience)
+> **Design reference:** [04-PROTO_DESIGN.md §10 — Security Design](04-PROTO_DESIGN.md#10-security-design)
+> **Implementation reference:** [05-PROTO_IMPLEMENTATION.md §6 — Security Implementation](05-PROTO_IMPLEMENTATION.md#6-security-implementation)
+
 ### Threat Model (High-Level)
 
 | Threat | Mitigation | Layer |
@@ -820,7 +824,7 @@ External Clients
 - PBaaS chains are fully independent blockchains — separate miners, stakers, bandwidth, and state
 - Resource isolation is architectural, not policy-based: private chains physically cannot consume public chain resources
 - Private GaaS revenue cross-subsidizes free public democracy (the cross-subsidy model)
-- Each private org gets its own namespace under CanaDAO (e.g., `UCP.CanaDAO@`, `Unifor.CanaDAO@`)
+- Each private org gets its own namespace under LiquidVote (e.g., `UCP.LiquidVote@`, `Unifor.LiquidVote@`)
 - Tiered pricing scales from small NGOs ($5K/yr) to national parties ($250K+/yr)
 - Infrastructure nodes can mine/stake on both public and private chains (via merge-mining), but chain capacity is independent
 **Consequences:**
@@ -829,7 +833,7 @@ External Clients
 - Separate SLA and support infrastructure for private clients
 - Revenue diversification reduces risk vs. single public-only funding model
 **Key quotes:**
-> *"There is a way to combine the eco system of canaDAO's name, with a community currency of the same name... sell exclusive NFT's spawned off the canaDAO name... also have a Liquidity pool and combine it with DeFi yield farming to raise capital + DAO voting rights."*
+> *"There is a way to combine the eco system of LiquidVote's name, with a community currency of the same name... sell exclusive NFT's spawned off the LiquidVote name... also have a Liquidity pool and combine it with DeFi yield farming to raise capital + DAO voting rights."*
 > — Monkins, #🏦︱treasury, January 2023
 
 > Source: #🏦︱treasury, Monkins, Jan 2023; Community deliberations on private org usage, Mar 2026; Blain Cellars, Aug 2025

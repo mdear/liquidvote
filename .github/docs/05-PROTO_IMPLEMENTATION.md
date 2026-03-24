@@ -204,7 +204,7 @@ NODE CLASSES (see 04-PROTO_DESIGN.md §8.1 for full taxonomy):
     - PostgreSQL (distributed via WLC)
     - LiquidVote API + web server
     - Merge-mines up to 22 PBaaS chains simultaneously
-    - Stakes on CanaDAO + all active voting chains
+    - Stakes on LiquidVote + all active voting chains
     - Runs 24/7
 
   Dedicated Mining Device (supplementary):
@@ -228,7 +228,7 @@ INSTALLATION:
      b. Set mining intensity (low/medium/high)
      c. Set merge-mining band (auto-assigned by orchestrator, or manual)
      d. Import or create VerusID
-  3. Node syncs Verus chain + CanaDAO chain + PostgreSQL bootstrap
+  3. Node syncs Verus chain + LiquidVote chain + PostgreSQL bootstrap
   4. Node joins WLC peer network
   5. Dashboard shows: sync status, mining revenue, staking revenue,
      treasury contribution, peer count, merge-mining band, chain count
@@ -398,7 +398,63 @@ Test 14: Public/Private Chain Resource Isolation
 
 ---
 
-## 6. Technical Debt & Risks
+## 6. Security Implementation
+
+> **Whitepaper reference:** [WHITEPAPER.md §15 — Security & Resilience](WHITEPAPER.md#15-security--resilience)
+> **Design reference:** [04-PROTO_DESIGN.md §10 — Security Design](04-PROTO_DESIGN.md#10-security-design)
+
+The whitepaper defines the threat model and attack surface philosophy. The proto-design specifies per-subsystem defenses and the independent audit scope. This section translates those into implementation tasks, security testing, and operational procedures.
+
+### 6.1 Security-Critical Implementation Tasks
+
+These tasks are extracted from the phased delivery (§5) and organized by security priority:
+
+| Phase | Task | Security Property | Design Ref |
+|-------|------|-------------------|------------|
+| 1 | VerusID authentication adapter | Identity uniqueness | §10.2.1 |
+| 2 | Topic-based delegation with cycle detection | No delegation amplification | §10.2.2 |
+| 3 | ZK secret ballot prototype | Vote privacy | §10.2.2 |
+| 3 | WLC consensus layer | Database tamper resistance | §10.2.3 |
+| 3 | Mining pool reward splitting (70/20/10) | Economic integrity | §10.2.5 |
+| 4 | Voter Gas Faucet (sybil-protected disbursement) | Anti-sybil economics | §10.2.1, §10.2.5 |
+| 4 | Voting chain treasury allocation (80/15/5) | Economic integrity | §10.2.5 |
+| 4 | LF table retirement (vote, battle, member → Verus L1) | Attack surface minimization | §10.1 |
+| 4 | Cross-chain result rollup | Result integrity | §10.2.2 |
+| 5 | Government KYC integration | Identity assurance | §10.2.1 |
+| 5 | Independent security audit | All properties | §10.4 |
+
+### 6.2 Security Test Matrix
+
+These tests (from §4.2) map to specific threat defenses:
+
+| Test | Threat Covered | Pass Criteria |
+|------|---------------|---------------|
+| Test 5: Byzantine Node | 51% attack, consensus manipulation | Malicious node excluded within 3 rounds; no invalid data committed |
+| Test 6: Network Partition | Database tampering, split-brain | Automatic reconciliation after 1 hour partition; no data divergence |
+| Test 10: Node Seizure Simulation | Government shutdown | 30% surviving nodes maintain chain continuity within 5 minutes |
+| Test 3: DDoS Resilience | DDoS | Availability >99% under 10x normal traffic for 1 hour |
+| Test 13: Voter Gas Faucet Under Load | Sybil draining | Zero double-disbursement; total ≤ 1,000 native units for 100K voters |
+| Test 14: Public/Private Chain Isolation | Cross-tenant information leakage | Zero cross-chain resource contention; zero data leakage |
+
+### 6.3 Pre-Production Security Checklist
+
+Before production launch (Phase 5), ALL of the following must be completed:
+
+- [ ] Independent security audit completed (scope per proto-design §10.4)
+- [ ] ZK ballot circuit formally verified (soundness + completeness + zero-knowledge)
+- [ ] Namespace key (LiquidVote@) protected with multisig + vault + documented rotation procedure
+- [ ] All security tests (§6.2) passing on testnet with realistic load
+- [ ] Node seizure simulation (Test 10) validated at ≥200 node scale
+- [ ] KYC partner verification flow audited for false-attestation paths
+- [ ] Voter Gas Faucet sybil resistance validated (Test 13)
+- [ ] Cross-chain result rollup validated against independent recount (Test 8)
+- [ ] Chain wind-down procedure tested end-to-end including SWEEP step if applicable (§8.7.2a in proto-design)
+- [ ] Penetration test by external firm covering web app, API, and node infrastructure
+- [ ] Incident response plan documented (key compromise, node seizure, consensus failure)
+
+---
+
+## 7. Technical Debt & Risks
 
 | Risk | Impact | Probability | Mitigation |
 |------|--------|-------------|-----------|
@@ -411,7 +467,7 @@ Test 14: Public/Private Chain Resource Isolation
 
 ---
 
-## 7. All Open TBDs
+## 8. All Open TBDs
 
 | # | TBD | Subsystem | Priority | Depends On |
 |---|-----|-----------|----------|-----------|
@@ -463,3 +519,4 @@ Test 14: Public/Private Chain Resource Isolation
 | Version | Date | Author | Summary of Changes |
 |---------|------|--------|--------------------|
 | 1.0 | 2026-03-16 | Myles Dear | Initial implementation plan: technology selections, 5 sprint definitions (Identity, Delegation+Deliberation, ZK Secret Ballot, Learning+Shadow Parliament, Database+Infrastructure), 5-phase delivery roadmap, testing strategy, TBD register (36 items). Vocdoni sprint removed; sprints renumbered. |
+| 1.1 | 2026-03-24 | Myles Dear | Added §6 Security Implementation: security-critical task matrix, security test matrix mapped to threats, pre-production security checklist. Sections renumbered (former §6→§7, §7→§8). Cross-references to WHITEPAPER.md §15 and 04-PROTO_DESIGN.md §10. |

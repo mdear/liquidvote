@@ -1,0 +1,1 @@
+- There are to be no mentions of proto architecture, design or implementation documents in the whitepaper.  Any such references must be one way from the proto documents towards the whitepaper.

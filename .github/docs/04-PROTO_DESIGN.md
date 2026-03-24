@@ -31,6 +31,13 @@
    - [8.10 Public/Private Chain Separation & Governance-as-a-Service](#810-publicprivate-chain-separation--governance-as-a-service)
    - [8.11 Scalable Governance Economics: Resolving the Full-Scale Gap](#811-scalable-governance-economics-resolving-the-full-scale-gap)
 9. [Accessibility Design](#9-accessibility-design)
+10. [Security Design](#10-security-design)
+
+## Table of Figures
+
+| Figure | Title | Section |
+|--------|-------|---------|
+| 1 | Trust Boundary Diagram | [§10.3 Security Design](#103-trust-boundary-diagram) |
 
 ---
 
@@ -637,10 +644,10 @@ Each LiquidVote election/referendum runs on one or more dedicated Verus PBaaS ch
 TRIGGER: LiquidFeedback issue enters VOTING phase
 ACTION:  LiquidVote orchestrator calls verusd RPC to define and launch PBaaS chain
 
-verus -chain=CanaDAO definecurrency '{
+verus -chain=LiquidVote definecurrency '{
   "name":         "FedRef-2027-C42",
-  "parent":       "CanaDAO",
-  "launchsystemid": "CanaDAO",
+  "parent":       "LiquidVote",
+  "launchsystemid": "LiquidVote",
   "options":      264,                    // PBaaS + transient flags
   "blocktime":    60,                     // 1-minute blocks
   "endblock":     20160,                  // 14-day lifespan
@@ -650,7 +657,7 @@ verus -chain=CanaDAO definecurrency '{
   "proofprotocol": 2                      // Verus proof protocol
 }'
 
-COST: 10,000 VRSC (5,000 → CanaDAO miners/stakers; 5,000 → new chain's initial block rewards)
+COST: 10,000 VRSC (5,000 → LiquidVote miners/stakers; 5,000 → new chain's initial block rewards)
 ```
 
 #### 4.4.2 Voter Onboarding to Chain
@@ -698,7 +705,7 @@ SUBMIT_TX(voting_chain, {
 })
 
 -- Step 2: Chain records ballot in block (validated by voter-stakers)
--- Step 3: Block notarized to CanaDAO chain periodically
+-- Step 3: Block notarized to LiquidVote chain periodically
 ```
 
 #### 4.4.4 Result Computation and Archival
@@ -712,15 +719,20 @@ SEQUENCE:
   3. COMPUTE        — Schulze beatpath method applied to decrypted ranked choices
   4. PUBLISH        — Result published to:
                        a. Voting chain (final block)
-                       b. CanaDAO chain (result transaction)
+                       b. LiquidVote chain (result transaction)
                        c. Distributed PostgreSQL (queryable archive)
-                       d. Public API (real-time results page)
+                      d. Public API (real-time results page)
   5. ARCHIVE        — Full chain data exported to database:
                        - All ballot transactions (still encrypted)
                        - All block headers
                        - All notarizations
                        - Schulze computation proof
-  6. NOTARIZE       — Final 32-byte proof point posted to CanaDAO chain
+  6. NOTARIZE       — Final 32-byte proof point posted to LiquidVote chain
+  6a. SWEEP (TBD)   — If chain currency has recoverable value (e.g. VRSC),
+                       sweep remaining balances (treasury, unclaimed staking
+                       rewards) back to parent chain before abandonment.
+                       Whether this step is needed depends on the currency
+                       configuration decision — see §8.7.2a.
   7. ABANDON        — Voting chain nodes stop running; chain data can be deleted locally
 ```
 
@@ -729,7 +741,7 @@ SEQUENCE:
 ```
 ANY CITIZEN, AT ANY FUTURE TIME:
   │
-  ├── Has: 32-byte proof point (on CanaDAO chain, permanently)
+  ├── Has: 32-byte proof point (on LiquidVote chain, permanently)
   ├── Has: Archived database (replicated across distributed PostgreSQL nodes)
   │
   └── Can verify:
@@ -747,9 +759,9 @@ ANY CITIZEN, AT ANY FUTURE TIME:
 
 | Item | Cost | Recipient | Frequency |
 |------|------|-----------|-----------|
-| PBaaS chain launch | 10,000 VRSC | 50% CanaDAO miners, 50% new chain miners | Per election |
+| PBaaS chain launch | 10,000 VRSC | 50% LiquidVote miners, 50% new chain miners | Per election |
 | Ballot transaction fees | 0.0001 VRSC per ballot | Voting chain miners/stakers (the voters) | Per ballot |
-| Notarization rewards | Configurable | CanaDAO miners/stakers | Per notarization |
+| Notarization rewards | Configurable | LiquidVote miners/stakers | Per notarization |
 | Database archival | Infrastructure cost | LiquidVote node operators | Per election |
 
 **Self-sustainability:** Voters who stake on the voting chain earn block rewards in the chain's native currency. The aggregate mining/staking reward from mobile app users across all chains feeds the LiquidVote operating fund (see §8 Self-Funding Model).
@@ -789,12 +801,12 @@ A single PBaaS chain cannot reliably serve a national referendum (30M voters, 12
 | **Additive decomposition** | For Schulze ranked-choice voting, pairwise preference matrices are additively decomposable — sum shard matrices to get the national matrix |
 | **Voter-staker security** | Each riding's voters stake and secure their own chain — the electorate literally *is* the consensus |
 | **Merge mining** | Up to 22 PBaaS chains can be merge-mined per PoW miner without splitting hash power; ~16 miners cover all 338 chains |
-| **Notarization rollup** | Riding chains → tally chain → CanaDAO chain → Verus main chain |
+| **Notarization rollup** | Riding chains → tally chain → LiquidVote chain → Verus main chain |
 
 #### 4.5.2 Chain Topology
 
 ```
-CanaDAO Chain (persistent)
+LiquidVote Chain (persistent)
   │
   ├── FedRef-2027-Tally (tally chain — aggregation only, low TPS requirement)
   │     │
@@ -818,12 +830,12 @@ CanaDAO Chain (persistent)
 ```
 PHASE 1: LAUNCH (T-7 days)
 ───────────────────────
-  LiquidVote Orchestrator (running on CanaDAO chain):
+  LiquidVote Orchestrator (running on LiquidVote chain):
 
   1. Launch tally chain:
-     verus -chain=CanaDAO definecurrency '{
+     verus -chain=LiquidVote definecurrency '{
        "name":       "FedRef-2027-Tally",
-       "parent":     "CanaDAO",
+       "parent":     "LiquidVote",
        "options":    264,              // PBaaS + transient
        "blocktime":  60,
        "endblock":   30240,            // 21-day lifespan
@@ -832,16 +844,16 @@ PHASE 1: LAUNCH (T-7 days)
 
   2. Launch 338 riding chains (batch script):
      FOR riding_id IN 001..338:
-       verus -chain=CanaDAO definecurrency '{
+       verus -chain=LiquidVote definecurrency '{
          "name":       "FedRef-2027-R{riding_id}",
-         "parent":     "CanaDAO",
+         "parent":     "LiquidVote",
          "options":    264,
          "blocktime":  60,
          "endblock":   20160,          // 14-day lifespan
          "currencies": ["VRSC"]
        }'
 
-  3. Publish chain roster to CanaDAO chain:
+  3. Publish chain roster to LiquidVote chain:
      - Map: riding_id → chain_name → RPC endpoint
      - Voter routing table: VerusID jurisdiction → riding chain
 
@@ -907,10 +919,10 @@ PHASE 3: RESULT ROLLUP (Day 14–15)
   7. AGGREGATE — Sums pairwise matrices (Schulze) or vote counts (simple)
   8. PUBLISH   — Final national result to:
                   a. Tally chain (final block)
-                  b. CanaDAO chain (result transaction)
+                  b. LiquidVote chain (result transaction)
                   c. Distributed PostgreSQL (queryable archive)
                   d. Public API (real-time results page)
-  9. NOTARIZE  — Tally chain notarized to CanaDAO → Verus main chain
+  9. NOTARIZE  — Tally chain notarized to LiquidVote → Verus main chain
   10. ABANDON  — All 339 chains abandoned; data archived
 ```
 
@@ -1323,7 +1335,7 @@ LiquidVote requires four distinct classes of participants, each with different h
 │  ─────────────────────────────────────────────────────                  │
 │  Role:   Full Verus node + PostgreSQL + LiquidVote API + web server    │
 │  Mines:  Yes (PoW, merge-mining up to 22 chains simultaneously)        │
-│  Stakes: Yes (PoS on CanaDAO chain + any active voting chains)         │
+│  Stakes: Yes (PoS on LiquidVote chain + any active voting chains)         │
 │  Count:  50 minimum → 200 target → 1,000+ at maturity                  │
 │  Runs:   Old desktop / NUC / Raspberry Pi 5 / Orange Pi 5              │
 │  Cost:   ~$10–20/month (electricity + internet share)                  │
@@ -1389,10 +1401,10 @@ ASSIGNMENT STRATEGY:
   • Each PoW miner is assigned one band (≤ 22 chains)
   • With 100 miners, each band has ~6 independent miners providing redundancy
   • Miners rotate bands periodically to prevent collusion
-  • Orchestrator publishes band assignments to CanaDAO chain
+  • Orchestrator publishes band assignments to LiquidVote chain
 
 NORMAL OPERATIONS (no referendum):
-  • CanaDAO chain only: 1 chain → any number of miners can merge-mine it
+  • LiquidVote chain only: 1 chain → any number of miners can merge-mine it
   • Municipal/provincial votes: 1–14 chains → 1 miner could cover all
   • In practice, the same 50–200 infrastructure nodes that run 24/7
     provide PoW coverage for all non-referendum activity
@@ -1426,7 +1438,7 @@ ON A RIDING CHAIN (e.g., Riding 042 with ~80K registered voters):
   │          "A 51% attack is called winning the poll"           │
   └─────────────────────────────────────────────────────────────┘
 
-ON THE CanaDAO CHAIN (persistent):
+ON THE LiquidVote CHAIN (persistent):
   ┌─────────────────────────────────────────────────────────────┐
   │  PoW side: Any number of infrastructure node miners         │
   │            (merge-mined alongside other chains)             │
@@ -1435,7 +1447,7 @@ ON THE CanaDAO CHAIN (persistent):
   │            50–200 dedicated stakers running 24/7             │
   │            Additional community members staking via wallet   │
   │                                                             │
-  │  Result: CanaDAO chain security scales with community size  │
+  │  Result: LiquidVote chain security scales with community size  │
   └─────────────────────────────────────────────────────────────┘
 
 ON THE TALLY CHAIN (transient, during referendum only):
@@ -1551,7 +1563,7 @@ A SINGLE HOME NODE CAN SIMULTANEOUSLY:
 
   2. STAKE (PoS):
      • Stake VRSC on every chain the node is connected to
-     • CanaDAO chain + any active voting chains + main Verus chain
+     • LiquidVote chain + any active voting chains + main Verus chain
      • Staking requires no additional CPU — it uses wallet UTXOs
      • No minimum balance for PoS (any amount can stake)
      • Staking probability scales with UTXO size
@@ -1592,9 +1604,9 @@ When a PBaaS chain is launched, its economic parameters are baked into the chain
 ```
 CHAIN LAUNCH DEFINITION (treasury allocation):
 
-  verus -chain=CanaDAO definecurrency '{
+  verus -chain=LiquidVote definecurrency '{
     "name":       "FedRef-2027-R042",
-    "parent":     "CanaDAO",
+    "parent":     "LiquidVote",
     "options":    264,
     "blocktime":  60,
     "endblock":   20160,
@@ -1673,9 +1685,9 @@ Mobile mining alone cannot fund a national-scale governance platform. The sustai
 │  Cadence:  Per voting event                                         │
 │  Scale:    Grows with platform usage                                │
 │                                                                     │
-│  STREAM 2: CanaDAO CHAIN STAKING REVENUE                           │
+│  STREAM 2: LiquidVote CHAIN STAKING REVENUE                           │
 │  ──────────────────────────────────────────                         │
-│  Source:   CanaDAO chain runs 24/7 with its own block rewards       │
+│  Source:   LiquidVote chain runs 24/7 with its own block rewards       │
 │  Revenue:  Infrastructure nodes stake → treasury gets 15% share     │
 │  Cadence:  Continuous (365 days/year)                               │
 │  Scale:    Grows with VRSC price and staked balance                 │
@@ -1729,7 +1741,124 @@ Mobile mining alone cannot fund a national-scale governance platform. The sustai
 | Cloud surge nodes (30 × $50 × 1 month) | ~$1,500 CAD | — | ~$1,500 CAD |
 | **Total gross** | **~3,393,000 VRSC** | | |
 
-**Key nuance on the treasury offset:** The 10.25M native units from treasury allocations are denominated in each riding chain's *native currency*, not in VRSC. These units have value because voters earn them as staking rewards — they represent real economic activity on the chain. However, their convertibility to VRSC depends on whether the riding chain's native currency is bridge-convertible. If voting chains are configured with VRSC as their currency (rather than a custom native token), the treasury share is directly in VRSC and the chain launch cost is substantially offset. This is a chain launch configuration decision.
+**Key nuance on the treasury offset:** The 10.25M native units from treasury allocations are denominated in each riding chain's *native currency*, not in VRSC. These units have value because voters earn them as staking rewards — they represent real economic activity on the chain. However, their convertibility to VRSC depends on whether the riding chain's native currency is bridge-convertible. If voting chains are configured with VRSC as their currency (rather than a custom native token), the treasury share is directly in VRSC and the chain launch cost is substantially offset. This is a chain launch configuration decision — see §8.7.2a below.
+
+#### 8.7.2a DELIBERATION: Native Currency vs VRSC for Ephemeral Voting Chains
+
+> **Status:** OPEN — awaiting Verus community confirmation on PBaaS capabilities (questions posted to Verus Discord, March 2026). This section documents the deliberation transparently so the eventual decision and its rationale are part of the public record.
+
+**Context.** Every PBaaS chain launched via `definecurrency` can mint its own native token or (possibly) be configured to use the parent chain's currency (VRSC). The choice affects the economic model (§8.7.2–§8.7.4), the wind-down procedure (§4.4.4), and the attack surface of every election.
+
+**Design principle (§7.0):** Prefer native atomic blockchain operations over wrapping. Verus Smart Transactions execute DeFi, identity, and currency operations at L1 consensus — no smart contracts, no Turing-complete VM, no re-entrancy risk. Over $500M in on-chain DeFi with zero exploits (source: Toutonghi, M. "Verus Smart Transactions vs Smart Contracts," Medium/VerusCoin, Jul 2023). Any mechanism that layers additional logic on top of these primitives (bridges, AMMs, token conversion) increases attack surface.
+
+##### Option A: Each voting chain mints its own native token
+
+```
+MECHANISM:
+  - Default PBaaS behavior: definecurrency creates a new token
+  - Block rewards, staking rewards, tx fees all in chain-native token
+  - Token has no external value — worthless outside the voting chain
+  - Bridge converter (gatewayconvertername) adds cross-chain AMM
+
+PROS:
+  + Economic isolation: chain's monetary policy is self-contained
+  + Security: worthless token means only incentive to attack is
+    vote manipulation — no financial theft motive
+  + Protocol-default: simplest PBaaS launch configuration
+  + If bridge omitted: even smaller attack surface (no AMM)
+
+CONS:
+  - Treasury return (§8.7.2) is in a worthless token — no VRSC offset
+  - Staker rewards in worthless token — weaker incentive
+  - If bridge included: AMM is an additional attack vector
+  - Conversion fees (0.025–0.05%) if any value needs recovery
+
+SECURITY ASSESSMENT:
+  On an ephemeral chain with a worthless token, the ONLY incentive
+  to mount a 51% attack is vote manipulation. There is no financial
+  reward for gaining hashrate/stakeweight control. This is a
+  meaningful security property for civic elections where "if
+  elections can be hacked or gamed, trust in the entire ecosystem
+  is destroyed."
+```
+
+##### Option B: All voting chains use VRSC as native currency
+
+```
+MECHANISM:
+  - Chain uses VRSC for block rewards, staking, and tx fees
+  - Requires PBaaS to support parent-currency-as-native (TBD — see
+    OPTION_SINGLECURRENCY flag 64 in definecurrency, docs sparse)
+  - No bridge converter needed for value recovery
+
+PROS:
+  + Treasury return directly in VRSC: 30,240 VRSC per chain vs
+    10,000 VRSC launch cost = 3× ROI (see §8.7.2 cost table)
+  + Staker rewards in VRSC — strong participation incentive
+  + No conversion step on wind-down — balances already in VRSC
+  + Simpler UX: voters/stakers deal with one currency ecosystem
+  + MORE CHAINS = MORE REVENUE, not just more cost
+
+CONS:
+  - Financial attack incentive: VRSC on the chain is real money,
+    creating a dual incentive to attack (vote manipulation AND theft)
+  - VRSC price volatility affects all chains simultaneously
+  - Unknown: whether PBaaS supports this configuration at all
+  - Unknown: if VRSC-native, where does the block reward VRSC
+    come from? (Minted? Escrowed from launch cost? Converted?)
+
+SECURITY ASSESSMENT:
+  Real VRSC on chain creates two attack incentives instead of one.
+  Acceptable if Verus PoP consensus (50% PoW + 50% PoS + notary
+  witnesses) makes 51% attacks economically infeasible regardless.
+  Needs quantitative analysis: cost-to-attack vs value-at-stake.
+```
+
+##### Option C: Hybrid — persistent chains own currency, ephemeral chains use VRSC
+
+```
+MECHANISM:
+  - LiquidVote (permanent parent chain): own currency with bridge to VRSC
+  - Voting chains (ephemeral): VRSC as native currency
+  - GaaS-Private chains: configurable per client
+
+PROS:
+  + LiquidVote gets monetary sovereignty for long-term governance
+  + Ephemeral chains get VRSC simplicity and 3× ROI
+  + Each tier optimized for its lifecycle
+
+CONS:
+  - Two models to implement, test, and maintain
+  - Complexity in documentation and operator training
+  - Still requires PBaaS VRSC-as-native confirmation for ephemeral tier
+```
+
+##### Outstanding Questions (posted to Verus Discord, March 2026)
+
+```
+Q1: Can a PBaaS chain use VRSC as its native/block-reward currency?
+    (via OPTION_SINGLECURRENCY flag 64 or other configuration)
+    → Determines feasibility of Options B and C.
+
+Q2: Is there a protocol-level mechanism to sweep remaining balances
+    from a PBaaS chain back to the parent before abandonment?
+    → Affects wind-down procedure §4.4.4 (currently no SWEEP step).
+
+Q3: Can a PBaaS chain launch WITHOUT a bridge converter?
+    → If Option A (worthless token), omitting the bridge reduces
+      attack surface. Need to confirm bridge is optional.
+```
+
+**Sources consulted:**
+- Verus PBaaS documentation: https://docs.verus.io/blockchains/
+- Verus currency launch: https://docs.verus.io/currencies/launch-currency.html
+- Verus economy (fees): https://docs.verus.io/economy/
+- Toutonghi, M. "Verus Smart Transactions vs Smart Contracts," Medium/VerusCoin, Jul 2023
+- Toutonghi, M. "Verus Internet Protocol (VIP)," Medium/VerusCoin, Aug 2023
+
+**Decision will be recorded here once Verus community responses are received.**
+
+---
 
 #### 8.7.3 Cost Model: Annual Operations (No Referendum)
 
@@ -1746,7 +1875,7 @@ Mobile mining alone cannot fund a national-scale governance platform. The sustai
 
 | Revenue Stream | Conservative | Optimistic |
 |----------------|-------------|-----------|
-| CanaDAO chain treasury (continuous) | $30K/year | $100K/year |
+| LiquidVote chain treasury (continuous) | $30K/year | $100K/year |
 | Mining pool (500 devices × $2/day × 20%) | $73K/year | $146K/year |
 | GaaS — private orgs (3 Community + 2 Professional) | $115K/year | $525K/year |
 | GaaS — enterprise tier (0–2 clients) | $0/year | $500K/year |
@@ -1798,7 +1927,7 @@ SELF-SUSTAINABILITY BREAKEVEN (no grants):
 
   Protocol-generated revenue (Streams 1–3):
     Stream 1: Voting chain treasury        $50K (conservative)
-    Stream 2: CanaDAO staking              $30K (conservative)
+    Stream 2: LiquidVote staking              $30K (conservative)
     Stream 3: Mining pool                  $73K (conservative, includes
                                                  voluntary 18% contribution)
     ─────────────────────────────────────────────
@@ -1958,7 +2087,7 @@ CHAIN LAUNCH COST AT SCALE:
                 uses VRSC as its currency
              IF chain currency ≠ VRSC: return is in a different token
              → Value depends on convertibility and market price
-             → This is the chain launch configuration decision (§8.7.2)
+             → This is the chain launch configuration decision (§8.7.2a)
 
   REVISED ASSESSMENT: If voting chains use VRSC as their currency,
   every chain launch is a net positive investment (10,000 VRSC in,
@@ -2121,7 +2250,7 @@ VOTER GAS BOOTSTRAP SEQUENCE:
      No government money required — all revenue is earned or donated voluntarily
 
   2. CHAIN LAUNCHED (10,000 VRSC per riding chain)
-     5,000 VRSC → CanaDAO miners/stakers (chain security bootstrap)
+     5,000 VRSC → LiquidVote miners/stakers (chain security bootstrap)
      5,000 VRSC → block reward pool on new chain
      [The Verus protocol creates native tokens as block rewards — this is math, not money]
 
@@ -2225,7 +2354,7 @@ The solution: private organizations launch their own PBaaS chains, completely se
 ```
 VERUS MAINNET
   │
-  ├─── CanaDAO (persistent — PUBLIC infrastructure chain)
+  ├─── LiquidVote (persistent — PUBLIC infrastructure chain)
   │     │
   │     ├── PUBLIC GOVERNANCE CHAINS (transient, free for citizens)
   │     │     ├── FedRef-2027-Riding-001 ... -338
@@ -2240,19 +2369,19 @@ VERUS MAINNET
   │     │
   │     └── PRIVATE GOVERNANCE CHAINS (persistent + transient, fee-based)
   │           │
-  │           ├── UCP.CanaDAO (United Conservative Party)
+  │           ├── UCP.LiquidVote (United Conservative Party)
   │           │     ├── UCP-Leadership-2027
   │           │     ├── UCP-Policy-Q3-2027
   │           │     └── UCP-AGM-2027
   │           │
-  │           ├── Unifor.CanaDAO (union)
+  │           ├── Unifor.LiquidVote (union)
   │           │     ├── Unifor-Contract-GM-2027
   │           │     └── Unifor-Executive-2027
   │           │
-  │           ├── LSUC.CanaDAO (Law Society)
+  │           ├── LSUC.LiquidVote (Law Society)
   │           │     └── LSUC-Bencher-Election-2027
   │           │
-  │           └── TechCorp.CanaDAO (corporation)
+  │           └── TechCorp.LiquidVote (corporation)
   │                 └── TechCorp-Board-Q2-2027
   │
   │           CAPACITY: Each org runs on its OWN nodes (managed or self-hosted)
@@ -2285,7 +2414,7 @@ VERUS MAINNET
 **What's included in every tier:**
 - Dedicated PBaaS chain(s) completely separate from public infrastructure
 - LiquidVote + LiquidFeedback platform (deliberation, delegation, voting)
-- VerusID-based identity for all members (under the org's namespace, e.g. `member.UCP.CanaDAO@`)
+- VerusID-based identity for all members (under the org's namespace, e.g. `member.UCP.LiquidVote@`)
 - Automatic voter gas faucet for members (same §8.9 mechanism, funded by the org)
 - ZK secret ballot capability
 - Result reporting and audit trail
@@ -2326,7 +2455,7 @@ CROSS-SUBSIDY FLOW:
   └────────────────────────┘     │   │ Voter Gas Faucet free  │
                                  │   └────────────────────────┘
   Mining Pool ($73K–146K) ───────┤             ▲
-  CanaDAO Staking ($30K–100K) ───┤             │
+  LiquidVote Staking ($30K–100K) ───┤             │
   Voting Treasuries ($50K–200K) ─┤      ┌──────┴───────┐
   Grants ($50K–200K, Y0–2) ──────┤      │  OPERATING   │
                                  └─────▶│    FUND      │
@@ -2397,7 +2526,7 @@ THREE-TIER VOTING ARCHITECTURE (all tiers on-chain):
   │               (existing quorum mechanics: initiative quorum,    │
   │               issue quorum per LF documentation)                │
   │  Result:      Full deliberation + weighted result stored on     │
-  │               dedicated chain; notarized to CanaDAO → Verus     │
+  │               dedicated chain; notarized to LiquidVote → Verus     │
   │  Delegation:  ✓ Full transitive delegation supported            │
   │  Example:     "Shadow Parliament position on Bill C-59"         │
   │  Share:       ~20% of all democratic interactions               │
@@ -2415,7 +2544,7 @@ THREE-TIER VOTING ARCHITECTURE (all tiers on-chain):
   │  OR:          Manually elevated by platform governance           │
   │               (e.g., national election — always Tier 3)         │
   │  Result:      Full cryptographic verifiability, 32-byte proof   │
-  │               notarized to CanaDAO → Verus mainnet              │
+  │               notarized to LiquidVote → Verus mainnet              │
   │  Delegation:  ✓ Full transitive delegation supported            │
   │  Example:     "National referendum on electoral reform"          │
   │  Share:       ~5% of all democratic interactions                │
@@ -2476,18 +2605,18 @@ CHAIN-SHARING THRESHOLD HEURISTICS:
 
   BELOW THESE THRESHOLDS: Client shares a multi-tenant persistent
   chain. Data is logically separated by VerusID namespace (e.g.,
-  SmallTown.CanaDAO@ vs RidingAssoc.CanaDAO@) but physically
+  SmallTown.LiquidVote@ vs RidingAssoc.LiquidVote@) but physically
   cohabitates on the same chain.
 
   SHARED CHAIN PROVISIONING:
     ┌────────────────────────────────────────────────────────┐
-    │  Shared Chain "CanaDAO-Community-West"                 │
+    │  Shared Chain "LiquidVote-Community-West"                 │
     │                                                        │
     │  Tenants:                                              │
-    │    ├── Lethbridge.CanaDAO (pop 60K, ~20 delibs/month) │
-    │    ├── MedicineHat.CanaDAO (pop 65K, ~15 delibs/month)│
-    │    ├── RedDeer-Riding.CanaDAO (~5 delibs/month)       │
-    │    └── PinchCreek.CanaDAO (pop 1K, ~2 delibs/month)   │
+    │    ├── Lethbridge.LiquidVote (pop 60K, ~20 delibs/month) │
+    │    ├── MedicineHat.LiquidVote (pop 65K, ~15 delibs/month)│
+    │    ├── RedDeer-Riding.LiquidVote (~5 delibs/month)       │
+    │    └── PinchCreek.LiquidVote (pop 1K, ~2 delibs/month)   │
     │                                                        │
     │  Total: ~42 deliberations/month = well within capacity │
     │  Chain launch cost: 10,000 VRSC (one-time, shared)     │
@@ -2709,7 +2838,7 @@ Applying all three innovations together:
 │                                                                         │
 │  Revenue:                                                               │
 │    Stream 1 (treasury, 823 chains): $249K                              │
-│    Stream 2 (CanaDAO staking):      $30K–$100K                         │
+│    Stream 2 (LiquidVote staking):      $30K–$100K                         │
 │    Stream 3 (mining pool):          $73K–$146K                         │
 │    Stream 4 (GaaS-Private, 5–8 orgs): $165K–$600K                     │
 │    Stream 5 (grants, diminishing):  $25K–$100K                         │
@@ -2740,7 +2869,7 @@ Applying all three innovations together:
 │                                                                         │
 │  Revenue:                                                               │
 │    Stream 1 (treasury, 1,718 LV chains):  $519K                       │
-│    Stream 2 (CanaDAO staking):            $50K–$150K                   │
+│    Stream 2 (LiquidVote staking):            $50K–$150K                   │
 │    Stream 3 (mining pool, 2K devices):    $146K–$292K                  │
 │    Stream 4 (GaaS-Private, 10–15 orgs):   $300K–$1.5M                 │
 │    Stream 5 (grants):                     $0–$50K (nearly phased out)  │
@@ -2770,7 +2899,7 @@ Applying all three innovations together:
 │                                                                         │
 │  Revenue:                                                               │
 │    Stream 1 (treasury, 2,278 LV chains):  $688K                       │
-│    Stream 2 (CanaDAO staking):            $80K–$200K                   │
+│    Stream 2 (LiquidVote staking):            $80K–$200K                   │
 │    Stream 3 (mining pool, 5K devices):    $365K–$730K                  │
 │    Stream 4 (GaaS-Private, 15–25 orgs):   $500K–$3M                   │
 │    Stream 5 (grants):                     $0 (fully phased out)        │
@@ -2870,8 +2999,8 @@ Adding GaaS-Government as Stream 6, the complete revenue model becomes:
 │    Y3:     $106K–$249K        Y5+: $519K–$688K                     │
 │    Scale:  Grows with chain count (improved by three-tier model)    │
 │                                                                     │
-│  STREAM 2: CanaDAO CHAIN STAKING REVENUE                           │
-│    Source:  CanaDAO persistent chain 24/7                           │
+│  STREAM 2: LiquidVote CHAIN STAKING REVENUE                           │
+│    Source:  LiquidVote persistent chain 24/7                           │
 │    Y3:     $30K–$100K         Y5+: $50K–$200K                      │
 │    Scale:  Grows with VRSC price and staked balance                 │
 │                                                                     │
@@ -3105,6 +3234,228 @@ VERIFICATION CHANNELS:
 
 ---
 
+## 10. Security Design
+
+> **Whitepaper reference:** [WHITEPAPER.md §15 — Security & Resilience](WHITEPAPER.md#15-security--resilience)
+
+The whitepaper defines the attack surface philosophy (§15.1), threat model (§15.2), and trust boundaries (§15.3) at a high level. This section provides design-level detail on how each security property is achieved.
+
+### 10.1 Attack Surface Minimization Principle
+
+```
+DESIGN RULE: For every security-critical operation, ask:
+  "Is there a Verus L1 primitive that handles this natively?"
+
+  IF YES → Use the primitive. Do not wrap, extend, or reimplement.
+  IF NO  → Document why application logic is required.
+           Ensure it operates on chain-backed data with WORM semantics.
+           Flag for independent security audit.
+
+RATIONALE (Toutonghi, "Smart Transactions vs Smart Contracts", Jul 2023):
+  "Ethereum's model... leaves building critical primitives as someone
+  else's problem — creating billions of dollars of value lost to
+  re-entrancy, flash loan, and bridge exploits."
+
+  Verus model: "all inputs, outputs, cross-chain imports, and even
+  conversions are validated... by consensus."
+```
+
+**Mapping of security-critical operations to Verus primitives:**
+
+| Operation | Verus L1 Primitive | Application Logic Required? |
+|-----------|-------------------|----------------------------|
+| Voter identity | VerusID (self-sovereign, revocable, multisig) | No — native |
+| Vote casting | On-chain transaction (ZK or open ballot) | No — native |
+| Vote tallying | Schulze computation on decrypted chain data | Yes — tally algorithm is app-level, but inputs are chain-native |
+| Delegation | On-chain delegation transaction | No — native |
+| Cross-chain verification | 32-byte notarization (auto-notarization between PBaaS chains) | No — native |
+| Currency / staking | Protocol-level currency, PoS consensus | No — native |
+| Key recovery | VerusID multisig + vaulting + revocation | No — native |
+| Deliberation content | Chain-backed PostgreSQL (WLC consensus, WORM) | Yes — SQL interface over chain storage |
+
+### 10.2 Per-Subsystem Threat Design
+
+#### 10.2.1 Identity (§1)
+
+```
+THREAT: Sybil attack — adversary creates multiple fake identities to multiply votes
+
+DEFENSE LAYERS:
+  1. VerusID uniqueness (L1 primitive — one ID per name, globally unique)
+  2. Multi-tier KYC badges on VerusID:
+     - Tier 1: Email/phone (low trust, deliberation only)
+     - Tier 2: Government ID verification via KYC partner (voting eligible)
+     - Tier 3: In-person biometric (highest trust, election officer roles)
+  3. Namespace authority (LiquidVote@) controls badge issuance
+  4. One-person-one-vote enforced at chain level: one ballot tx per VerusID per issue
+
+ATTACK COST: Adversary must obtain multiple government-verified identities.
+  This is identity fraud — a criminal offense with existing legal deterrents.
+
+REMAINING GAP: KYC partner trust — if a KYC partner is compromised, false
+  attestations could be issued. Mitigation: multi-partner verification for
+  high-stakes elections (require Tier 3 from two independent sources).
+```
+
+#### 10.2.2 Voting (§4)
+
+```
+THREAT: Vote manipulation via 51% attack on ephemeral voting chain
+
+DEFENSE LAYERS:
+  1. Verus PoP consensus: 50% PoW (CPU-mineable) + 50% PoS (voter-stakers)
+  2. Auto-notarization to LiquidVote parent chain (tamper-evident checkpoint)
+  3. Notary witnesses can only agree or disagree — cannot create false state
+  4. On ephemeral chains with worthless native tokens:
+     ONLY incentive to attack = vote manipulation (no financial reward)
+  5. Cost of 51% attack must exceed value of manipulating one riding's result
+     (attacker must control 51% of BOTH hashrate AND stakeweight simultaneously)
+
+THREAT: Vote privacy breach — linking voter identity to ballot content
+
+DEFENSE LAYERS:
+  1. ZK-SNARK ballot: proves eligibility without revealing identity
+  2. No central log mapping voter→ballot (metadata minimization)
+  3. Threshold decryption: ballots encrypted until tally (no single party can decrypt)
+  4. Decoy ballot mechanism (TBD): voter can show a fake ballot under coercion
+```
+
+#### 10.2.3 Data Persistence (§7)
+
+```
+THREAT: Database tampering — adversary modifies deliberation records
+
+DEFENSE LAYERS:
+  1. Chain-backed PostgreSQL with WLC (Write-Lock-Commit) consensus
+  2. WORM semantics: data is write-once, read-many (no UPDATE, no DELETE)
+  3. Merkle proofs over database state
+  4. 32-byte proof points anchored to LiquidVote chain (independently verifiable)
+  5. Archived database + proof point = complete auditability even after chain abandonment
+
+DESIGN PRINCIPLE (§7.0): "No data shall exist off-chain."
+  Verus IS the voting storage layer (native: identity, voting, delegation).
+  Chain-backed PG IS the deliberation storage layer (initiatives, metadata).
+  Both are on-chain. Both are independently verifiable.
+```
+
+#### 10.2.4 Infrastructure (§8.4)
+
+```
+THREAT: State-level censorship — government seizes nodes to shut down platform
+
+DEFENSE: Quantified in §8.4.2 (LiquidVote Threat Analysis):
+  - 10 nodes: trivially vulnerable
+  - 50 nodes / 8 provinces: costly but feasible
+  - 200 nodes / 10 provinces + international: politically impractical
+  - 1,000+ nodes: effectively unstoppable
+
+TARGET: 200+ nodes by production launch (Phase 5).
+  No single province holds >30% of nodes.
+  International nodes outside Canadian jurisdiction as permanent fallback.
+```
+
+#### 10.2.5 Economic (§8.7.2a)
+
+```
+THREAT: Financial incentive to attack voting chains
+
+THIS IS THE CURRENCY DELIBERATION (§8.7.2a):
+  - Option A (own token): worthless token → only vote-manipulation incentive
+  - Option B (VRSC): real money on chain → dual incentive (votes + theft)
+  - Option C (hybrid): per-chain configuration
+
+STATUS: OPEN — awaiting Verus community input (March 2026).
+  The security-optimal choice is Option A (worthless token) because it
+  eliminates financial attack incentive entirely. The economic-optimal
+  choice is Option B (3× ROI per chain launch). The tension between
+  these is the core of the deliberation.
+```
+
+### 10.3 Trust Boundary Diagram
+
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+flowchart TD
+    subgraph L1["Verus L1 Consensus (Root of Trust)"]
+        ID["VerusID<br/>Self-Sovereign Identity"]
+        VOTE["On-Chain Voting<br/>ZK Ballot Transactions"]
+        NOTA["Auto-Notarization<br/>32-byte Proof Points"]
+        CURR["Protocol-Level Currency<br/>Staking & Rewards"]
+    end
+
+    subgraph NS["Namespace Authority"]
+        LV["LiquidVote@<br/>Credential Issuance<br/>(multisig + vault)"]
+    end
+
+    subgraph KYC["KYC Partners"]
+        K1["Government ID<br/>Verification"]
+        K2["Biometric<br/>Liveness"]
+    end
+
+    subgraph APP["Application Layer (Non-Security-Critical)"]
+        DELIB["Deliberation UX"]
+        LEARN["Learning &<br/>Gamification"]
+        VIZ["Delegation<br/>Visualization"]
+    end
+
+    subgraph DATA["Chain-Backed Database (WORM Semantics)"]
+        PG["Distributed PostgreSQL<br/>WLC Consensus"]
+    end
+
+    L1 -->|"secures"| NS
+    L1 -->|"anchors"| DATA
+    KYC -->|"attests to"| NS
+    NS -->|"issues credentials via"| ID
+    APP -->|"reads/writes"| DATA
+    VOTE -->|"proven by"| NOTA
+    PG -->|"Merkle-proven by"| NOTA
+
+    style L1 fill:#34a87066,stroke:#1e88508C,stroke-width:2px
+    style NS fill:#4a90d966,stroke:#2c6cb08C,stroke-width:2px
+    style KYC fill:#e8a83866,stroke:#c088288C,stroke-width:2px
+    style APP fill:#5a7a9066,stroke:#3e5e748C,stroke-width:2px
+    style DATA fill:#8e6aad66,stroke:#6e4a8d8C,stroke-width:2px
+
+    classDef l1 fill:#34a870,stroke:#1e8850,stroke-width:2px
+    classDef ns fill:#4a90d9,stroke:#2c6cb0,stroke-width:2px
+    classDef kyc fill:#e8a838,stroke:#c08828,stroke-width:2px
+    classDef app fill:#5a7a90,stroke:#3e5e74,stroke-width:2px
+    classDef data fill:#8e6aad,stroke:#6e4a8d,stroke-width:2px
+
+    class ID,VOTE,NOTA,CURR l1
+    class LV ns
+    class K1,K2 kyc
+    class DELIB,LEARN,VIZ app
+    class PG data
+
+    linkStyle 0 stroke:#34a870,stroke-width:2px
+    linkStyle 1 stroke:#8e6aad,stroke-width:2px
+    linkStyle 2 stroke:#e8a838,stroke-width:2px
+    linkStyle 3 stroke:#4a90d9,stroke-width:2px
+    linkStyle 4 stroke:#5a7a90,stroke-width:2px
+    linkStyle 5 stroke:#34a870,stroke-width:2px
+    linkStyle 6 stroke:#8e6aad,stroke-width:2px
+```
+
+### 10.4 Independent Security Audit Scope
+
+The following areas MUST be covered by an independent security audit before production launch (Phase 5):
+
+| Audit Area | What to Verify | Priority |
+|------------|---------------|----------|
+| ZK ballot circuit | Soundness, completeness, zero-knowledge property | P0 |
+| Schulze tally algorithm | Correctness against reference implementations; no manipulation vectors | P0 |
+| KYC badge issuance flow | No path to false attestation without compromising KYC partner | P0 |
+| Namespace key management | Multisig + vault configuration; key rotation procedure | P0 |
+| Voter Gas Faucet | Sybil-resistant disbursement; no double-grant; rate limiting | P1 |
+| Chain wind-down procedure | No value leakage; SWEEP step correctness (if applicable per §8.7.2a) | P1 |
+| WLC consensus implementation | Byzantine fault tolerance; no data divergence after partition heal | P1 |
+| Cross-chain result rollup | Riding→tally aggregation integrity; no result substitution | P1 |
+| Delegation graph traversal | Cycle detection; depth limits; no amplification attacks | P2 |
+| Mobile election officer protocol | Chain of custody integrity; sealed ballot tamper evidence | P2 |
+
+---
+
 *This proto-design document defines the conceptual models, data structures, and interaction patterns for each major LiquidVote subsystem. For technology choices, sprint plans, deployment configurations, testing strategy, and build phasing, see [05-PROTO_IMPLEMENTATION.md](05-PROTO_IMPLEMENTATION.md). Each subsystem includes enough detail to begin prototyping while clearly marking decisions that require further research.*
 
 ---
@@ -3114,3 +3465,4 @@ VERIFICATION CHANNELS:
 | Version | Date | Author | Summary of Changes |
 |---------|------|--------|--------------------|
 | 1.0 | 2026-03-16 | Myles Dear | Initial design: 9 subsystems (identity, delegation, deliberation, voting, learning, shadow parliament, database, node economics/funding, accessibility). Incorporates all-on-chain principle, LF table retirement, chain-sharing heuristics, three-tier voting, participation-scaled chains, GaaS-Government/Private pricing, 6-stream funding model with full cost-gap analysis, light-client architecture (§1.4), PII vault, encrypted backup, non-custodial staking pool, geometric delegation decay, ZK secret ballot, assisted voting protocol. |
+| 1.1 | 2026-03-24 | Myles Dear | Added §8.7.2a currency deliberation (Options A/B/C with sources, Verus Discord questions). Added conditional SWEEP step (6a) in §4.4.4 wind-down. Added §10 Security Design: attack surface minimization principle, per-subsystem threat design, trust boundary diagram, independent audit scope. Cross-references to WHITEPAPER.md §15. |

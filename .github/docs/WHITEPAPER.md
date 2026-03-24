@@ -88,7 +88,7 @@ ul, ol {
 <h3 align="center"><em>A Decentralized Democratic Operating System<br/>for Canada — and the World</em></h3>
 
 <p align="center">
-  <strong>White Paper · v1.4 · March 2026</strong><br/>
+  <strong>White Paper · v1.7 · March 2026</strong><br/>
   <a href="https://liquidvote.ca">liquidvote.ca</a>
 </p>
 
@@ -837,7 +837,7 @@ Imagine a national referendum in Canada — 30 million eligible voters, all cast
 
 2. **During the vote:** Each voter connects to their riding's chain via the mobile app's **light client** (Electrum-mode — no full node required). Their ballot is recorded as a zero-knowledge proof transaction on that local chain. **Voters never pay gas fees or hold cryptocurrency** — the platform absorbs all transaction costs on their behalf (see [§20 Known Gaps](#20-known-weaknesses--open-gaps--an-honest-assessment)). Each riding chain is secured by a combination of (a) infrastructure nodes that mine and stake, and (b) voter balances delegated to a **non-custodial staking pool** — voters economically back the consensus without running full nodes themselves (see §17 for the staking pool model). With ~100,000 voters per riding and even a conservative 75 TPS, each chain can absorb its entire electorate in under 25 minutes. All 338 chains run in parallel, with fully independent bandwidth — no riding's vote can congest another.
 
-3. **After the vote:** Each riding chain independently computes its local result and posts it as a **cross-chain transaction** to the tally chain. For a simple yes/no referendum, this is a vote count. For ranked-choice elections (Schulze method), each riding posts its **pairwise preference matrix** — these matrices are additively decomposable, so the tally chain sums them to produce the exact same national result as if all ballots had been counted on a single chain. The tally chain publishes the final result, archives all data to the permanent database, and posts a **single 32-byte notarization** to the CanaDAO chain — which in turn is notarized to the main Verus chain. Every riding chain is then abandoned; the data lives in the archive, the proof lives on-chain, and the result is permanently verifiable.
+3. **After the vote:** Each riding chain independently computes its local result and posts it as a **cross-chain transaction** to the tally chain. For a simple yes/no referendum, this is a vote count. For ranked-choice elections (Schulze method), each riding posts its **pairwise preference matrix** — these matrices are additively decomposable, so the tally chain sums them to produce the exact same national result as if all ballots had been counted on a single chain. The tally chain publishes the final result, archives all data to the permanent database, and posts a **single 32-byte notarization** to the LiquidVote chain — which in turn is notarized to the main Verus chain. Every riding chain is then abandoned; the data lives in the archive, the proof lives on-chain, and the result is permanently verifiable.
 
 </div>
 
@@ -854,7 +854,7 @@ The word "fractal" is not metaphorical. Just as a PBaaS chain can be launched fr
 %%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
 graph TD
     subgraph L1["Main Verus Chain"]
-        subgraph L2["CanaDAO National Chain"]
+        subgraph L2["LiquidVote National Chain"]
             subgraph L3_fed["Federal Referendum Tally"]
                 R1["Riding-001<br/>Avalon, NL"]
                 Rdots["· · ·"]
@@ -935,7 +935,7 @@ In production, LiquidVote nodes run **in private homes** — not in data centers
 
 The target is 200+ infrastructure nodes by production launch, growing to 1,000+ at maturity, plus 5–50 international nodes outside Canadian jurisdiction as a permanent fallback. Temporary cloud resources (e.g., Digital Ocean) spin up only for surge capacity during nationwide referendums, then disappear.
 
-Each infrastructure node simultaneously mines (PoW, merge-mining up to 22 chains), stakes (PoS on CanaDAO and voting chains), runs the distributed database, and serves the web application. A modern desktop or single-board computer (Orange Pi 5, Intel NUC) in a closet is sufficient. Monthly cost per node: ~\$10–20 for electricity and internet.
+Each infrastructure node simultaneously mines (PoW, merge-mining up to 22 chains), stakes (PoS on LiquidVote and voting chains), runs the distributed database, and serves the web application. A modern desktop or single-board computer (Orange Pi 5, Intel NUC) in a closet is sufficient. Monthly cost per node: ~\$10–20 for electricity and internet.
 
 <div style="break-before: page;"></div>
 
@@ -943,21 +943,47 @@ Each infrastructure node simultaneously mines (PoW, merge-mining up to 22 chains
 
 ## 15. Security & Resilience
 
+If civic elections can be hacked or gamed, the trust of the entire ecosystem is destroyed. LiquidVote treats security not as a feature to be bolted on, but as an architectural principle baked into every layer. This section summarizes the threat model and the attack surface philosophy that inform every design decision.
+
+### 15.1 Attack Surface Philosophy
+
+Traditional e-voting systems fail because they layer application-level security on top of general-purpose infrastructure — firewalls around databases, TLS around APIs, access control around admin panels. Each layer adds complexity, and complexity is the enemy of security.
+
+LiquidVote takes a different approach: **minimize the attack surface by using native atomic blockchain operations for every security-critical function.** Verus provides identity, voting, currency, and cross-chain verification as protocol-level primitives — secured by the same miners and stakers who secure the blockchain itself, not by application code that can contain bugs or be exploited. Over \$500 million in on-chain DeFi volume has been processed since 2023, with zero exploits — because there are no smart contracts to exploit.
+
+This is a deliberate rejection of the Ethereum model, where critical primitives (tokens, identity, governance) are implemented as smart contracts running on a general-purpose VM. That approach has resulted in billions of dollars in losses from re-entrancy attacks, flash loan exploits, and bridge hacks. Verus's Smart Transactions execute at L1 consensus: all inputs, outputs, cross-chain imports, and conversions are validated by the full network, not by application-layer code.
+
+**The principle:** Every operation that could compromise election integrity must be handled by a protocol-level primitive, not by application logic. Where application logic is unavoidable (deliberation UX, delegation visualization, learning gamification), it operates on non-security-critical data backed by a chain-anchored distributed database with write-once semantics.
+
+### 15.2 Threat Model
+
 <table class="security-table">
 <tr><th>Threat</th><th>Mitigation</th></tr>
 <tr><td><strong>Sybil attack (sock puppets)</strong></td><td>Multi-tier KYC + Verus L1 identity uniqueness + one-person-one-vote enforcement</td></tr>
 <tr><td><strong>Voter coercion</strong></td><td>Secret ballot via ZK proofs; decoy ballot mechanism (TBD)</td></tr>
-<tr><td><strong>51% attack</strong></td><td>Verus hybrid PoW+PoS; continuous crypto51 cost monitoring</td></tr>
-<tr><td><strong>Government shutdown</strong></td><td>Home-hosted nodes; no single cloud provider; censorship-resistant design</td></tr>
-<tr><td><strong>Credential theft</strong></td><td>Delegation grace periods; VerusID multisig key recovery; vaulting</td></tr>
+<tr><td><strong>51% attack</strong></td><td>Verus hybrid PoW+PoS; on ephemeral voting chains with worthless native tokens, the only incentive to attack is vote manipulation — no financial reward</td></tr>
+<tr><td><strong>Government shutdown</strong></td><td>Home-hosted nodes; no single cloud provider; 200+ nodes across 10+ provinces + international fallback (see §14)</td></tr>
+<tr><td><strong>Credential theft</strong></td><td>Delegation grace periods; VerusID multisig key recovery; vaulting; revocable IDs</td></tr>
 <tr><td><strong>De-anonymization</strong></td><td>ZK proofs; metadata minimization; no central log of voter-to-ballot mappings</td></tr>
 <tr><td><strong>Database tampering</strong></td><td>WLC consensus; write-once semantics; Merkle proofs; blockchain-anchored proof points</td></tr>
 <tr><td><strong>Dead person voting</strong></td><td>Liveness bit; coroner's office multisig attestation</td></tr>
-<tr><td><strong>History rewriting</strong></td><td>WORM database; 32-byte proof points permanently on main Verus chain</td></tr>
-<tr><td><strong>DDoS</strong></td><td>Distributed architecture; node diversity; surge cloud capacity</td></tr>
+<tr><td><strong>History rewriting</strong></td><td>WORM database; 32-byte proof points permanently on main Verus chain; archived database independently verifiable</td></tr>
+<tr><td><strong>DDoS</strong></td><td>Distributed architecture; node diversity; surge cloud capacity; no single point of failure</td></tr>
 <tr><td><strong>Assisted voting tampering</strong></td><td>Voter-generated ZKP commitments before officer handoff; 2-party chain of custody; tamper-evident seals</td></tr>
 <tr><td><strong>Credential theft (physical VDC)</strong></td><td>Multi-factor auth (biometric + PIN); one-time-use tokens; tamper-resistant NFC chips; credential expiration</td></tr>
+<tr><td><strong>Bridge / AMM exploit</strong></td><td>Verus cross-chain protocol is non-custodial (no identity holds custody during transfer); bridge optional on ephemeral chains; currency configuration under active deliberation</td></tr>
+<tr><td><strong>MEV / front-running</strong></td><td>Verus processes conversions in parallel batches, making transaction reordering for profit mathematically impossible</td></tr>
 </table>
+
+### 15.3 Trust Boundaries
+
+The system's trust model is rooted in Verus L1 consensus. From there, trust flows through three channels:
+
+1. **LiquidVote@ namespace authority** — controls who can issue voter credentials under the LiquidVote identity namespace. This is the single most critical administrative key and must be protected with multisig and vaulting.
+2. **KYC partners** — attest to real-world identity (government ID verification, biometric liveness). These are trusted to not issue false attestations but are not trusted with vote data.
+3. **The voter themselves** — holds their own VerusID with self-sovereign key management. No central authority can vote on their behalf or revoke their credential without multisig consensus.
+
+No single entity — not LiquidVote, not Verus, not any government — can unilaterally alter a vote, forge an identity, or rewrite election results. This is enforced by cryptographic protocol, not by policy.
 
 </div>
 
@@ -1062,9 +1088,9 @@ LiquidVote operates a Verus mining pool for dedicated devices — *not* everyday
 
 At 1,000 dedicated devices earning around \$0.40 per day each to the operating fund, mining generates ~\$146K/year. At 5,000 devices: ~\$730K/year.
 
-### Revenue Stream 3: CanaDAO Chain Staking
+### Revenue Stream 3: LiquidVote Chain Staking
 
-The persistent CanaDAO chain runs 24/7 with its own block rewards. Infrastructure node operators stake on this chain, and the same 80/15/5 treasury split applies. This provides continuous baseline revenue independent of voting activity.
+The persistent LiquidVote chain runs 24/7 with its own block rewards. Infrastructure node operators stake on this chain, and the same 80/15/5 treasury split applies. This provides continuous baseline revenue independent of voting activity.
 
 ### Revenue Stream 4: Private Governance-as-a-Service (GaaS)
 
@@ -1116,7 +1142,7 @@ A frequently asked question: if voters' balances help secure the voting chain, h
 
 The answer is elegant: **the voting chain pays for itself.** When a riding chain is launched (costing 10,000 VRSC from the operating fund), the Verus protocol generates block rewards in the chain's native currency. Infrastructure nodes bootstrap PoS during the first few hours. When voters connect, the app automatically receives a micro-grant (~0.01 native units) from the operating fund's Voter Gas Faucet — enough for 100+ transactions. The app then delegates the voter's balance to a **non-custodial staking pool** operated by LiquidVote's infrastructure nodes. The voter's private keys never leave their device — only staking authority is delegated via VerusID, meaning the voter retains full spending control at all times. The infrastructure nodes perform the actual PoS consensus (which requires a full node), and the voter earns PoS rewards proportional to their delegated stake — rewards that quickly exceed the initial faucet grant. The voter sees none of this complexity — they see a clean civic interface: tap to join, read the issue, vote.
 
-The faucet is trivially cheap: for a national referendum, total faucet cost is ~339,000 native units against a treasury share of 10,251,360 — the faucet consumes just 3.3% of what the chains generate. No government money, no ICO, no token sale. The operating fund is fueled by GaaS revenue from private organizations, mining pool contributions, CanaDAO staking, and treasury allocations — all earned from providing useful services to willing participants.
+The faucet is trivially cheap: for a national referendum, total faucet cost is ~339,000 native units against a treasury share of 10,251,360 — the faucet consumes just 3.3% of what the chains generate. No government money, no ICO, no token sale. The operating fund is fueled by GaaS revenue from private organizations, mining pool contributions, LiquidVote staking, and treasury allocations — all earned from providing useful services to willing participants.
 
 <div class="keep-together">
 
@@ -1147,7 +1173,7 @@ The legal architecture draws on emerging DAO law:
 
 LiquidVote's encryption and identity architecture contains **no backdoors, tracing keys, master keys, or skeleton keys at any layer.** This is a non-negotiable design principle, regardless of future legislation:
 
-> *"NO BACK DOORS FOR CANADAO. Period."*
+> *"NO BACK DOORS FOR LIQUIDVOTE. Period."*
 > — LukaBloomRox, June 2024
 
 This position was informed by direct analysis of Canada's Bill C-26 (which sought secret backdoor powers for government networks), the UK's Online Safety Bill (which pushed for encryption abolishment), and the lessons of the NSA/Snowden revelations. The project employs **quantum-resistant cryptography** at multiple layers: the Verus protocol itself uses **Falcon-512 post-quantum signatures** (a NIST-selected lattice-based standard) for VerusID identity operations, while the broader post-quantum ecosystem (Kyber key encapsulation, Dilithium signatures — see openquantumsafe.org) provides the roadmap for additional encryption layers as they mature. Today's encrypted votes will remain secure against tomorrow's quantum computers.
@@ -1176,7 +1202,7 @@ Only citizens who have achieved **Level 4 — Governance Contributor** status (b
 
 A white paper that only sells and never doubts is advertising, not architecture. This section documents the hard problems that LiquidVote has not yet solved. We owe this honesty to potential contributors, funders, and — most importantly — to the citizens who would trust this system with their democratic voice.
 
-Several community members, most notably **Gregory Arago**, have raised pointed and constructive critiques over the project's history. We take them seriously here.
+Several community members have raised pointed and constructive critiques over the project's history. We take them seriously here.
 
 ### 20.1 The Gas Cost Problem
 
@@ -1198,13 +1224,13 @@ The voter never touches cryptocurrency. The app presents a clean civic interface
 
 ### 20.2 Funding Model: Quantified but Unproven
 
-**The problem:** As Kyle Kemper stated during the April 2024 X-Space: *"There's no funding. No dollars have been used as fuel."* Gregory Arago asked: *"Who would want to invest in it and why?"*
+**The problem:** As Kyle Kemper stated during the April 2024 X-Space: *"There's no funding. No dollars have been used as fuel."* Community members asked: *"Who would want to invest in it and why?"*
 
 **What has changed since those critiques:** The funding model is now quantified across five revenue streams (§17), with conservative and optimistic projections:
 
 | Revenue Stream | Conservative | Optimistic |
 |----------------|-------------|-----------|
-| CanaDAO chain treasury (continuous) | \$30K/year | \$100K/year |
+| LiquidVote chain treasury (continuous) | \$30K/year | \$100K/year |
 | Mining pool (500–5,000 devices) | \$73K/year | \$730K/year |
 | GaaS — private orgs (3 Community + 2 Professional) | \$115K/year | \$525K/year |
 | GaaS — enterprise tier (0–2 clients) | \$0/year | \$500K/year |
@@ -1287,12 +1313,12 @@ Canada has 13 provinces/territories with ~717 total provincial ridings, ~3,500 m
 
 ### 20.4 Team Size and Capacity
 
-**The problem:** Gregory Arago stated it plainly (May 2024): *"Who is the team? One or two or three maximum people who showed to the working sessions?"* Myles responded: *"Yup."* A two-to-three person volunteer team cannot build, deploy, and maintain a national-scale governance platform.
+**The problem:** As a community member stated plainly (May 2024): *"Who is the team? One or two or three maximum people who showed to the working sessions?"* Myles responded: *"Yup."* A two-to-three person volunteer team cannot build, deploy, and maintain a national-scale governance platform.
 
 **What exists today:**
 - A dedicated technical architect (Myles Dear / LukaBloomRox)
 - A political liaison with real-world deployment contacts (Blain Cellars)
-- Periodic contributions from Gregory Arago (Vote Smash), Monkins (Verus expertise), and others
+- Periodic contributions from Monkins (Verus expertise) and others
 - A substantial body of research, design, and documentation (this white paper among it)
 
 **What does not yet exist:**
@@ -1302,13 +1328,13 @@ Canada has 13 provinces/territories with ~717 total provincial ridings, ~3,500 m
 - Legal counsel on retainer
 - A marketing/communications lead
 
-**Our honest assessment:** The project has operated for four years on pure volunteer effort. This is both a strength (no investor pressure, no compromise on principles) and a critical weakness (burnout risk, bus factor of one for core architecture). The next phase requires either significant volunteer recruitment or funding to hire. Gregory's critique was fair when he raised it. The white paper he asked for now exists; the team he asked for does not yet.
+**Our honest assessment:** The project has operated for four years on pure volunteer effort. This is both a strength (no investor pressure, no compromise on principles) and a critical weakness (burnout risk, bus factor of one for core architecture). The next phase requires either significant volunteer recruitment or funding to hire. This critique was fair when it was raised. The white paper now exists; the team does not yet.
 
 <div style="break-before: page;"></div>
 
 ### 20.5 The Political Problem
 
-**The problem:** Gregory Arago stated: *"It's not a technical problem, it's a political problem."* Kyle Kemper agreed: *"How do you bring this to market, how do you get adoption?"*
+**The problem:** As a community member stated: *"It's not a technical problem, it's a political problem."* Kyle Kemper agreed: *"How do you bring this to market, how do you get adoption?"*
 
 LukaBloomRox personally approached all three levels of Canadian government seeking digitally verifiable credentials. The result: *"Mostly the telephone/email equivalent of 'blank stares.'"* The Canadian government has no incentive to enable a tool that could make its own power more accountable.
 
@@ -1345,7 +1371,7 @@ Revenue Stream 6 (§17) identifies municipalities as the GaaS-Government growth 
 
 ### 20.6 Protocol Selection Without Consensus
 
-**The problem:** Gregory Arago noted (May 2024) that Verus was chosen *"largely on [Myles'] own"* and that Kyle Kemper confirmed *"It might be Verus that is the right solution; there might be some other ones."*
+**The problem:** Community members noted (May 2024) that Verus was chosen *"largely on [Myles'] own"* and that Kyle Kemper confirmed *"It might be Verus that is the right solution; there might be some other ones."*
 
 **Rebuttal:** This critique was fair in spirit but oversimplified in substance. The Verus selection was not unilateral — it followed Monkins' two-hour deep-dive presentation to the working group (Session 33, January 2023), extensive comparison against Ethereum, Polygon, Radix, AERGO, BSV, and ICP (documented in Appendix B), and a meeting with Verus founder Mike Toutonghi (April 2023). No community member proposed a concrete alternative that satisfied all requirements (L1 identity, PBaaS, ZK-SNARKs, quantum resistance, no premine, no smart contract risk). Cdogg departed partly over protocol disagreement, but his preference (Bitcoin) could not support the project's identity and voting requirements.
 
@@ -1355,7 +1381,7 @@ That said, Kyle's point stands: the challenge statement should be defined indepe
 
 ### 20.7 Competitor Landscape
 
-**The problem:** Gregory catalogued existing polling solutions (ClearPoll, Vevox, PollEverywhere, etc.) as early as April 2022 and later developed Vote Smash as an alternative approach. The question: *what makes LiquidVote different enough to justify its existence?*
+**The problem:** Community members catalogued existing polling solutions (ClearPoll, Vevox, PollEverywhere, etc.) as early as April 2022. The question: *what makes LiquidVote different enough to justify its existence?*
 
 **Answer:** Existing polling tools solve a different (simpler) problem. None of them offer:
 - **Liquid democracy** — topic-specific delegation that can be revoked at any time
@@ -1371,7 +1397,7 @@ The closest competitors — Decidim, CitizenOS, Loomio — offer deliberation bu
 
 ### 20.8 The Sedition Question — Resolved
 
-Gregory Arago's most persistent concern was that LiquidVote's language risked characterization as sedition. This was debated from Session 5 (June 2022) through mid-2024. The resolution:
+One of the community's most persistent concerns was that LiquidVote's language risked characterization as sedition. This was debated from Session 5 (June 2022) through mid-2024. The resolution:
 
 - LiquidVote operates **alongside** existing government, not against it
 - Initial deployment is as **advisory polling**, not binding elections
@@ -1379,7 +1405,7 @@ Gregory Arago's most persistent concern was that LiquidVote's language risked ch
 - The project adopted a **100-year horizon** — building a parallel system that earns legitimacy through demonstrated value, not confrontation
 - All public communications use cooperative, non-confrontational language
 
-Gregory's demand for this to be *"officially in writing"* was valid. This white paper serves, in part, as that written commitment.
+The community's demand for this to be *"officially in writing"* was valid. This white paper serves, in part, as that written commitment.
 
 </div>
 
@@ -1471,7 +1497,7 @@ Over four years, the LiquidVote community evaluated and rejected the following t
 | Agora.vote | 2023 | Catalogued; not sufficiently differentiated |
 | internetofvoters.com | 2024 | Predecessor project; abandoned blockchain due to scalability — the very problem PBaaS solves |
 | Toto (usetoto.com) | 2025 | Noted as potential competitor by Blain Cellars |
-| Votari.app | 2026 | Blockchain voting platform; flagged by gregoryarago as competitor to monitor |
+| Votari.app | 2026 | Blockchain voting platform; flagged by the community as a competitor to monitor |
 
 </div>
 
@@ -1510,7 +1536,6 @@ LiquidVote is built by a volunteer community of Canadians passionate about gover
 | **Kyle Kemper** | Founder & Visionary | Author of *CanaDAO: How We Return Power to The People*; former Executive Director, Blockchain Association of Canada |
 | **Myles Dear** | Technical Lead & Architect | 28+ years in software engineering (Cisco, Ericsson); Python, C/C++, blockchain |
 | **Blain Cellars** | Political Liaison | Chair of Calgary political associations; LiquidFeedback hosting; real-world deployment contacts |
-| **Gregory Arago** | Governance Critic & Contributor | Developer of Vote Smash prototype; connected project to Plexus |
 | **Monkins (Chris)** | Verus Technical Advisor | Deep expertise in Verus blockchain, PBaaS, and VerusID |
 
 We welcome new contributors from all backgrounds, skill sets, and political perspectives. The strength of LiquidVote is that it serves all voices equally.
@@ -1540,7 +1565,9 @@ We welcome new contributors from all backgrounds, skill sets, and political pers
 
 <table class="version-table">
 <tr><th>Version</th><th>Date</th><th>Author</th><th>Summary of Changes</th></tr>
-<tr><td>1.5</td><td>2026-03-23</td><td>Myles Dear</td><td>Converted all 7 ASCII art diagrams to Mermaid (§8 Four Phases, §9 Delegation and Reward Decay, §11 Shadow Parliament, §12 Learning Tree, §14 Five Layers and Fractal Blockchains). Added Table of Figures after Table of Contents. Corrected roadmap checkboxes for incomplete items. Removed all internal Proto-Design/Proto-Architecture cross-references; whitepaper now stands alone. Added corresponding backlinks from Proto-Design sections to whitepaper.</td></tr>
+<tr><td>1.7</td><td>2026-03-24</td><td>Myles Dear</td><td>Removed a community member's name from §20 Known Gaps, replacing with anonymous attribution. Removed remaining proto-document cross-references from whitepaper body and version history.</td></tr>
+<tr><td>1.6</td><td>2026-03-24</td><td>Myles Dear</td><td>Expanded §15 Security & Resilience from threat table to full section: added §15.1 Attack Surface Philosophy (native atomic operations vs wrapping; Smart Transactions rationale), §15.2 Threat Model (expanded table with bridge/AMM exploit and MEV/front-running threats), §15.3 Trust Boundaries (three trust channels from L1 root).</td></tr>
+<tr><td>1.5</td><td>2026-03-23</td><td>Myles Dear</td><td>Converted all 7 ASCII art diagrams to Mermaid (§8 Four Phases, §9 Delegation and Reward Decay, §11 Shadow Parliament, §12 Learning Tree, §14 Five Layers and Fractal Blockchains). Added Table of Figures after Table of Contents. Corrected roadmap checkboxes for incomplete items. Removed all internal cross-references to companion documents; whitepaper now stands alone.</td></tr>
 <tr><td>1.4</td><td>2026-03-20</td><td>Myles Dear</td><td>Complete Prince PDF typesetting overhaul: removed global h1/h2 page-break rules; added explicit page-break divs and keep-together wrappers per PRINCE_FORMATTING_RULES.md. Fixed title page (removed broken emoji glyph). Converted Design Principles, Security, and Version History tables to compact HTML for single-page fit. Added Verus Falcon-512 quantum-safe distinction to No Backdoors section. Escaped all dollar signs to prevent KaTeX math interpretation. Replaced all emoji with text-safe alternatives. Fixed TOC heading stranded on its own page. Added keep-together wrappers for orphaned paragraph tails. Allowed appendix tables to break across pages.</td></tr>
 <tr><td>1.3</td><td>2026-03-19</td><td>Myles Dear</td><td>Expanded §7 Self-Sovereign Identity with detailed identity acquisition process, VerusID three-authority model (primary/revocation/recovery), and Verus Vault time-lock. Added §12a subsections for low/no-tech identity acquisition and key recovery. All VerusID claims verified against official Verus documentation and "How Verus Tames the Wild Private Key" (Crypto Letters, 2020).</td></tr>
 <tr><td>1.2</td><td>2026-03-19</td><td>Myles Dear</td><td>Typesetting improvements: added Prince PDF page-break CSS; replaced question-mark headings with declarative titles; added §7 Key Recovery subsection addressing credential loss and VerusID recovery.</td></tr>

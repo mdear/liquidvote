@@ -148,6 +148,13 @@ classDef L4 fill:#5888a8,stroke:#3c6c90,stroke-width:2px
 class N1,N2,N3 L4
 ```
 
+### Common Mistakes
+
+> **CRITICAL:** `classDef`/`class` does NOT style subgraphs — it only styles nodes.
+> Subgraphs MUST use `style` directives. If you only define `classDef` and `class`,
+> nodes will be colored but subgraph containers will render with the default transparent
+> background — invisible against the document background.
+
 ---
 
 ## Subgraph Structure for Hierarchy
@@ -263,7 +270,65 @@ change/creation patterns. Exclude PImpl without runtime dispatch.
 
 ---
 
-## Basic Template (Non-Hierarchical)
+## Flat Peer Subgraph Diagrams
+
+For diagrams where **multiple peer-level subgraphs** each represent a distinct semantic domain
+(not nested hierarchy), use **color-coordinated groups**: the subgraph container uses the base
+color at **40% alpha** (`66` suffix), and child nodes use the same base color at **100% opacity**.
+
+### Color-Coordinated Group Palette
+
+Each group shares a base color. The container gets alpha-transparent fill; nodes get solid fill:
+
+| Group | Container Fill | Container Stroke | Node Fill | Node Stroke |
+|-------|---------------|-----------------|-----------|-------------|
+| Green | `#34a87066` | `#1e88508C` | `#34a870` | `#1e8850` |
+| Blue | `#4a90d966` | `#2c6cb08C` | `#4a90d9` | `#2c6cb0` |
+| Orange | `#e8a83866` | `#c088288C` | `#e8a838` | `#c08828` |
+| Purple | `#8e6aad66` | `#6e4a8d8C` | `#8e6aad` | `#6e4a8d` |
+| Blue-gray | `#5a7a9066` | `#3e5e748C` | `#5a7a90` | `#3e5e74` |
+| Red | `#d0605066` | `#a848388C` | `#d06050` | `#a84838` |
+
+### Flat Peer Template
+
+```text
+%%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%
+flowchart TD
+    subgraph GRP_A["Group A"]
+        A1["Node A1"]
+        A2["Node A2"]
+    end
+
+    subgraph GRP_B["Group B"]
+        B1["Node B1"]
+        B2["Node B2"]
+    end
+
+    A1 -->|connects| B1
+    A2 -.->|fallback| B2
+
+    style GRP_A fill:#34a87066,stroke:#1e88508C,stroke-width:2px
+    style GRP_B fill:#4a90d966,stroke:#2c6cb08C,stroke-width:2px
+
+    classDef grpA fill:#34a870,stroke:#1e8850,stroke-width:2px
+    classDef grpB fill:#4a90d9,stroke:#2c6cb0,stroke-width:2px
+    class A1,A2 grpA
+    class B1,B2 grpB
+
+    linkStyle 0 stroke:#34a870,stroke-width:2px
+    linkStyle 1 stroke:#4a90d9,stroke-width:2px,stroke-dasharray:5 5
+```
+
+Rules:
+
+- **Every subgraph** MUST have a `style` directive with alpha-transparent fill
+- Node `classDef` uses the **same base color** as its parent subgraph container (at 100% opacity)
+- Edge `linkStyle` colors should match the source or target subgraph color family
+- Maximum **6 color groups** per diagram for visual clarity
+
+---
+
+## Basic Template (Non-Hierarchical, No Subgraphs)
 
 ```text
 %%{init: {'theme':'base', 'themeVariables': {'fontFamily': 'Arial, sans-serif', 'fontSize': '13px', 'fontWeight': 'normal'}}}%%

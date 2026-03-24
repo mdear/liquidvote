@@ -1,8 +1,8 @@
 # LiquidVote Project History
 
-> **Document Purpose:** Capture the complete chronological evolution of the CanaDAO/LiquidVote project from inception (March 2022) through the latest Discord activity (March 2026). This history provides context for how the mission, requirements, and architecture evolved over ~4 years of community deliberation.
+> **Document Purpose:** Capture the complete chronological evolution of the LiquidVote project from inception (March 2022) through the latest Discord activity (March 2026). This history provides context for how the mission, requirements, and architecture evolved over ~4 years of community deliberation.
 >
-> **Source Material:** 120 JSON channel exports, 50 PDF meeting minutes, 3,301 extracted messages from the CanaDAO🇨🇦 Discord server.
+> **Source Material:** 120 JSON channel exports, 50 PDF meeting minutes, 3,301 extracted messages from the CanaDAO Discord server.
 
 ---
 
@@ -64,7 +64,7 @@ The founding team established the project's Mission/Vision/Values framework:
 - **Vision:** Build and deploy a politically-agnostic, legitimate, secure voting and governance platform
 - **Values:** Transparent operations, individual privacy, self-sovereignty, FOSS, censorship resistance, independence from Canadian law
 
-The concept of a **"dual-power structure"** was introduced — CanaDAO would operate alongside existing government rather than replacing it.
+The concept of a **"dual-power structure"** was introduced — LiquidVote would operate alongside existing government rather than replacing it.
 
 ### Working Session 2 (June 3, 2022)
 The team defined initial specification requirements:
@@ -92,13 +92,13 @@ The #Problem channel captured the core grievance:
 ### Working Session 4 (June 17, 2022)
 **Critical architectural decision:** The team proposed splitting into **two organizations**:
 1. A DAO to build the generic, morally-neutral infrastructure
-2. CanaDAO as the Canadian instantiation/plugin
+2. LiquidVote as the Canadian instantiation/plugin
 
-> *"Core DAO with Canada plugin = CanaDAO — decision making on software keeping in mind other countries adopting"*
+> *"Core DAO with Canada plugin = LiquidVote — decision making on software keeping in mind other countries adopting"*
 > — Cdogg, #📩︱whitepaper, 2022-06-03
 
 ### The Sedition Scare (Sessions 5–6, June–July 2022)
-Gregory Arago raised a critical warning: framing CanaDAO as "reinventing democracy" risked being perceived as **sedition** against the Canadian government. This caused a significant reframing:
+A community member raised a critical warning: framing LiquidVote as "reinventing democracy" risked being perceived as **sedition** against the Canadian government. This caused a significant reframing:
 
 > *"Building an ecosystem over the next 100 years that provides more value than the current system is not sedition."*
 > — Session 6 consensus, 2022-07-01
@@ -155,7 +155,7 @@ Two significant decisions:
 Agile methodology was formally adopted over Waterfall.
 
 ### Electoral Reform Landscape (May–December 2022)
-A persistent thread throughout Phase 2 was the broader Canadian electoral reform movement and CanaDAO's relationship to it. Multiple members tracked Fair Vote Canada's campaigns for proportional representation, but **Blain Cellars articulated the core frustration** (#🌐︱other-orgs, 2022-12-07):
+A persistent thread throughout Phase 2 was the broader Canadian electoral reform movement and LiquidVote's relationship to it. Multiple members tracked Fair Vote Canada's campaigns for proportional representation, but **Blain Cellars articulated the core frustration** (#🌐︱other-orgs, 2022-12-07):
 
 > *"It seems to me that moving from FPTP to PR is, at best, like going from horse and buggy to a Model-T. The Fair Vote Canada discussion group is amazingly active, but they ignore the tail wagging the dog problem, and they have been completely uninterested in my suggestions that some form of liquid democracy would be FAR superior."*
 
@@ -169,7 +169,7 @@ Key events tracked by the team:
 The team's conclusion: electoral reform movements like Fair Vote Canada were allies but aimed too low — replacing one static system with another. Liquid democracy was the **generational leap** beyond proportional representation.
 
 ### Indigenous Governance Inspiration (December 2022)
-LukaBloomRox referenced a paper on **pre-existing Native American indigenous systems of governance and their effect on the American constitution** (liquid-democracy-journal, Issue 7, 2022-12-31). This research documented how concepts of consensual governance, federated councils, and delegation of authority in Haudenosaunee (Iroquois Confederacy) governance structures had directly influenced the American Founders — providing historical precedent for the kind of distributed, delegative governance CanaDAO was building.
+LukaBloomRox referenced a paper on **pre-existing Native American indigenous systems of governance and their effect on the American constitution** (liquid-democracy-journal, Issue 7, 2022-12-31). This research documented how concepts of consensual governance, federated councils, and delegation of authority in Haudenosaunee (Iroquois Confederacy) governance structures had directly influenced the American Founders — providing historical precedent for the kind of distributed, delegative governance LiquidVote was building.
 
 ### Citizen Assembly & Sortition Research (June–December 2022)
 The team surveyed real-world citizen assembly experiments to validate the deliberation model:
@@ -188,7 +188,7 @@ The earliest Discord threads grappled with the fundamental tension between direc
 > *"Delegation of vote and referendum are on two sides of the spectrum while liquid democracy allows for shades of grey in between."*
 
 **Cdogg** and **landphil** advocated for tool-agnosticism (#💬︱general-chat, 2022-03-23):
-> *"Focus on building a toolset that can change the world, rather than focus on a specific agenda. CanaDAO is more about building a better infrastructure."*
+> *"Focus on building a toolset that can change the world, rather than focus on a specific agenda. LiquidVote is more about building a better infrastructure."*
 
 LukaBloomRox also studied the **California ballot initiative system** as a cautionary tale — a Vox article documenting how poorly executed direct democracy created more problems than it solved (#⚖︱governance, 2022-06-20). This cemented the project's commitment to **prerequisite-based participation** (later formalized as the e-learning qualification system in Phase 5).
 
@@ -252,7 +252,7 @@ LukaBloomRox published the most detailed requirements specification in the proje
 ### Aragon Client Testing (Session 21, October 14, 2022)
 The first "demo day" deployed a test DAO to Mumbai Polygon testnet. Results were mixed — functional but complex and hard to understand.
 
-**Key insight:** CanaDAO's best role could be **"proving viability of a product stack"** rather than building from scratch.
+**Key insight:** LiquidVote's best role could be **"proving viability of a product stack"** rather than building from scratch.
 
 ### Snapshot Testing (Sessions 22–25, October–November 2022)
 Snapshot was tested on Görli testnet. Delegation eventually worked, but the critical verdict:
@@ -275,7 +275,7 @@ Vocdoni was tested and validated as **user-friendly** with email-based whitelist
 ### Broader Platform Landscape Survey (2022)
 Beyond the tools the team tested hands-on, a wide survey of existing platforms was conducted:
 
-- **ClearPoll, Poken Company, Vevox, PollEverywhere, Slido, Typeform:** gregoryarago catalogued polling alternatives, none of which had delegation or deliberation features (#💬︱general-chat, 2022-04-06).
+- **ClearPoll, Poken Company, Vevox, PollEverywhere, Slido, Typeform:** Community members catalogued polling alternatives, none of which had delegation or deliberation features (#💬︱general-chat, 2022-04-06).
 - **CitizenOS:** Recommended by goodtech (2022-12-17), evaluated by LukaBloomRox as a deliberation tool but found inferior to LiquidFeedback for the project's needs.
 - **Citizens.is (Robert Bjarnason):** Blain Cellars evaluated its debate format but found it polarizing rather than consensus-building (#💬︱general-chat, 2022-12-17).
 - **wethepeople.ca:** Blain Cellars flagged its perspective/interest-based approach with chord diagrams for consensus visualization — an interesting UX reference (#💬︱general-chat, 2022-12-19).
@@ -284,7 +284,7 @@ Beyond the tools the team tested hands-on, a wide survey of existing platforms w
 - **Adhocracy+ / liqd.net:** Identified as a sister project to LiquidFeedback, built by the same Association for Interactive Democracy (#🌐︱other-orgs, 2023-01-02).
 
 ### EOS Eden Fractal Democracy Outreach (January 2023)
-**Dario** from EOSsupport.io reached out in the #🤝︱partnerships channel (2023-01-08), describing **four communities** already using EOS-based "political playoffs or consensus playoffs" — a fractal democracy voting system. He offered to customize the tooling for CanaDAO and proposed a meeting. While the team ultimately chose Verus over EOS, this validated that on-chain delegative voting was being attempted in other ecosystems.
+**Dario** from EOSsupport.io reached out in the #🤝︱partnerships channel (2023-01-08), describing **four communities** already using EOS-based "political playoffs or consensus playoffs" — a fractal democracy voting system. He offered to customize the tooling for LiquidVote and proposed a meeting. While the team ultimately chose Verus over EOS, this validated that on-chain delegative voting was being attempted in other ecosystems.
 
 ### German Pirate Party Cautionary Tale (January 2023)
 LukaBloomRox studied the **German Pirate Party's** experience with LiquidFeedback — the most prominent real-world liquid democracy deployment — and identified a critical failure mode: **delegation concentration**. He referenced **Anya Adler's PhD thesis** documenting how top delegates accumulated disproportionate power, undermining the egalitarian intent (#💬︱general-chat, 2023-01-10). This research directly influenced the project's later designs for delegation caps, radioactive decay of unused delegation, and prerequisite-based qualification.
@@ -313,7 +313,7 @@ The team defined a **nested silo/container architecture**: region → city → p
 **Monkins** (Chris), a Verus community developer, joined and gave a **two-hour deep dive** into the Verus blockchain. Key discoveries:
 
 - **L1 identities at consensus level** — not smart contract based
-- **Hierarchical identity system:** `CanaDAO@` → `voter.CanaDAO@` sub-IDs
+- **Hierarchical identity system:** `LiquidVote@` → `voter.LiquidVote@` sub-IDs
 - **PBaaS (Public Blockchains as a Service):** Each voting instance on its own chain
 - **50% PoW / 50% PoS** hybrid consensus ("Proof of Power")
 - **No traditional smart contracts** — all primitives (tokens, voting, ZK transactions, LPs) built into L1
@@ -363,7 +363,7 @@ A pivotal meeting occurred when LukaBloomRox met with **Mike Toutonghi** (Verus 
 
 LukaBloomRox synthesized the critical architectural question that would shape subsequent design:
 
-> *"Ultimately we need to figure out what information belongs on the native CanaDAO (or fractal derivative) blockchain, what information belongs on a DB overlay also on-chain, and which information belongs off-chain. We need to figure out what chains need to be launched and when chains need to be retired."*
+> *"Ultimately we need to figure out what information belongs on the native LiquidVote (or fractal derivative) blockchain, what information belongs on a DB overlay also on-chain, and which information belongs off-chain. We need to figure out what chains need to be launched and when chains need to be retired."*
 
 This meeting also introduced **Jorian** from the Verus community, who had built a [Rust RPC wrapper for Verus](https://github.com/jorian/rust-vrsc-rpc) — a potential building block for LiquidVote's backend integration.
 
@@ -448,10 +448,10 @@ Accessibility was also considered: proper descriptive audio tracks for AI-genera
 Kyle Kemper's idea to automatically federate current governmental bills into LiquidFeedback for citizen deliberation was developed further — a "shadow parliament" where citizens debate actual legislation.
 
 ### Charity:Water Funding Model (Session 42, March 2023)
-A key strategic principle was established: **CanaDAO must be rent-free for end users**, with admin/infrastructure costs funded through separate channels, modeled on charity:water's approach where 100% of public donations go to projects.
+A key strategic principle was established: **LiquidVote must be rent-free for end users**, with admin/infrastructure costs funded through separate channels, modeled on charity:water's approach where 100% of public donations go to projects.
 
 ### Legal Framework Research — DAO Personhood & Code Deference (June–July 2023)
-The #💼︱legal-and-tax channel became a hub for exploring how CanaDAO/LiquidVote could exist within legal systems:
+The #💼︱legal-and-tax channel became a hub for exploring how LiquidVote could exist within legal systems:
 
 - **Ooki DAO enforcement action:** LukaBloomRox tracked the CFTC's precedent-setting ruling that treated a DAO as a legal person — a cautionary example demonstrating that ignoring legal structure was not an option (#💼︱legal-and-tax, 2023-06-18).
 - **LexDAO engagement:** A community researcher discovered LexDAO — a *"cutting-edge, decentralized collective of forward-thinking lawyers"* (#🌐︱other-orgs, 2023-06-15). LukaBloomRox and Toronto lawyer **StinkyPinky (Andres Dovale)** explored pro bono legal support through LexDAO (#💼︱legal-and-tax, 2023-06-26).
@@ -461,7 +461,7 @@ The #💼︱legal-and-tax channel became a hub for exploring how CanaDAO/LiquidV
   This referenced the **Firm Protocol** academic paper (SSRN), which proposed a legal architecture where a corporation's bylaws explicitly recognize blockchain-recorded actions as binding corporate decisions.
 - **Wyoming DAO Acts:** LukaBloomRox analyzed Wyoming's pioneering DAO legislation but noted limitations (#⚖︱governance, 2023-06-19). The team tracked subsequent Wyoming DAO bill updates (#⚖︱governance, 2024-03-17).
 - **Jacob Robinson podcast:** A community researcher found a Canadian lawyer specifically focused on legal frameworks for blockchains and DAOs (#🌐︱other-orgs, 2023-01-05).
-- **CanaDAO trademark registration:** Estimated at **$3,500 + $750 for logo** (#💼︱legal-and-tax, 2022-08-25).
+- **LiquidVote trademark registration:** Estimated at **$3,500 + $750 for logo** (#💼︱legal-and-tax, 2022-08-25).
 - **LexDAO risk strategy:** A Crypto Valley Association research paper on DAO risk management was reviewed (#🌐︱other-orgs, 2023-11-30). A community researcher shared a pivotal reframing from a LexDAO member: *"Focus as little as possible on cryptocurrency and more towards cryptography and how that can help improve existing systems"* (#💬︱general-chat, 2023-11-19).
 - **Canadian tax expertise:** **cryptotaxlawyr** joined the Discord (2024-01-14), identifying as a Canadian tax lawyer with practice in traditional and Web3-focused tax planning, tax litigation, and corporate tax — a potential future advisor.
 
@@ -472,11 +472,11 @@ Running parallel to the SSI technical research was a thread of deep concern abou
 - **WHO Digital Passport:** The team tracked the WHO's digital passport/ID system tied to pandemic treaty negotiations (#🌐︱other-orgs, 2022-06-29).
 - **Known Traveler Digital ID:** The team reported on a **$105 million Liberal government partnership with the World Economic Forum** for a Known Traveler Digital ID program (#💬︱general-chat, 2022-10-05).
 - **Bill C-26 Backdoors:** The team highlighted a Globe and Mail article exposing that Ottawa was seeking power to create **secret backdoors in Canadian networks** (#🧐︱research, 2024-05-30). LukaBloomRox's response was unequivocal:
-  > *"NO BACK DOORS FOR CANADAO. Period."*
+  > *"NO BACK DOORS FOR LIQUIDVOTE. Period."*
   > — #🧐︱research, 2024-06-07
 - **Pan-Canadian Trust Framework (PCTF):** LukaBloomRox critiqued it as *"very heavy on full disclosure, no zero knowledge proof"* — meaning it required revealing personal data rather than proving attributes without disclosure (#🧐︱research, 2023-10-10).
 - **Tracing keys prohibition:** LukaBloomRox posted a strong warning: *"AVOID AT ALL COSTS any research that discusses 'tracing keys'"* — referencing Snowden/NSA surveillance revelations and his own experience at Cisco (#🧐︱research, 2022-08-26).
-- **UK Online Safety Bill:** LukaBloomRox warned that some governments were pushing for **abolishment of encryption entirely**, which would be *"the end of online freedom. The entire CanaDAO ecosystem relies on strong and quantum-resistant encryption"* (#💬︱general-chat, 2024-02-03).
+- **UK Online Safety Bill:** LukaBloomRox warned that some governments were pushing for **abolishment of encryption entirely**, which would be *"the end of online freedom. The entire LiquidVote ecosystem relies on strong and quantum-resistant encryption"* (#💬︱general-chat, 2024-02-03).
 - **Quantum-resistant implementation:** LukaBloomRox reported personally testing **Kyber/Dilithium CRYSTAL lattice** algorithms via openquantumsafe.org's OpenSSL provider (#💬︱general-chat, 2024-02-02).
 - **Government credential stonewalling:** LukaBloomRox documented personally approaching **all three levels of government** for digitally verifiable credentials:
   > *"I have personally interceded with the Government of Ontario, the Government of Canada through Pierre Poilievre's office… and also with the City of Ottawa. Mostly the telephone/email equivalent of 'blank stares', but I continue to push."*
@@ -510,17 +510,17 @@ Detailed discussions on W3C Verifiable Credentials:
 - **Credential cookies** — read-only/read-write, placed by external orgs, user controls visibility
 - Real-time voting power tracking
 
-### gregoryarago's Critique (May 2024)
-Gregory Arago posted a comprehensive critique documenting concerns:
+### Community Critique (May 2024)
+A community member posted a comprehensive critique documenting concerns:
 - Only 2–3 people attending working sessions
 - No white paper after 2+ years
 - Sedition risk never formally addressed in writing
 - No funding model
 
-He concluded: *"I cannot currently support CanaDAO, due to insufficient key information & lack of a clear explanation as to how it won't be legally vulnerable from the start."*
+He concluded: *"I cannot currently support LiquidVote, due to insufficient key information & lack of a clear explanation as to how it won't be legally vulnerable from the start."*
 
 ### Cdogg's Departure (Early 2024)
-Cdogg (Corey), who had run weekly sessions from Session 3 through ~Session 39, departed over a protocol disagreement. He believed CanaDAO couldn't be viable until people adopted secure financial platforms like Bitcoin. Myles argued the two weren't mutually exclusive.
+Cdogg (Corey), who had run weekly sessions from Session 3 through ~Session 39, departed over a protocol disagreement. He believed LiquidVote couldn't be viable until people adopted secure financial platforms like Bitcoin. Myles argued the two weren't mutually exclusive.
 
 ---
 
@@ -536,17 +536,17 @@ Cdogg (Corey), who had run weekly sessions from Session 3 through ~Session 39, d
 - Blain offered: *"If you can get LiquidFeedback up and running… I'll pitch it to the United Conservative Party and the People's Party of Canada, and they will pay you to set up one for their members."* — August 2025
 
 ### Vote Smash Presentation (August 2025)
-gregoryarago developed and presented **Vote Smash** — a "challenge & consensus formation through claims, voting & discussion" prototype. He also connected with **Plexus** (US/AUS decentralized identity startup), scheduling a demo for the team. gregoryarago had assembled a separate development team and presented Vote Smash as a potential LiquidVote component (#💬︱general-chat, 2025-08-21):
+A community member developed and presented **Vote Smash** — a "challenge & consensus formation through claims, voting & discussion" prototype. They also connected with **Plexus** (US/AUS decentralized identity startup), scheduling a demo for the team (#💬︱general-chat, 2025-08-21):
 > *"Glad to present to you: Vote Smash."*
 
-Later, gregoryarago also flagged **Votari.app** — a blockchain-based secure voting platform — as a competitor to watch (#💬︱general-chat, 2026-03-11). **Blain Cellars** reconnected with **Ed Dowding** (Represent.me founder) in late 2025 to explore collaboration opportunities (#💬︱general-chat, 2025-10-28).
+Later, a community member also flagged **Votari.app** — a blockchain-based secure voting platform — as a competitor to watch (#💬︱general-chat, 2026-03-11). **Blain Cellars** reconnected with **Ed Dowding** (Represent.me founder) in late 2025 to explore collaboration opportunities (#💬︱general-chat, 2025-10-28).
 
 ### Shadow Voting / Shadow Initiative Debate (2024–2025)
-The concept of running parallel votes on actual government legislation evolved significantly. **gregoryarago** quoted Myles from an X-Space interview (#💬︱general-chat, 2024-05-02):
+The concept of running parallel votes on actual government legislation evolved significantly. A community member quoted Myles from an X-Space interview (#💬︱general-chat, 2024-05-02):
 
 > *"In the beginning, we hope to create a shadow initiative, so basically, anything the real government is voting on at different levels we want to federate that down to our system."*
 
-Gregory challenged: *"When I said, 'You're crossing the line between polling & election engineering,' Myles responded: 'Exactly.'"* This tension between advisory polling and actual democratic tooling remained a defining philosophical debate.
+The community challenged: *"When I said, 'You're crossing the line between polling & election engineering,' Myles responded: 'Exactly.'"* This tension between advisory polling and actual democratic tooling remained a defining philosophical debate.
 
 LukaBloomRox later clarified the strategy (#💬︱general-chat, 2025-08-01):
 > *"The trick is in convincing the government to actually adopt the tool as it means a tectonic shift in the way voting and delegation is done… There is a great feeling of helplessness and abandonment in our younger population and this project could help them feel more hopeful of their country's future by giving them more of a direct hand in guiding it forward. Advisory committees with no power to decide could give way to clusters of actual (and self-proclaimed) experts who take a guiding role and invite others to delegate their vote to them."*
@@ -641,7 +641,7 @@ The discussions also produced a comprehensive **threat model for last-mile assis
 LukaBloomRox announced the intent to extract all Discord content into a structured agentic memory system for an AI coding agent to build implementation specs. This represents the current phase of the project.
 
 ### Last Recorded Activity
-The last messages in the Discord were from March 2026, with gregoryarago sharing **Votari** (a blockchain voting platform for official elections) and LukaBloomRox preparing for the AI-assisted development phase.
+The last messages in the Discord were from March 2026, with community members sharing **Votari** (a blockchain voting platform for official elections) and LukaBloomRox preparing for the AI-assisted development phase.
 
 ---
 
@@ -651,7 +651,7 @@ The last messages in the Discord were from March 2026, with gregoryarago sharing
 |------|-------------------|--------|
 | 2022-03-09 | "Provide a next-generation democratic operating system for Canada" | #👉︱start-here |
 | 2022-03-09 | "Purpose: Restore Power to the People / Vision: Enable Liquid Democracy / Mission: Build a Civic DAO" | Twitter bio |
-| 2022-06-03 | "Core DAO with Canada plugin = CanaDAO" | #📩︱whitepaper, Cdogg |
+| 2022-06-03 | "Core DAO with Canada plugin = LiquidVote" | #📩︱whitepaper, Cdogg |
 | 2022-06-08 | "Grassroots community designing liquid democracy models at federal, provincial, municipal levels" | #📩︱whitepaper, Cdogg |
 | 2022-08-05 | "Building a decentralized, liquid deliberation & voting system for Canada" | Session 11 |
 | 2022-08-12 | "Build a next-generation decentralized democratic web3 operating system for Canada, including deliberation, polling and liquid democracy applications" | Session 12 |
@@ -737,7 +737,6 @@ The last messages in the Discord were from March 2026, with gregoryarago sharing
 | Chris | Monkins | Verus community developer, Verus technical expert | 2023-01 to 2023-10 |
 | Darcy | deeehm, DM | Technical contributor, Verus testing, IPFS/OrbitDB | 2023-01 to 2023-04 |
 | Blain | Blain Cellars | Political association chair, LiquidFeedback hosting, real-world use cases | 2022-10 to present |
-| Gregory | gregoryarago | Constructive critic, Vote Smash developer, Plexus connection | 2022-06 to present |
 | ARK-RAY | ARK-RAY | First whitepaper outline draft | 2022-09 |
 | Soroush Raigani | | Whitepaper contributor | 2022-09 |
 | Ed Dowding | goodtech | Creator of Represent.me, guest presenter | 2022-12 |
